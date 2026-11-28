@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T07:51:49.285494+00:00",
+  "timestamp": "2026-11-28T16:56:41.823074+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -24,7 +24,7 @@
       "action": "HOLD",
       "generation_index": 0,
       "cash": 22.31188735,
-      "equity": 92.9813,
+      "equity": 92.924,
       "ledger_events": 32,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
@@ -39,11 +39,11 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "HOLD",
+      "action": "SELL SOL-USD",
       "generation_index": 0,
-      "cash": 67.92622619,
-      "equity": 89.2114,
-      "ledger_events": 25,
+      "cash": 88.96036511,
+      "equity": 88.9604,
+      "ledger_events": 26,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },

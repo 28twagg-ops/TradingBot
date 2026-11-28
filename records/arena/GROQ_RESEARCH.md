@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-11-28T16:59Z | S09b | BTC-USD hourly trend reversal after sustained 10 | 6af9152de1374b | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-11-28T16:58Z | S10b | ETH-USD hourly mean reversion after 5% breakout  | 23329497459594 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-11-28T16:58Z | S02b | BTC-USD hourly extreme return mean reversion | b3751a329c3786 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-11-28T16:57Z | S06b | BTC-USD relative strength to SPY mean reversion | 917db167a0aaf8 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-11-28T16:56Z | S07b | Hourly trend persistence in BTC-USD across volat | aa6e88a0cda5bc | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-28T12:20Z | S04a | gap_down_quality | 3f8cd1b3f747f0 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-11-28T12:20Z | S08a | Low hourly realized volatility predicts larger n | a9a726b9c934fe | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-28T12:19Z | S05a | BTC-USD hourly trend persistence | f40d9e755f7fe1 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-11-27T18:57Z | S02b | BTC-USD hourly trend persistence | c5df648ab5cf02 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-27T18:57Z | S06b | BTC-USD relative strength to SPY mean reversion | a394f60603e9a8 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-27T18:56Z | S07b | Hourly trend persistence in BTC-USD across volat | aa6e88a0cda5bc | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-11-27T14:04Z | S04a | gap_down_momentum | 7634b732469452 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-27T14:03Z | S08a | Low hourly realized volatility predicts larger n | bdcea1678108c7 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-11-27T14:02Z | S05a | BTC-USD hourly breakout based on 24‑hour high +  | 7202e774257ffc | HOLD |
-| 2026-11-27T14:02Z | S03a | ETH-USD hourly mean reversion at 24‑hour lag | 62df119a2a6b1c | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-27T14:01Z | S01a | BTC-USD hourly trend persistence | 070863a729580e | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
