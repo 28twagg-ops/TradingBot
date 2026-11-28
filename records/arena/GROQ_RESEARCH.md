@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-11-28T18:57Z | S04a | gap_down_quality | 5aba221c244336 | HOLD |
+| 2026-11-28T18:57Z | S08a | Low hourly realized volatility predicts large ne | 2ab73803784211 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-11-28T18:56Z | S05a | BTC-USD hourly trend persistence | af88a9856b6d18 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-11-28T18:55Z | S03a | ETH-USD hourly mean reversion at 24‑hour lag | 6d8392c9b62c59 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-11-28T18:55Z | S01a | BTC-USD hourly trend persistence | 71a68c11936a48 | HOLD |
 | 2026-11-28T16:59Z | S09b | BTC-USD hourly trend reversal after sustained 10 | 6af9152de1374b | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-28T16:58Z | S10b | ETH-USD hourly mean reversion after 5% breakout  | 23329497459594 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-11-28T16:58Z | S02b | BTC-USD hourly extreme return mean reversion | b3751a329c3786 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-11-27T22:48Z | S05a | BTC-USD hourly trend persistence | ce24fce307071a | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-11-27T22:47Z | S03a | ETH-USD hourly mean reversion at 24‑hour lag | 3db3d01c306457 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-27T22:47Z | S01a | BTC-USD hourly trend persistence | 8a902a8a095fa8 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-11-27T18:59Z | S09b | BTC-USD hourly trend reversal after sustained 10 | 46349749739984 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-27T18:58Z | S10b | ETH-USD hourly mean reversion after 5% breakout  | ec20d41267172e | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-27T18:57Z | S02b | BTC-USD hourly trend persistence | c5df648ab5cf02 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-11-27T18:57Z | S06b | BTC-USD relative strength to SPY mean reversion | a394f60603e9a8 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-11-27T18:56Z | S07b | Hourly trend persistence in BTC-USD across volat | aa6e88a0cda5bc | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
