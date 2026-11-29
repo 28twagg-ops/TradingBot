@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "2835b4b757404803bcbf24e824793508",
+  "worker": "S09",
+  "cycle": "2026-11-29T13:08Z",
+  "generation_index": 1,
+  "model": "qwen3:8b",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-11-29T13:08Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_REVISION",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_REVISION",
+    "experiment_id": "6f6157bec64764",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Microsoft Lists App | Microsoft 365",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/microsoft-lists",
+        "snippet": "Track information and organize work in a simple, smart, and flexible app, so you can stay on top of what matters most.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "To Do List Maker",
+        "url": "https://listmaker.com/to-do",
+        "snippet": "Create online to-do lists for work and keep your tasks organized. Manage your to-do list, take notes, track habits, and organize ideas into outlines and lists.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Online List Maker - Create a List & Share It Free",
+        "url": "https://onlinelistmaker.com/",
+        "snippet": "Make a list online in seconds, free with no account needed. Create a list, share the link, and everyone edits it in real time on any device. Grocery lists, to-do lists, checklists.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "list of public, timestamped, hourly close price data for BTC-USD from 2023-01-01 to 2023-12-31 with no lookahead or data leakage",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:8b",
+    "local_metrics": {
+      "elapsed_seconds": 238.407,
+      "load_seconds": 9.529,
+      "eval_count": 288,
+      "prompt_eval_count": 1754,
+      "tokens_per_second": 3.395,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 13.0,
+        "free_ram_gb": 9.86,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-11-29T13:08Z",
+    "id": "6f6157bec64764",
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend",
+    "hypothesis": "A sustained 10-hour uptrend in BTC-USD hourly close prices above $1,000,000 is followed by a reversal in the next hour.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+    "falsification_test": "Check if the price does not reverse in the next hour after a sustained 10-hour uptrend above $1,000,000.",
+    "source_search": {
+      "query": "list of public, timestamped, hourly close price data for BTC-USD from 2023-01-01 to 2023-12-31 with no lookahead or data leakage,",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Microsoft Lists App | Microsoft 365",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/microsoft-lists",
+        "snippet": "Track information and organize work in a simple, smart, and flexible app, so you can stay on top of what matters most.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "To Do List Maker",
+        "url": "https://listmaker.com/to-do",
+        "snippet": "Create online to-do lists for work and keep your tasks organized. Manage your to-do list, take notes, track habits, and organize ideas into outlines and lists.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Online List Maker - Create a List & Share It Free",
+        "url": "https://onlinelistmaker.com/",
+        "snippet": "Make a list online in seconds, free with no account needed. Create a list, share the link, and everyone edits it in real time on any device. Grocery lists, to-do lists, checklists.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "list of public, timestamped, hourly close price data for BTC-USD from 2023-01-01 to 2023-12-31 with no lookahead or data leakage",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "hourly",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
