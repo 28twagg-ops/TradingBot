@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "6e54c366ae844565be775eddbe251f23",
+  "worker": "S01",
+  "cycle": "2026-11-29T12:53Z",
+  "generation_index": 0,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S01",
+    "cycle": "2026-11-29T12:53Z",
+    "generation_index": 0,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "liquidity friction and order flow imbalance in BTC-USD hourly trading",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "volume",
+        "order_book",
+        "fundamentals"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "c63167bd6bd203",
+    "sources_found": 0,
+    "source_leads": [],
+    "next_search_query": "public academic or empirical study on liquidity frictions and order flow imbalances in BTC-USD hourly trading with 3% threshold an",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 85.07,
+      "load_seconds": 3.214,
+      "eval_count": 401,
+      "prompt_eval_count": 1283,
+      "tokens_per_second": 7.971,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 14.8,
+        "free_ram_gb": 14.33,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-11-29T12:53Z",
+    "id": "c63167bd6bd203",
+    "topic": "liquidity friction and order flow imbalance in BTC-USD hourly trading",
+    "hypothesis": "Apparent price reversion to VWAP in BTC-USD hourly trading is driven by liquidity frictions and order flow imbalances, not by a predictable signal.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "volume",
+        "order_book",
+        "fundamentals"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "Test whether the apparent reversion to VWAP in BTC-USD hourly data is statistically driven by liquidity frictions (e.g., bid-ask spread, order book depth) rather than a systematic signal, using only 1-hour close prices and a 3% threshold deviation from VWAP. The test must be run on a fixed holdout p",
+    "source_search": {
+      "query": "public academic or empirical study on liquidity frictions and order flow imbalances in BTC-USD hourly trading with 3% threshold an",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 0
+    },
+    "source_leads": [],
+    "next_search_query": "public academic or empirical study on liquidity frictions and order flow imbalances in BTC-USD hourly trading with 3% threshold an",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "volume",
+      "order_book",
+      "fundamentals"
+    ],
+    "hypothesis_timeframe": "hourly, 2025-01-01 to 2025-03-31",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
