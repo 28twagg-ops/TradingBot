@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T23:44:54.201542+00:00",
+  "timestamp": "2026-11-29T07:32:05.975606+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -24,7 +24,7 @@
       "action": "HOLD",
       "generation_index": 0,
       "cash": 22.31188735,
-      "equity": 92.8949,
+      "equity": 92.9155,
       "ledger_events": 32,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
