@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-11-30T08:46Z | S09b | BTC-USD hourly trend reversal after sustained 10 | bc8e34eaebd073 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-11-30T08:45Z | S10b | ETH-USD hourly breakout momentum | 7c2c1a4d1b8aa4 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-11-30T08:45Z | S02b | BTC-USD hourly return >1% followed by next hour  | 0f195f3f72ffc3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-11-30T08:44Z | S06b | BTC-USD hourly breakout on 12‑hour SMA | 6a94bcb9b70e07 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-11-30T08:43Z | S07b | Hourly trend persistence in BTC-USD under low vo | 92a465a19e3ca9 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-11-30T08:21Z | S01a | BTC-USD hourly trend persistence | 8203041eeaf424 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-11-30T08:21Z | S04a | gap_down_quality | 8925cf56d6c869 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-11-30T08:20Z | S08a | Low hourly realized volatility predicts large ne | 8cfecd04318821 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-11-29T08:45Z | S04a | gap_down_quality | 20c197b799a3fc | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-11-29T08:44Z | S08a | Low hourly realized volatility predicts large ne | 9569241cdf9bac | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-29T08:43Z | S05a | BTC-USD hourly trend persistence | 8b9b400fb40c82 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-29T07:34Z | S03a | ETH-USD hourly mean reversion at 48‑hour lag | 5d29904c57b6b6 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-11-29T07:34Z | S01a | BTC-USD hourly trend persistence | 16afd6fa3cfa57 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-29T07:33Z | S09b | BTC-USD hourly trend reversal after sustained 10 | e5d1bea831e051 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-29T07:32Z | S10b | ETH-USD hourly mean reversion after 5% breakout  | 7e1fa14a06bdba | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-29T07:32Z | S02b | BTC-USD hourly return >1% followed by next hour  | f40278a6fe024d | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
