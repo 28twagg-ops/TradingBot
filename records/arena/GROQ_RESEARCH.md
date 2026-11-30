@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-11-30T08:21Z | S01a | BTC-USD hourly trend persistence | 8203041eeaf424 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-11-30T08:21Z | S04a | gap_down_quality | 8925cf56d6c869 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-11-30T08:20Z | S08a | Low hourly realized volatility predicts large ne | 8cfecd04318821 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-11-30T08:19Z | S03b | ETH-USD hourly mean reversion | 6f7f0a8ec8416f | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-11-30T08:19Z | S05b | BTC-USD hourly trend persistence | e931b0419b2ca2 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-30T01:27Z | S09b | BTC-USD hourly trend reversal after sustained 10 | 0524c3685aa9bf | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-30T01:26Z | S10b | ETH-USD hourly breakout momentum | 75c07b42585276 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-11-30T01:25Z | S02b | BTC-USD hourly return >1% followed by next hour  | c48497b49dff4d | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-11-29T07:33Z | S09b | BTC-USD hourly trend reversal after sustained 10 | e5d1bea831e051 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-11-29T07:32Z | S10b | ETH-USD hourly mean reversion after 5% breakout  | 7e1fa14a06bdba | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-11-29T07:32Z | S02b | BTC-USD hourly return >1% followed by next hour  | f40278a6fe024d | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-29T00:36Z | S06b | BTC-USD relative strength to SPY mean reversion | 64bb4779a22cfc | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-11-29T00:36Z | S07b | Hourly trend persistence in BTC-USD under low vo | b1114711817646 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-28T23:47Z | S09b | BTC-USD hourly trend reversal after sustained 10 | 0a449ca8307926 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-28T23:47Z | S10b | ETH-USD hourly breakout above 10% of 24h SMA tri | cffb5b4644f65d | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-28T23:46Z | S02b | BTC-USD hourly extreme return momentum | 3464592d6d2605 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
