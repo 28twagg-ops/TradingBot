@@ -4,8 +4,8 @@ S410,RubberBand_OTM1,3d,watch,building sample (8-19 exits),36,14,10,4,33.18,59.3
 S357,GapDown_21DTE,21d,watch,fat left tail (p10 < -45%),64,36,25,11,25.78,52.94,-68.0,-49.09,73.68,504.0,20,122,0,1,5,41.7
 S166,GapDown strong call,3d ATM strong,watch,fat left tail (p10 < -45%),71,28,15,13,44.93,52.53,-74.6,-51.0,142.86,823.0,17,132,0,0,16,17.9
 S396,GapDown_ITM2,3d,watch,building sample (8-19 exits),42,19,10,9,13.05,52.38,-62.15,-51.03,93.61,142.0,14,116,0,0,2,73.7
-S403,Any_MA50_Touch,3d,watch,fat left tail (p10 < -45%),170,85,52,33,40.74,50.88,-63.83,-50.0,159.58,1358.0,33,122,0,0,29,14.1
-S397,GapDown_ITM1,3d,watch,fat left tail (p10 < -45%),186,65,36,29,20.36,43.66,-64.21,-52.11,115.13,945.0,32,122,0,0,22,13.8
+S403,Any_MA50_Touch,3d,watch,fat left tail (p10 < -45%),171,85,52,33,40.74,50.88,-63.83,-50.0,159.58,1358.0,33,122,1,0,29,14.1
+S397,GapDown_ITM1,3d,watch,fat left tail (p10 < -45%),187,65,36,29,20.36,43.66,-64.21,-52.11,115.13,945.0,32,122,1,0,22,13.8
 S362,RubberBand_3DTE,3d,watch,fat left tail (p10 < -45%),155,75,44,31,97.13,25.45,-62.95,-50.85,305.71,1279.0,29,122,0,0,24,17.3
 S218,BB_Lower_Touch,3d ATM BB lower touch,watch,fat left tail (p10 < -45%),225,109,55,54,36.11,22.22,-71.43,-50.0,146.0,1086.0,25,126,0,0,19,27.5
 S169,BB Squeeze Breakout call 3 DTE,3d ATM BB squeeze,watch,insufficient sample (<8 exits),0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0,,0,0,0,0.0

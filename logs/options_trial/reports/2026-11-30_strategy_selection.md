@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-11-30
 
-_Generated 2026-11-30T10:07:50.915049_
+_Generated 2026-11-30T10:12:42.244542_
 
 ## Summary
 
@@ -25,8 +25,8 @@ _Generated 2026-11-30T10:07:50.915049_
 | S357 (GapDown_21DTE) | 21d | watch | 36 | 69.4 | +52.94 | -68.00 | -49.09 | +73.68 | 122 | 0 | 1 | $+504.00 | 41.7% | fat left tail (p10 < -45%) |
 | S166 (GapDown strong call) | 3d ATM strong | watch | 28 | 53.6 | +52.53 | -74.60 | -51.00 | +142.86 | 132 | 0 | 0 | $+823.00 | 17.9% | fat left tail (p10 < -45%) |
 | S396 (GapDown_ITM2) | 3d | watch | 19 | 52.6 | +52.38 | -62.15 | -51.03 | +93.61 | 116 | 0 | 0 | $+142.00 | 73.7% | building sample (8-19 exits) |
-| S403 (Any_MA50_Touch) | 3d | watch | 85 | 61.2 | +50.88 | -63.83 | -50.00 | +159.58 | 122 | 0 | 0 | $+1,358.00 | 14.1% | fat left tail (p10 < -45%) |
-| S397 (GapDown_ITM1) | 3d | watch | 65 | 55.4 | +43.66 | -64.21 | -52.11 | +115.13 | 122 | 0 | 0 | $+945.00 | 13.8% | fat left tail (p10 < -45%) |
+| S403 (Any_MA50_Touch) | 3d | watch | 85 | 61.2 | +50.88 | -63.83 | -50.00 | +159.58 | 122 | 1 | 0 | $+1,358.00 | 14.1% | fat left tail (p10 < -45%) |
+| S397 (GapDown_ITM1) | 3d | watch | 65 | 55.4 | +43.66 | -64.21 | -52.11 | +115.13 | 122 | 1 | 0 | $+945.00 | 13.8% | fat left tail (p10 < -45%) |
 | S362 (RubberBand_3DTE) | 3d | watch | 75 | 58.7 | +25.45 | -62.95 | -50.85 | +305.71 | 122 | 0 | 0 | $+1,279.00 | 17.3% | fat left tail (p10 < -45%) |
 | S218 (BB_Lower_Touch) | 3d ATM BB lower touch | watch | 109 | 50.5 | +22.22 | -71.43 | -50.00 | +146.00 | 126 | 0 | 0 | $+1,086.00 | 27.5% | fat left tail (p10 < -45%) |
 | S169 (BB Squeeze Breakout call 3 DTE) | 3d ATM BB squeeze | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
