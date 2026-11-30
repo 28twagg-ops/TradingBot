@@ -23,10 +23,19 @@
       ]
     },
     "S03": {
-      "index": 0,
-      "active": "S03a",
-      "started_at": "2026-10-30T00:00:46.670500+00:00",
-      "history": []
+      "index": 1,
+      "active": "S03b",
+      "started_at": "2026-11-30T01:27:16.896363+00:00",
+      "history": [
+        {
+          "generation": "S03a",
+          "archive": "generations/S03a.json",
+          "sha256": "dbcafce61d2bd645534f7ce690a5fa8c070d812be6a48353acc49c9ca75c387d",
+          "equity": 93.021,
+          "closed_at": "2026-11-30T01:27:16.896363+00:00",
+          "decision": "ROTATE_PERSISTENT_PAPER_LOSS"
+        }
+      ]
     },
     "S04": {
       "index": 0,
@@ -35,10 +44,19 @@
       "history": []
     },
     "S05": {
-      "index": 0,
-      "active": "S05a",
-      "started_at": "2026-11-01T18:23:26.157589+00:00",
-      "history": []
+      "index": 1,
+      "active": "S05b",
+      "started_at": "2026-11-30T01:27:16.896363+00:00",
+      "history": [
+        {
+          "generation": "S05a",
+          "archive": "generations/S05a.json",
+          "sha256": "b5ec342bc5d39c288f8716a3049228f6eb5e151e010c5a1d8a501fbe5ecbe05c",
+          "equity": 88.549,
+          "closed_at": "2026-11-30T01:27:16.896363+00:00",
+          "decision": "ROTATE_PERSISTENT_PAPER_LOSS"
+        }
+      ]
     },
     "S06": {
       "index": 1,
