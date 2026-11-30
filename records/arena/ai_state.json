@@ -28417,6 +28417,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-11-30T00:20Z",
+        "id": "ca8fcc6f112263",
+        "topic": "BTC-USD relative strength to SPY hourly momentum",
+        "hypothesis": "When BTC-USD\u2019s hourly relative strength to SPY exceeds its 12\u2011hour mean by more than 5\u202f% it will continue to rise for the next hour.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "If the ratio remains above the 12\u2011hour mean +5\u202f% for an hour but then falls below the mean within that hour, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD SPY hourly relative strength ratio",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD SPY hourly relative strength ratio trend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },

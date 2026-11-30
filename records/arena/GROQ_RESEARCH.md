@@ -6,6 +6,7 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-11-30T00:20Z | S06b | BTC-USD relative strength to SPY hourly momentum | ca8fcc6f112263 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-30T00:09Z | S07b | Hourly trend persistence in BTC-USD | f9050656c93373 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-29T17:50Z | S03a | ETH-USD hourly mean reversion at 24‑hour lag | d5b7f1ada7e090 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-11-29T17:49Z | S01a | BTC-USD hourly trend persistence | fce3ce6ba8dcfc | RESEARCH_ONLY_NEEDS_REVISION |
@@ -40,7 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-11-28T23:45Z | S06b | BTC-USD relative strength to SPY mean reversion | e9a251650fb016 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-28T23:44Z | S07b | Hourly trend persistence in BTC-USD under low vo | aa71ec8ab4362d | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-28T18:57Z | S04a | gap_down_quality | 5aba221c244336 | HOLD |
-| 2026-11-28T18:57Z | S08a | Low hourly realized volatility predicts large ne | 2ab73803784211 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

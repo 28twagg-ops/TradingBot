@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:00:52.780622+00:00",
+  "timestamp": "2026-11-30T00:20:08.182842+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -24,7 +24,7 @@
       "action": "HOLD",
       "generation_index": 0,
       "cash": 22.31188735,
-      "equity": 93.0029,
+      "equity": 92.7961,
       "ledger_events": 32,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
@@ -39,10 +39,10 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "BUY SOL-USD",
+      "action": "HOLD",
       "generation_index": 0,
       "cash": 53.65807921,
-      "equity": 88.8899,
+      "equity": 88.0681,
       "ledger_events": 27,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
@@ -57,11 +57,11 @@
       "missing_quotes": []
     },
     "S07": {
-      "action": "BUY BTC-USD",
+      "action": "SELL BTC-USD",
       "generation_index": 1,
-      "cash": 33.31694344,
-      "equity": 92.3912,
-      "ledger_events": 28,
+      "cash": 54.89705524,
+      "equity": 92.103,
+      "ledger_events": 29,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -75,11 +75,11 @@
       "missing_quotes": []
     },
     "S09": {
-      "action": "BUY BTC-USD",
+      "action": "SELL BTC-USD",
       "generation_index": 1,
-      "cash": 56.71397518,
-      "equity": 93.8602,
-      "ledger_events": 23,
+      "cash": 93.37060344,
+      "equity": 93.3706,
+      "ledger_events": 24,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
