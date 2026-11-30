@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-11-30
 
-_Generated 2026-11-30T09:43:40.667255_
+_Generated 2026-11-30T09:48:02.485233_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-11-30T09:43:40.667255_
 
 ## Attribution health
 
-- Total exits: **4118**
+- Total exits: **4119**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **10.3%** (warn if >10%)
 - **ALERT:** orphan_rate > 10% — check client_order_id tagging / fill attribution before trusting strategy P&L.
@@ -22,7 +22,7 @@ _Generated 2026-11-30T09:43:40.667255_
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | S409 (RubberBand_ATM) | 3d | watch | 3 | 100.0 | +79.17 | +63.37 | +69.30 | +83.61 | 67 | 0 | 0 | $+159.00 | 66.7% | insufficient sample (<8 exits) |
 | S410 (RubberBand_OTM1) | 3d | watch | 14 | 71.4 | +59.30 | -68.47 | -23.48 | +96.04 | 116 | 0 | 0 | $+292.00 | 64.3% | building sample (8-19 exits) |
-| S357 (GapDown_21DTE) | 21d | watch | 35 | 68.6 | +52.94 | -69.30 | -49.39 | +73.68 | 122 | 0 | 0 | $+483.00 | 40.0% | fat left tail (p10 < -45%) |
+| S357 (GapDown_21DTE) | 21d | watch | 36 | 69.4 | +52.94 | -68.00 | -49.09 | +73.68 | 122 | 0 | 1 | $+504.00 | 41.7% | fat left tail (p10 < -45%) |
 | S166 (GapDown strong call) | 3d ATM strong | watch | 28 | 53.6 | +52.53 | -74.60 | -51.00 | +142.86 | 132 | 0 | 0 | $+823.00 | 17.9% | fat left tail (p10 < -45%) |
 | S396 (GapDown_ITM2) | 3d | watch | 19 | 52.6 | +52.38 | -62.15 | -51.03 | +93.61 | 116 | 0 | 0 | $+142.00 | 73.7% | building sample (8-19 exits) |
 | S403 (Any_MA50_Touch) | 3d | watch | 85 | 61.2 | +50.88 | -63.83 | -50.00 | +159.58 | 122 | 0 | 0 | $+1,358.00 | 14.1% | fat left tail (p10 < -45%) |
@@ -269,7 +269,7 @@ _Pipeline evaluation as of 2026-11-30. Auto-kill thresholds: median<-25% at n>=1
 | S354 | GapDown_5DTE | 66 | -51.96% | 36% | INSUFFICIENT | 122 |
 | S355 | GapDown_7DTE | 71 | -37.50% | 45% | INSUFFICIENT | 122 |
 | S356 | GapDown_14DTE | 43 | -18.92% | 49% | INSUFFICIENT | 122 |
-| S357 | GapDown_21DTE | 35 | +52.94% | 69% | INSUFFICIENT | 122 |
+| S357 | GapDown_21DTE | 36 | +52.94% | 69% | INSUFFICIENT | 122 |
 | S358 | GapDown_30DTE | 5 | -50.00% | 40% | WATCH | 118 |
 | S359 | RubberBand_0DTE | 62 | -46.67% | 37% | INSUFFICIENT | 119 |
 | S360 | RubberBand_1DTE | 49 | -56.41% | 10% | INSUFFICIENT | 122 |
@@ -346,7 +346,7 @@ _Pipeline evaluation as of 2026-11-30. Auto-kill thresholds: median<-25% at n>=1
 
 | Strategy | n | Median% | WR% | Recommendation |
 |----------|---|---------|-----|----------------|
-| S357 | 35 | +52.94% | 69% | Tyler review |
+| S357 | 36 | +52.94% | 69% | Tyler review |
 | S403 | 85 | +50.88% | 61% | Tyler review |
 | S397 | 65 | +43.66% | 55% | Tyler review |
 | S362 | 75 | +25.45% | 59% | Tyler review |
