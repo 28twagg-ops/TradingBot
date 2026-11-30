@@ -1,11 +1,76 @@
 {
   "version": 5,
-  "lots": [],
-  "pending_orders": [],
+  "lots": [
+    {
+      "lot_id": "9c34b71cd4d5",
+      "bucket_id": 52,
+      "profile_name": "lab0052_s406_w2_1005_1045_r1",
+      "strategy_id": "S406",
+      "occ_symbol": "MSTR261204C00095000",
+      "underlying": "MSTR",
+      "qty": 1,
+      "entry_cost": 52.0,
+      "entry_price": 0.52,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-11-30T15:07:48.833841+00:00",
+      "entry_order_id": "effd4f07-ad38-4e65-943b-03529f3a148f"
+    },
+    {
+      "lot_id": "83b720cfea9a",
+      "bucket_id": 66,
+      "profile_name": "lab0066_s164_w2_1005_1045_r1",
+      "strategy_id": "S164",
+      "occ_symbol": "NVDA261130C00157500",
+      "underlying": "NVDA",
+      "qty": 1,
+      "entry_cost": 6.0,
+      "entry_price": 0.06,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-11-30T15:07:48.837815+00:00",
+      "entry_order_id": "8b3c1e83-1e67-4566-935a-056a8f5ae12c"
+    }
+  ],
+  "pending_orders": [
+    {
+      "order_id": "2ba0773d-9283-40ce-98ac-60c36d633400",
+      "bucket_id": 12,
+      "strategy_id": "S403",
+      "occ_symbol": "AMZN261202C00270000",
+      "underlying": "AMZN",
+      "qty": 1,
+      "limit": 0.32,
+      "profile_name": "lab0012_s403_w2_1005_1045_r1",
+      "submitted": "2026-11-30",
+      "detail": "touch MA50 green",
+      "spread_frac": 0.030769230769230795,
+      "buy_offset": -0.01,
+      "take_profit": 0.75,
+      "stop_loss": -0.75
+    }
+  ],
   "pending_exits": [],
-  "bucket_open_premium": {},
+  "bucket_open_premium": {
+    "b52": 52.0,
+    "b66": 6.0
+  },
   "session_date": "2026-11-30",
-  "entries_locked": [],
+  "entries_locked": [
+    "66|S164|2026-11-30",
+    "12|S403|2026-11-30",
+    "52|S406|2026-11-30"
+  ],
   "processed_orders": [
     "86a3b606-c434-4896-b2ad-6e9e3b8cf8cd",
     "d6c7ae8b-0e4a-4df0-b4b8-0bfee47afa15",
@@ -499,9 +564,11 @@
     "745a651e-8de3-4ca3-90a3-de5e5c7f3cac",
     "a25cbc78-9add-407a-96f4-f3dcc8047e54",
     "e5e29e94-1980-49bc-8cf6-187535cc940a",
-    "2255bd2a-d3aa-4917-80f9-003dd1d8655c"
+    "2255bd2a-d3aa-4917-80f9-003dd1d8655c",
+    "effd4f07-ad38-4e65-943b-03529f3a148f",
+    "8b3c1e83-1e67-4566-935a-056a8f5ae12c"
   ],
-  "submitted_today": 0,
+  "submitted_today": 3,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-11-30"
 }

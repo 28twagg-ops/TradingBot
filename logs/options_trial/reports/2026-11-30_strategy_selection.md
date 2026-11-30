@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-11-30
 
-_Generated 2026-11-30T10:02:46.917650_
+_Generated 2026-11-30T10:07:50.915049_
 
 ## Summary
 
@@ -92,7 +92,7 @@ _Generated 2026-11-30T10:02:46.917650_
 | S365 (RubberBand_14DTE) | 14d | drop | 45 | 46.7 | +0.00 | -65.40 | -53.49 | +70.74 | 122 | 0 | 1 | $-75.00 | 31.1% | non-positive median return |
 | S412 (RubberBand_OTM3) | 3d | drop | 68 | 44.1 | -3.57 | -58.23 | -50.00 | +125.40 | 122 | 0 | 0 | $+184.00 | 17.6% | non-positive median return |
 | S408 (RubberBand_ITM1) | 3d | drop | 67 | 43.3 | -6.25 | -81.48 | -59.63 | +573.13 | 119 | 0 | 0 | $+1,137.00 | 17.9% | manually paused — excluded from new entries & reflected P&L |
-| S406 (RubberBand_ITM3) | 3d | drop | 197 | 48.2 | -6.38 | -59.36 | -47.37 | +167.90 | 122 | 0 | 0 | $+2,867.00 | 12.2% | non-positive median return |
+| S406 (RubberBand_ITM3) | 3d | drop | 197 | 48.2 | -6.38 | -59.36 | -47.37 | +167.90 | 122 | 1 | 0 | $+2,867.00 | 12.2% | non-positive median return |
 | S210 (MA_Cross_8_21) | 3d ATM MA cross 8/21 | drop | 118 | 45.8 | -7.45 | -69.78 | -51.66 | +84.25 | 126 | 0 | 0 | $+58.00 | 15.3% | non-positive median return |
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 122 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |
 | S356 (GapDown_14DTE) | 14d | drop | 43 | 48.8 | -18.92 | -53.32 | -49.51 | +58.62 | 122 | 0 | 0 | $+462.00 | 44.2% | non-positive median return |
@@ -114,7 +114,7 @@ _Generated 2026-11-30T10:02:46.917650_
 | S207 (GapDown_AtSupport) | 3d ATM gap-support | drop | 37 | 5.4 | -47.06 | -63.64 | -55.71 | -6.06 | 126 | 0 | 0 | $-822.00 | 43.2% | manually paused — excluded from new entries & reflected P&L |
 | S407 (RubberBand_ITM2) | 3d | drop | 38 | 28.9 | -47.73 | -83.88 | -61.54 | +266.42 | 122 | 0 | 0 | $+33.00 | 26.3% | manually paused — excluded from new entries & reflected P&L |
 | S163 (A1 GapDown ATM call EOD) | 7d ATM | drop | 52 | 44.2 | -48.87 | -74.31 | -60.00 | +85.60 | 132 | 0 | 0 | $+783.00 | 32.7% | non-positive median return |
-| S164 (GapDown ATM 1-DTE — P2B arm) | 1d ATM | drop | 57 | 40.4 | -48.89 | -88.89 | -51.52 | +163.07 | 132 | 0 | 0 | $+241.00 | 14.0% | non-positive median return |
+| S164 (GapDown ATM 1-DTE — P2B arm) | 1d ATM | drop | 57 | 40.4 | -48.89 | -88.89 | -51.52 | +163.07 | 132 | 1 | 0 | $+241.00 | 14.0% | non-positive median return |
 | S167 (GapDown long call 3 DTE 1-OTM — P2C) | 3d 1-OTM | drop | 40 | 42.5 | -49.04 | -72.40 | -55.41 | +188.69 | 132 | 0 | 0 | $+244.00 | 17.5% | non-positive median return |
 | S366 (RubberBand_21DTE) | 21d | drop | 21 | 42.9 | -49.12 | -56.92 | -53.45 | +94.34 | 118 | 0 | 0 | $-63.00 | 42.9% | manually paused — excluded from new entries & reflected P&L |
 | S217 (RSI_25_Bounce) | 3d ATM RSI<25 bounce | drop | 75 | 33.3 | -49.18 | -79.00 | -60.00 | +99.05 | 126 | 0 | 0 | $+158.00 | 40.0% | manually paused — excluded from new entries & reflected P&L |
@@ -140,7 +140,7 @@ Experiment arms grouped for side-by-side decisions. INSUFFICIENT if any arm has 
 | strategy | DTE profile | exits | med% | p10% | p25% | entries 5d | exits 5d |
 |---|---|---:|---:|---:|---:|---:|---:|
 | S163 | 7d ATM | 52 | -48.87 | -74.31 | -60.00 | 0 | 0 |
-| S164 | 1d ATM | 57 | -48.89 | -88.89 | -51.52 | 0 | 0 |
+| S164 | 1d ATM | 57 | -48.89 | -88.89 | -51.52 | 1 | 0 |
 | S165 | 3d ATM | 255 | -35.29 | -63.24 | -53.42 | 0 | 0 |
 | S168 | 5d ATM | 48 | -50.88 | -77.50 | -54.97 | 0 | 0 |
 
