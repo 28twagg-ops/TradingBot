@@ -110,3 +110,7 @@ Live micro done. open_options=0 lots=0
 Live account equity $229.51 cash $160.68 #225458845 options_level=3
 Live micro: new entries paused (LIVE_OPTIONS_ENTRIES=0); manage/orphans only
 Live micro done. open_options=0 lots=0
+=== options_live_micro LIVE 2026-11-30T11:32:10.410638-05:00 share=25% ===
+Live account equity $229.39 cash $194.85 #225458845 options_level=3
+Live micro: new entries paused (LIVE_OPTIONS_ENTRIES=0); manage/orphans only
+Live micro done. open_options=0 lots=0
