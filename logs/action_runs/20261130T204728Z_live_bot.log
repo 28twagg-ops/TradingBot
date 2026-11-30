@@ -1,0 +1,22 @@
+20:47:28  INFO      Mode: scan
+20:47:29  INFO        [positions] 1/1 (1 valid)
+20:47:29  INFO        SELL LIMIT EOG  qty=0.227095991  limit=$151.82  id=7951b26d-7410-43d8-bf76-86be8db4f944
+20:47:59  INFO        SELL LIMIT filled EOG (confirmed by position check)
+20:47:59  INFO        TX logged: SELL EOG  P&L 0.08%
+20:47:59  INFO        Universe cache hit: 903 tickers (tickers_2026-11-30.json)
+20:48:00  INFO        [universe] 40/903 (40 valid)
+20:48:01  INFO        [universe] 80/903 (80 valid)
+20:48:02  INFO        [universe] 120/903 (120 valid)
+20:48:02  INFO        [universe] 160/903 (160 valid)
+20:48:03  INFO        [universe] 200/903 (199 valid)
+20:48:13  INFO        [universe] 240/903 (238 valid)
+20:48:26  INFO        [universe] 280/903 (278 valid)
+20:48:36  INFO        [universe] 320/903 (318 valid)
+20:48:49  INFO        [universe] 360/903 (358 valid)
+20:49:02  INFO        [universe] 400/903 (398 valid)
+20:49:12  INFO        [universe] 440/903 (438 valid)
+20:49:25  INFO        [universe] 480/903 (477 valid)
+20:49:38  INFO        [universe] 520/903 (517 valid)
+20:49:48  INFO        [universe] 560/903 (557 valid)
+20:50:01  INFO        [universe] 600/903 (597 valid)
+20:50:13  INFO        [universe] 640/903 (637 valid)
