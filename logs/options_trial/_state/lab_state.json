@@ -23,7 +23,18 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "2255bd2a-d3aa-4917-80f9-003dd1d8655c",
+      "lot_id": "5508f666e116",
+      "bucket_id": 16,
+      "strategy_id": "S357",
+      "occ_symbol": "MARA261218C00006000",
+      "qty": 1,
+      "reason": "take_profit (+58.8%)",
+      "submitted": "2026-11-30T09:42:51"
+    }
+  ],
   "bucket_open_premium": {
     "b16": 34.0
   },
