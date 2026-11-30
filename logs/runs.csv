@@ -14263,3 +14263,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-11-30 16:26:57,exits,correction,229.51,160.68,0,0,0,2,EOG|HUM,both
 2026-11-30 16:32:09,exits,correction,229.39,194.85,0,0,1,1,EOG,both
 2026-11-30 16:37:13,exits,correction,229.39,194.85,0,0,0,1,EOG,both
+2026-11-30 16:42:19,exits,correction,229.42,194.85,0,0,0,1,EOG,both
