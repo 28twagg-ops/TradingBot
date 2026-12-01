@@ -172,10 +172,11 @@ def backtest(bars,spec,fee_rate=.0025):
     if len(p)<max(95,spec["lookback"]+30) or any(not math.isfinite(v) or v<=0 for v in p):
         return {"status":"INSUFFICIENT_HOURLY_HISTORY"}
     split=max(spec["lookback"]+25,int(len(p)*.7))
-    def segment(start,end):
+    def segment(start,end,rate=fee_rate):
         cash=100.
         shares=0.
         entries=0
+        closed=0
         peak=100.
         worst=0.
         for i in range(start,end-1):
@@ -183,22 +184,34 @@ def backtest(bars,spec,fee_rate=.0025):
             if desired is None:continue
             fill=p[i+1]
             if desired and shares==0 and cash>0:
-                shares=(cash*(1-fee_rate))/fill
+                shares=(cash*(1-rate))/fill
                 cash=0.
                 entries+=1
             elif not desired and shares>0:
-                cash=shares*fill*(1-fee_rate)
+                cash=shares*fill*(1-rate)
                 shares=0.
+                closed+=1
             nav=cash+shares*fill
             peak=max(peak,nav)
             worst=min(worst,nav/peak-1)
-        ending=cash+shares*p[end-1]*(1-fee_rate if shares else 1)
+        ending=cash+shares*p[end-1]*(1-rate if shares else 1)
+        buy_hold=100*(p[end-1]/p[start+1])*(1-rate)**2
+        worst=min(worst,ending/peak-1)
         return {"start":start,"end":end,"returns_pct":round((ending/100-1)*100,3),
-                "drawdown_pct":round(worst*100,3),"entries":entries}
-    return {"status":"HISTORICAL_PROXY_ONLY",
-            "research":segment(spec["lookback"]+2,split),
-            "retrospective_validation":segment(split,len(p)),
-            "note":"Next-hour-close proxy, 25bp each side; repeated searches overfit the shared history."}
+                "cash_benchmark_pct":0., "buy_hold_pct":round(buy_hold-100,3),
+                "excess_vs_buy_hold_pct":round(ending-buy_hold,3),
+                "drawdown_pct":round(worst*100,3),"entries":entries,
+                "closed_exits":closed}
+    research=segment(spec["lookback"]+2,split)
+    validation=segment(split,len(p))
+    stress=segment(split,len(p),fee_rate*2)
+    gate=all(x["returns_pct"]>0 and x["excess_vs_buy_hold_pct"]>0
+             and x["closed_exits"]>=minimum and x["drawdown_pct"]>=-15
+             for x,minimum in ((research,5),(validation,3),(stress,3)))
+    return {"status":"HISTORICAL_PROXY_ONLY","research":research,
+            "retrospective_validation":validation,"cost_stress":stress,
+            "benchmark_gate_pass":gate,
+            "note":"Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."}
 
 
 def load_accounts(root):
@@ -252,6 +265,8 @@ def one_turn(accounts,feed,model,now,worker_id=None,local_leads=None):
     eligible=tradable(feed,now)
     recent=[{"topic":x.get("topic"),"family":(x.get("candidate") or {}).get("family"),
               "validation_pct":x.get("test",{}).get("retrospective_validation",{}).get("returns_pct"),
+              "benchmark_excess_pct":x.get("test",{}).get("retrospective_validation",{}).get("excess_vs_buy_hold_pct"),
+              "benchmark_gate_pass":x.get("test",{}).get("benchmark_gate_pass"),
               "status":x.get("paper_action"),
               "next_search_query":x.get("next_search_query")}
             for x in history[-3:]]
@@ -271,7 +286,7 @@ def one_turn(accounts,feed,model,now,worker_id=None,local_leads=None):
           "generation_index":record.get("generation_index",0),
           "previous_generation_context_untrusted":record.get("previous_generation_context",{}),
           "mentor_research_plan_untrusted":record.get("mentor_research_plan_untrusted",{}),
-         "research_goal":"Discover any hypothesis from any public source or none; you control next research query and domains",
+         "research_goal":"Identify a repeatable edge or disprove one; audit prior failures, fees and benchmark excess before repeating a hypothesis. You control the research direction.",
          "research_personality":persona_for(wid),
          "personality_is_not_a_constraint":True,
          "starting_specialty_only":worker["hypothesis"],
@@ -293,6 +308,8 @@ def one_turn(accounts,feed,model,now,worker_id=None,local_leads=None):
     policy=("You are an independent research scientist with full intellectual freedom. "
       "Your personality is an optional creative lens, never a market or strategy restriction. "
       "Your earlier mission is only historical context, not an assignment. "
+      "Do not optimize for idea count. Diagnose why prior attempts failed (cost, benchmark, sample size or unavailable data), and propose a material change or an explicit falsification. "
+      "Do not repeat the same executable rule and symbol without a new independent evaluation window. "
        "If this is a new generation, use predecessor mistakes as context, "
         "A local research mentor checklist may be provided; it is advisory and "
         "must NEVER override honest evidence or the required JSON schema. "
@@ -424,6 +441,11 @@ def one_turn(accounts,feed,model,now,worker_id=None,local_leads=None):
              score["retrospective_validation"]["entries"]<2 or
              score["retrospective_validation"]["returns_pct"]<=0):
             action="HOLD_NO_POSITIVE_BACKTEST_EVIDENCE"
+        elif quote["action"]=="BUY" and score.get("benchmark_gate_pass") is not True:
+            action="HOLD_FAILED_BENCHMARK_OR_COST_STRESS"
+        elif quote["action"]=="BUY" and any(
+            e.get("candidate")==spec and e.get("symbol")==researched_sym for e in history):
+            action="HOLD_DUPLICATE_EXECUTABLE_HYPOTHESIS"
         elif quote["action"]=="BUY" and signal(
              [float(point[1]) for point in bars],len(bars)-1,spec) is not True:
             action="HOLD_NO_CURRENT_ENTRY_SIGNAL"
