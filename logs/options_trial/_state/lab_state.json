@@ -69,14 +69,8 @@
     "b12": 32.0,
     "b50": 51.0
   },
-  "session_date": "2026-11-30",
-  "entries_locked": [
-    "66|S164|2026-11-30",
-    "12|S403|2026-11-30",
-    "52|S406|2026-11-30",
-    "50|S397|2026-11-30",
-    "13|S350|2026-11-30"
-  ],
+  "session_date": "2026-12-01",
+  "entries_locked": [],
   "processed_orders": [
     "86a3b606-c434-4896-b2ad-6e9e3b8cf8cd",
     "d6c7ae8b-0e4a-4df0-b4b8-0bfee47afa15",
@@ -579,7 +573,7 @@
     "ba87c5da-491e-4577-a5af-56668fa53765",
     "cc97f27c-0d32-4cc9-831a-4a167dc7804b"
   ],
-  "submitted_today": 5,
+  "submitted_today": 0,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
