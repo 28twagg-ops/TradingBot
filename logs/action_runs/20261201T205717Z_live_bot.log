@@ -1,0 +1,182 @@
+20:57:18  INFO      Mode: scan
+20:57:19  INFO        [positions] 1/1 (1 valid)
+20:57:20  INFO        BUY  SNDK  $34.40  [MomReversal]  id=f6177801-c3ee-4c82-81cb-b5ed44bf4166
+20:57:20  INFO        BUY  AES  $34.40  [Pullback50]  id=f45c7d93-2ea2-4a63-b725-485f541522cb
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:57 UTC|
+|  Regime                                                            BULL|
+|  Universe                                                          both|
+|  Equity                                                         $229.30|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-01|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                            BULL|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $229.30|
+|  Cash                                                           $194.82|
+|  Reserve                                          $11.47  (always kept)|
+|  Stocks~  $34.48 / $171.98  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                    $137.49  (new stock buys)|
+|  Trade size             $34.40  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (1 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  SNDK     MomReversal     $34.48     $93.64   $93.89   +0.3%   $+0.09  |
+|                                                                        |
+|  Total invested                                                  $34.48|
+|  Total open P&L                                                  $+0.09|
+|  Buys today: 0  |  entry cap: 2  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                 no (positions changed)|
+|  Use cached sig~  yes (signals fresh (21.7m); positions refreshed live)|
+|  Cached signals                                                      17|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  SNDK  P&L +0.3%  $+0.09                                           HOLD|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 0 | filled 0 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 1|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: BULL                                           |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                          cached signals (signals fresh (21.7m))|
+|  Universe scanned in prep                                           903|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  17                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  AES      Pullback50      eq     $15.04   87.9   -0.42   50MA bounce (+|
+|  AME      Pullback50      eq     $242.75  54.3   -1.46   50MA bounce (+|
+|  TECH     Pullback50      eq     $72.97   57.1   0.54    50MA bounce (+|
+|  BF-B     Pullback50      eq     $28.40   33.9   -0.95   50MA bounce (-|
+|  KDP      Pullback50      eq     $34.30   33.7   -0.96   50MA bounce (+|
+|  OKE      Pullback50      eq     $90.09   58.6   -1.13   50MA bounce (+|
+|  PLTR     Pullback50      eq     $181.75  58.2   -0.49   50MA bounce (-|
+|  SNDK     MomReversal     eq     $93.33   13.8   1.28    -94.6% drop/60|
+|  ASH      Pullback50      eq     $71.60   33.9   1.53    50MA bounce (-|
+|  AYI      Pullback50      eq     $315.94  36.8   -1.08   50MA bounce (+|
+|  BHF      RSIRecovery     eq     $43.57   46.3   0.42    RSI 26.0→46.3 |
+|  CACI     Pullback50      eq     $629.24  41.7   -0.69   50MA bounce (+|
+|  CLF      Pullback50      eq     $12.57   47.2   -0.81   50MA bounce (+|
+|  LECO     Pullback50      eq     $266.84  37.6   -0.62   50MA bounce (-|
+|  SLAB     Pullback50      eq     $222.56  57.4   -0.65   50MA bounce (+|
+|  TTEK     Pullback50      eq     $36.62   31.3   -0.92   50MA bounce (+|
+|  WEX      Pullback50      eq     $180.75  50.3   -1.40   50MA bounce (+|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|    ENTER [eq] SNDK  MomReversal                                  $34.40|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] AES  Pullback50                                    $34.40|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|20:57:43  INFO        place_all_stops: checking 2 positions...
+20:57:43  INFO        STOP-MARKET placed AES  qty=2 (pos=2.2853)  stop=$14.97  id=f1d44be6-0c5b-460a-8866-c73180a670bc
+20:57:43  INFO        STOP skipped SNDK: fractional (0.7334 shares) — software exit will handle it
+20:57:43  INFO        place_eod_stops: updating 2 stops to current price...
+/home/runner/work/TradingBot/TradingBot/rubber_band_bot.py:1912: DeprecationWarning: Order.order_type is deprecated. Use type instead.
+  if (getattr(o, "order_type", None) in
+20:57:43  INFO        EOD stop: cancelled old stop AES
+20:57:43  WARNING     EOD stop failed AES: {"available":"0.285348752","code":40310000,"existing_qty":"2.285348752","held_for_orders":"2","message":"insufficient qty available for order (requested: 2, available: 0.285348752)","related_orders":["f1d44be6-0c5b-460a-8866-c73180a670bc"],"symbol":"AES"}
+20:57:43  INFO        EOD stop skip SNDK: 0.7334 shares (fractional) — ext_exits will cover
+20:57:44  INFO        Daily log -> logs/daily/2026-12-01.md
+20:57:44  INFO        Dashboard written → logs/dashboard.md
+
+|    SKIP [eq] AME  Pullback50                                      cap 3|
+|    SKIP [eq] TECH  Pullback50                                     cap 3|
+|    SKIP [eq] BF-B  Pullback50                                     cap 3|
+|    SKIP [eq] KDP  Pullback50                                      cap 3|
+|    SKIP [eq] OKE  Pullback50                                      cap 3|
+|    SKIP [eq] PLTR  Pullback50                                     cap 3|
+|    SKIP [eq] ASH  Pullback50                                      cap 3|
+|    SKIP [eq] AYI  Pullback50                                      cap 3|
+|    SKIP [eq] CACI  Pullback50                                     cap 3|
+|    SKIP [eq] CLF  Pullback50                                      cap 3|
+|    SKIP [eq] LECO  Pullback50                                     cap 3|
+|    SKIP [eq] SLAB  Pullback50                                     cap 3|
+|    SKIP [eq] TTEK  Pullback50                                     cap 3|
+|    SKIP [eq] WEX  Pullback50                                      cap 3|
+|    SKIP [eq] BHF  RSIRecovery                                     cap 3|
+
++========================================================================+
+|                         BUY FILL CONFIRMATION                          |
++========================================================================+
+|  Pending submits                                                      2|
++------------------------------------------------------------------------+
+|  SNDK                                                 still unconfirmed|
+|  AES                                                  still unconfirmed|
++========================================================================+
++========================================================================+
+
++========================================================================+
+|                           GTC STOP PLACEMENT                           |
++========================================================================+
+|  Waiting 5s for 2 buy submit(s) to settle...                           |
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                            BULL|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             17|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  2 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             2|
+|  Equity                                                         $229.39|
+|  Cash                                                           $126.04|
++========================================================================+
