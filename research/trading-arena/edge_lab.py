@@ -189,6 +189,83 @@ def generation_totals(reg, observations):
             "generation_marks":latest}
 
 
+def forward_pairs(root, feed, now):
+    """Prospective, isolated paper trial. Never backfill trades from historical bars.
+
+    Pending decisions fill at the next newly observed completed common close,
+    not the signal close. Stale quotes suppress new signals and mark updates.
+    """
+    path=Path(root)/"edge_pair_forward_v1.json"
+    books=json.loads(path.read_text()) if path.exists() else {}
+    results={}
+    for a,b in PAIRS:
+        name=a+"/"+b
+        book=books.setdefault(name,{"cash":100.,"qa":0.,"qb":0.,"side":0,"pending":None,
+                                    "last":None,"opened":None,"events":[],"fees":0.,"borrow":0.})
+        try:
+            rows=aligned(feed.get(a,[]),feed.get(b,[]))
+        except ValueError:
+            results[name]={"status":"INVALID_DATA","equity":None}
+            continue
+        if len(rows)<=LOOKBACK:
+            results[name]={"status":"INSUFFICIENT_DATA","equity":None}
+            continue
+        t,pa,pb=rows[-1]
+        # Yahoo timestamps denote interval starts. market() already filters incomplete bars.
+        if t+dt.timedelta(hours=1)>now or now-t>dt.timedelta(hours=3):
+            results[name]={"status":"STALE_OR_INCOMPLETE_DATA","equity":None}
+            continue
+        last=stamp(book["last"]) if book["last"] else None
+        if last and t<last:
+            results[name]={"status":"OUT_OF_ORDER_DATA","equity":None}
+            continue
+        if last is None or t>last:
+            if last and book["side"]:
+                hours=(t-last).total_seconds()/3600
+                # Borrow on previous observed short notional, not future data.
+                charge=(abs(book["qa"]*book["last_a"]) if book["qa"]<0 else abs(book["qb"]*book["last_b"]))*BORROW*hours/(365*24)
+                book["cash"]-=charge
+                book["borrow"]+=charge
+            pending=book["pending"]
+            if last and pending is not None:
+                if book["side"] and pending==0:
+                    cost=(abs(book["qa"]*pa)+abs(book["qb"]*pb))*FEE
+                    book["cash"]+=book["qa"]*pa+book["qb"]*pb-cost
+                    book["fees"]+=cost
+                    book["events"].append({"timestamp":t.isoformat(),"signal_timestamp":last.isoformat(),"action":"EXIT","pnl":book["cash"]-book["entry_nav"]})
+                    book.update(qa=0.,qb=0.,side=0,opened=None)
+                elif not book["side"] and pending and book["cash"]>0 and t-last<=dt.timedelta(hours=96):
+                    leg=book["cash"]*GROSS/2
+                    qa,qb=pending*leg/pa,-pending*leg/pb
+                    cost=2*leg*FEE
+                    book["entry_nav"]=book["cash"]
+                    book["cash"]-=qa*pa+qb*pb+cost
+                    book["fees"]+=cost
+                    book.update(qa=qa,qb=qb,side=pending,opened=t.isoformat())
+                    book["events"].append({"timestamp":t.isoformat(),"signal_timestamp":last.isoformat(),"action":"ENTRY","side":pending,"a":pa,"b":pb})
+            if last is None:
+                book.update(started=t.isoformat(),start_a=pa,start_b=pb)
+            opened=stamp(book["opened"]) if book["opened"] else None
+            nav=book["cash"]+book["qa"]*pa+book["qb"]*pb
+            desired=intent(zscore(rows,len(rows)-1),book["side"],(t-opened).total_seconds()/3600 if opened else 0)
+            # Halt new risk after a 10% equity loss, preserving the trial.
+            if nav<=90:
+                book["halted"]=True
+            if book.get("halted"):
+                desired=0
+            book.update(pending=desired,last=t.isoformat(),last_a=pa,last_b=pb)
+        nav=book["cash"]+book["qa"]*pa+book["qb"]*pb
+        exit_cost=(abs(book["qa"]*pa)+abs(book["qb"]*pb))*FEE
+        hold=100*((1-GROSS)+GROSS/2*(pa/book["start_a"]+pb/book["start_b"])*(1-FEE)**2)
+        results[name]={"status":"HALTED" if book.get("halted") else "FORWARD_INDICATIVE_ONLY",
+                       "equity":nav-exit_cost,"benchmark_equity":hold,
+                       "round_trips":sum(e["action"]=="EXIT" for e in book["events"]),
+                       "started":book["started"],"last":book["last"],"side":book["side"],
+                       "fees":book["fees"],"borrow":book["borrow"]}
+    path.write_text(json.dumps(books,indent=2,allow_nan=False)+"\n")
+    return results
+
+
 def run(root, feed, now):
     root=Path(root)
     load=lambda name,default: json.loads((root/name).read_text()) if (root/name).exists() else default
@@ -201,8 +278,9 @@ def run(root, feed, now):
                 loss[book+":"+worker]={"status":"UNRECONCILED"}
     totals=generation_totals(load("generation_registry.json",{"workers":{}}),load("generation_observations.json",[]))
     pairs=evaluate_pairs(feed)
+    forward=forward_pairs(root,feed,now)
     result={"updated":now.isoformat(),"basis":"INDICATIVE_PROXY_ONLY","generations":totals,
-            "active_book_realized_fifo":loss,"pair_historical":pairs,"live_eligible":False}
+            "active_book_realized_fifo":loss,"pair_historical":pairs,"pair_forward":forward,"live_eligible":False}
     (root/"edge_lab.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
     lines=["# Edge lab — evidence, not activity","", "Updated: "+now.isoformat(),"",
            "All generation marks (including retired): "+str(totals["all_marked"])+"; summed virtual P&L: $"+format(totals["all_pnl"],".2f"),
@@ -220,7 +298,11 @@ def run(root, feed, now):
     for name,p in pairs.items():
         v=p.get("retrospective_validation",{})
         lines.append("| {} | {} | {} | {} | {} | {} |".format(name,p["status"],round(v["return_pct"],2) if v else "—",round(v["equal_weight_long_benchmark_pct"],2) if v else "—",round(p["cost_stress"]["return_pct"],2) if v else "—",v.get("closed_round_trips","—")))
-    lines+=["","No live eligibility. A proxy pass only justifies a separately frozen prospective paper trial.",""]
+    lines+=["","## Separate prospective pair trials","","Each starts with $100 at its first observed fresh close. Signals fill on a later observed close. Shorting is simulated only; borrow availability, dividends, funding and executable prices are unverified.","",
+            "| Pair | Status | Equity | Long basket | Completed trips |","|---|---|---:|---:|---:|"]
+    for name,p in forward.items():
+        lines.append("| {} | {} | {} | {} | {} |".format(name,p["status"],round(p["equity"],2) if p.get("equity") is not None else "—",round(p["benchmark_equity"],2) if "benchmark_equity" in p else "—",p.get("round_trips","—")))
+    lines+=["","No live eligibility. The fixed prospective trials run for research independently of the historical screens; neither is proven profitable.",""]
     (root/"EDGE_LAB.md").write_text("\n".join(lines))
     return result
 
