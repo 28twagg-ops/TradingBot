@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "05889ed2271a4ebeb07444427dd20a49",
+  "worker": "S05",
+  "cycle": "2026-12-01T08:53Z",
+  "generation_index": 1,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S05",
+    "cycle": "2026-12-01T08:53Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly opening range breakout persistence",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "91712555db29f9",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Find Devices - Apple iCloud",
+        "url": "https://www.icloud.com/find",
+        "snippet": "Find your Apple devices like iPhone, Apple Watch, AirPods and more with Find My. Play sound, activate Lost Mode, or locate devices from your Family Sharing group.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Find Hub - Google",
+        "url": "https://www.google.com/android/find/?login",
+        "snippet": "Find Hub makes it easy to locate, ring, or wipe your device from the web.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Find Hub: Locate, Lock, or Erase Your Device - Google",
+        "url": "https://www.google.com/android/find/about",
+        "snippet": "Misplaced or lost your phone, earbuds, watch, or other accessories? Use Find Hub to locate and lock your lost Android device.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Find publicly available institutional order book depth or macroeconomic event data for BTC-USD that could trigger a persistent reg",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 70.112,
+      "load_seconds": 0.028,
+      "eval_count": 306,
+      "prompt_eval_count": 1570,
+      "tokens_per_second": 8.436,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 12.3,
+        "free_ram_gb": 8.05,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-01T08:53Z",
+    "id": "91712555db29f9",
+    "topic": "BTC-USD hourly opening range breakout persistence",
+    "hypothesis": "A price breakout above the 20-hour high with a 0.05 price deviation from the 20-hour high is followed by a persistent upward trend lasting at least 4 hours.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "A price breakout above the 20-hour high with a 0.05 price deviation from the 20-hour high is followed by a persistent upward trend lasting at least 4 hours, and this pattern fails to occur in 90% of out-of-sample hourly close data when tested with realistic fees (0.05%), latency (100ms), and slippag",
+    "source_search": {
+      "query": "Find publicly available institutional order book depth or macroeconomic event data for BTC-USD that could trigger a persistent reg",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Find Devices - Apple iCloud",
+        "url": "https://www.icloud.com/find",
+        "snippet": "Find your Apple devices like iPhone, Apple Watch, AirPods and more with Find My. Play sound, activate Lost Mode, or locate devices from your Family Sharing group.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Find Hub - Google",
+        "url": "https://www.google.com/android/find/?login",
+        "snippet": "Find Hub makes it easy to locate, ring, or wipe your device from the web.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Find Hub: Locate, Lock, or Erase Your Device - Google",
+        "url": "https://www.google.com/android/find/about",
+        "snippet": "Misplaced or lost your phone, earbuds, watch, or other accessories? Use Find Hub to locate and lock your lost Android device.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Find publicly available institutional order book depth or macroeconomic event data for BTC-USD that could trigger a persistent reg",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "hourly",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
