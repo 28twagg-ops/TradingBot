@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-01T19:52Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-01T19:52Z | S01a | BTC-USD hourly mean reversion to 20‑hour SMA | 282da25cd12400 | HOLD |
+| 2026-12-01T19:51Z | S08a | Low hourly realized volatility predicts large ne | 41f1440a91bb3d | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-01T19:50Z | S09b | BTC-USD hourly trend reversal after sustained 10 | 78b88301becf18 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-01T19:50Z | S10b | ETH-USD hourly mean reversion after 5% breakout | b7c51c5c436df7 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-01T19:49Z | S02b | BTC-USD hourly mean reversion after extreme nega | 78c5b977298e67 | HOLD |
 | 2026-12-01T19:48Z | S06b | BTC-USD relative strength to SPY mean reversion | 0fd88b481b343e | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-01T19:48Z | S07b | Hourly trend persistence in BTC-USD | 6660ce1657a797 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-11-30T14:25Z | S08a | Low realized volatility predicts large next‑hour | 693c29a2f7ff02 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-11-30T14:24Z | S05b | BTC-USD hourly mean reversion | af1c7dd3ad0ef6 | HOLD |
 | 2026-11-30T14:23Z | S03b | ETH-USD hourly mean reversion 48‑hour lag | 618ca80179ee1d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-11-30T08:46Z | S09b | BTC-USD hourly trend reversal after sustained 10 | bc8e34eaebd073 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-30T08:45Z | S10b | ETH-USD hourly breakout momentum | 7c2c1a4d1b8aa4 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-30T08:45Z | S02b | BTC-USD hourly return >1% followed by next hour  | 0f195f3f72ffc3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-30T08:44Z | S06b | BTC-USD hourly breakout on 12‑hour SMA | 6a94bcb9b70e07 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-11-30T08:43Z | S07b | Hourly trend persistence in BTC-USD under low vo | 92a465a19e3ca9 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
