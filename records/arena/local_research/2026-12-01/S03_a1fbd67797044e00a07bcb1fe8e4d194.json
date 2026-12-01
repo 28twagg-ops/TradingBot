@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "a1fbd67797044e00a07bcb1fe8e4d194",
+  "worker": "S03",
+  "cycle": "2026-12-01T07:55Z",
+  "generation_index": 1,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S03",
+    "cycle": "2026-12-01T07:55Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion at 48-hour lag",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "dbd8268482a673",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Ethereum (ETH) Blockchain Explorer",
+        "url": "https://etherscan.io/",
+        "snippet": "Explore Ethereum blockchain data, transactions, and smart contracts with Etherscan, the leading Ethereum block explorer.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices 48-hour lag holdout validation dataset",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 82.11,
+      "load_seconds": 0.023,
+      "eval_count": 260,
+      "prompt_eval_count": 1626,
+      "tokens_per_second": 6.261,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 5.7,
+        "free_ram_gb": 8.87,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-01T07:55Z",
+    "id": "dbd8268482a673",
+    "topic": "ETH-USD hourly mean reversion at 48-hour lag",
+    "hypothesis": "The sign of the hourly return at time t predicts the opposite sign of the return at t+48 with probability >0.55 in ETH-USD.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "Test whether the hourly return at time t is negatively correlated with the 48-hour return at time t+48 using only hourly close prices, with a holdout validation period of at least 30 days, and with a significance threshold of p < 0.05 after correcting for multiple testing (e.g., Bonferroni adjustmen",
+    "source_search": {
+      "query": "ETH-USD hourly close prices 48-hour lag holdout validation dataset",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Ethereum (ETH) Blockchain Explorer",
+        "url": "https://etherscan.io/",
+        "snippet": "Explore Ethereum blockchain data, transactions, and smart contracts with Etherscan, the leading Ethereum block explorer.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices 48-hour lag holdout validation dataset",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "hourly",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
