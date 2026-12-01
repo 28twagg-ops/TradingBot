@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "31e4cbf489f8472da2ac86783affd64d",
+  "worker": "S03",
+  "cycle": "2026-12-01T09:45Z",
+  "generation_index": 1,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S03",
+    "cycle": "2026-12-01T09:45Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion at 48-hour lag",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "cross_asset",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "dbd8268482a673",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "SF Chronicle: People are bringing their own food to Bay Area ...",
+        "url": "https://www.resetera.com/threads/sf-chronicle-people-are-bringing-their-own-food-to-bay-area-restaurants-is-%E2%80%98purse-tuna%E2%80%99-ever-ok.1258308/page-2",
+        "snippet": "I think it's fine to bring food in from other restaurants if a) it's within the same shopping center (support local businesses), and b) you are also purchasing food from the restaurant you're dining in.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "SF Chronicle: People are bringing their own food to Bay Area ...",
+        "url": "https://www.resetera.com/threads/sf-chronicle-people-are-bringing-their-own-food-to-bay-area-restaurants-is-%E2%80%98purse-tuna%E2%80%99-ever-ok.1258308/",
+        "snippet": "Yeah that's like you're asked to throw out the food or leave. If your kids are picky, you probably need to be ordering takeout for yourself. Restaurants protecting the basic foundations of their business trumps child accommodations here. An",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "What are your thoughts on sit-down restaurants in 2026? (Not ... - ResetEra",
+        "url": "https://www.resetera.com/threads/what-are-your-thoughts-on-sit-down-restaurants-in-2026-not-fast-food-not-fast-casual-has-waitstaff-etc.1593826/",
+        "snippet": "Restaurants seem busy enough or at least they are on Fridays and Saturdays when you can't hardly get a table anywhere without a 20-30 minute wait. Genuinely think people are either more well off than they seem or lots of folks are living pa",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices from 2023-02-01 to 2023-03-31, in CSV or API format with timestamp and close price",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 104.046,
+      "load_seconds": 0.029,
+      "eval_count": 329,
+      "prompt_eval_count": 1903,
+      "tokens_per_second": 7.398,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 4.0,
+        "free_ram_gb": 9.35,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-01T09:45Z",
+    "id": "dbd8268482a673",
+    "topic": "ETH-USD hourly mean reversion at 48-hour lag",
+    "hypothesis": "The sign of the hourly return at time t predicts the opposite sign of the return at t+48 with probability >0.55 in ETH-USD.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "cross_asset",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "A holdout period from 2023-02-01 to 2023-03-31, with hourly close prices, must show that the sign of the hourly return at time t does not predict the opposite sign of the return at t+48 with probability >0.55, when adjusted for multiple testing using the Bonferroni correction.",
+    "source_search": {
+      "query": "ETH-USD hourly close prices from 2022-01-01 to 2023-01-31, in CSV or API format with timestamp and close price",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "SF Chronicle: People are bringing their own food to Bay Area ...",
+        "url": "https://www.resetera.com/threads/sf-chronicle-people-are-bringing-their-own-food-to-bay-area-restaurants-is-%E2%80%98purse-tuna%E2%80%99-ever-ok.1258308/page-2",
+        "snippet": "I think it's fine to bring food in from other restaurants if a) it's within the same shopping center (support local businesses), and b) you are also purchasing food from the restaurant you're dining in.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "SF Chronicle: People are bringing their own food to Bay Area ...",
+        "url": "https://www.resetera.com/threads/sf-chronicle-people-are-bringing-their-own-food-to-bay-area-restaurants-is-%E2%80%98purse-tuna%E2%80%99-ever-ok.1258308/",
+        "snippet": "Yeah that's like you're asked to throw out the food or leave. If your kids are picky, you probably need to be ordering takeout for yourself. Restaurants protecting the basic foundations of their business trumps child accommodations here. An",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "What are your thoughts on sit-down restaurants in 2026? (Not ... - ResetEra",
+        "url": "https://www.resetera.com/threads/what-are-your-thoughts-on-sit-down-restaurants-in-2026-not-fast-food-not-fast-casual-has-waitstaff-etc.1593826/",
+        "snippet": "Restaurants seem busy enough or at least they are on Fridays and Saturdays when you can't hardly get a table anywhere without a 20-30 minute wait. Genuinely think people are either more well off than they seem or lots of folks are living pa",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices from 2023-02-01 to 2023-03-31, in CSV or API format with timestamp and close price",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "daily_bars",
+      "cross_asset",
+      "volume"
+    ],
+    "hypothesis_timeframe": "2022-01-01 to 2023-01-31",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
