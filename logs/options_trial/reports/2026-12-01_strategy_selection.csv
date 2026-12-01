@@ -68,7 +68,7 @@ S358,GapDown_30DTE,30d,watch,insufficient sample (<8 exits),15,5,2,3,-8.92,-50.0
 S209,GapDown_Recovery,3d ATM gap-recovery,watch,insufficient sample (<8 exits),36,7,0,7,-65.23,-64.71,-80.4,-68.79,-50.75,-212.0,3,125,0,0,3,71.4
 S395,GapDown_ITM3,3d,watch,insufficient sample (<8 exits),1,1,0,1,-68.75,-68.75,-68.75,-68.75,-68.75,-44.0,1,48,0,0,1,100.0
 S401,Any_Gap_Down_Small,3d,drop,non-positive median return,284,135,67,68,57.31,0.0,-84.1,-51.33,230.91,928.0,22,123,0,0,25,23.7
-S365,RubberBand_14DTE,14d,drop,non-positive median return,79,45,21,24,2.7,0.0,-65.4,-53.49,70.74,-75.0,24,123,0,1,14,31.1
+S365,RubberBand_14DTE,14d,drop,non-positive median return,80,45,21,24,2.7,0.0,-65.4,-53.49,70.74,-75.0,24,123,1,1,14,31.1
 S412,RubberBand_OTM3,3d,drop,non-positive median return,167,68,30,38,39.49,-3.57,-58.23,-50.0,125.4,184.0,21,123,0,0,20,17.6
 S408,RubberBand_ITM1,3d,drop,manually paused — excluded from new entries & reflected P&L,167,67,29,38,112.6,-6.25,-81.48,-59.63,573.13,1137.0,18,120,0,0,16,17.9
 S406,RubberBand_ITM3,3d,drop,non-positive median return,302,198,96,102,74.58,-6.38,-59.17,-47.13,166.71,2896.0,58,123,4,1,41,12.1
@@ -89,7 +89,7 @@ S405,GapDown_OTM3,3d,drop,manually paused — excluded from new entries & reflec
 S364,RubberBand_7DTE,7d,drop,non-positive median return,133,78,35,43,6.18,-43.27,-85.16,-57.32,81.87,-119.0,30,123,0,0,14,33.3
 S211,MA_Cross_21_50,3d ATM MA cross 21/50,drop,manually paused — excluded from new entries & reflected P&L,154,56,13,43,35.53,-43.65,-86.66,-54.73,95.51,-401.0,14,127,0,0,17,26.8
 S353,GapDown_3DTE,3d,drop,non-positive median return,116,45,19,26,61.44,-46.15,-82.61,-69.7,264.21,125.0,12,123,0,0,10,22.2
-S359,RubberBand_0DTE,0d,drop,non-positive median return,124,62,23,39,28.51,-46.67,-71.4,-53.02,140.0,-18.0,33,120,1,0,20,16.1
+S359,RubberBand_0DTE,0d,drop,non-positive median return,124,63,23,40,27.23,-46.67,-71.37,-52.84,137.15,-31.0,34,120,1,1,20,17.5
 S207,GapDown_AtSupport,3d ATM gap-support,drop,manually paused — excluded from new entries & reflected P&L,62,37,2,35,-38.6,-47.06,-63.64,-55.71,-6.06,-822.0,2,127,0,0,3,43.2
 S407,RubberBand_ITM2,3d,drop,manually paused — excluded from new entries & reflected P&L,96,38,11,27,29.82,-47.73,-83.88,-61.54,266.42,33.0,7,123,0,0,7,26.3
 S163,A1 GapDown ATM call EOD,7d ATM,drop,non-positive median return,154,52,23,29,18.52,-48.87,-74.31,-60.0,85.6,783.0,26,133,0,0,18,32.7
