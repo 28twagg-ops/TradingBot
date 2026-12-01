@@ -122,7 +122,24 @@
       "entry_order_id": "5e88cdc3-418c-437c-adbb-eb9c1607f7f6"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "order_id": "37d4237b-81a5-421a-9822-84fa3d8cc8e5",
+      "bucket_id": 20,
+      "strategy_id": "S364",
+      "occ_symbol": "AMZN261207C00275000",
+      "underlying": "AMZN",
+      "qty": 1,
+      "limit": 0.25,
+      "profile_name": "lab0020_s364_w2_1005_1045_r1",
+      "submitted": "2026-12-01",
+      "detail": "RB gap -1.8% reclaim",
+      "spread_frac": 0.08000000000000007,
+      "buy_offset": -0.01,
+      "take_profit": 0.75,
+      "stop_loss": -0.75
+    }
+  ],
   "pending_exits": [],
   "bucket_open_premium": {
     "b91": 67.0,
@@ -140,7 +157,8 @@
     "19|S362|2026-12-01",
     "52|S406|2026-12-01",
     "21|S365|2026-12-01",
-    "18|S361|2026-12-01"
+    "18|S361|2026-12-01",
+    "20|S364|2026-12-01"
   ],
   "processed_orders": [
     "a1646d3b-3a62-4cbf-b028-79f0a1f8f3f8",
@@ -554,7 +572,7 @@
     "4e6d318b-99d0-4c3b-86e7-212461864c62",
     "5e88cdc3-418c-437c-adbb-eb9c1607f7f6"
   ],
-  "submitted_today": 7,
+  "submitted_today": 8,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-01"
 }
