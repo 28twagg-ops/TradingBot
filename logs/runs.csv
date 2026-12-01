@@ -14433,3 +14433,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-01 20:53:15,scan_evening,bull,229.19,194.82,17,0,2,1,SNDK,both
 2026-12-01 20:57:44,scan_evening,bull,229.39,126.04,17,0,0,2,AES|SNDK,both
 2026-12-01 21:02:02,ext_exits,bull,229.0,126.04,0,0,0,2,AES|SNDK,both
+2026-12-01 21:06:56,ext_exits,bull,229.23,126.04,0,0,0,2,AES|SNDK,both
