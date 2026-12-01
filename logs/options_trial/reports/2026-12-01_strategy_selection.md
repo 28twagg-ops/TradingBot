@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-01
 
-_Generated 2026-12-01T10:03:32.885749_
+_Generated 2026-12-01T10:08:28.907782_
 
 ## Summary
 
@@ -27,7 +27,7 @@ _Generated 2026-12-01T10:03:32.885749_
 | S396 (GapDown_ITM2) | 3d | watch | 19 | 52.6 | +52.38 | -62.15 | -51.03 | +93.61 | 117 | 0 | 0 | $+142.00 | 73.7% | building sample (8-19 exits) |
 | S403 (Any_MA50_Touch) | 3d | watch | 86 | 60.5 | +50.88 | -65.41 | -50.91 | +156.75 | 123 | 1 | 1 | $+1,336.00 | 14.0% | fat left tail (p10 < -45%) |
 | S397 (GapDown_ITM1) | 3d | watch | 66 | 54.5 | +42.00 | -65.22 | -52.31 | +115.06 | 123 | 1 | 1 | $+906.00 | 13.6% | fat left tail (p10 < -45%) |
-| S362 (RubberBand_3DTE) | 3d | watch | 75 | 58.7 | +25.45 | -62.95 | -50.85 | +305.71 | 123 | 0 | 0 | $+1,279.00 | 17.3% | fat left tail (p10 < -45%) |
+| S362 (RubberBand_3DTE) | 3d | watch | 75 | 58.7 | +25.45 | -62.95 | -50.85 | +305.71 | 123 | 1 | 0 | $+1,279.00 | 17.3% | fat left tail (p10 < -45%) |
 | S218 (BB_Lower_Touch) | 3d ATM BB lower touch | watch | 109 | 50.5 | +22.22 | -71.43 | -50.00 | +146.00 | 127 | 0 | 0 | $+1,086.00 | 27.5% | fat left tail (p10 < -45%) |
 | S169 (BB Squeeze Breakout call 3 DTE) | 3d ATM BB squeeze | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
 | S170 (Golden Pocket call 3 DTE) | 3d ATM golden pocket | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
@@ -92,7 +92,7 @@ _Generated 2026-12-01T10:03:32.885749_
 | S365 (RubberBand_14DTE) | 14d | drop | 45 | 46.7 | +0.00 | -65.40 | -53.49 | +70.74 | 123 | 0 | 1 | $-75.00 | 31.1% | non-positive median return |
 | S412 (RubberBand_OTM3) | 3d | drop | 68 | 44.1 | -3.57 | -58.23 | -50.00 | +125.40 | 123 | 0 | 0 | $+184.00 | 17.6% | non-positive median return |
 | S408 (RubberBand_ITM1) | 3d | drop | 67 | 43.3 | -6.25 | -81.48 | -59.63 | +573.13 | 120 | 0 | 0 | $+1,137.00 | 17.9% | manually paused — excluded from new entries & reflected P&L |
-| S406 (RubberBand_ITM3) | 3d | drop | 198 | 48.5 | -6.38 | -59.17 | -47.13 | +166.71 | 123 | 2 | 1 | $+2,896.00 | 12.1% | non-positive median return |
+| S406 (RubberBand_ITM3) | 3d | drop | 198 | 48.5 | -6.38 | -59.17 | -47.13 | +166.71 | 123 | 3 | 1 | $+2,896.00 | 12.1% | non-positive median return |
 | S210 (MA_Cross_8_21) | 3d ATM MA cross 8/21 | drop | 118 | 45.8 | -7.45 | -69.78 | -51.66 | +84.25 | 127 | 0 | 0 | $+58.00 | 15.3% | non-positive median return |
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 123 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |
 | S356 (GapDown_14DTE) | 14d | drop | 43 | 48.8 | -18.92 | -53.32 | -49.51 | +58.62 | 123 | 0 | 0 | $+462.00 | 44.2% | non-positive median return |
@@ -110,7 +110,7 @@ _Generated 2026-12-01T10:03:32.885749_
 | S364 (RubberBand_7DTE) | 7d | drop | 78 | 44.9 | -43.27 | -85.16 | -57.32 | +81.87 | 123 | 0 | 0 | $-119.00 | 33.3% | non-positive median return |
 | S211 (MA_Cross_21_50) | 3d ATM MA cross 21/50 | drop | 56 | 23.2 | -43.65 | -86.66 | -54.73 | +95.51 | 127 | 0 | 0 | $-401.00 | 26.8% | manually paused — excluded from new entries & reflected P&L |
 | S353 (GapDown_3DTE) | 3d | drop | 45 | 42.2 | -46.15 | -82.61 | -69.70 | +264.21 | 123 | 0 | 0 | $+125.00 | 22.2% | non-positive median return |
-| S359 (RubberBand_0DTE) | 0d | drop | 62 | 37.1 | -46.67 | -71.40 | -53.02 | +140.00 | 120 | 0 | 0 | $-18.00 | 16.1% | non-positive median return |
+| S359 (RubberBand_0DTE) | 0d | drop | 62 | 37.1 | -46.67 | -71.40 | -53.02 | +140.00 | 120 | 1 | 0 | $-18.00 | 16.1% | non-positive median return |
 | S207 (GapDown_AtSupport) | 3d ATM gap-support | drop | 37 | 5.4 | -47.06 | -63.64 | -55.71 | -6.06 | 127 | 0 | 0 | $-822.00 | 43.2% | manually paused — excluded from new entries & reflected P&L |
 | S407 (RubberBand_ITM2) | 3d | drop | 38 | 28.9 | -47.73 | -83.88 | -61.54 | +266.42 | 123 | 0 | 0 | $+33.00 | 26.3% | manually paused — excluded from new entries & reflected P&L |
 | S163 (A1 GapDown ATM call EOD) | 7d ATM | drop | 52 | 44.2 | -48.87 | -74.31 | -60.00 | +85.60 | 133 | 0 | 0 | $+783.00 | 32.7% | non-positive median return |
