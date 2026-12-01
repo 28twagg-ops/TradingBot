@@ -165,13 +165,17 @@ def decision(record, slot, marks, now, final=False):
             return "RETAIN_PROVISIONAL_PAPER_ONLY"
         return "ROTATE_FINAL_CHANCE_UNPROVEN"
     age = (now - start).total_seconds() / 86400
+    valid = [(t, r) for t, r in marks if start <= t <= now and r.get("equity") is not None
+             and not r.get("missing_quotes") and r.get("action") != "QUARANTINED"]
+    sells = sum(e.get("side") == "SELL" for e in record.get("events", []))
+    days = len({t.date() for t, _ in valid})
+    # Early research futility stop, not statistical proof. Preserve all losses.
+    if age >= 14 and len(valid) >= 30 and days >= 10 and sells >= MIN_SELLS and latest["equity"] <= 95:
+        return "ROTATE_EARLY_SEVERE_PAPER_LOSS"
     if age < MIN_AGE_DAYS:
         return "DEFER_MINIMUM_28_DAYS"
-    valid = [(t, r) for t, r in marks if t >= start and r.get("equity") is not None
-             and not r.get("missing_quotes") and r.get("action") != "QUARANTINED"]
-    if len(valid) < MIN_SNAPSHOTS or len({t.date() for t, _ in valid}) < MIN_MARK_DAYS:
+    if len(valid) < MIN_SNAPSHOTS or days < MIN_MARK_DAYS:
         return "DEFER_NOT_ENOUGH_FORWARD_MARKS"
-    sells = sum(e.get("side") == "SELL" for e in record.get("events", []))
     if latest["equity"] < 99 and (sells >= MIN_SELLS or age >= 56):
         return "ROTATE_PERSISTENT_PAPER_LOSS"
     if age >= 56 and not record.get("events"):
