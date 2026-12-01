@@ -111,6 +111,16 @@ class PaperGenerationTests(unittest.TestCase):
         self.assertEqual(decision(record, slot, samples[:20], now),
                          "DEFER_STALE_OR_BAD_EQUITY")
 
+    def test_severe_loss_early_rotation_requires_adequate_evidence(self):
+        now=dt.datetime(2026,12,10,tzinfo=UTC)
+        start=now-dt.timedelta(days=15)
+        slot={"started_at":start.isoformat()}
+        samples=[(start+dt.timedelta(hours=12*i),{"equity":94., "action":"HOLD","missing_quotes":False}) for i in range(31)]
+        record={"events":[{"side":"SELL"}]*6}
+        self.assertEqual(decision(record,slot,samples,now),"ROTATE_EARLY_SEVERE_PAPER_LOSS")
+        self.assertEqual(decision({"events":[]},slot,samples,now),"DEFER_MINIMUM_28_DAYS")
+        self.assertEqual(decision(record,slot,samples[-10:],now),"DEFER_MINIMUM_28_DAYS")
+
     def test_successor_paper_rule_is_not_just_old_rule_with_new_name(self):
         values = [100.0] * 90
         values[-7] = 98.5
