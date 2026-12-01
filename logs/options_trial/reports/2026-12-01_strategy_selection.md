@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-01
 
-_Generated 2026-12-01T10:13:02.455210_
+_Generated 2026-12-01T10:18:16.199381_
 
 ## Summary
 
@@ -92,13 +92,13 @@ _Generated 2026-12-01T10:13:02.455210_
 | S365 (RubberBand_14DTE) | 14d | drop | 45 | 46.7 | +0.00 | -65.40 | -53.49 | +70.74 | 123 | 0 | 1 | $-75.00 | 31.1% | non-positive median return |
 | S412 (RubberBand_OTM3) | 3d | drop | 68 | 44.1 | -3.57 | -58.23 | -50.00 | +125.40 | 123 | 0 | 0 | $+184.00 | 17.6% | non-positive median return |
 | S408 (RubberBand_ITM1) | 3d | drop | 67 | 43.3 | -6.25 | -81.48 | -59.63 | +573.13 | 120 | 0 | 0 | $+1,137.00 | 17.9% | manually paused — excluded from new entries & reflected P&L |
-| S406 (RubberBand_ITM3) | 3d | drop | 198 | 48.5 | -6.38 | -59.17 | -47.13 | +166.71 | 123 | 3 | 1 | $+2,896.00 | 12.1% | non-positive median return |
+| S406 (RubberBand_ITM3) | 3d | drop | 198 | 48.5 | -6.38 | -59.17 | -47.13 | +166.71 | 123 | 4 | 1 | $+2,896.00 | 12.1% | non-positive median return |
 | S210 (MA_Cross_8_21) | 3d ATM MA cross 8/21 | drop | 118 | 45.8 | -7.45 | -69.78 | -51.66 | +84.25 | 127 | 0 | 0 | $+58.00 | 15.3% | non-positive median return |
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 123 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |
 | S356 (GapDown_14DTE) | 14d | drop | 43 | 48.8 | -18.92 | -53.32 | -49.51 | +58.62 | 123 | 0 | 0 | $+462.00 | 44.2% | non-positive median return |
 | S174 (RubberBand long call EOD) | RubberBand (dropped) | drop | 119 | 36.1 | -25.00 | -89.83 | -71.19 | +36.67 | 148 | 0 | 0 | $-1,658.19 | 50.4% | non-positive median return |
 | S350 (GapDown_0DTE) | 0d | drop | 66 | 45.5 | -28.26 | -64.71 | -51.35 | +160.19 | 123 | 1 | 1 | $+694.00 | 22.7% | non-positive median return |
-| S361 (RubberBand_2DTE) | 2d | drop | 81 | 43.2 | -30.43 | -66.67 | -53.52 | +253.33 | 123 | 0 | 0 | $+22.00 | 17.3% | non-positive median return |
+| S361 (RubberBand_2DTE) | 2d | drop | 81 | 43.2 | -30.43 | -66.67 | -53.52 | +253.33 | 123 | 1 | 0 | $+22.00 | 17.3% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 148 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
 | S165 (GapDown long call 3 DTE) | 3d ATM | drop | 255 | 32.2 | -35.29 | -63.24 | -53.42 | +93.89 | 148 | 0 | 0 | $-1,276.78 | 25.9% | non-positive median return |
 | S355 (GapDown_7DTE) | 7d | drop | 71 | 45.1 | -37.50 | -77.08 | -63.70 | +138.64 | 123 | 0 | 0 | $+367.00 | 38.0% | manually paused — excluded from new entries & reflected P&L |
