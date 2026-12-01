@@ -210,6 +210,7 @@ def backtest(bars,spec,fee_rate=.0025):
              for x,minimum in ((research,5),(validation,3),(stress,3)))
     return {"status":"HISTORICAL_PROXY_ONLY","research":research,
             "retrospective_validation":validation,"cost_stress":stress,
+            "sample_first":str(bars[0][0]),"sample_last":str(bars[-1][0]),
             "benchmark_gate_pass":gate,
             "note":"Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."}
 
@@ -444,8 +445,10 @@ def one_turn(accounts,feed,model,now,worker_id=None,local_leads=None):
         elif quote["action"]=="BUY" and score.get("benchmark_gate_pass") is not True:
             action="HOLD_FAILED_BENCHMARK_OR_COST_STRESS"
         elif quote["action"]=="BUY" and any(
-            e.get("candidate")==spec and e.get("symbol")==researched_sym for e in history):
-            action="HOLD_DUPLICATE_EXECUTABLE_HYPOTHESIS"
+            e.get("candidate")==spec and e.get("symbol")==researched_sym and
+            e.get("test",{}).get("sample_first")==score.get("sample_first") and
+            e.get("test",{}).get("sample_last")==score.get("sample_last") for e in history):
+            action="HOLD_DUPLICATE_RULE_AND_SAMPLE"
         elif quote["action"]=="BUY" and signal(
              [float(point[1]) for point in bars],len(bars)-1,spec) is not True:
             action="HOLD_NO_CURRENT_ENTRY_SIGNAL"
