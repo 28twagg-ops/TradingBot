@@ -82,24 +82,7 @@
       "entry_order_id": "5e88cdc3-418c-437c-adbb-eb9c1607f7f6"
     }
   ],
-  "pending_orders": [
-    {
-      "order_id": "37d4237b-81a5-421a-9822-84fa3d8cc8e5",
-      "bucket_id": 20,
-      "strategy_id": "S364",
-      "occ_symbol": "AMZN261207C00275000",
-      "underlying": "AMZN",
-      "qty": 1,
-      "limit": 0.25,
-      "profile_name": "lab0020_s364_w2_1005_1045_r1",
-      "submitted": "2026-12-01",
-      "detail": "RB gap -1.8% reclaim",
-      "spread_frac": 0.08000000000000007,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
-    }
-  ],
+  "pending_orders": [],
   "pending_exits": [],
   "bucket_open_premium": {
     "b91": 67.0,
