@@ -18,7 +18,7 @@ bucket_id,profile,buy_rule,sell_rule,take_profit_pct,stop_loss_pct,entries,exits
 16,lab0016_s357_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-11-24,False,,,,,,,0,,,,idle
 17,lab0017_s359_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,0,2026-12-01,False,,0.0,-52.0,-52.0,-52.0,-52.0,-13.0,AMZN,S359,broker_fill_backfill,closed
 18,lab0018_s361_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,0,2026-12-01,False,,100.0,55.88,55.88,55.88,55.88,19.0,AMZN,S361,take_profit (+55.9%),closed
-19,lab0019_s362_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-01,False,,,,,,,0,AMZN,S362,,entered_no_exit
+19,lab0019_s362_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,0,2026-12-01,False,,100.0,67.5,67.5,67.5,67.5,27.0,AMZN,S362,take_profit (+60.0%),closed
 20,lab0020_s364_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-11-24,False,,,,,,,0,,,,idle
 21,lab0021_s365_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-01,False,,,,,,,0,NKE,S365,,entered_no_exit
 22,lab0022_s368_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-10-02,False,,,,,,,0,,,,idle
@@ -66,7 +66,7 @@ bucket_id,profile,buy_rule,sell_rule,take_profit_pct,stop_loss_pct,entries,exits
 64,lab0064_s168_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-11-25,False,,,,,,,0,,,,idle
 65,lab0065_s163_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-11-25,False,,,,,,,0,,,,idle
 66,lab0066_s164_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-11-30,False,,,,,,,0,,,,idle
-90,live_1to1,ask-0.01,bid-0.01,50.0,-40.0,1,0,1,2026-12-01,False,,,,,,,0,AMZN,S406,,entered_no_exit
+90,live_1to1,ask-0.01,bid-0.01,50.0,-40.0,1,1,0,2026-12-01,False,,100.0,131.11,131.11,131.11,131.11,59.0,AMZN,S406,take_profit (+128.9%),closed
 91,s406_only,ask-0.01,bid-0.01,50.0,-40.0,1,0,1,2026-12-01,False,,,,,,,0,NKE,S406,,entered_no_exit
 2000,promising_s169_baseline,ask-0.01,bid-0.01,50.0,-40.0,0,0,0,,False,,,,,,,0,,,,idle
 2001,promising_s170_baseline,ask-0.01,bid-0.01,50.0,-40.0,0,0,0,,False,,,,,,,0,,,,idle
