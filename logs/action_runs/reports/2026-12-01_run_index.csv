@@ -1,2 +1,3 @@
 run_stamp,run_number,run_id,live_exit,live_options_exit,options_exit,live_duration_s,live_options_duration_s,options_duration_s,event_type
 20261201T000154Z,17205,46541479576,0,0,0,1,1,12,workflow_dispatch
+20261201T000723Z,17206,46542192810,0,0,0,2,0,11,workflow_dispatch
