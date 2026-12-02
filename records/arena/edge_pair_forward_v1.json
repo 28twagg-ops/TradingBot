@@ -1,0 +1,43 @@
+{
+  "AAPL/MSFT": {
+    "cash": 100.0,
+    "qa": 0.0,
+    "qb": 0.0,
+    "side": 0,
+    "pending": null,
+    "last": null,
+    "opened": null,
+    "events": [],
+    "fees": 0.0,
+    "borrow": 0.0
+  },
+  "SPY/QQQ": {
+    "cash": 100.0,
+    "qa": 0.0,
+    "qb": 0.0,
+    "side": 0,
+    "pending": null,
+    "last": null,
+    "opened": null,
+    "events": [],
+    "fees": 0.0,
+    "borrow": 0.0
+  },
+  "BTC-USD/ETH-USD": {
+    "cash": 100.0,
+    "qa": 0.0,
+    "qb": 0.0,
+    "side": 0,
+    "pending": 0,
+    "last": "2026-12-02T12:00:00+00:00",
+    "opened": null,
+    "events": [],
+    "fees": 0.0,
+    "borrow": 0.0,
+    "started": "2026-12-02T12:00:00+00:00",
+    "start_a": 59945.390625,
+    "start_b": 1682.010009765625,
+    "last_a": 59945.390625,
+    "last_b": 1682.010009765625
+  }
+}

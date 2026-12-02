@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-02T13:59Z | S04a | gap_down_quality | 58eb8b92af1c68 | HOLD |
+| 2026-12-02T13:58Z | S01a | BTC-USD hourly price reverts to 20‑hour SMA when | 35dfeb161dddff | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-02T13:58Z | S08a | Low hourly realized volatility predicts large ne | 42e8ce0aeb66f8 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-02T13:57Z | S02b | BTC-USD hourly trend persistence after large pos | 44b6c936f8a9e2 | HOLD |
+| 2026-12-02T13:56Z | S06b |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-02T10:51Z | S07b | Hourly trend persistence in BTC-USD | 9d5b8afe8e0f9b | HOLD |
 | 2026-12-02T10:50Z | S09b | BTC-USD hourly trend reversal after 10‑hour uptr | c10f5d6fc710a8 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-02T10:49Z | S10b | ETH-USD hourly mean reversion after modest break | 2a2d5a3b8b19f2 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-01T11:47Z | S07b | Hourly trend persistence in BTC-USD | 2f4c9ce52f7e63 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-01T11:46Z | S05b | BTC-USD hourly mean reversion after breakout | 658393a2d6160e | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-01T11:46Z | S03b | ETH-USD hourly mean reversion 48‑hour lag | c6753c91bf12a9 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-11-30T23:29Z | S04a | gap_down_quality | 74d9c1c74ecb97 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-30T23:29Z | S01a | BTC-USD hourly price reversion to 20‑hour SMA | 07e38329b92a70 | HOLD |
-| 2026-11-30T23:28Z | S08a | Low hourly realized volatility predicts large ne | 12837302e2b42d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-11-30T23:27Z | S09b | BTC-USD hourly trend reversal after 10‑hour uptr | a4acc1570949f7 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-11-30T23:27Z | S10b | ETH-USD hourly breakout momentum 2% SMA | 171d9b74c60967 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

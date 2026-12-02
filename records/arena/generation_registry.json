@@ -8,9 +8,9 @@
       "history": []
     },
     "S02": {
-      "index": 1,
-      "active": "S02b",
-      "started_at": "2026-11-02T13:54:30.963952+00:00",
+      "index": 2,
+      "active": "S02c",
+      "started_at": "2026-12-02T13:59:30.466478+00:00",
       "history": [
         {
           "generation": "S02a",
@@ -19,6 +19,14 @@
           "equity": 97.301,
           "closed_at": "2026-11-02T13:54:30.963952+00:00",
           "decision": "ROTATE_FINAL_CHANCE_UNPROVEN"
+        },
+        {
+          "generation": "S02b",
+          "archive": "generations/S02b.json",
+          "sha256": "b4c443ffe0995e1a914edadfadaedf19850c94d15c82548369040ab04ffb2bd1",
+          "equity": 97.6124,
+          "closed_at": "2026-12-02T13:59:30.466478+00:00",
+          "decision": "ROTATE_PERSISTENT_PAPER_LOSS"
         }
       ]
     },
@@ -59,9 +67,9 @@
       ]
     },
     "S06": {
-      "index": 1,
-      "active": "S06b",
-      "started_at": "2026-11-02T13:54:30.963952+00:00",
+      "index": 2,
+      "active": "S06c",
+      "started_at": "2026-12-02T13:59:30.466478+00:00",
       "history": [
         {
           "generation": "S06a",
@@ -70,13 +78,21 @@
           "equity": 98.469,
           "closed_at": "2026-11-02T13:54:30.963952+00:00",
           "decision": "ROTATE_FINAL_CHANCE_UNPROVEN"
+        },
+        {
+          "generation": "S06b",
+          "archive": "generations/S06b.json",
+          "sha256": "85b0a21eb6d1e3c56f125874d494ec30c854ff0e1bd1b033637fe9f0d3c5f5f4",
+          "equity": 97.6124,
+          "closed_at": "2026-12-02T13:59:30.466478+00:00",
+          "decision": "ROTATE_PERSISTENT_PAPER_LOSS"
         }
       ]
     },
     "S07": {
-      "index": 1,
-      "active": "S07b",
-      "started_at": "2026-11-02T13:54:30.963952+00:00",
+      "index": 2,
+      "active": "S07c",
+      "started_at": "2026-12-02T13:59:30.466478+00:00",
       "history": [
         {
           "generation": "S07a",
@@ -85,6 +101,14 @@
           "equity": 98.2183,
           "closed_at": "2026-11-02T13:54:30.963952+00:00",
           "decision": "ROTATE_FINAL_CHANCE_UNPROVEN"
+        },
+        {
+          "generation": "S07b",
+          "archive": "generations/S07b.json",
+          "sha256": "14a2e65d38f5e81e9abf1c3e7eb71b36fa70279bbeab59bfeed1ff86246668fe",
+          "equity": 91.516,
+          "closed_at": "2026-12-02T13:59:30.466478+00:00",
+          "decision": "ROTATE_EARLY_SEVERE_PAPER_LOSS"
         }
       ]
     },
@@ -95,9 +119,9 @@
       "history": []
     },
     "S09": {
-      "index": 1,
-      "active": "S09b",
-      "started_at": "2026-11-02T13:54:30.963952+00:00",
+      "index": 2,
+      "active": "S09c",
+      "started_at": "2026-12-02T13:59:30.466478+00:00",
       "history": [
         {
           "generation": "S09a",
@@ -106,13 +130,21 @@
           "equity": 97.2015,
           "closed_at": "2026-11-02T13:54:30.963952+00:00",
           "decision": "ROTATE_FINAL_CHANCE_UNPROVEN"
+        },
+        {
+          "generation": "S09b",
+          "archive": "generations/S09b.json",
+          "sha256": "36e757ee0acbb7209db6f30f33a5ec4991f605a67a1e06ff1a18ad1900757c6a",
+          "equity": 94.0928,
+          "closed_at": "2026-12-02T13:59:30.466478+00:00",
+          "decision": "ROTATE_EARLY_SEVERE_PAPER_LOSS"
         }
       ]
     },
     "S10": {
-      "index": 1,
-      "active": "S10b",
-      "started_at": "2026-11-02T13:54:30.963952+00:00",
+      "index": 2,
+      "active": "S10c",
+      "started_at": "2026-12-02T13:59:30.466478+00:00",
       "history": [
         {
           "generation": "S10a",
@@ -121,6 +153,14 @@
           "equity": 98.2784,
           "closed_at": "2026-11-02T13:54:30.963952+00:00",
           "decision": "ROTATE_FINAL_CHANCE_UNPROVEN"
+        },
+        {
+          "generation": "S10b",
+          "archive": "generations/S10b.json",
+          "sha256": "d05b35efc06383a2f38d921dbe1e0054449bd6e603da97fcfeda30d7d11ab5aa",
+          "equity": 98.103,
+          "closed_at": "2026-12-02T13:59:30.466478+00:00",
+          "decision": "ROTATE_PERSISTENT_PAPER_LOSS"
         }
       ]
     }
