@@ -280,6 +280,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-02T15:13:04.308484+00:00",
       "entry_order_id": "e95072fc-8ee9-436e-bfa1-c91cae1928c5"
+    },
+    {
+      "lot_id": "02bc7acafdf2",
+      "bucket_id": 6,
+      "profile_name": "lab0006_s210_w2_1005_1045_r1",
+      "strategy_id": "S210",
+      "occ_symbol": "PLTR261204C00195000",
+      "underlying": "PLTR",
+      "qty": 1,
+      "entry_cost": 31.0,
+      "entry_price": 0.31,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-02T15:17:15.139984+00:00",
+      "entry_order_id": "156c10b4-07b6-4a7c-b42a-04e6ad2fce89"
     }
   ],
   "pending_orders": [
@@ -298,22 +318,6 @@
       "buy_offset": -0.01,
       "take_profit": 0.5,
       "stop_loss": -0.4
-    },
-    {
-      "order_id": "156c10b4-07b6-4a7c-b42a-04e6ad2fce89",
-      "bucket_id": 6,
-      "strategy_id": "S210",
-      "occ_symbol": "PLTR261204C00195000",
-      "underlying": "PLTR",
-      "qty": 1,
-      "limit": 0.31,
-      "profile_name": "lab0006_s210_w2_1005_1045_r1",
-      "submitted": "2026-12-02",
-      "detail": "MA8 166.29 crossed above MA21",
-      "spread_frac": 0.06451612903225812,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
     },
     {
       "order_id": "aaab295c-f441-439c-a700-201176bab077",
@@ -347,7 +351,8 @@
     "b51": 52.0,
     "b13": 35.0,
     "b17": 46.0,
-    "b19": 56.00000000000001
+    "b19": 56.00000000000001,
+    "b6": 31.0
   },
   "session_date": "2026-12-02",
   "entries_locked": [
@@ -802,7 +807,8 @@
     "d818e27d-4481-46d3-9f79-62112b74057c",
     "6758255d-025a-4cb1-9c6c-35de943daf15",
     "e95072fc-8ee9-436e-bfa1-c91cae1928c5",
-    "421fdfda-f69b-4d16-bab8-55806f73ef82"
+    "421fdfda-f69b-4d16-bab8-55806f73ef82",
+    "156c10b4-07b6-4a7c-b42a-04e6ad2fce89"
   ],
   "submitted_today": 18,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
