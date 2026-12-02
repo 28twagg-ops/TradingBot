@@ -89,7 +89,7 @@ S405,GapDown_OTM3,3d,drop,manually paused — excluded from new entries & reflec
 S364,RubberBand_7DTE,7d,drop,non-positive median return,133,78,35,43,6.18,-43.27,-85.16,-57.32,81.87,-119.0,30,124,0,0,14,33.3
 S211,MA_Cross_21_50,3d ATM MA cross 21/50,drop,manually paused — excluded from new entries & reflected P&L,154,56,13,43,35.53,-43.65,-86.66,-54.73,95.51,-401.0,14,128,0,0,17,26.8
 S353,GapDown_3DTE,3d,drop,non-positive median return,116,45,19,26,61.44,-46.15,-82.61,-69.7,264.21,125.0,12,124,0,0,10,22.2
-S359,RubberBand_0DTE,0d,drop,non-positive median return,125,63,23,40,27.23,-46.67,-71.37,-52.84,137.15,-31.0,34,121,2,1,20,17.5
+S359,RubberBand_0DTE,0d,drop,non-positive median return,125,64,23,41,25.96,-46.87,-71.35,-53.48,134.29,-56.0,35,121,2,2,20,17.2
 S207,GapDown_AtSupport,3d ATM gap-support,drop,manually paused — excluded from new entries & reflected P&L,62,37,2,35,-38.6,-47.06,-63.64,-55.71,-6.06,-822.0,2,128,0,0,3,43.2
 S407,RubberBand_ITM2,3d,drop,manually paused — excluded from new entries & reflected P&L,96,38,11,27,29.82,-47.73,-83.88,-61.54,266.42,33.0,7,124,0,0,7,26.3
 S163,A1 GapDown ATM call EOD,7d ATM,drop,non-positive median return,155,52,23,29,18.52,-48.87,-74.31,-60.0,85.6,783.0,26,134,1,0,18,32.7
