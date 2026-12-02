@@ -202,26 +202,6 @@
       "entry_order_id": "ba891ade-e4e8-491a-9fc4-3944c4238413"
     },
     {
-      "lot_id": "442a0862cb38",
-      "bucket_id": 51,
-      "profile_name": "lab0051_s404_w2_1005_1045_r1",
-      "strategy_id": "S404",
-      "occ_symbol": "CRWD261204C00247500",
-      "underlying": "CRWD",
-      "qty": 1,
-      "entry_cost": 52.0,
-      "entry_price": 0.52,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-02T15:12:21.330264+00:00",
-      "entry_order_id": "6d3845af-359f-4a7b-923f-e3abfa3c69fa"
-    },
-    {
       "lot_id": "1445369f08fe",
       "bucket_id": 13,
       "profile_name": "lab0013_s350_w2_1005_1045_r1",
@@ -348,7 +328,6 @@
     "b65": 36.0,
     "b62": 43.0,
     "b12": 40.0,
-    "b51": 52.0,
     "b13": 35.0,
     "b17": 46.0,
     "b19": 56.00000000000001,
@@ -808,7 +787,8 @@
     "6758255d-025a-4cb1-9c6c-35de943daf15",
     "e95072fc-8ee9-436e-bfa1-c91cae1928c5",
     "421fdfda-f69b-4d16-bab8-55806f73ef82",
-    "156c10b4-07b6-4a7c-b42a-04e6ad2fce89"
+    "156c10b4-07b6-4a7c-b42a-04e6ad2fce89",
+    "fc2a22e3-0e52-4776-b77b-407a580c025d"
   ],
   "submitted_today": 18,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
