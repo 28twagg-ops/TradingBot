@@ -1,0 +1,194 @@
+14:47:14  INFO      Mode: morning_scan
+14:47:15  WARNING     SELL LIMIT setup failed AES: {"code":40010001,"message":"asset AES is not active"}
+14:47:16  WARNING     SELL AES: {"code":40010001,"message":"asset AES is not active"}
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                      MORNING_SCAN|
+|  Time                                                         14:47 UTC|
+|  Regime                                                            BULL|
+|  Universe                                                          both|
+|  Equity                                                         $228.23|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-02|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                            BULL|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $228.23|
+|  Cash                                                           $193.86|
+|  Reserve                                          $11.41  (always kept)|
+|  Stocks~  $34.37 / $171.17  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                    $136.80  (new stock buys)|
+|  Trade size             $34.23  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (1 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  AES      Pullback50      $34.37     $15.05   $15.04   -0.0%   $-0.01  |
+|                                                                        |
+|  Total invested                                                  $34.37|
+|  Total open P&L                                                  $-0.01|
+|  Buys today: 0  |  entry cap: 2  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           morning|
+|  File                                      logs/plans/morning_plan.json|
+|  Use cached plan                                    yes (fresh (11.6m))|
+|  Cached exits                                                         1|
+|  Cached signals                                                      24|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  AES  P&L -0.0%  $-0.01                           EXIT: midline (-0.0%)|
+|  AES                          SELL attempt failed (will retry next run)|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 1 | filled 0 | partial 0 | pending 0 | failed 1|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 0|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: BULL                                           |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                                                cached prep plan|
+|  Universe scanned in prep                                           902|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  24                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  AME      Pullback50      eq     $242.42  52.7   -2.14   50MA bounce (+|
+|  TECH     Pullback50      eq     $72.99   57.7   2.05    50MA bounce (+|
+|  TECH     VWAP_Reclaim    eq     $72.99   57.7   2.05    VWAP reclaim V|
+|  DAL      Pullback50      eq     $83.24   32.2   -2.44   50MA bounce (+|
+|  INCY     Pullback50      eq     $118.81  42.9   -2.49   50MA bounce (+|
+|  JNJ      Pullback50      eq     $269.10  39.0   -2.71   50MA bounce (+|
+|  MRK      Pullback50      eq     $143.57  44.3   -1.74   50MA bounce (-|
+|  MCO      Pullback50      eq     $484.66  32.3   -2.57   50MA bounce (+|
+|  OKE      Pullback50      eq     $90.64   57.9   -2.39   50MA bounce (+|
+|  PLTR     Pullback50      eq     $183.07  57.0   -2.06   50MA bounce (+|
+|  PFE      Pullback50      eq     $28.75   41.6   -2.54   50MA bounce (-|
+|  RVTY     Pullback50      eq     $153.71  44.2   -2.06   50MA bounce (-|
+|  SWKS     Pullback50      eq     $83.59   44.1   -1.71   50MA bounce (+|
+|  TROW     Pullback50      eq     $105.19  39.1   -2.58   50MA bounce (+|
+|  TMO      Pullback50      eq     $681.03  34.7   -3.11   50MA bounce (-|
+|  VRTX     Pullback50      eq     $527.67  43.2   -2.39   50MA bounce (+|
+|  BIO      Pullback50      eq     $366.68  38.4   -1.87   50MA bounce (-|
+|  CACI     Pullback50      eq     $630.48  42.3   0.05    50MA bounce (+|
+|  GME      Pullback50      eq     $25.64   50.8   -1.83   50MA bounce (+|
+|  OVV      Pullback50      eq     $64.31   53.4   -2.45   50MA bounce (+|
+|  PR       Pullback50      eq     $22.76   54.5   -2.03   50MA bounce (-|
+|  SEIC     Pullback50      eq     $105.25  34.9   -2.80   50MA bounce (+|
+|  SHC      Pullback50      eq     $17.27   60.5   -2.46   50MA bounce (-|
+|  TXNM     Pullback50      eq     $59.09   66.2   -1.38   50MA bounce (+|
+|                                                                        |
++========================================================================+14:47:16  INFO        BUY  AME  $34.23  [Pullback50]  id=df70665d-3307-4025-b4db-2b80ccde11bc
+14:47:16  ERROR       BUY FAILED TECH: {"code":42210000,"message":"market order rejected due to trading halt on symbol: \"TECH\", please place a limit order instead"}
+14:47:16  INFO        BUY  DAL  $34.23  [Pullback50]  id=2480fa34-b119-4f74-b71f-4e8f85f75a13
+14:47:38  INFO        place_all_stops: checking 3 positions...
+14:47:38  WARNING     STOP placement failed AES: {"code":40010001,"message":"asset AES is not active"}
+14:47:38  INFO        STOP skipped AME: fractional (0.1403 shares) — software exit will handle it
+14:47:38  INFO        STOP skipped DAL: fractional (0.4109 shares) — software exit will handle it
+14:47:39  INFO        Daily log -> logs/daily/2026-12-02.md
+14:47:39  INFO        Dashboard written → logs/dashboard.md
+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|    ENTER [eq] AME  Pullback50                                    $34.23|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] TECH  Pullback50                                   $34.23|
+|    ENTER [eq] DAL  Pullback50                                    $34.23|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    SKIP [eq] INCY  Pullback50                                     cap 3|
+|    SKIP [eq] JNJ  Pullback50                                      cap 3|
+|    SKIP [eq] MRK  Pullback50                                      cap 3|
+|    SKIP [eq] MCO  Pullback50                                      cap 3|
+|    SKIP [eq] OKE  Pullback50                                      cap 3|
+|    SKIP [eq] PLTR  Pullback50                                     cap 3|
+|    SKIP [eq] PFE  Pullback50                                      cap 3|
+|    SKIP [eq] RVTY  Pullback50                                     cap 3|
+|    SKIP [eq] SWKS  Pullback50                                     cap 3|
+|    SKIP [eq] TROW  Pullback50                                     cap 3|
+|    SKIP [eq] TMO  Pullback50                                      cap 3|
+|    SKIP [eq] VRTX  Pullback50                                     cap 3|
+|    SKIP [eq] BIO  Pullback50                                      cap 3|
+|    SKIP [eq] CACI  Pullback50                                     cap 3|
+|    SKIP [eq] GME  Pullback50                                      cap 3|
+|    SKIP [eq] OVV  Pullback50                                      cap 3|
+|    SKIP [eq] PR  Pullback50                                       cap 3|
+|    SKIP [eq] SEIC  Pullback50                                     cap 3|
+|    SKIP [eq] SHC  Pullback50                                      cap 3|
+|    SKIP [eq] TXNM  Pullback50                                     cap 3|
+|    SKIP [eq] TECH  VWAP_Reclaim                                   cap 3|
+
++========================================================================+
+|                         BUY FILL CONFIRMATION                          |
++========================================================================+
+|  Pending submits                                                      2|
++------------------------------------------------------------------------+
+|  AME                                                  still unconfirmed|
+|  DAL                                                  still unconfirmed|
++========================================================================+
++========================================================================+
+
++========================================================================+
+|                           GTC STOP PLACEMENT                           |
++========================================================================+
+|  Waiting 5s for 2 buy submit(s) to settle...                           |
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                            BULL|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             24|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  2 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             3|
+|  Equity                                                         $228.28|
+|  Cash                                                           $125.41|
++========================================================================+
