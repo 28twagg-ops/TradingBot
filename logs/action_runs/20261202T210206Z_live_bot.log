@@ -1,0 +1,67 @@
+21:02:07  INFO      Mode: ext_exits
+21:02:07  INFO        Daily log -> logs/daily/2026-12-02.md
+21:02:07  INFO        Daily log reconciled -> logs/daily/2026-12-02.md (3 ledger rows)
+/home/runner/work/TradingBot/TradingBot/rubber_band_bot.py:1754: DeprecationWarning: Order.order_type is deprecated. Use type instead.
+  f"type={getattr(o,'order_type','?')}  id={o.id}")
+21:02:07  INFO        SELL order cancelled PATH  type=OrderType.STOP  id=df0d7e96-443c-4772-9413-4850e60c8afb
+21:02:07  INFO        SELL LIMIT [EXT HRS] PATH  qty=2.841864336  limit=$11.89  id=bab82735-61cf-4a30-a36c-51756373a1b8
+21:02:12  INFO        SELL LIMIT[EXT] pending for PATH — 9:35am will follow up
+21:02:12  INFO        Daily log -> logs/daily/2026-12-02.md
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                         EXT_EXITS|
+|  Time                                                         21:02 UTC|
+|  Regime                                                            BULL|
+|  Universe                                                          both|
+|  Equity                                                         $227.24|
++========================================================================+
+
++========================================================================+
+|                           STOCKS EXIT CHECK                            |
++========================================================================+
+|  Exit log~  stop-0.5% / 3d max  (midline skipped — close already final)|
++------------------------------------------------------------------------+
+|  PATH  P&L -0.9%  $-0.30         EXIT [EXTENDED HRS]: stop_loss (-0.9%)|
+|  PATH                             SELL pending (after-hours limit open)|
+|  AES  P&L -0.0%  $-0.01          HOLDING until 9:35am scan (Pullback50)|
++========================================================================+
+
++========================================================================+
+|                          EXTENDED HOURS SELLS                          |
++========================================================================+
+|                                                                        |
+|  No extended-hours sells this run.                                     |
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                            EXIT RUN SUMMARY                            |
++========================================================================+
+|  Mode                                                         ext_exits|
+|  Candidates                                                           2|
+|  Deferred/Skipped                                      already logged 0|
+|  Data skips                                             no price data 0|
+|  Se~  1 attempted  |  0 filled  |  0 partial  |  1 pending  |  0 failed|
+|  Holds                                                                1|
+|  Logged exits                                                         0|
++========================================================================+
+
++========================================================================+
+|            OPTIONS SLEEVE  (managed by options_live_micro)             |
++========================================================================+
+|                                                                        |
+|  No open option positions.                                             |
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                      STOP-LOSS BREACHES THIS RUN                       |
++========================================================================+
+|  PATH                                        -0.87%  (threshold -0.50%)|
+|  Count                                                                1|
++========================================================================+
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             1|
++========================================================================+
