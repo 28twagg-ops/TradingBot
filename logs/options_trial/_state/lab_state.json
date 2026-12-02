@@ -102,26 +102,6 @@
       "entry_order_id": "e226279c-6946-459e-8708-bc8bf103de70"
     },
     {
-      "lot_id": "9a8a1bed086b",
-      "bucket_id": 52,
-      "profile_name": "lab0052_s406_w2_1005_1045_r1",
-      "strategy_id": "S406",
-      "occ_symbol": "COIN261204C00120000",
-      "underlying": "COIN",
-      "qty": 1,
-      "entry_cost": 30.0,
-      "entry_price": 0.3,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-02T15:08:10.413128+00:00",
-      "entry_order_id": "df6ba8c1-2d0e-4fee-b85a-e7d67553272a"
-    },
-    {
       "lot_id": "40506c70b5a8",
       "bucket_id": 50,
       "profile_name": "lab0050_s397_w2_1005_1045_r1",
@@ -263,25 +243,13 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "b59672bc-7b44-482b-9535-3e2adbeae4ca",
-      "lot_id": "9a8a1bed086b",
-      "bucket_id": 52,
-      "strategy_id": "S406",
-      "occ_symbol": "COIN261204C00120000",
-      "qty": 1,
-      "reason": "stop_loss (-50.0%)",
-      "submitted": "2026-12-02T13:27:28"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
     "b21": 61.0,
     "b90": 59.0,
     "b18": 43.0,
     "b14": 19.0,
     "b64": 39.0,
-    "b52": 30.0,
     "b50": 52.0,
     "b65": 36.0,
     "b62": 43.0,
@@ -748,7 +716,8 @@
     "fc2a22e3-0e52-4776-b77b-407a580c025d",
     "aaab295c-f441-439c-a700-201176bab077",
     "c1f7da78-aa8e-4e18-97c2-ff53eceb9b0a",
-    "ad6e4bf5-aed7-4b1c-9393-9177dcbd0427"
+    "ad6e4bf5-aed7-4b1c-9393-9177dcbd0427",
+    "b59672bc-7b44-482b-9535-3e2adbeae4ca"
   ],
   "submitted_today": 18,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
