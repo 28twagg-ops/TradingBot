@@ -243,7 +243,18 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "fcedd2ad-836a-4dba-aa1b-974dd414c82c",
+      "lot_id": "3057fb6cd590",
+      "bucket_id": 17,
+      "strategy_id": "S359",
+      "occ_symbol": "COIN261204C00118000",
+      "qty": 1,
+      "reason": "stop_loss (-54.3%)",
+      "submitted": "2026-12-02T13:47:27"
+    }
+  ],
   "bucket_open_premium": {
     "b21": 61.0,
     "b90": 59.0,
