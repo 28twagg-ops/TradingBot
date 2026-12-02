@@ -14501,3 +14501,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-02 15:47:12,exits,bull,228.06,159.44,0,0,0,2,AES|AME,both
 2026-12-02 15:51:55,exits,bull,228.01,159.44,0,0,0,2,AES|AME,both
 2026-12-02 15:56:57,exits,bull,228.0,159.44,0,0,0,2,AES|AME,both
+2026-12-02 16:02:05,exits,bull,227.97,159.44,0,0,0,2,AES|AME,both
