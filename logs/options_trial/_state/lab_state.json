@@ -282,24 +282,7 @@
       "entry_order_id": "aaab295c-f441-439c-a700-201176bab077"
     }
   ],
-  "pending_orders": [
-    {
-      "order_id": "388e26a9-9040-47e0-9cfe-cf86175343b7",
-      "bucket_id": 90,
-      "strategy_id": "S406",
-      "occ_symbol": "COIN261204C00115000",
-      "underlying": "COIN",
-      "qty": 1,
-      "limit": 0.71,
-      "profile_name": "live_1to1",
-      "submitted": "2026-12-02",
-      "detail": "RB gap -1.9% reclaim",
-      "spread_frac": 0.10218978102189773,
-      "buy_offset": -0.01,
-      "take_profit": 0.5,
-      "stop_loss": -0.4
-    }
-  ],
+  "pending_orders": [],
   "pending_exits": [],
   "bucket_open_premium": {
     "b21": 61.0,
