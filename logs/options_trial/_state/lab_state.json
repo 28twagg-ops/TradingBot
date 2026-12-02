@@ -283,7 +283,18 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "ad6e4bf5-aed7-4b1c-9393-9177dcbd0427",
+      "lot_id": "1445369f08fe",
+      "bucket_id": 13,
+      "strategy_id": "S350",
+      "occ_symbol": "CRWD261204C00250000",
+      "qty": 1,
+      "reason": "take_profit (+62.9%)",
+      "submitted": "2026-12-02T12:17:14"
+    }
+  ],
   "bucket_open_premium": {
     "b21": 61.0,
     "b90": 59.0,
