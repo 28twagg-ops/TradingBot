@@ -14559,3 +14559,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-02 20:52:01,scan_evening,bull,227.7,125.09,15,0,0,3,AES|PATH|SNDK,both
 2026-12-02 20:57:11,scan_evening,bull,227.34,159.02,15,0,1,2,AES|PATH,both
 2026-12-02 21:02:12,ext_exits,bull,227.21,192.84,0,0,0,1,AES,both
+2026-12-02 21:06:50,ext_exits,bull,227.21,192.84,0,0,0,1,AES,both
