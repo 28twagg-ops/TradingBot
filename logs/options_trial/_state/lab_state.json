@@ -280,6 +280,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-02T15:17:15.139984+00:00",
       "entry_order_id": "156c10b4-07b6-4a7c-b42a-04e6ad2fce89"
+    },
+    {
+      "lot_id": "655e6354dea5",
+      "bucket_id": 15,
+      "profile_name": "lab0015_s356_w2_1005_1045_r1",
+      "strategy_id": "S356",
+      "occ_symbol": "UPST261218C00018500",
+      "underlying": "UPST",
+      "qty": 1,
+      "entry_cost": 56.00000000000001,
+      "entry_price": 0.56,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-02T16:22:21.047649+00:00",
+      "entry_order_id": "aaab295c-f441-439c-a700-201176bab077"
     }
   ],
   "pending_orders": [
@@ -298,22 +318,6 @@
       "buy_offset": -0.01,
       "take_profit": 0.5,
       "stop_loss": -0.4
-    },
-    {
-      "order_id": "aaab295c-f441-439c-a700-201176bab077",
-      "bucket_id": 15,
-      "strategy_id": "S356",
-      "occ_symbol": "UPST261218C00018500",
-      "underlying": "UPST",
-      "qty": 1,
-      "limit": 0.57,
-      "profile_name": "lab0015_s356_w2_1005_1045_r1",
-      "submitted": "2026-12-02",
-      "detail": "gap -2.1%",
-      "spread_frac": 0.18867924528301883,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
     }
   ],
   "pending_exits": [],
@@ -331,7 +335,8 @@
     "b13": 35.0,
     "b17": 46.0,
     "b19": 56.00000000000001,
-    "b6": 31.0
+    "b6": 31.0,
+    "b15": 56.00000000000001
   },
   "session_date": "2026-12-02",
   "entries_locked": [
@@ -788,7 +793,8 @@
     "e95072fc-8ee9-436e-bfa1-c91cae1928c5",
     "421fdfda-f69b-4d16-bab8-55806f73ef82",
     "156c10b4-07b6-4a7c-b42a-04e6ad2fce89",
-    "fc2a22e3-0e52-4776-b77b-407a580c025d"
+    "fc2a22e3-0e52-4776-b77b-407a580c025d",
+    "aaab295c-f441-439c-a700-201176bab077"
   ],
   "submitted_today": 18,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",

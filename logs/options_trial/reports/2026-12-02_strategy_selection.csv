@@ -74,7 +74,7 @@ S408,RubberBand_ITM1,3d,drop,manually paused — excluded from new entries & ref
 S406,RubberBand_ITM3,3d,drop,non-positive median return,304,202,98,104,73.62,-6.38,-58.54,-46.28,163.16,2934.0,59,124,6,5,41,11.9
 S210,MA_Cross_8_21,3d ATM MA cross 8/21,drop,non-positive median return,242,118,54,64,6.66,-7.45,-69.78,-51.66,84.25,58.0,31,128,1,0,29,15.3
 S398,GapDown_ATM,3d,drop,non-positive median return,158,65,31,34,31.49,-18.42,-68.25,-55.56,168.45,765.0,17,124,0,0,16,24.6
-S356,GapDown_14DTE,14d,drop,non-positive median return,80,43,21,22,15.75,-18.92,-53.32,-49.51,58.62,462.0,23,124,0,0,8,44.2
+S356,GapDown_14DTE,14d,drop,non-positive median return,81,43,21,22,15.75,-18.92,-53.32,-49.51,58.62,462.0,23,124,1,0,8,44.2
 S174,RubberBand long call EOD,RubberBand (dropped),drop,non-positive median return,1075,119,43,76,-23.43,-25.0,-89.83,-71.19,36.67,-1658.19,3,149,0,0,6,50.4
 S350,GapDown_0DTE,0d,drop,non-positive median return,133,66,30,36,34.92,-28.26,-64.71,-51.35,160.19,694.0,32,124,2,1,17,22.7
 S361,RubberBand_2DTE,2d,drop,non-positive median return,187,82,36,46,60.86,-30.43,-66.67,-53.47,246.0,41.0,35,124,2,1,26,17.1

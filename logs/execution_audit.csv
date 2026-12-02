@@ -1083,3 +1083,4 @@ timestamp,date,action,ticker,strategy,expected_price,order_price,actual_price,fi
 2026-12-01 20:52:44,2026-12-01,SELL,AME,Pullback50,243.29,242.8,243.082,34.31,-0.0855,-0.0293,limit_fill_position_check_full,midline (-0.1%),bull
 2026-12-01 20:53:14,2026-12-01,SELL,AES,Pullback50,15.0401,15.04,15.0402,34.37,0.0007,0.0002,limit_fill_position_check_full,midline (-0.0%),bull
 2026-12-02 15:17:11,2026-12-02,SELL,DAL,Pullback50,82.85,,82.85,34.04,0.0,0.0,market_urgent_full,stop_loss (-0.5%),bull
+2026-12-02 16:22:17,2026-12-02,SELL,AME,Pullback50,242.08,,242.08,33.96,0.0,0.0,market_urgent_full,stop_loss (-0.8%),bull
