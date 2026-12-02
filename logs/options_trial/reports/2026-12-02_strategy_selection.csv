@@ -71,7 +71,7 @@ S401,Any_Gap_Down_Small,3d,drop,non-positive median return,284,135,67,68,57.31,0
 S365,RubberBand_14DTE,14d,drop,non-positive median return,80,45,21,24,2.7,0.0,-65.4,-53.49,70.74,-75.0,24,124,1,0,14,31.1
 S412,RubberBand_OTM3,3d,drop,non-positive median return,167,68,30,38,39.49,-3.57,-58.23,-50.0,125.4,184.0,21,124,0,0,20,17.6
 S408,RubberBand_ITM1,3d,drop,manually paused — excluded from new entries & reflected P&L,167,67,29,38,112.6,-6.25,-81.48,-59.63,573.13,1137.0,18,121,0,0,16,17.9
-S406,RubberBand_ITM3,3d,drop,non-positive median return,303,201,97,104,73.71,-6.38,-58.62,-46.43,163.16,2918.0,58,124,5,4,41,11.9
+S406,RubberBand_ITM3,3d,drop,non-positive median return,303,202,98,104,73.62,-6.38,-58.54,-46.28,163.16,2934.0,59,124,5,5,41,11.9
 S210,MA_Cross_8_21,3d ATM MA cross 8/21,drop,non-positive median return,241,118,54,64,6.66,-7.45,-69.78,-51.66,84.25,58.0,31,128,0,0,29,15.3
 S398,GapDown_ATM,3d,drop,non-positive median return,158,65,31,34,31.49,-18.42,-68.25,-55.56,168.45,765.0,17,124,0,0,16,24.6
 S356,GapDown_14DTE,14d,drop,non-positive median return,80,43,21,22,15.75,-18.92,-53.32,-49.51,58.62,462.0,23,124,0,0,8,44.2
