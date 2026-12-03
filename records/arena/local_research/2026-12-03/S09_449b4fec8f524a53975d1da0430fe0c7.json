@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "449b4fec8f524a53975d1da0430fe0c7",
+  "worker": "S09",
+  "cycle": "2026-12-03T06:11Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-03T06:11Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly trend reversal after sustained 10‑hour uptrend crossing 200‑hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "08dead060c7650",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "BTC USD — Bitcoin Price and Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/BTCUSD/",
+        "snippet": "Watch live Bitcoin to Dollar chart, follow BTCUSD prices in real-time and get bitcoin price history. Check the Bitcoin technical analysis and forecasts.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History - Yahoo ...",
+        "url": "https://finance.yahoo.com/quote/BTC-USD/",
+        "snippet": "Find the live Bitcoin USD (BTC-USD) price, history, news and other vital information to help with your cryptocurrency trading and investing.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "$56,809.91 Bitcoin Price (BTC/USD) Today | Live Chart - Binance",
+        "url": "https://www.binance.com/en/price/bitcoin",
+        "snippet": "(Use our BTC to USD conversion table to check how much Bitcoin is worth in US dollars at the current live rate). BTC dropped 2.03% in 24h to $58,707 amid persistent ETF outflows, surging Treasury yields, and bearish momentum. Track Bitcoin ",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Can shifts in community attention be timestamped without lookahead? (e.g., social media sentiment spikes, Reddit threads, Twitter ",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 78.704,
+      "load_seconds": 0.024,
+      "eval_count": 288,
+      "prompt_eval_count": 1630,
+      "tokens_per_second": 6.948,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 11.9,
+        "free_ram_gb": 13.8,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-03T06:11Z",
+    "id": "08dead060c7650",
+    "topic": "BTC-USD hourly trend reversal after sustained 10‑hour uptrend crossing 200‑hour SMA",
+    "hypothesis": "A sustained 10-hour uptrend in BTC-USD that crosses the 200-hour SMA predicts a trend reversal within the next 5–10 hours.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "If BTC-USD closes higher for 10 consecutive hours and then crosses above the 200-hour SMA, the price must reverse within the next 5–10 hours with a confirmed downward move (e.g., 2-hour close drop of ≥1.5% and closing below the 200-hour SMA) without lookahead.",
+    "source_search": {
+      "query": "BTC-USD 10‑hour uptrend 200‑hour SMA reversal",
+      "attempted": [
+        "web"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "BTC USD — Bitcoin Price and Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/BTCUSD/",
+        "snippet": "Watch live Bitcoin to Dollar chart, follow BTCUSD prices in real-time and get bitcoin price history. Check the Bitcoin technical analysis and forecasts.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History - Yahoo ...",
+        "url": "https://finance.yahoo.com/quote/BTC-USD/",
+        "snippet": "Find the live Bitcoin USD (BTC-USD) price, history, news and other vital information to help with your cryptocurrency trading and investing.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "$56,809.91 Bitcoin Price (BTC/USD) Today | Live Chart - Binance",
+        "url": "https://www.binance.com/en/price/bitcoin",
+        "snippet": "(Use our BTC to USD conversion table to check how much Bitcoin is worth in US dollars at the current live rate). BTC dropped 2.03% in 24h to $58,707 amid persistent ETF outflows, surging Treasury yields, and bearish momentum. Track Bitcoin ",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Can shifts in community attention be timestamped without lookahead? (e.g., social media sentiment spikes, Reddit threads, Twitter ",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "hourly",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}

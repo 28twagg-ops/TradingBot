@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "4021bd14bb9d4c4ebcdd4e40bdc12a78",
+  "worker": "S10",
+  "cycle": "2026-12-03T08:02Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S10",
+    "cycle": "2026-12-03T08:02Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion after 5% breakout",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "volume",
+        "options_chain"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "ce7094f2650212",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "2026-27 Men's College Basketball Rankings - ESPN",
+        "url": "https://www.espn.com/mens-college-basketball/rankings",
+        "snippet": "Find the 2026-27 NCAAM rankings on ESPN, including the Coaches and AP poll for the top 25 NCAAM teams.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Tabla de posiciones de Men's College Basketball, Temporada 2026-27 ...",
+        "url": "https://espndeportes.espn.com/basquetbol/colegial-hombres/posiciones",
+        "snippet": "Visita ESPN DEPORTES y conoce la tabla de posiciones completa de la temporada 2026-27 de la NCAAM. Incluye posiciones en liga, conferencias y divisiones en temporada regular y playoffs.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Men's College Basketball Scores, 2026-27 Season - ESPN",
+        "url": "https://www.espn.com/mens-college-basketball/scoreboard",
+        "snippet": "Live scores for every 2026-27 NCAAM season game on ESPN. Includes box scores, video highlights, play breakdowns and updated odds.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "historical availability of ETH-USD hourly close prices from 2020 to 2026, with 24-hour SMA and 5% breakout events, and whether rev",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 107.351,
+      "load_seconds": 0.026,
+      "eval_count": 316,
+      "prompt_eval_count": 1710,
+      "tokens_per_second": 6.299,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 9.6,
+        "free_ram_gb": 13.18,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-03T08:02Z",
+    "id": "ce7094f2650212",
+    "topic": "ETH-USD hourly mean reversion after 5% breakout",
+    "hypothesis": "After a 5% breakout above the 24-hour SMA, ETH-USD hourly prices will revert to the 24-hour SMA within the next 24 hours.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "volume",
+        "options_chain"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "A 5% breakout above the 24-hour SMA of ETH-USD followed by a price movement that does not revert to the 24-hour SMA within the next 24 hours, and this occurs in at least 10 independent, non-overlapping 24-hour windows from 2020 to 2026, with verified hourly close data and no data gaps.",
+    "source_search": {
+      "query": "historical availability of ETH-USD hourly close prices from 2020 to 2026, with 24-hour SMA and 5% breakout events, and whether rev",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "2026-27 Men's College Basketball Rankings - ESPN",
+        "url": "https://www.espn.com/mens-college-basketball/rankings",
+        "snippet": "Find the 2026-27 NCAAM rankings on ESPN, including the Coaches and AP poll for the top 25 NCAAM teams.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Tabla de posiciones de Men's College Basketball, Temporada 2026-27 ...",
+        "url": "https://espndeportes.espn.com/basquetbol/colegial-hombres/posiciones",
+        "snippet": "Visita ESPN DEPORTES y conoce la tabla de posiciones completa de la temporada 2026-27 de la NCAAM. Incluye posiciones en liga, conferencias y divisiones en temporada regular y playoffs.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Men's College Basketball Scores, 2026-27 Season - ESPN",
+        "url": "https://www.espn.com/mens-college-basketball/scoreboard",
+        "snippet": "Live scores for every 2026-27 NCAAM season game on ESPN. Includes box scores, video highlights, play breakdowns and updated odds.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "historical availability of ETH-USD hourly close prices from 2020 to 2026, with 24-hour SMA and 5% breakout events, and whether rev",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal",
+      "volume",
+      "options_chain"
+    ],
+    "hypothesis_timeframe": "24 hours post-breakout",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}

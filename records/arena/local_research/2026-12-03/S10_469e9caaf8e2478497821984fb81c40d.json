@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "469e9caaf8e2478497821984fb81c40d",
+  "worker": "S10",
+  "cycle": "2026-12-03T09:52Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S10",
+    "cycle": "2026-12-03T09:52Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion after 5% breakout",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "ce7094f2650212",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Historic vs. Historical: What's the difference? | Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/everything-youve-ever-wanted-to-know-about-historic-and-historical",
+        "snippet": "Historic and historical have been used interchangeably over the years, but have taken on separate roles in most cases. Historical is used as the general term for describing history, such as 'the historical record,' while historic is now usu",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "HISTORICAL | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/historical",
+        "snippet": "Historic means ‘important or likely to be important in history’: … The library has an important collection of historical documents. Many of the historically accurate costumes created for the show will eventually be in museums. The company o",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Historic or historical ? - Grammar - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/historic-or-historical",
+        "snippet": "Historic means ‘important or likely to be important in history’: I feel that this is a historic moment for our country. When the Berlin wall came down, it was a historic occasion. Historical means ‘related to the study of things from the pa",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Available historical data for ETH-USD hourly close prices from 2020 to 2026, including 24-hour SMA calculation and 5% breakout eve",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 100.834,
+      "load_seconds": 0.023,
+      "eval_count": 335,
+      "prompt_eval_count": 1806,
+      "tokens_per_second": 5.708,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 9.6,
+        "free_ram_gb": 12.98,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-03T09:52Z",
+    "id": "ce7094f2650212",
+    "topic": "ETH-USD hourly mean reversion after 5% breakout",
+    "hypothesis": "After a 5% breakout above the 24-hour SMA, ETH-USD hourly prices will revert to the 24-hour SMA within the next 24 hours.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour in the dataset from 2020 to 2026, identify instances where ETH-USD closes 5% above the 24-hour SMA, then check whether the price reverts to the 24-hour SMA within the next 24 hours (defined as closing below the SMA at any point within 24 hours). If no such instance exists or the revers",
+    "source_search": {
+      "query": "Historical availability of ETH-USD hourly close prices from 2020 to 2026, with 24-hour SMA and 5% breakout events, and whether rev",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Historic vs. Historical: What's the difference? | Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/everything-youve-ever-wanted-to-know-about-historic-and-historical",
+        "snippet": "Historic and historical have been used interchangeably over the years, but have taken on separate roles in most cases. Historical is used as the general term for describing history, such as 'the historical record,' while historic is now usu",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "HISTORICAL | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/historical",
+        "snippet": "Historic means ‘important or likely to be important in history’: … The library has an important collection of historical documents. Many of the historically accurate costumes created for the show will eventually be in museums. The company o",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Historic or historical ? - Grammar - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/historic-or-historical",
+        "snippet": "Historic means ‘important or likely to be important in history’: I feel that this is a historic moment for our country. When the Berlin wall came down, it was a historic occasion. Historical means ‘related to the study of things from the pa",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Available historical data for ETH-USD hourly close prices from 2020 to 2026, including 24-hour SMA calculation and 5% breakout eve",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal"
+    ],
+    "hypothesis_timeframe": "2020 to 2026",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
