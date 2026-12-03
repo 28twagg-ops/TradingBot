@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T13:56:39.597866+00:00",
+  "timestamp": "2026-12-03T16:38:47.115647+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -13,19 +13,19 @@
     },
     "S02": {
       "action": "HOLD",
-      "generation_index": 1,
-      "cash": 97.61237351,
-      "equity": 97.6124,
-      "ledger_events": 16,
+      "generation_index": 2,
+      "cash": 100.0,
+      "equity": 100.0,
+      "ledger_events": 0,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S03": {
-      "action": "HOLD",
+      "action": "BUY AAPL",
       "generation_index": 1,
-      "cash": 60.35685543,
-      "equity": 99.7525,
-      "ledger_events": 1,
+      "cash": 36.42938677,
+      "equity": 99.0029,
+      "ledger_events": 2,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -39,29 +39,29 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "HOLD",
+      "action": "BUY QQQ",
       "generation_index": 1,
-      "cash": 100.77351382,
-      "equity": 100.7735,
-      "ledger_events": 2,
+      "cash": 61.13054697,
+      "equity": 100.7339,
+      "ledger_events": 3,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S06": {
       "action": "HOLD",
-      "generation_index": 1,
-      "cash": 97.61237351,
-      "equity": 97.6124,
-      "ledger_events": 16,
+      "generation_index": 2,
+      "cash": 100.0,
+      "equity": 100.0,
+      "ledger_events": 0,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S07": {
       "action": "HOLD",
-      "generation_index": 1,
-      "cash": 69.46990161,
-      "equity": 91.516,
-      "ledger_events": 31,
+      "generation_index": 2,
+      "cash": 100.0,
+      "equity": 100.0,
+      "ledger_events": 0,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -76,19 +76,19 @@
     },
     "S09": {
       "action": "HOLD",
-      "generation_index": 1,
-      "cash": 94.09283261,
-      "equity": 94.0928,
-      "ledger_events": 26,
+      "generation_index": 2,
+      "cash": 100.0,
+      "equity": 100.0,
+      "ledger_events": 0,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S10": {
       "action": "HOLD",
-      "generation_index": 1,
-      "cash": 98.10301779,
-      "equity": 98.103,
-      "ledger_events": 14,
+      "generation_index": 2,
+      "cash": 100.0,
+      "equity": 100.0,
+      "ledger_events": 0,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     }

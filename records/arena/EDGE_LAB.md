@@ -1,9 +1,9 @@
 # Edge lab — evidence, not activity
 
-Updated: 2026-12-02T13:59:30.582643+00:00
+Updated: 2026-12-03T16:41:42.840911+00:00
 
-All generation marks (including retired): 17; summed virtual P&L: $-49.77
-Active marks: 5; virtual P&L: $0.26
+All generation marks (including retired): 22; summed virtual P&L: $-50.56
+Active marks: 10; virtual P&L: $-0.53
 
 ## Current books: FIFO realized loss attribution
 
@@ -37,9 +37,9 @@ Cash and exposure-matched long basket benchmarks; no optimization, no untouched 
 
 | Pair | Status | Validation % | Long benchmark % | Stress % | Closed trips |
 |---|---|---:|---:|---:|---:|
-| AAPL/MSFT | REJECT_OR_INSUFFICIENT | -0.78 | -1.66 | -1.03 | 1 |
-| SPY/QQQ | REJECT_OR_INSUFFICIENT | 0.56 | 0.69 | 0.05 | 2 |
-| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -0.79 | -1.77 | -2.28 | 6 |
+| AAPL/MSFT | REJECT_OR_INSUFFICIENT | -0.85 | -2.87 | -1.1 | 1 |
+| SPY/QQQ | REJECT_OR_INSUFFICIENT | 0.56 | 0.43 | 0.05 | 2 |
+| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -0.68 | -3.23 | -1.92 | 5 |
 
 ## Separate prospective pair trials
 
@@ -47,8 +47,8 @@ Each starts with $100 at its first observed fresh close. Signals fill on a later
 
 | Pair | Status | Equity | Long basket | Completed trips |
 |---|---|---:|---:|---:|
-| AAPL/MSFT | STALE_OR_INCOMPLETE_DATA | — | — | — |
-| SPY/QQQ | STALE_OR_INCOMPLETE_DATA | — | — | — |
-| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 100.0 | 99.75 | 0 |
+| AAPL/MSFT | FORWARD_INDICATIVE_ONLY | 100.0 | 99.75 | 0 |
+| SPY/QQQ | FORWARD_INDICATIVE_ONLY | 100.0 | 99.75 | 0 |
+| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 100.0 | 96.48 | 0 |
 
 No live eligibility. The fixed prospective trials run for research independently of the historical screens; neither is proven profitable.
