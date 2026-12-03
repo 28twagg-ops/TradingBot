@@ -173,6 +173,16 @@
       "qty": 1,
       "reason": "take_profit (+58.1%)",
       "submitted": "2026-12-03T11:07:21"
+    },
+    {
+      "order_id": "8c6e44e9-bf02-45d6-922b-490c396a217d",
+      "lot_id": "d19bc28f2542",
+      "bucket_id": 6,
+      "strategy_id": "S210",
+      "occ_symbol": "GOOGL261207C00302500",
+      "qty": 1,
+      "reason": "stop_loss (-54.5%)",
+      "submitted": "2026-12-03T14:31:59"
     }
   ],
   "bucket_open_premium": {
