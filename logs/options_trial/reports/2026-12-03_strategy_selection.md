@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-03
 
-_Generated 2026-12-03T16:52:19.311662_
+_Generated 2026-12-03T16:57:09.377648_
 
 ## Summary
 
