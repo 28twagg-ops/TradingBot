@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-03
 
-_Generated 2026-12-03T15:57:02.198482_
+_Generated 2026-12-03T16:02:36.043694_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-03T15:57:02.198482_
 
 ## Attribution health
 
-- Total exits: **4159**
+- Total exits: **4160**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **10.2%** (warn if >10%)
 - **ALERT:** orphan_rate > 10% — check client_order_id tagging / fill attribution before trusting strategy P&L.
@@ -97,7 +97,7 @@ _Generated 2026-12-03T15:57:02.198482_
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 125 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |
 | S356 (GapDown_14DTE) | 14d | drop | 44 | 47.7 | -19.18 | -53.73 | -50.00 | +58.62 | 125 | 2 | 1 | $+427.00 | 43.2% | non-positive median return |
 | S174 (RubberBand long call EOD) | RubberBand (dropped) | drop | 119 | 36.1 | -25.00 | -89.83 | -71.19 | +36.67 | 150 | 0 | 0 | $-1,658.19 | 50.4% | non-positive median return |
-| S350 (GapDown_0DTE) | 0d | drop | 67 | 46.3 | -28.26 | -64.32 | -51.35 | +159.73 | 125 | 3 | 2 | $+715.00 | 22.4% | non-positive median return |
+| S350 (GapDown_0DTE) | 0d | drop | 68 | 45.6 | -28.26 | -63.93 | -51.78 | +159.27 | 125 | 3 | 3 | $+672.00 | 22.1% | non-positive median return |
 | S361 (RubberBand_2DTE) | 2d | drop | 84 | 44.0 | -30.43 | -67.97 | -53.52 | +231.33 | 125 | 3 | 3 | $+34.00 | 16.7% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 150 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
 | S352 (GapDown_2DTE) | 2d | drop | 77 | 45.5 | -33.33 | -72.86 | -51.85 | +230.95 | 125 | 2 | 2 | $+246.00 | 15.6% | non-positive median return |
@@ -262,7 +262,7 @@ _Pipeline evaluation as of 2026-12-03. Auto-kill thresholds: median<-25% at n>=1
 | S219 | Volume_Climax_Up | 0 | — | — | NEW | 0 |
 | S220 | Pullback50 | 0 | — | — | NEW | 0 |
 | S221 | GoldenPocket | 0 | — | — | NEW | 0 |
-| S350 | GapDown_0DTE | 67 | -28.26% | 46% | INSUFFICIENT | 125 |
+| S350 | GapDown_0DTE | 68 | -28.26% | 46% | INSUFFICIENT | 125 |
 | S351 | GapDown_1DTE | 75 | -50.00% | 37% | INSUFFICIENT | 125 |
 | S352 | GapDown_2DTE | 77 | -33.33% | 45% | INSUFFICIENT | 125 |
 | S353 | GapDown_3DTE | 45 | -46.15% | 42% | INSUFFICIENT | 125 |
