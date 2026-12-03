@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-03
 
-_Generated 2026-12-03T10:12:34.875041_
+_Generated 2026-12-03T10:18:06.785259_
 
 ## Summary
 
@@ -22,7 +22,7 @@ _Generated 2026-12-03T10:12:34.875041_
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | S409 (RubberBand_ATM) | 3d | watch | 3 | 100.0 | +79.17 | +63.37 | +69.30 | +83.61 | 70 | 0 | 0 | $+159.00 | 66.7% | insufficient sample (<8 exits) |
 | S410 (RubberBand_OTM1) | 3d | watch | 14 | 71.4 | +59.30 | -68.47 | -23.48 | +96.04 | 119 | 0 | 0 | $+292.00 | 64.3% | building sample (8-19 exits) |
-| S357 (GapDown_21DTE) | 21d | watch | 36 | 69.4 | +52.94 | -68.00 | -49.09 | +73.68 | 125 | 0 | 1 | $+504.00 | 41.7% | fat left tail (p10 < -45%) |
+| S357 (GapDown_21DTE) | 21d | watch | 36 | 69.4 | +52.94 | -68.00 | -49.09 | +73.68 | 125 | 1 | 1 | $+504.00 | 41.7% | fat left tail (p10 < -45%) |
 | S166 (GapDown strong call) | 3d ATM strong | watch | 28 | 53.6 | +52.53 | -74.60 | -51.00 | +142.86 | 135 | 0 | 0 | $+823.00 | 17.9% | fat left tail (p10 < -45%) |
 | S396 (GapDown_ITM2) | 3d | watch | 19 | 52.6 | +52.38 | -62.15 | -51.03 | +93.61 | 119 | 1 | 0 | $+142.00 | 73.7% | building sample (8-19 exits) |
 | S403 (Any_MA50_Touch) | 3d | watch | 87 | 59.8 | +50.88 | -65.27 | -50.61 | +153.92 | 125 | 2 | 2 | $+1,316.00 | 13.8% | fat left tail (p10 < -45%) |
@@ -95,16 +95,16 @@ _Generated 2026-12-03T10:12:34.875041_
 | S406 (RubberBand_ITM3) | 3d | drop | 203 | 48.3 | -6.38 | -58.46 | -46.90 | +163.16 | 125 | 9 | 6 | $+2,919.00 | 11.8% | non-positive median return |
 | S210 (MA_Cross_8_21) | 3d ATM MA cross 8/21 | drop | 119 | 45.4 | -8.51 | -69.59 | -51.64 | +83.79 | 129 | 2 | 1 | $+42.00 | 16.0% | non-positive median return |
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 125 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |
-| S356 (GapDown_14DTE) | 14d | drop | 44 | 47.7 | -19.18 | -53.73 | -50.00 | +58.62 | 125 | 1 | 1 | $+427.00 | 43.2% | non-positive median return |
+| S356 (GapDown_14DTE) | 14d | drop | 44 | 47.7 | -19.18 | -53.73 | -50.00 | +58.62 | 125 | 2 | 1 | $+427.00 | 43.2% | non-positive median return |
 | S174 (RubberBand long call EOD) | RubberBand (dropped) | drop | 119 | 36.1 | -25.00 | -89.83 | -71.19 | +36.67 | 150 | 0 | 0 | $-1,658.19 | 50.4% | non-positive median return |
-| S350 (GapDown_0DTE) | 0d | drop | 67 | 46.3 | -28.26 | -64.32 | -51.35 | +159.73 | 125 | 2 | 2 | $+715.00 | 22.4% | non-positive median return |
+| S350 (GapDown_0DTE) | 0d | drop | 67 | 46.3 | -28.26 | -64.32 | -51.35 | +159.73 | 125 | 3 | 2 | $+715.00 | 22.4% | non-positive median return |
 | S361 (RubberBand_2DTE) | 2d | drop | 83 | 43.4 | -30.43 | -68.15 | -53.52 | +238.66 | 125 | 3 | 2 | $-1.00 | 16.9% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 150 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
 | S165 (GapDown long call 3 DTE) | 3d ATM | drop | 255 | 32.2 | -35.29 | -63.24 | -53.42 | +93.89 | 150 | 0 | 0 | $-1,276.78 | 25.9% | non-positive median return |
-| S352 (GapDown_2DTE) | 2d | drop | 76 | 44.7 | -35.78 | -73.22 | -51.85 | +240.07 | 125 | 1 | 1 | $+223.00 | 15.8% | non-positive median return |
+| S352 (GapDown_2DTE) | 2d | drop | 76 | 44.7 | -35.78 | -73.22 | -51.85 | +240.07 | 125 | 2 | 1 | $+223.00 | 15.8% | non-positive median return |
 | S355 (GapDown_7DTE) | 7d | drop | 71 | 45.1 | -37.50 | -77.08 | -63.70 | +138.64 | 125 | 0 | 0 | $+367.00 | 38.0% | manually paused — excluded from new entries & reflected P&L |
 | S411 (RubberBand_OTM2) | 3d | drop | 66 | 47.0 | -38.16 | -59.11 | -52.28 | +60.61 | 122 | 0 | 0 | $-278.00 | 15.2% | non-positive median return |
-| S404 (GapDown_OTM2) | 3d | drop | 130 | 44.6 | -38.95 | -63.13 | -50.00 | +91.53 | 125 | 3 | 2 | $+596.00 | 10.0% | non-positive median return |
+| S404 (GapDown_OTM2) | 3d | drop | 130 | 44.6 | -38.95 | -63.13 | -50.00 | +91.53 | 125 | 4 | 2 | $+596.00 | 10.0% | non-positive median return |
 | S430 (DayTrader_ORB) | 3d | drop | 27 | 22.2 | -39.39 | -44.65 | -40.78 | +53.49 | 48 | 0 | 0 | $-241.00 | 18.5% | non-positive median return |
 | S405 (GapDown_OTM3) | 3d | drop | 56 | 33.9 | -42.86 | -83.93 | -65.20 | +103.47 | 125 | 0 | 0 | $-118.00 | 26.8% | manually paused — excluded from new entries & reflected P&L |
 | S364 (RubberBand_7DTE) | 7d | drop | 78 | 44.9 | -43.27 | -85.16 | -57.32 | +81.87 | 125 | 0 | 0 | $-119.00 | 33.3% | non-positive median return |
