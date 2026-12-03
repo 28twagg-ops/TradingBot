@@ -182,24 +182,7 @@
       "entry_order_id": "2034114d-4bda-401b-a279-dad040c02dfc"
     }
   ],
-  "pending_orders": [
-    {
-      "order_id": "c8dbbcfe-b83e-4939-9aee-5a6b644de317",
-      "bucket_id": 50,
-      "strategy_id": "S397",
-      "occ_symbol": "MARA261204C00006000",
-      "underlying": "MARA",
-      "qty": 1,
-      "limit": 0.08,
-      "profile_name": "lab0050_s397_w2_1005_1045_r1",
-      "submitted": "2026-12-03",
-      "detail": "gap -8.0%",
-      "spread_frac": 0.24999999999999986,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
-    }
-  ],
+  "pending_orders": [],
   "pending_exits": [
     {
       "order_id": "e3426b33-ff07-44de-941e-5cbfa3b6e16d",
