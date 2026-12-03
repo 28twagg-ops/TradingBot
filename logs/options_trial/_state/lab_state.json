@@ -142,26 +142,6 @@
       "entry_order_id": "8573fbb8-2c8e-432e-a7d4-cdbe0a3d7b15"
     },
     {
-      "lot_id": "05bc6242d559",
-      "bucket_id": 14,
-      "profile_name": "lab0014_s352_w2_1005_1045_r1",
-      "strategy_id": "S352",
-      "occ_symbol": "NKE261204C00035000",
-      "underlying": "NKE",
-      "qty": 1,
-      "entry_cost": 40.0,
-      "entry_price": 0.4,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-03T15:17:10.696457+00:00",
-      "entry_order_id": "e0584fdf-a899-45b7-818e-e770eb62bd4d"
-    },
-    {
       "lot_id": "ce91fdb27767",
       "bucket_id": 15,
       "profile_name": "lab0015_s356_w2_1005_1045_r1",
@@ -240,7 +220,6 @@
     "b62": 31.0,
     "b16": 60.0,
     "b13": 72.0,
-    "b14": 40.0,
     "b15": 50.0,
     "b20": 40.0
   },
@@ -742,7 +721,8 @@
     "cd8f609a-4db2-4326-9127-d8d241ef4963",
     "65973d6e-a488-47a0-bfd3-f3664041b77d",
     "2034114d-4bda-401b-a279-dad040c02dfc",
-    "15ea33d9-a236-4a56-98ef-576805a22286"
+    "15ea33d9-a236-4a56-98ef-576805a22286",
+    "ece86151-09b2-48b8-953f-0be1debe7fc0"
   ],
   "submitted_today": 19,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
