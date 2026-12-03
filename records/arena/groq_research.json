@@ -1,130 +1,5 @@
 [
   {
-    "worker": "S03",
-    "cycle": "2026-11-10T17:47Z",
-    "generation_index": 0,
-    "status": "RESEARCH_IDEA_NEEDS_REVISION",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-    "topic": "BTC-USD hourly mean reversion",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_REVISION",
-    "experiment_id": "49eb397073266a",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "BTC-USD hourly close price dataset 2015-2026"
-  },
-  {
-    "worker": "S05",
-    "cycle": "2026-11-10T17:48Z",
-    "generation_index": 0,
-    "status": "RESEARCH_IDEA_NEEDS_REVISION",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-    "topic": "BTC-USD hourly trend persistence",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_REVISION",
-    "experiment_id": "4e3e060b02aa71",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "BTC-USD hourly close 2020\u20112026 trend persistence 10h 5%"
-  },
-  {
-    "worker": "S01",
-    "cycle": "2026-11-10T17:49Z",
-    "generation_index": 0,
-    "status": "RESEARCH_IDEA_NEEDS_REVISION",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-    "topic": "ETH-USD hourly mean\u2011reversion to 24\u2011hour SMA",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_REVISION",
-    "experiment_id": "2c0b043ab1e0aa",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "ETH-USD hourly mean reversion 24h SMA statistical significance 2024 2025"
-  },
-  {
-    "worker": "S08",
-    "cycle": "2026-11-10T17:49Z",
-    "generation_index": 0,
-    "status": "RESEARCH_IDEA_NEEDS_DATA",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": null,
-    "topic": "Volatility Compression in BTC\u2011USD",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_DATA",
-    "experiment_id": "14c219c12580a5",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "search for empirical studies on low hourly volatility and next\u2011hour return magnitude in BTC\u2011USD"
-  },
-  {
-    "worker": "S04",
-    "cycle": "2026-11-10T17:50Z",
-    "generation_index": 0,
-    "status": "RESEARCH_IDEA_NEEDS_REVISION",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-    "topic": "gap_down_quality",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_REVISION",
-    "experiment_id": "ec2bca97026d98",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "BTC-USD hourly gap\u2011down >2% events list"
-  },
-  {
     "worker": "S09",
     "cycle": "2026-11-10T20:51Z",
     "generation_index": 1,
@@ -20345,5 +20220,204 @@
     "sources_found": 8,
     "source_leads": [],
     "next_search_query": "BTC-USD SPY hourly relative strength mean reversion"
+  },
+  {
+    "worker": "S03",
+    "cycle": "2026-12-03T13:21Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_REVISION",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+    "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_REVISION",
+    "experiment_id": "25d9bb27120f73",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "ETH-USD hourly mean reversion 24h lag statistical significance test"
+  },
+  {
+    "worker": "S05",
+    "cycle": "2026-12-03T13:21Z",
+    "generation_index": 1,
+    "status": "RESEARCHED",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly breakout persistence",
+    "strategy": {
+      "family": "breakout",
+      "lookback": 20,
+      "threshold": 0.0005
+    },
+    "test": {
+      "status": "HISTORICAL_PROXY_ONLY",
+      "research": {
+        "start": 22,
+        "end": 496,
+        "returns_pct": -9.747,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -26.208,
+        "excess_vs_buy_hold_pct": 16.46,
+        "drawdown_pct": -9.747,
+        "entries": 14,
+        "closed_exits": 14
+      },
+      "retrospective_validation": {
+        "start": 496,
+        "end": 709,
+        "returns_pct": -3.051,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -15.01,
+        "excess_vs_buy_hold_pct": 11.96,
+        "drawdown_pct": -3.303,
+        "entries": 9,
+        "closed_exits": 9
+      },
+      "cost_stress": {
+        "start": 496,
+        "end": 709,
+        "returns_pct": -7.332,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -15.436,
+        "excess_vs_buy_hold_pct": 8.103,
+        "drawdown_pct": -7.342,
+        "entries": 9,
+        "closed_exits": 9
+      },
+      "sample_first": "2026-11-04T00:00:00Z",
+      "sample_last": "2026-12-03T12:00:00Z",
+      "benchmark_gate_pass": false,
+      "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+    },
+    "action": "HOLD",
+    "experiment_id": "ae007772dfa6f3",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "BTC-USD hourly breakout persistence false signal rate"
+  },
+  {
+    "worker": "S08",
+    "cycle": "2026-12-03T13:22Z",
+    "generation_index": 0,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "High hourly realized volatility predicts next\u2011hour return reversal in BTC\u2011USD",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "c3e7f202138d6e",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "BTC hourly realized volatility calculation from 1\u2011hour close data"
+  },
+  {
+    "worker": "S01",
+    "cycle": "2026-12-03T13:23Z",
+    "generation_index": 0,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly mean reversion to 20\u2011hour SMA under low volatility",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "b1c587b8f52c6e",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "BTC\u2011USD hourly volatility low periods 2024 2025"
+  },
+  {
+    "worker": "S04",
+    "cycle": "2026-12-03T13:23Z",
+    "generation_index": 0,
+    "status": "RESEARCHED",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "gap_down_quality",
+    "strategy": {
+      "family": "reversion",
+      "lookback": 30,
+      "threshold": 0.05
+    },
+    "test": {
+      "status": "HISTORICAL_PROXY_ONLY",
+      "research": {
+        "start": 32,
+        "end": 496,
+        "returns_pct": 3.783,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -26.158,
+        "excess_vs_buy_hold_pct": 29.941,
+        "drawdown_pct": -2.785,
+        "entries": 5,
+        "closed_exits": 5
+      },
+      "retrospective_validation": {
+        "start": 496,
+        "end": 709,
+        "returns_pct": -8.542,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -15.01,
+        "excess_vs_buy_hold_pct": 6.468,
+        "drawdown_pct": -8.542,
+        "entries": 1,
+        "closed_exits": 0
+      },
+      "cost_stress": {
+        "start": 496,
+        "end": 709,
+        "returns_pct": -9.0,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -15.436,
+        "excess_vs_buy_hold_pct": 6.436,
+        "drawdown_pct": -9.0,
+        "entries": 1,
+        "closed_exits": 0
+      },
+      "sample_first": "2026-11-04T00:00:00Z",
+      "sample_last": "2026-12-03T12:00:00Z",
+      "benchmark_gate_pass": false,
+      "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+    },
+    "action": "HOLD",
+    "experiment_id": "baf7aebcf6453c",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "BTC-USD hourly gap\u2011down >2% events list"
   }
 ]

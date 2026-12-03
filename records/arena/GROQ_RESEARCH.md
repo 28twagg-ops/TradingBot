@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-03T13:23Z | S04a | gap_down_quality | baf7aebcf6453c | HOLD |
+| 2026-12-03T13:23Z | S01a | BTC-USD hourly mean reversion to 20‑hour SMA und | b1c587b8f52c6e | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-03T13:22Z | S08a | High hourly realized volatility predicts next‑ho | c3e7f202138d6e | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-03T13:21Z | S05b | BTC-USD hourly breakout persistence | ae007772dfa6f3 | HOLD |
+| 2026-12-03T13:21Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 25d9bb27120f73 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-03T03:07Z | S06c | BTC-USD relative strength to SPY mean‑reversion | f780203f0224b8 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-03T03:07Z | S07c | Hourly trend persistence in BTC-USD | cbb4c62544ee99 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-03T03:06Z | S09c | BTC-USD trend reversal after sustained 10‑hour u | e617b43cbda3a6 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-01T19:48Z | S07b | Hourly trend persistence in BTC-USD | 6660ce1657a797 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-01T19:47Z | S05b | BTC-USD hourly breakout mean reversion | 40bc299de7c095 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-01T19:46Z | S03b | ETH-USD hourly mean reversion 48‑hour lag | ceecbb70f2d9ec | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-01T16:10Z | S04a | gap_down_quality | 7a26aea917c3df | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-01T16:10Z | S01a | BTC-USD hourly mean reversion to 20‑hour SMA | f941bd1728af24 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-01T16:09Z | S08a | High hourly realized volatility predicts next‑ho | b481cb6315a107 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-01T16:08Z | S09b | BTC-USD hourly trend reversal after sustained 10 | 4f25506917f296 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-01T16:08Z | S10b | ETH-USD hourly mean reversion to 24‑hour SMA | ec20d41267172e | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
