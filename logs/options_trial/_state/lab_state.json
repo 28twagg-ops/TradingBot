@@ -82,26 +82,6 @@
       "entry_order_id": "1e09c307-2753-4510-94ff-36d2682f3201"
     },
     {
-      "lot_id": "e666a64da66c",
-      "bucket_id": 49,
-      "profile_name": "lab0049_s396_w2_1005_1045_r1",
-      "strategy_id": "S396",
-      "occ_symbol": "MARA261204C00005500",
-      "underlying": "MARA",
-      "qty": 1,
-      "entry_cost": 39.0,
-      "entry_price": 0.39,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-03T15:08:43.145543+00:00",
-      "entry_order_id": "be608792-e03d-46ca-81ff-08181d2fe59e"
-    },
-    {
       "lot_id": "f6db33bb681b",
       "bucket_id": 62,
       "profile_name": "lab0062_s167_w2_1005_1045_r1",
@@ -200,6 +180,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-03T15:17:10.700724+00:00",
       "entry_order_id": "866e6909-ec2d-430c-ae50-11a1643ec2dd"
+    },
+    {
+      "lot_id": "19a539c56433",
+      "bucket_id": 20,
+      "profile_name": "lab0020_s364_w2_1005_1045_r1",
+      "strategy_id": "S364",
+      "occ_symbol": "PATH261211C00012500",
+      "underlying": "PATH",
+      "qty": 1,
+      "entry_cost": 40.0,
+      "entry_price": 0.4,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-03T16:07:19.703008+00:00",
+      "entry_order_id": "2034114d-4bda-401b-a279-dad040c02dfc"
     }
   ],
   "pending_orders": [
@@ -218,36 +218,31 @@
       "buy_offset": -0.01,
       "take_profit": 0.75,
       "stop_loss": -0.75
-    },
-    {
-      "order_id": "2034114d-4bda-401b-a279-dad040c02dfc",
-      "bucket_id": 20,
-      "strategy_id": "S364",
-      "occ_symbol": "PATH261211C00012500",
-      "underlying": "PATH",
-      "qty": 1,
-      "limit": 0.4,
-      "profile_name": "lab0020_s364_w2_1005_1045_r1",
-      "submitted": "2026-12-03",
-      "detail": "RB gap -2.4% reclaim",
-      "spread_frac": 0.049999999999999906,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
     }
   ],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "e3426b33-ff07-44de-941e-5cbfa3b6e16d",
+      "lot_id": "f6db33bb681b",
+      "bucket_id": 62,
+      "strategy_id": "S167",
+      "occ_symbol": "HOOD261204C00077000",
+      "qty": 1,
+      "reason": "take_profit (+58.1%)",
+      "submitted": "2026-12-03T11:07:21"
+    }
+  ],
   "bucket_open_premium": {
     "b21": 61.0,
     "b65": 56.00000000000001,
     "b64": 65.0,
     "b6": 66.0,
-    "b49": 39.0,
     "b62": 31.0,
     "b16": 60.0,
     "b13": 72.0,
     "b14": 40.0,
-    "b15": 50.0
+    "b15": 50.0,
+    "b20": 40.0
   },
   "session_date": "2026-12-03",
   "entries_locked": [
@@ -745,7 +740,9 @@
     "f22ea26e-6a59-4656-9c8a-e52232dfc458",
     "55195148-de9f-4623-80d5-ad9c8cefdb92",
     "cd8f609a-4db2-4326-9127-d8d241ef4963",
-    "65973d6e-a488-47a0-bfd3-f3664041b77d"
+    "65973d6e-a488-47a0-bfd3-f3664041b77d",
+    "2034114d-4bda-401b-a279-dad040c02dfc",
+    "15ea33d9-a236-4a56-98ef-576805a22286"
   ],
   "submitted_today": 19,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
