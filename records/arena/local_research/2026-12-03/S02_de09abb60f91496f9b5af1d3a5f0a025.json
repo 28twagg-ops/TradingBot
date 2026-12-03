@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "de09abb60f91496f9b5af1d3a5f0a025",
+  "worker": "S02",
+  "cycle": "2026-12-03T12:27Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S02",
+    "cycle": "2026-12-03T12:27Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly mean reversion after extreme negative return",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "volume",
+        "order_book"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "2534e4ba6eac48",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "THERE Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/there",
+        "snippet": "The meaning of THERE is in or at that place —often used interjectionally. How to use there in a sentence. There vs. <span class ...",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "THERE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/there",
+        "snippet": "THERE definition: 1. (to, at, or in) that place: 2. to arrive somewhere: 3. to succeed: . Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to Use They're, There, and Their - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/how-to-use-theyre-there-their",
+        "snippet": "They’re, their, and there are among the most commonly confused homophones. Here, some tricks and examples to help you use them correctly.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "There - The online virtual world that is your everyday hangout",
+        "url": "https://there.com/",
+        "snippet": "The T$ or Therebuck is the virtual money we use in There. Fun is FREE, but don't miss out on the 1000's of amazing things to buy that make There, a place to DO fun things with friends. Dress up, race, explore, play cards, build, decorate an",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 70.207,
+      "load_seconds": 0.026,
+      "eval_count": 291,
+      "prompt_eval_count": 1680,
+      "tokens_per_second": 8.517,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 27.3,
+        "free_ram_gb": 15.13,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-03T12:27Z",
+    "id": "2534e4ba6eac48",
+    "topic": "BTC-USD hourly mean reversion after extreme negative return",
+    "hypothesis": "BTC-USD hourly returns below -5% are followed by mean reversion within the next 10 hours more than 50% of the time.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "volume",
+        "order_book"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour in a 10-hour window following an hourly BTC-USD return of -5% or lower, count the number of instances where the return is positive and exceeds 2% in the next 10 hours. If fewer than 40% of such events result in a positive return exceeding 2% within the next 10 hours, the hypothesis is ",
+    "source_search": {
+      "query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "THERE Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/there",
+        "snippet": "The meaning of THERE is in or at that place —often used interjectionally. How to use there in a sentence. There vs. <span class ...",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "THERE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/there",
+        "snippet": "THERE definition: 1. (to, at, or in) that place: 2. to arrive somewhere: 3. to succeed: . Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to Use They're, There, and Their - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/how-to-use-theyre-there-their",
+        "snippet": "They’re, their, and there are among the most commonly confused homophones. Here, some tricks and examples to help you use them correctly.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "There - The online virtual world that is your everyday hangout",
+        "url": "https://there.com/",
+        "snippet": "The T$ or Therebuck is the virtual money we use in There. Fun is FREE, but don't miss out on the 1000's of amazing things to buy that make There, a place to DO fun things with friends. Dress up, race, explore, play cards, build, decorate an",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "daily_bars",
+      "volume",
+      "order_book"
+    ],
+    "hypothesis_timeframe": "10 hours post-event",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
