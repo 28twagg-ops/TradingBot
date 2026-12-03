@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "b0e52496ef2d4dc88dee0b910264e716",
+  "worker": "S03",
+  "cycle": "2026-12-03T08:46Z",
+  "generation_index": 1,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S03",
+    "cycle": "2026-12-03T08:46Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "minute_bars",
+        "volume",
+        "order_book"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "de5e49bbb1f072",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "ETHUSD — Ethereum Price Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/ETHUSD/",
+        "snippet": "Watch live Ethereum to Dollar charts, follow ETH USD prices in real-time, get historical data. Check the Ethereum market cap, top trading ideas and forecasts.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Ethereum Price | ETH Price Today, Live Chart, USD converter, Market ...",
+        "url": "https://cryptorank.io/price/ethereum",
+        "snippet": "Ethereum (ETH) is an open-source, Proof-of-Stake blockchain-based distributed computing platform featuring a smart contract (scripting) functionality. The cryptocurrency provided by Ethereum is known as Ether and it is transferred from one ",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices from 2024-01-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a holdou",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 101.792,
+      "load_seconds": 0.025,
+      "eval_count": 376,
+      "prompt_eval_count": 1796,
+      "tokens_per_second": 8.135,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 11.6,
+        "free_ram_gb": 14.91,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-03T08:46Z",
+    "id": "de5e49bbb1f072",
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "hypothesis": "The sign of the hourly return at time t predicts the opposite sign of the return at t+24 with probability greater than 0.55 in ETH-USD.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "minute_bars",
+        "volume",
+        "order_book"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "Test whether the hourly return at time t is statistically independent of the return at time t+24, using a rolling window of 1000 hours, with a significance level of 0.05, after adjusting for multiple testing via the Bonferroni correction. The null hypothesis is that the return at t+24 is not predict",
+    "source_search": {
+      "query": "ETH-USD hourly close prices from 2024-01-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a holdou",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "ETHUSD — Ethereum Price Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/ETHUSD/",
+        "snippet": "Watch live Ethereum to Dollar charts, follow ETH USD prices in real-time, get historical data. Check the Ethereum market cap, top trading ideas and forecasts.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Ethereum Price | ETH Price Today, Live Chart, USD converter, Market ...",
+        "url": "https://cryptorank.io/price/ethereum",
+        "snippet": "Ethereum (ETH) is an open-source, Proof-of-Stake blockchain-based distributed computing platform featuring a smart contract (scripting) functionality. The cryptocurrency provided by Ethereum is known as Ether and it is transferred from one ",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices from 2024-01-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a holdou",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "minute_bars",
+      "volume",
+      "order_book"
+    ],
+    "hypothesis_timeframe": "2024-01-01 to 2024-12-31",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
