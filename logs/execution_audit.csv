@@ -1085,3 +1085,4 @@ timestamp,date,action,ticker,strategy,expected_price,order_price,actual_price,fi
 2026-12-02 15:17:11,2026-12-02,SELL,DAL,Pullback50,82.85,,82.85,34.04,0.0,0.0,market_urgent_full,stop_loss (-0.5%),bull
 2026-12-02 16:22:17,2026-12-02,SELL,AME,Pullback50,242.08,,242.08,33.96,0.0,0.0,market_urgent_full,stop_loss (-0.8%),bull
 2026-12-02 20:57:11,2026-12-02,SELL,SNDK,MomReversal,90.295,,90.3175,33.94,0.0249,0.0085,market_urgent_full,stop_loss (-0.6%),bull
+2026-12-03 20:56:55,2026-12-03,SELL,FIVE,MomReversal,213.855,,213.855,33.85,0.0,0.0,market_urgent_full,stop_loss (-0.6%),bull

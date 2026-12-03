@@ -1450,3 +1450,4 @@ timestamp,date,action,ticker,strategy,price,dollar_amount,pnl_pct,pnl_dollar,hol
 2026-12-02 15:17:11,2026-12-02,SELL,DAL,Pullback50,82.85,34.04,-0.52,-0.18,0,stop_loss (-0.5%),bull,228.09
 2026-12-02 16:22:17,2026-12-02,SELL,AME,Pullback50,242.08,33.96,-0.76,-0.26,0,stop_loss (-0.8%),bull,227.76
 2026-12-02 20:57:11,2026-12-02,SELL,SNDK,MomReversal,90.32,33.94,-0.62,-0.21,0,stop_loss (-0.6%),bull,227.34
+2026-12-03 20:56:55,2026-12-03,SELL,FIVE,MomReversal,213.85,33.85,-0.62,-0.21,0,stop_loss (-0.6%),bull,226.92
