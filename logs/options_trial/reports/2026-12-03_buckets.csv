@@ -16,7 +16,7 @@ bucket_id,profile,buy_rule,sell_rule,take_profit_pct,stop_loss_pct,entries,exits
 14,lab0014_s352_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,1,2026-12-03,False,,0.0,-15.79,-15.79,-15.79,-15.79,-3.0,"MARA,NKE",S352,broker_fill_backfill,closed
 15,lab0015_s356_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-03,False,,,,,,,0,PATH,S356,,entered_no_exit
 16,lab0016_s357_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-03,False,,,,,,,0,BAC,S357,,entered_no_exit
-17,lab0017_s359_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-03,False,,,,,,,0,NVDA,S359,,entered_no_exit
+17,lab0017_s359_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,0,2026-12-03,False,,100.0,57.58,57.58,57.58,57.58,19.0,NVDA,S359,take_profit (+57.6%),closed
 18,lab0018_s361_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,1,2026-12-03,False,,0.0,-97.67,-97.67,-97.67,-97.67,-42.0,"COIN,HOOD",S361,broker_fill_backfill,closed
 19,lab0019_s362_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,1,0,2026-12-02,False,,0.0,-91.07,-91.07,-91.07,-91.07,-51.0,COIN,S362,broker_fill_backfill,closed
 20,lab0020_s364_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-11-24,False,,,,,,,0,,,,idle
@@ -51,7 +51,7 @@ bucket_id,profile,buy_rule,sell_rule,take_profit_pct,stop_loss_pct,entries,exits
 49,lab0049_s396_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-03,False,,,,,,,0,MARA,S396,,entered_no_exit
 50,lab0050_s397_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,1,0,2026-12-02,False,,100.0,71.15,71.15,71.15,71.15,37.0,SMCI,S397,take_profit (+65.4%),closed
 51,lab0051_s404_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,0,2026-12-03,False,,100.0,47.76,47.76,47.76,47.76,32.0,MSTR,S404,take_profit (+52.2%),closed
-52,lab0052_s406_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-03,False,,,,,,,0,NVDA,S406,,entered_no_exit
+52,lab0052_s406_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,0,2026-12-03,False,,100.0,48.57,48.57,48.57,48.57,17.0,NVDA,S406,take_profit (+51.4%),closed
 53,lab0053_s409_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-11-12,False,,,,,,,0,,,,idle
 54,lab0054_s410_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-11-17,False,,,,,,,0,,,,idle
 55,lab0055_s413_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-11-04,False,,,,,,,0,,,,idle
@@ -66,7 +66,7 @@ bucket_id,profile,buy_rule,sell_rule,take_profit_pct,stop_loss_pct,entries,exits
 64,lab0064_s168_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,1,2026-12-03,False,,0.0,-48.72,-48.72,-48.72,-48.72,-19.0,"MARA,NKE",S168,broker_fill_backfill,closed
 65,lab0065_s163_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,1,2026-12-03,False,,100.0,66.67,66.67,66.67,66.67,24.0,"BAC,SMCI",S163,take_profit (+66.7%),closed
 66,lab0066_s164_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-03,False,,,,,,,0,MSTR,S164,,entered_no_exit
-90,live_1to1,ask-0.01,bid-0.01,50.0,-40.0,2,1,2,2026-12-03,False,,0.0,-55.93,-55.93,-55.93,-55.93,-33.0,"COIN,NVDA","S404,S406",broker_fill_backfill,closed
+90,live_1to1,ask-0.01,bid-0.01,50.0,-40.0,2,2,1,2026-12-03,False,,50.0,-0.52,-0.52,54.9,-55.93,-5.0,"COIN,NVDA","S404,S406",broker_fill_backfill; take_profit (+54.9%),closed
 91,s406_only,ask-0.01,bid-0.01,50.0,-40.0,1,0,1,2026-12-03,False,,,,,,,0,NVDA,S406,,entered_no_exit
 2000,promising_s169_baseline,ask-0.01,bid-0.01,50.0,-40.0,0,0,0,,False,,,,,,,0,,,,idle
 2001,promising_s170_baseline,ask-0.01,bid-0.01,50.0,-40.0,0,0,0,,False,,,,,,,0,,,,idle
