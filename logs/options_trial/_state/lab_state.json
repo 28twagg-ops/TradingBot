@@ -42,26 +42,6 @@
       "entry_order_id": "a21f9672-c046-4c43-a4a0-ec51899129b9"
     },
     {
-      "lot_id": "73a650079505",
-      "bucket_id": 64,
-      "profile_name": "lab0064_s168_w2_1005_1045_r1",
-      "strategy_id": "S168",
-      "occ_symbol": "NKE261211C00035500",
-      "underlying": "NKE",
-      "qty": 1,
-      "entry_cost": 65.0,
-      "entry_price": 0.65,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-03T15:08:43.135367+00:00",
-      "entry_order_id": "6237e264-76fd-460c-9d74-124628e84340"
-    },
-    {
       "lot_id": "d19bc28f2542",
       "bucket_id": 6,
       "profile_name": "lab0006_s210_w2_1005_1045_r1",
@@ -193,22 +173,11 @@
       "qty": 1,
       "reason": "take_profit (+58.1%)",
       "submitted": "2026-12-03T11:07:21"
-    },
-    {
-      "order_id": "672f2cc2-1fae-4b8b-95b0-87cb3328b944",
-      "lot_id": "73a650079505",
-      "bucket_id": 64,
-      "strategy_id": "S168",
-      "occ_symbol": "NKE261211C00035500",
-      "qty": 1,
-      "reason": "take_profit (+52.3%)",
-      "submitted": "2026-12-03T11:47:02"
     }
   ],
   "bucket_open_premium": {
     "b21": 61.0,
     "b65": 56.00000000000001,
-    "b64": 65.0,
     "b6": 66.0,
     "b62": 31.0,
     "b16": 60.0,
@@ -715,7 +684,8 @@
     "65973d6e-a488-47a0-bfd3-f3664041b77d",
     "2034114d-4bda-401b-a279-dad040c02dfc",
     "15ea33d9-a236-4a56-98ef-576805a22286",
-    "ece86151-09b2-48b8-953f-0be1debe7fc0"
+    "ece86151-09b2-48b8-953f-0be1debe7fc0",
+    "672f2cc2-1fae-4b8b-95b0-87cb3328b944"
   ],
   "submitted_today": 19,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
