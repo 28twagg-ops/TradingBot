@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-03T03:07Z | S06c | BTC-USD relative strength to SPY mean‑reversion | f780203f0224b8 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-03T03:07Z | S07c | Hourly trend persistence in BTC-USD | cbb4c62544ee99 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-03T03:06Z | S09c | BTC-USD trend reversal after sustained 10‑hour u | e617b43cbda3a6 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-03T03:05Z | S02c | BTC-USD hourly trend persistence after large pos | cbf765dc9d64ec | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-03T03:04Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 15bd8355c70289 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-02T13:59Z | S04a | gap_down_quality | 58eb8b92af1c68 | HOLD |
 | 2026-12-02T13:58Z | S01a | BTC-USD hourly price reverts to 20‑hour SMA when | 35dfeb161dddff | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-02T13:58Z | S08a | Low hourly realized volatility predicts large ne | 42e8ce0aeb66f8 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-01T16:09Z | S08a | High hourly realized volatility predicts next‑ho | b481cb6315a107 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-01T16:08Z | S09b | BTC-USD hourly trend reversal after sustained 10 | 4f25506917f296 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-01T16:08Z | S10b | ETH-USD hourly mean reversion to 24‑hour SMA | ec20d41267172e | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-01T11:48Z | S02b | BTC-USD hourly mean reversion after extreme nega | 9431fc8744e1eb | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-01T11:48Z | S06b | BTC-USD relative strength to SPY hourly mean‑rev | a2b23debe78c8d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-01T11:47Z | S07b | Hourly trend persistence in BTC-USD | 2f4c9ce52f7e63 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-01T11:46Z | S05b | BTC-USD hourly mean reversion after breakout | 658393a2d6160e | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-01T11:46Z | S03b | ETH-USD hourly mean reversion 48‑hour lag | c6753c91bf12a9 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
