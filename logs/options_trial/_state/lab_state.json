@@ -102,26 +102,6 @@
       "entry_order_id": "7c41e6fd-d71d-4216-8daf-c37d5f7139ba"
     },
     {
-      "lot_id": "57382b918164",
-      "bucket_id": 6,
-      "profile_name": "lab0006_s210_w2_1005_1045_r1",
-      "strategy_id": "S210",
-      "occ_symbol": "IWM261207C00279000",
-      "underlying": "IWM",
-      "qty": 1,
-      "entry_cost": 50.0,
-      "entry_price": 0.5,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-04T15:12:21.475897+00:00",
-      "entry_order_id": "81ad565f-1c81-4b30-ab7d-4514a6d7f15b"
-    },
-    {
       "lot_id": "ea751c1b14d5",
       "bucket_id": 20,
       "profile_name": "lab0020_s364_w2_1005_1045_r1",
@@ -285,14 +265,14 @@
   "pending_orders": [],
   "pending_exits": [
     {
-      "order_id": "80f8e22a-cdaa-40ba-9546-1e493c7406a7",
-      "lot_id": "57382b918164",
-      "bucket_id": 6,
-      "strategy_id": "S210",
-      "occ_symbol": "IWM261207C00279000",
+      "order_id": "2003137c-e92e-4102-ac2b-dc1a336e019a",
+      "lot_id": "090ac96533a8",
+      "bucket_id": 51,
+      "strategy_id": "S404",
+      "occ_symbol": "AMD261207C00490000",
       "qty": 1,
-      "reason": "take_profit (+64.0%)",
-      "submitted": "2026-12-04T10:57:00"
+      "reason": "stop_loss (-53.6%)",
+      "submitted": "2026-12-04T11:02:12"
     }
   ],
   "bucket_open_premium": {
@@ -301,7 +281,6 @@
     "b90": 59.0,
     "b15": 31.0,
     "b63": 50.0,
-    "b6": 50.0,
     "b20": 71.0,
     "b65": 54.0,
     "b50": 69.0,
@@ -745,7 +724,8 @@
     "915ecd6e-bed5-43ef-a018-b6aa4af53aba",
     "82ac6660-ad1c-4e6d-b073-e34e141cb5ae",
     "2806c3e1-60b4-4071-abd7-c3f26577a545",
-    "f1e78c6b-b4a7-4596-bc5f-77827c1e0d56"
+    "f1e78c6b-b4a7-4596-bc5f-77827c1e0d56",
+    "80f8e22a-cdaa-40ba-9546-1e493c7406a7"
   ],
   "submitted_today": 20,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
