@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "135157dcdda14fd89cc4b365f7c3ada0",
+  "worker": "S03",
+  "cycle": "2026-12-04T06:59Z",
+  "generation_index": 1,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S03",
+    "cycle": "2026-12-04T06:59Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "de5e49bbb1f072",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "ETHUSD — Ethereum Price Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/ETHUSD/",
+        "snippet": "Watch live Ethereum to Dollar charts, follow ETH USD prices in real-time, get historical data. Check the Ethereum market cap, top trading ideas and forecasts.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "ETH Zurich - Homepage | ETH Zurich",
+        "url": "https://ethz.ch/en.html",
+        "snippet": "Mountain regions, often referred to as the world's “water towers” because they store and release freshwater to downstream populations, supply around 22% of the world's population with freshwater. A new study involving ETH Zurich now shows t",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices from 2023-04-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a holdou",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 111.631,
+      "load_seconds": 0.03,
+      "eval_count": 386,
+      "prompt_eval_count": 1780,
+      "tokens_per_second": 6.228,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 24.7,
+        "free_ram_gb": 12.5,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-04T06:59Z",
+    "id": "de5e49bbb1f072",
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "hypothesis": "The sign of the hourly return at time t predicts the opposite sign of the return at t+24 with probability greater than 0.55 in ETH-USD.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour t in the holdout period (2024-01-01 to 2024-12-31), compute the hourly return at time t, and test whether the sign of the return at t+24 is opposite to that at t. If the observed proportion of such opposite-sign pairs is less than or equal to 0.50, the hypothesis is falsified. This tes",
+    "source_search": {
+      "query": "ETH-USD hourly close prices from 2023-04-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a holdou",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "ETHUSD — Ethereum Price Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/ETHUSD/",
+        "snippet": "Watch live Ethereum to Dollar charts, follow ETH USD prices in real-time, get historical data. Check the Ethereum market cap, top trading ideas and forecasts.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "ETH Zurich - Homepage | ETH Zurich",
+        "url": "https://ethz.ch/en.html",
+        "snippet": "Mountain regions, often referred to as the world's “water towers” because they store and release freshwater to downstream populations, supply around 22% of the world's population with freshwater. A new study involving ETH Zurich now shows t",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices from 2023-04-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a holdou",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "2023-04-01 to 2024-12-31",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "5a9352325ea042e1a3a0b2f73e9b8ba9",
+  "worker": "S09",
+  "cycle": "2026-12-04T11:54Z",
+  "generation_index": 2,
+  "model": "qwen3:8b",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-04T11:54Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_REVISION",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_REVISION",
+    "experiment_id": "6822e801e54a04",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Canva: Visual Suite for Everyone",
+        "url": "https://www.canva.com/",
+        "snippet": "Create anything you can imagine: presentations, social posts, videos, documents, and more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "CAN Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/can",
+        "snippet": "The use of can to ask or grant permission has been common since the 19th century and is well established, although some feel may is more appropriate in formal contexts. May is relatively rare in negative constructions (mayn't is not common)",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Can - definition of can by The Free Dictionary",
+        "url": "https://www.thefreedictionary.com/can",
+        "snippet": "Define can. can synonyms, can pronunciation, can translation, English dictionary definition of can. to be able to, have the power or skill to: I can take a bus to the airport.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Can shifts in community attention be timestamped without lookahead? (e.g., Reddit threads, Twitter spikes, sentiment analysis)",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:8b",
+    "local_metrics": {
+      "elapsed_seconds": 171.477,
+      "load_seconds": 5.504,
+      "eval_count": 322,
+      "prompt_eval_count": 1746,
+      "tokens_per_second": 5.225,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 7.6,
+        "free_ram_gb": 11.59,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-04T11:54Z",
+    "id": "6822e801e54a04",
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "hypothesis": "A sustained 10-hour uptrend in BTC-USD that crosses the 200-hour SMA is followed by a trend reversal within 5–10 hours, which is preceded by a detectable shift in community attention (e.g., a spike in Reddit threads or Twitter activity).",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+    "falsification_test": "If a 10-hour uptrend in BTC-USD crosses the 200-hour SMA and does not result in a trend reversal within 5–10 hours, or if no detectable shift in community attention is observed, the hypothesis is falsified.",
+    "source_search": {
+      "query": "Can shifts in community attention be timestamped without lookahead? (e.g., Reddit threads, Twitter spikes, sentiment analysis)",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Canva: Visual Suite for Everyone",
+        "url": "https://www.canva.com/",
+        "snippet": "Create anything you can imagine: presentations, social posts, videos, documents, and more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "CAN Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/can",
+        "snippet": "The use of can to ask or grant permission has been common since the 19th century and is well established, although some feel may is more appropriate in formal contexts. May is relatively rare in negative constructions (mayn't is not common)",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Can - definition of can by The Free Dictionary",
+        "url": "https://www.thefreedictionary.com/can",
+        "snippet": "Define can. can synonyms, can pronunciation, can translation, English dictionary definition of can. to be able to, have the power or skill to: I can take a bus to the airport.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Can shifts in community attention be timestamped without lookahead? (e.g., Reddit threads, Twitter spikes, sentiment analysis)",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "hourly",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
