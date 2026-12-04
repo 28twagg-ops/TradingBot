@@ -102,26 +102,6 @@
       "entry_order_id": "7c41e6fd-d71d-4216-8daf-c37d5f7139ba"
     },
     {
-      "lot_id": "ea751c1b14d5",
-      "bucket_id": 20,
-      "profile_name": "lab0020_s364_w2_1005_1045_r1",
-      "strategy_id": "S364",
-      "occ_symbol": "MSFT261211C00492500",
-      "underlying": "MSFT",
-      "qty": 1,
-      "entry_cost": 71.0,
-      "entry_price": 0.71,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-04T15:12:21.480286+00:00",
-      "entry_order_id": "c8e84df1-f46d-4c38-b031-ca52e2c6adb8"
-    },
-    {
       "lot_id": "e2356cf8354a",
       "bucket_id": 65,
       "profile_name": "lab0065_s163_w2_1005_1045_r1",
@@ -243,25 +223,13 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "fec2cd7a-1e44-49cc-ab88-9486e67294d5",
-      "lot_id": "ea751c1b14d5",
-      "bucket_id": 20,
-      "strategy_id": "S364",
-      "occ_symbol": "MSFT261211C00492500",
-      "qty": 1,
-      "reason": "stop_loss (-50.7%)",
-      "submitted": "2026-12-04T12:07:22"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
     "b21": 61.0,
     "b16": 60.0,
     "b90": 59.0,
     "b15": 31.0,
     "b63": 50.0,
-    "b20": 71.0,
     "b65": 54.0,
     "b50": 69.0,
     "b62": 14.000000000000002,
@@ -705,7 +673,8 @@
     "2806c3e1-60b4-4071-abd7-c3f26577a545",
     "f1e78c6b-b4a7-4596-bc5f-77827c1e0d56",
     "80f8e22a-cdaa-40ba-9546-1e493c7406a7",
-    "2003137c-e92e-4102-ac2b-dc1a336e019a"
+    "2003137c-e92e-4102-ac2b-dc1a336e019a",
+    "fec2cd7a-1e44-49cc-ab88-9486e67294d5"
   ],
   "submitted_today": 20,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
