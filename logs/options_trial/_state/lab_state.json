@@ -322,7 +322,24 @@
       "entry_order_id": "7660f2b6-780e-41a2-95b6-a45396e30e5e"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "order_id": "82ac6660-ad1c-4e6d-b073-e34e141cb5ae",
+      "bucket_id": 91,
+      "strategy_id": "S406",
+      "occ_symbol": "MSFT261207C00475000",
+      "underlying": "MSFT",
+      "qty": 1,
+      "limit": 0.2,
+      "profile_name": "s406_only",
+      "submitted": "2026-12-04",
+      "detail": "RB gap -2.0% reclaim",
+      "spread_frac": 0.04878048780487795,
+      "buy_offset": -0.01,
+      "take_profit": 0.5,
+      "stop_loss": -0.4
+    }
+  ],
   "pending_exits": [],
   "bucket_open_premium": {
     "b21": 61.0,
@@ -361,7 +378,8 @@
     "6|S210|2026-12-04",
     "14|S352|2026-12-04",
     "62|S167|2026-12-04",
-    "19|S362|2026-12-04"
+    "19|S362|2026-12-04",
+    "91|S406|2026-12-04"
   ],
   "processed_orders": [
     "92716de1-a425-4bd5-8e90-e055c5f5a8ef",
@@ -770,7 +788,7 @@
     "bbc49d0d-4321-4d88-b004-ffe04b141d28",
     "7660f2b6-780e-41a2-95b6-a45396e30e5e"
   ],
-  "submitted_today": 18,
+  "submitted_today": 19,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-04"
 }
