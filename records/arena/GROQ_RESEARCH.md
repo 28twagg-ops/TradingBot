@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-04T17:58Z | S07c | Hourly trend persistence in BTC-USD | e194f01a951432 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-04T17:57Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 2aae10064a8cc1 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-04T17:57Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 0e2a556d062966 | HOLD |
+| 2026-12-04T17:56Z | S02c | BTC-USD hourly trend persistence after large pos | 8607d2237b216b | HOLD |
+| 2026-12-04T17:55Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | da530c638a1cfa | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-04T16:26Z | S04a | gap_down_quality | 35dd860717697c | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-04T16:25Z | S01a | BTC-USD hourly momentum relative to 5‑hour SMA | 23b12ff9d3f595 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-04T16:25Z | S08a | Low hourly realized volatility predicts large ne | d1a11cc689b96d | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-03T13:22Z | S08a | High hourly realized volatility predicts next‑ho | c3e7f202138d6e | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-03T13:21Z | S05b | BTC-USD hourly breakout persistence | ae007772dfa6f3 | HOLD |
 | 2026-12-03T13:21Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 25d9bb27120f73 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-03T03:07Z | S06c | BTC-USD relative strength to SPY mean‑reversion | f780203f0224b8 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-03T03:07Z | S07c | Hourly trend persistence in BTC-USD | cbb4c62544ee99 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-03T03:06Z | S09c | BTC-USD trend reversal after sustained 10‑hour u | e617b43cbda3a6 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-03T03:05Z | S02c | BTC-USD hourly trend persistence after large pos | cbf765dc9d64ec | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-03T03:04Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 15bd8355c70289 | HOLD_INVALID_MODEL_DECISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
