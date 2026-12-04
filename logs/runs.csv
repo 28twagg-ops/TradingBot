@@ -14802,3 +14802,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-04 20:47:23,scan_evening,correction,224.77,123.64,26,0,0,3,AME|IDCC|SNDK,both
 2026-12-04 20:52:43,scan_evening,correction,224.66,190.87,26,0,2,1,SNDK,both
 2026-12-04 20:57:26,scan_evening,correction,224.82,123.51,26,0,0,2,IDCC|SNDK,both
+2026-12-04 21:02:13,ext_exits,correction,224.35,123.51,0,0,0,2,IDCC|SNDK,both
