@@ -1,5 +1,5 @@
 # Daily Slippage Watch
-*Updated: 2026-12-03 23:57 UTC*
+*Updated: 2026-12-04 00:02 UTC*
 
 Tracks **stop P&L** (position loss vs entry) vs **execution slippage** (fill vs limit). Target: stops near -0.5% trigger when no overnight gap.
 
@@ -12,16 +12,10 @@ Tracks **stop P&L** (position loss vs entry) vs **execution slippage** (fill vs 
 | 2026-11-25 | 1 | -0.50% | +0.00pp | 1/1 | -0.0283% | **OK** |
 | 2026-11-24 | 2 | -2.91% | -2.41pp | 1/2 | -0.0283% | **ALERT** |
 | 2026-11-23 | 5 | -1.13% | -0.63pp | 3/5 | -0.0283% | **WATCH** |
-| 2026-11-20 | 4 | -0.67% | -0.17pp | 4/4 | -0.0283% | **OK** |
 
-## Today (2026-12-03) detail
+## Today (2026-12-04) detail
 
-- Stop count: **1**
-- Mean stop P&L: **-0.62%** (overshoot -0.12pp)
-- Within -1.0%: 1/1
-- Worst: FIVE -0.6%
-- Stop execution methods:
-  - `market_urgent_full`: 1
+_No stop losses recorded today._
 
 ## Historical baseline (all logs)
 - Stop samples: 574
