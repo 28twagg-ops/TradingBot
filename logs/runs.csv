@@ -14821,3 +14821,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-04 22:21:47,ext_exits,correction,223.71,190.03,0,0,0,1,IDCC,both
 2026-12-04 22:26:48,ext_exits,correction,223.71,190.03,0,0,0,1,IDCC,both
 2026-12-04 22:32:06,ext_exits,correction,223.71,190.03,0,0,0,1,IDCC,both
+2026-12-04 22:37:02,ext_exits,correction,223.71,190.03,0,0,0,1,IDCC,both
