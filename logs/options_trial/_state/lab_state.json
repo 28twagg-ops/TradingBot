@@ -182,26 +182,6 @@
       "entry_order_id": "c8e84df1-f46d-4c38-b031-ca52e2c6adb8"
     },
     {
-      "lot_id": "c8f5c91891f4",
-      "bucket_id": 18,
-      "profile_name": "lab0018_s361_w2_1005_1045_r1",
-      "strategy_id": "S361",
-      "occ_symbol": "MSFT261207C00475000",
-      "underlying": "MSFT",
-      "qty": 1,
-      "entry_cost": 36.0,
-      "entry_price": 0.36,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-04T15:12:21.482737+00:00",
-      "entry_order_id": "2f111c44-e2cc-45e3-929b-b45a0d340707"
-    },
-    {
       "lot_id": "e2356cf8354a",
       "bucket_id": 65,
       "profile_name": "lab0065_s163_w2_1005_1045_r1",
@@ -320,21 +300,30 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-04T15:22:38.746318+00:00",
       "entry_order_id": "643a3f98-c7b6-4f61-8708-914ae3620f53"
+    },
+    {
+      "lot_id": "8023e6f7f927",
+      "bucket_id": 19,
+      "profile_name": "lab0019_s362_w2_1005_1045_r1",
+      "strategy_id": "S362",
+      "occ_symbol": "MSFT261207C00490000",
+      "underlying": "MSFT",
+      "qty": 1,
+      "entry_cost": 4.0,
+      "entry_price": 0.04,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-04T15:33:20.089358+00:00",
+      "entry_order_id": "7660f2b6-780e-41a2-95b6-a45396e30e5e"
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "bbc49d0d-4321-4d88-b004-ffe04b141d28",
-      "lot_id": "c8f5c91891f4",
-      "bucket_id": 18,
-      "strategy_id": "S361",
-      "occ_symbol": "MSFT261207C00475000",
-      "qty": 1,
-      "reason": "stop_loss (-52.8%)",
-      "submitted": "2026-12-04T10:26:57"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
     "b21": 61.0,
     "b16": 60.0,
@@ -345,13 +334,13 @@
     "b13": 47.0,
     "b6": 50.0,
     "b20": 71.0,
-    "b18": 36.0,
     "b65": 54.0,
     "b50": 69.0,
     "b66": 45.0,
     "b51": 69.0,
     "b62": 14.000000000000002,
-    "b64": 34.0
+    "b64": 34.0,
+    "b19": 4.0
   },
   "session_date": "2026-12-04",
   "entries_locked": [
@@ -371,7 +360,8 @@
     "52|S406|2026-12-04",
     "6|S210|2026-12-04",
     "14|S352|2026-12-04",
-    "62|S167|2026-12-04"
+    "62|S167|2026-12-04",
+    "19|S362|2026-12-04"
   ],
   "processed_orders": [
     "92716de1-a425-4bd5-8e90-e055c5f5a8ef",
@@ -776,9 +766,11 @@
     "50d9efc1-066e-468b-9670-fef6f84d101f",
     "c5d82014-cbec-46c1-accb-520d7b306a1f",
     "278cea38-6c9c-4454-9f11-62ce58a362e1",
-    "643a3f98-c7b6-4f61-8708-914ae3620f53"
+    "643a3f98-c7b6-4f61-8708-914ae3620f53",
+    "bbc49d0d-4321-4d88-b004-ffe04b141d28",
+    "7660f2b6-780e-41a2-95b6-a45396e30e5e"
   ],
-  "submitted_today": 17,
+  "submitted_today": 18,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-04"
 }
