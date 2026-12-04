@@ -323,7 +323,18 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "bbc49d0d-4321-4d88-b004-ffe04b141d28",
+      "lot_id": "c8f5c91891f4",
+      "bucket_id": 18,
+      "strategy_id": "S361",
+      "occ_symbol": "MSFT261207C00475000",
+      "qty": 1,
+      "reason": "stop_loss (-52.8%)",
+      "submitted": "2026-12-04T10:26:57"
+    }
+  ],
   "bucket_open_premium": {
     "b21": 61.0,
     "b16": 60.0,
