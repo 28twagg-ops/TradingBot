@@ -223,7 +223,18 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "3c53aa65-0eb7-4111-aa1f-58c8369c57fe",
+      "lot_id": "e2356cf8354a",
+      "bucket_id": 65,
+      "strategy_id": "S163",
+      "occ_symbol": "AVGO261207C00337500",
+      "qty": 1,
+      "reason": "stop_loss (-55.6%)",
+      "submitted": "2026-12-04T12:17:11"
+    }
+  ],
   "bucket_open_premium": {
     "b21": 61.0,
     "b16": 60.0,
