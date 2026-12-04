@@ -14726,3 +14726,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-04 00:32:08,ext_exits,bull,229.0,158.75,0,0,0,2,HOOD|SNDK,both
 2026-12-04 00:36:56,ext_exits,bull,228.95,158.75,0,0,0,2,HOOD|SNDK,both
 2026-12-04 00:52:03,ext_exits,bull,229.18,158.75,0,0,0,2,HOOD|SNDK,both
+2026-12-04 00:57:22,ext_exits,bull,229.23,158.75,0,0,0,2,HOOD|SNDK,both
