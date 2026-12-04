@@ -1,0 +1,161 @@
+20:52:08  INFO      Mode: scan
+20:52:09  INFO        [positions] 3/3 (3 valid)
+20:52:10  INFO        SELL MARKET [urgent] IDCC closed
+20:52:12  INFO        TX logged: SELL IDCC  P&L -0.5%
+20:52:12  INFO        SELL LIMIT AME  qty=0.139495993  limit=$241.16  id=d24937ff-501b-40c6-864a-16665d9755f7
+20:52:43  INFO        SELL LIMIT filled AME (confirmed by position check)
+20:52:43  INFO        TX logged: SELL AME  P&L 0.01%
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:52 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $224.68|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-04|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $224.68|
+|  Cash                                                           $123.64|
+|  Reserve                                          $11.23  (always kept)|
+|  Stock~  $101.04 / $168.51  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $67.47  (new stock buys)|
+|  Trade size             $33.70  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (3 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  AME      Pullback50      $33.70     $241.58  $241.60  +0.0%   $+0.00  |
+|  IDCC     MomReversal     $33.53     $267.99  $266.64  -0.5%   $-0.17  |
+|  SNDK     MomReversal     $33.81     $102.11  $102.43  +0.3%   $+0.11  |
+|                                                                        |
+|  Total invested                                                 $101.04|
+|  Total open P&L                                                  $-0.06|
+|  Buys today: 0  |  entry cap: 0  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                 no (positions changed)|
+|  Use cached sig~  yes (signals fresh (16.4m); positions refreshed live)|
+|  Cached signals                                                      26|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  IDCC  P&L -0.5%  $-0.17                        EXIT: stop_loss (-0.5%)|
+|  AME  P&L +0.0%  $+0.00                           EXIT: midline (+0.0%)|
+|  SNDK  P&L +0.3%  $+0.11                                           HOLD|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 2 | filled 2 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 1|
+|  Stop-loss breaches                                                   1|
+|  IDCC                                        -0.50%  (threshold -0.50%)|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                          cached signals (signals fresh (16.4m))|
+|  Universe scanned in prep                                           903|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  26                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  AES      Pullback50      eq     $15.04   87.5   2.28    50MA bounce (+|
+|  AES      VWAP_Reclaim    eq     $15.04   87.5   2.28    VWAP reclaim V|
+|  AME      Pullback50      eq     $240.98  48.9   -1.57   50MA bounce (-|
+|  ADSK     Pullback50      eq     $241.66  35.9   -1.57   50MA bounce (-|
+|  EOG      Pullback50      eq     $150.01  33.4   -1.71   50MA bounce (-|
+|  GM       Pullback50      eq     $83.78   45.1   -1.15   50MA bounce (+|
+|  GPC      Pullback50      eq     $125.67  54.8   -0.68   50MA bounce (+|
+|  HCA      Pullback50      eq     $468.94  40.6   -1.60   50MA bounce (+|
+|  IQV      Pullback50      eq     $263.83  48.7   -2.54   50MA bounce (-|
+|  PFE      Pullback50      eq     $28.82   49.2   -1.02   50MA bounce (-|
+|  RMD      Pullback50      eq     $238.45  48.7   -1.50   50MA bounce (+|
+|  SNDK     MomReversal     eq     $101.65  4.7    1.17    -94.0% drop/60|
+|  SOLV     Pullback50      eq     $86.97   42.9   -0.93   50MA bounce (+|
+|  STLD     Pullback50      eq     $231.60  51.6   -1.24   50MA bounce (-|
+|  TEL      Pullback50      eq     $216.07  49.8   -1.31   50MA bounce (+|
+|  ULTA     VWAP_Reclaim    eq     $675.35  54.7   1.37    VWAP reclaim V|
+|  VEEV     RSIRecovery     eq     $274.23  32.2   0.75    RSI 25.4→32.2 |
+|  BRKR     Pullback50      eq     $60.49   47.8   -0.71   50MA bounce (+|
+|  BIO      Pullback50      eq     $369.40  52.3   -1.42   50MA bounce (+|
+|  ESNT     Pullback50      eq     $65.01   52.0   -1.01   50MA bounce (+|
+|  IDCC     MomReversal     eq     $266.79  37.8   3.32    -23.0% drop/60|20:52:43  INFO        place_all_stops: checking 1 positions...
+20:52:43  INFO        STOP skipped SNDK: fractional (0.3300 shares) — software exit will handle it
+20:52:43  INFO        place_eod_stops: updating 1 stops to current price...
+20:52:43  INFO        EOD stop skip SNDK: 0.3300 shares (fractional) — ext_exits will cover
+20:52:43  INFO        Daily log -> logs/daily/2026-12-04.md
+20:52:43  INFO        Dashboard written → logs/dashboard.md
+
+|  LECO     Pullback50      eq     $270.84  41.5   -1.38   50MA bounce (+|
+|  MEDP     Pullback50      eq     $635.86  44.0   -0.68   50MA bounce (+|
+|  MSM      Pullback50      eq     $120.64  53.2   -0.36   50MA bounce (+|
+|  PATH     RubberBand      eq     $10.16   27.3   2.39    RSI           |
+|  SLAB     Pullback50      eq     $222.44  57.6   -0.73   50MA bounce (+|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|  Skipped                                  no entry slots (max_trades=0)|
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             26|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  0 unconfirmed|
+|  Exits                                                                2|
+|  Open pos                                                             1|
+|  Equity                                                         $224.66|
+|  Cash                                                           $190.87|
++========================================================================+
