@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-04T09:48Z | S07c | Hourly trend persistence in BTC-USD | 21e2b19d6e7d52 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-04T09:47Z | S09c | BTC-USD hourly trend reversal after sustained 10 | cc2bc4dc025d76 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-04T09:46Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-04T09:46Z | S02c | BTC-USD hourly trend persistence after large pos | 69e83ad5cb70d2 | HOLD |
+| 2026-12-04T09:45Z | S06c | BTC-USD relative strength to SPY mean‑reversion | cf84a765f228fd | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-04T08:37Z | S04a | gap_down_quality | b46e87308b14e9 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-04T08:37Z | S01a | BTC-USD hourly momentum relative to 5‑hour SMA | a01f2ef0286769 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-04T08:36Z | S08a | Low hourly realized volatility predicts large ne | 15ef6a975d2b18 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-02T13:58Z | S08a | Low hourly realized volatility predicts large ne | 42e8ce0aeb66f8 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-02T13:57Z | S02b | BTC-USD hourly trend persistence after large pos | 44b6c936f8a9e2 | HOLD |
 | 2026-12-02T13:56Z | S06b |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-02T10:51Z | S07b | Hourly trend persistence in BTC-USD | 9d5b8afe8e0f9b | HOLD |
-| 2026-12-02T10:50Z | S09b | BTC-USD hourly trend reversal after 10‑hour uptr | c10f5d6fc710a8 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-02T10:49Z | S10b | ETH-USD hourly mean reversion after modest break | 2a2d5a3b8b19f2 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-02T10:49Z | S05b | BTC-USD hourly breakout mean reversion | 5d8192344e7a9a | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-02T10:48Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 1d87338879532d | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

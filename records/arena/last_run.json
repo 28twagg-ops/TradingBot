@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T16:38:47.115647+00:00",
+  "timestamp": "2026-12-04T09:45:31.053783+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -21,11 +21,11 @@
       "missing_quotes": []
     },
     "S03": {
-      "action": "BUY AAPL",
+      "action": "BUY BTC-USD",
       "generation_index": 1,
-      "cash": 36.42938677,
-      "equity": 99.0029,
-      "ledger_events": 2,
+      "cash": 21.99279907,
+      "equity": 99.0697,
+      "ledger_events": 3,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -39,10 +39,10 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "BUY QQQ",
+      "action": "HOLD",
       "generation_index": 1,
       "cash": 61.13054697,
-      "equity": 100.7339,
+      "equity": 100.6956,
       "ledger_events": 3,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
