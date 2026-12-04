@@ -1,9 +1,9 @@
 # Edge lab — evidence, not activity
 
-Updated: 2026-12-04T09:48:21.108781+00:00
+Updated: 2026-12-04T19:11:19.966249+00:00
 
-All generation marks (including retired): 22; summed virtual P&L: $-50.53
-Active marks: 10; virtual P&L: $-0.50
+All generation marks (including retired): 22; summed virtual P&L: $-53.71
+Active marks: 10; virtual P&L: $-3.69
 
 ## Current books: FIFO realized loss attribution
 
@@ -23,7 +23,7 @@ Active marks: 10; virtual P&L: $-0.50
 | state.json:S02 | +0.00 | 0.00 | 0 |
 | state.json:S03 | +0.00 | 0.00 | 0 |
 | state.json:S04 | +1.12 | 1.75 | 15 |
-| state.json:S05 | +0.77 | 0.16 | 1 |
+| state.json:S05 | -0.30 | 0.24 | 2 |
 | state.json:S06 | +0.00 | 0.00 | 0 |
 | state.json:S07 | +0.00 | 0.00 | 0 |
 | state.json:S08 | +0.00 | 0.00 | 0 |
@@ -37,9 +37,9 @@ Cash and exposure-matched long basket benchmarks; no optimization, no untouched 
 
 | Pair | Status | Validation % | Long benchmark % | Stress % | Closed trips |
 |---|---|---:|---:|---:|---:|
-| AAPL/MSFT | REJECT_OR_INSUFFICIENT | -0.85 | -2.08 | -1.1 | 1 |
-| SPY/QQQ | REJECT_OR_INSUFFICIENT | 0.56 | 1.54 | 0.05 | 2 |
-| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -1.36 | -4.72 | -2.84 | 6 |
+| AAPL/MSFT | REJECT_OR_INSUFFICIENT | -1.21 | -2.18 | -1.7 | 2 |
+| SPY/QQQ | REJECT_OR_INSUFFICIENT | 0.59 | 2.19 | 0.07 | 2 |
+| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -2.29 | -7.07 | -3.74 | 6 |
 
 ## Separate prospective pair trials
 
@@ -47,8 +47,8 @@ Each starts with $100 at its first observed fresh close. Signals fill on a later
 
 | Pair | Status | Equity | Long basket | Completed trips |
 |---|---|---:|---:|---:|
-| AAPL/MSFT | STALE_OR_INCOMPLETE_DATA | — | — | — |
-| SPY/QQQ | STALE_OR_INCOMPLETE_DATA | — | — | — |
-| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 99.75 | 94.09 | 0 |
+| AAPL/MSFT | FORWARD_INDICATIVE_ONLY | 100.0 | 98.86 | 0 |
+| SPY/QQQ | FORWARD_INDICATIVE_ONLY | 100.0 | 98.8 | 0 |
+| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 98.81 | 93.03 | 0 |
 
 No live eligibility. The fixed prospective trials run for research independently of the historical screens; neither is proven profitable.
