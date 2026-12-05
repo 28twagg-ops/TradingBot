@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "120e548c3a1d42c7adca563dc1abd1db",
+  "worker": "S09",
+  "cycle": "2026-12-05T13:56Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-05T13:56Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "minute_bars",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "dfddae605c0c82",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "CAN Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/can",
+        "snippet": "The use of can to ask or grant permission has been common since the 19th century and is well established, although some feel may is more appropriate in formal contexts. May is relatively rare in negative constructions (mayn't is not common)",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Can - definition of can by The Free Dictionary",
+        "url": "https://www.thefreedictionary.com/can",
+        "snippet": "Define can. can synonyms, can pronunciation, can translation, English dictionary definition of can. to be able to, have the power or skill to: I can take a bus to the airport.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "CAN | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/can",
+        "snippet": "Can is usually used in standard spoken English when asking for permission. It is acceptable in most forms of written English, although in very formal writing, such as official instructions, may is often used instead: Persons under 14 unacco",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "How can 1-hour close price data for BTC-USD be extracted from public sources without lookahead and validated for continuity and ac",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 100.864,
+      "load_seconds": 0.03,
+      "eval_count": 313,
+      "prompt_eval_count": 1724,
+      "tokens_per_second": 6.384,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 15.9,
+        "free_ram_gb": 7.18,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-05T13:56Z",
+    "id": "dfddae605c0c82",
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "hypothesis": "A sustained 10-hour uptrend in BTC-USD that crosses the 200-hour SMA is followed by a trend reversal within 5 hours, independent of external events.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "minute_bars",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each 10-hour uptrend in BTC-USD that closes above the 200-hour SMA, record the next 5 hours of hourly close prices. If the price does not reverse (i.e., drop by at least 2% or cross below the 200-hour SMA) within the next 5 hours, the hypothesis is falsified. This test must use only historical 1",
+    "source_search": {
+      "query": "How can market events (e.g., macro news, regulatory announcements) be timestamped and verified in public databases without lookahe",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "CAN Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/can",
+        "snippet": "The use of can to ask or grant permission has been common since the 19th century and is well established, although some feel may is more appropriate in formal contexts. May is relatively rare in negative constructions (mayn't is not common)",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Can - definition of can by The Free Dictionary",
+        "url": "https://www.thefreedictionary.com/can",
+        "snippet": "Define can. can synonyms, can pronunciation, can translation, English dictionary definition of can. to be able to, have the power or skill to: I can take a bus to the airport.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "CAN | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/can",
+        "snippet": "Can is usually used in standard spoken English when asking for permission. It is acceptable in most forms of written English, although in very formal writing, such as official instructions, may is often used instead: Persons under 14 unacco",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "How can 1-hour close price data for BTC-USD be extracted from public sources without lookahead and validated for continuity and ac",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal",
+      "minute_bars",
+      "volume"
+    ],
+    "hypothesis_timeframe": "hourly",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
