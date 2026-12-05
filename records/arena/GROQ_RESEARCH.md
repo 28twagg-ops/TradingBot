@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-05T12:37Z | S08a | Low hourly realized volatility predicts large ne | cbc1cf97ed385d | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-05T12:37Z | S05b | BTC-USD hourly opening range breakout false sign | b7e6a0b3c04c18 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-05T12:36Z | S03b | ETH-USD hourly mean reversion at 24h lag | 049ef427051662 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-05T12:35Z | S07c | Hourly trend persistence in BTC-USD | e194f01a951432 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-05T12:35Z | S10c | ETH-USD hourly trend following after modest brea | 6707fba75e5925 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-05T09:03Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 24fd4ef9ce774d | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-05T09:02Z | S02c | BTC-USD hourly mean reversion after extreme nega | ac64c79c9074db | HOLD |
 | 2026-12-05T09:01Z | S06c | BTC-USD relative strength to SPY mean‑reversion | cebc286be3e74f | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-04T16:23Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 97a551771499c2 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-04T09:48Z | S07c | Hourly trend persistence in BTC-USD | 21e2b19d6e7d52 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-04T09:47Z | S09c | BTC-USD hourly trend reversal after sustained 10 | cc2bc4dc025d76 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-04T09:46Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-04T09:46Z | S02c | BTC-USD hourly trend persistence after large pos | 69e83ad5cb70d2 | HOLD |
-| 2026-12-04T09:45Z | S06c | BTC-USD relative strength to SPY mean‑reversion | cf84a765f228fd | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-04T08:37Z | S04a | gap_down_quality | b46e87308b14e9 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-04T08:37Z | S01a | BTC-USD hourly momentum relative to 5‑hour SMA | a01f2ef0286769 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
