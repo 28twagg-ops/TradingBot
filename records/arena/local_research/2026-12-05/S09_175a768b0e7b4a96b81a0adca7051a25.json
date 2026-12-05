@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "175a768b0e7b4a96b81a0adca7051a25",
+  "worker": "S09",
+  "cycle": "2026-12-05T07:11Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-05T07:11Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "9617840bfaf0c4",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "CAN Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/can",
+        "snippet": "The meaning of CAN is be physically or mentally able to. How to use can in a sentence. Can vs. May: Usage Guide",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Can - definition of can by The Free Dictionary",
+        "url": "https://www.thefreedictionary.com/can",
+        "snippet": "Define can. can synonyms, can pronunciation, can translation, English dictionary definition of can. to be able to, have the power or skill to: I can take a bus to the airport. She can paint very well. Not to be confused with: may – to have ",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "can - Wiktionary, the free dictionary",
+        "url": "https://en.m.wiktionary.org/wiki/can",
+        "snippet": "can (third-person singular simple present can, present participle (by suppletion) able, simple past could, past participle (obsolete) couth) (auxiliary, defective) To know how to. antonyms quotations",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "How can Reddit thread volume and Twitter sentiment be measured without lookahead? (e.g., using public APIs, historical data from R",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 93.914,
+      "load_seconds": 0.029,
+      "eval_count": 305,
+      "prompt_eval_count": 1725,
+      "tokens_per_second": 6.852,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 6.8,
+        "free_ram_gb": 6.81,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-05T07:11Z",
+    "id": "9617840bfaf0c4",
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "hypothesis": "A sustained 10-hour uptrend in BTC-USD that crosses the 200-hour SMA is followed by a trend reversal within 5–10 hours, coinciding with a measurable drop in Reddit thread volume and a negative sentiment spike.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "A sustained 10-hour uptrend in BTC-USD crossing the 200-hour SMA is followed by a trend reversal within 5–10 hours, and this reversal is not preceded by a drop in Reddit thread volume or negative sentiment, as measured without lookahead from public data sources.",
+    "source_search": {
+      "query": "How can Reddit thread volume and Twitter sentiment be measured without lookahead?",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "CAN Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/can",
+        "snippet": "The meaning of CAN is be physically or mentally able to. How to use can in a sentence. Can vs. May: Usage Guide",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Can - definition of can by The Free Dictionary",
+        "url": "https://www.thefreedictionary.com/can",
+        "snippet": "Define can. can synonyms, can pronunciation, can translation, English dictionary definition of can. to be able to, have the power or skill to: I can take a bus to the airport. She can paint very well. Not to be confused with: may – to have ",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "can - Wiktionary, the free dictionary",
+        "url": "https://en.m.wiktionary.org/wiki/can",
+        "snippet": "can (third-person singular simple present can, present participle (by suppletion) able, simple past could, past participle (obsolete) couth) (auxiliary, defective) To know how to. antonyms quotations",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "How can Reddit thread volume and Twitter sentiment be measured without lookahead? (e.g., using public APIs, historical data from R",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "hourly",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
