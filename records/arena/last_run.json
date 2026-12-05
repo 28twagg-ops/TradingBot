@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T13:25:32.919721+00:00",
+  "timestamp": "2026-12-05T21:57:32.303309+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -24,16 +24,16 @@
       "action": "HOLD",
       "generation_index": 1,
       "cash": 8.00192556,
-      "equity": 93.2063,
+      "equity": 94.2134,
       "ledger_events": 5,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S04": {
-      "action": "BUY ETH-USD",
+      "action": "HOLD",
       "generation_index": 0,
       "cash": 22.38340797,
-      "equity": 99.9302,
+      "equity": 101.4446,
       "ledger_events": 33,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []

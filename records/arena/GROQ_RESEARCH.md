@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-05T22:00Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 714af914a28e90 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-05T21:59Z | S02c | BTC-USD hourly mean reversion after extreme nega | d8735e3ba261ef | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-05T21:59Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-05T21:58Z | S04a | gap_down_quality | 6a88812cb5c1e5 | HOLD |
+| 2026-12-05T21:57Z | S01a | BTC-USD hourly reversion to VWAP driven by liqui | 59468be0600ac9 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-05T17:59Z | S08a | Low hourly realized volatility predicts large ne | 207f947c449fff | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-05T17:58Z | S05b | BTC-USD hourly opening range breakout false sign | b7e6a0b3c04c18 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-05T17:58Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 049ef427051662 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-05T00:55Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 55db3806fffd95 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-04T19:11Z | S04a | gap_down_quality | 25f5a12e68b894 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-04T19:10Z | S01a | BTC-USD hourly momentum relative to 5‑hour SMA | cf629d1768d6e6 | HOLD |
-| 2026-12-04T19:09Z | S08a | Mean reversion of hourly realized volatility und | 15665c62c6c449 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-04T19:09Z | S05b | BTC-USD hourly opening range breakout persistenc | 49a0c557c54d30 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-04T19:08Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 69bb3188b916ee | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-04T17:58Z | S07c | Hourly trend persistence in BTC-USD | e194f01a951432 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-04T17:57Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 2aae10064a8cc1 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
