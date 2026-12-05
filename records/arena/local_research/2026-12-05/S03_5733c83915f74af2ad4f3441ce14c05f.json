@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "5733c83915f74af2ad4f3441ce14c05f",
+  "worker": "S03",
+  "cycle": "2026-12-05T09:53Z",
+  "generation_index": 1,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S03",
+    "cycle": "2026-12-05T09:53Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "834b096e45c3f9",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "ETHUSD — Ethereum Price Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/ETHUSD/",
+        "snippet": "Watch live Ethereum to Dollar charts, follow ETH USD prices in real-time, get historical data. Check the Ethereum market cap, top trading ideas and forecasts.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices from 2023-04-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a 30% ho",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 105.058,
+      "load_seconds": 0.03,
+      "eval_count": 422,
+      "prompt_eval_count": 1804,
+      "tokens_per_second": 7.606,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 9.1,
+        "free_ram_gb": 8.34,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-05T09:53Z",
+    "id": "834b096e45c3f9",
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "hypothesis": "The sign of the hourly return at time t predicts the opposite sign of the return at t+24 with a probability greater than 0.55 in ETH-USD.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour t from 2023-04-01 to 2024-12-31, compute the hourly return at t, then test whether the return at t+24 is negative when the return at t is positive, and vice versa. Apply a 30% holdout period from 2024-01-01 to 2024-12-31. If the observed frequency of sign reversal is less than or equal",
+    "source_search": {
+      "query": "ETH-USD hourly close prices from 2023-04-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a 30% ho",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "ETHUSD — Ethereum Price Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/ETHUSD/",
+        "snippet": "Watch live Ethereum to Dollar charts, follow ETH USD prices in real-time, get historical data. Check the Ethereum market cap, top trading ideas and forecasts.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices from 2023-04-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a 30% ho",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "2023-04-01 to 2024-12-31",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
