@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T19:08:30.831769+00:00",
+  "timestamp": "2026-12-05T02:31:20.782336+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -21,25 +21,25 @@
       "missing_quotes": []
     },
     "S03": {
-      "action": "BUY ETH-USD",
+      "action": "BUY SOL-USD",
       "generation_index": 1,
-      "cash": 13.26644199,
-      "equity": 96.922,
-      "ledger_events": 4,
+      "cash": 8.00192556,
+      "equity": 94.3568,
+      "ledger_events": 5,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S04": {
-      "action": "BUY MSFT",
+      "action": "BUY BTC-USD",
       "generation_index": 0,
-      "cash": 61.48041795,
-      "equity": 101.0839,
-      "ledger_events": 31,
+      "cash": 37.1079207,
+      "equity": 101.097,
+      "ledger_events": 32,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S05": {
-      "action": "SELL QQQ",
+      "action": "HOLD",
       "generation_index": 1,
       "cash": 99.70162553,
       "equity": 99.7016,
