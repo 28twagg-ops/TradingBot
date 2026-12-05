@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-05T09:03Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 24fd4ef9ce774d | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-05T09:02Z | S02c | BTC-USD hourly mean reversion after extreme nega | ac64c79c9074db | HOLD |
+| 2026-12-05T09:01Z | S06c | BTC-USD relative strength to SPY mean‑reversion | cebc286be3e74f | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-05T09:01Z | S04a | gap_down_quality | 9c255cdd2613ac | HOLD |
+| 2026-12-05T09:00Z | S01a | BTC-USD low‑volatility momentum | 25e06496d3fc66 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-05T02:34Z | S08a | Low hourly realized volatility predicts large ne | 8d8bfcf8eb20d6 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-05T02:33Z | S05b | BTC-USD hourly opening range breakout persistenc | 1c3e0f8a57f153 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-05T02:32Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 027d411d93996c | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-04T09:45Z | S06c | BTC-USD relative strength to SPY mean‑reversion | cf84a765f228fd | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-04T08:37Z | S04a | gap_down_quality | b46e87308b14e9 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-04T08:37Z | S01a | BTC-USD hourly momentum relative to 5‑hour SMA | a01f2ef0286769 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-04T08:36Z | S08a | Low hourly realized volatility predicts large ne | 15ef6a975d2b18 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-04T08:35Z | S05b | BTC-USD hourly breakout persistence | e0756f7ba93340 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-04T08:35Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | ff7ea2c55d1c4e | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-04T04:49Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-04T04:49Z | S07c | Hourly trend persistence in BTC-USD | e194f01a951432 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

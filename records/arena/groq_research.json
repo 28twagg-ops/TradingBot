@@ -1,130 +1,5 @@
 [
   {
-    "worker": "S02",
-    "cycle": "2026-11-11T18:53Z",
-    "generation_index": 1,
-    "status": "RESEARCH_IDEA_NEEDS_REVISION",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-    "topic": "BTC-USD hourly trend persistence after 6 consecutive negative hours",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_REVISION",
-    "experiment_id": "f51eba44d028cd",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "BTC-USD hourly trend persistence after 6 consecutive negative hours empirical study"
-  },
-  {
-    "worker": "S07",
-    "cycle": "2026-11-11T18:54Z",
-    "generation_index": 1,
-    "status": "RESEARCH_IDEA_NEEDS_DATA",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": null,
-    "topic": "Hourly trend persistence in BTC-USD under high volatility",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_DATA",
-    "experiment_id": "1712d8fd76f281",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "BTC-USD 20-hour standard deviation high volatility definition"
-  },
-  {
-    "worker": "S03",
-    "cycle": "2026-11-11T21:55Z",
-    "generation_index": 0,
-    "status": "RESEARCH_IDEA_NEEDS_REVISION",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-    "topic": "BTC-USD hourly breakout at 5\u2011hour lookback",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_REVISION",
-    "experiment_id": "d3db62a0117a67",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "BTC-USD hourly price breakout 5\u2011hour lookback 5% threshold"
-  },
-  {
-    "worker": "S05",
-    "cycle": "2026-11-11T21:56Z",
-    "generation_index": 0,
-    "status": "RESEARCH_IDEA_NEEDS_REVISION",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-    "topic": "BTC-USD hourly trend persistence",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_REVISION",
-    "experiment_id": "140ea918339fcd",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "BTC-USD hourly close trend persistence 10h 5%"
-  },
-  {
-    "worker": "S01",
-    "cycle": "2026-11-11T21:57Z",
-    "generation_index": 0,
-    "status": "RESEARCH_IDEA_NEEDS_REVISION",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-    "topic": "BTC-USD hourly price deviation from 12h SMA statistical significance 2024 2025",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_REVISION",
-    "experiment_id": "427ef391f1a7a7",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "BTC-USD hourly mean reversion to 12h SMA statistical significance 2024 2025"
-  },
-  {
     "worker": "S08",
     "cycle": "2026-11-11T21:57Z",
     "generation_index": 0,
@@ -20768,5 +20643,205 @@
     "sources_found": 4,
     "source_leads": [],
     "next_search_query": "BTC hourly realized volatility calculation from 1\u2011hour close data"
+  },
+  {
+    "worker": "S01",
+    "cycle": "2026-12-05T09:00Z",
+    "generation_index": 0,
+    "status": "RESEARCH_IDEA_NEEDS_REVISION",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+    "topic": "BTC-USD low\u2011volatility momentum",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_REVISION",
+    "experiment_id": "25e06496d3fc66",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "BTC-USD hourly volatility low periods 2024 2025 momentum strategy"
+  },
+  {
+    "worker": "S04",
+    "cycle": "2026-12-05T09:01Z",
+    "generation_index": 0,
+    "status": "RESEARCHED",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "gap_down_quality",
+    "strategy": {
+      "family": "reversion",
+      "lookback": 30,
+      "threshold": 0.05
+    },
+    "test": {
+      "status": "HISTORICAL_PROXY_ONLY",
+      "research": {
+        "start": 32,
+        "end": 492,
+        "returns_pct": 3.817,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -20.567,
+        "excess_vs_buy_hold_pct": 24.384,
+        "drawdown_pct": -2.766,
+        "entries": 5,
+        "closed_exits": 5
+      },
+      "retrospective_validation": {
+        "start": 492,
+        "end": 704,
+        "returns_pct": -17.372,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -26.735,
+        "excess_vs_buy_hold_pct": 9.363,
+        "drawdown_pct": -19.914,
+        "entries": 4,
+        "closed_exits": 3
+      },
+      "cost_stress": {
+        "start": 492,
+        "end": 704,
+        "returns_pct": -19.014,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -27.102,
+        "excess_vs_buy_hold_pct": 8.088,
+        "drawdown_pct": -21.308,
+        "entries": 4,
+        "closed_exits": 3
+      },
+      "sample_first": "2026-11-06T00:00:00Z",
+      "sample_last": "2026-12-05T07:00:00Z",
+      "benchmark_gate_pass": false,
+      "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+    },
+    "action": "HOLD",
+    "experiment_id": "9c255cdd2613ac",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "BTC-USD hourly gap\u2011down >2% events list"
+  },
+  {
+    "worker": "S06",
+    "cycle": "2026-12-05T09:01Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD relative strength to SPY mean\u2011reversion",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "cebc286be3e74f",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "BTC-USD SPY hourly ratio mean reversion backtest"
+  },
+  {
+    "worker": "S02",
+    "cycle": "2026-12-05T09:02Z",
+    "generation_index": 2,
+    "status": "RESEARCHED",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly mean reversion after extreme negative return",
+    "strategy": {
+      "family": "reversion",
+      "lookback": 10,
+      "threshold": 0.05
+    },
+    "test": {
+      "status": "HISTORICAL_PROXY_ONLY",
+      "research": {
+        "start": 12,
+        "end": 492,
+        "returns_pct": 0.0,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -20.396,
+        "excess_vs_buy_hold_pct": 20.396,
+        "drawdown_pct": 0.0,
+        "entries": 0,
+        "closed_exits": 0
+      },
+      "retrospective_validation": {
+        "start": 492,
+        "end": 704,
+        "returns_pct": -0.232,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -26.735,
+        "excess_vs_buy_hold_pct": 26.503,
+        "drawdown_pct": -4.924,
+        "entries": 2,
+        "closed_exits": 2
+      },
+      "cost_stress": {
+        "start": 492,
+        "end": 704,
+        "returns_pct": -1.229,
+        "cash_benchmark_pct": 0.0,
+        "buy_hold_pct": -27.102,
+        "excess_vs_buy_hold_pct": 25.873,
+        "drawdown_pct": -5.163,
+        "entries": 2,
+        "closed_exits": 2
+      },
+      "sample_first": "2026-11-06T00:00:00Z",
+      "sample_last": "2026-12-05T07:00:00Z",
+      "benchmark_gate_pass": false,
+      "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+    },
+    "action": "HOLD",
+    "experiment_id": "ac64c79c9074db",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "BTC-USD hourly mean reversion after -5% return statistical significance"
+  },
+  {
+    "worker": "S09",
+    "cycle": "2026-12-05T09:03Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "24fd4ef9ce774d",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "BTC-USD Reddit thread volume hourly trend reversal"
   }
 ]

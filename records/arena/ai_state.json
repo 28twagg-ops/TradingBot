@@ -5484,6 +5484,44 @@
         "rule_expressible_as_candidate": true,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T09:00Z",
+        "id": "25e06496d3fc66",
+        "topic": "BTC-USD low\u2011volatility momentum",
+        "hypothesis": "During hourly periods where the 5\u2011hour rolling volatility of BTC\u2011USD is below 0.02, the hourly return exceeds the 5\u2011hour SMA by more than 0.05% (positive momentum).",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If the strategy fails to beat the 5\u2011hour SMA during low\u2011volatility windows, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly volatility low periods 2024 2025",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly volatility low periods 2024 2025 momentum strategy",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -5835,6 +5873,81 @@
         ],
         "hypothesis_timeframe": "hourly",
         "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T09:02Z",
+        "id": "ac64c79c9074db",
+        "topic": "BTC-USD hourly mean reversion after extreme negative return",
+        "hypothesis": "BTC-USD hourly returns below -5% are followed by a mean reversion (average return >0%) within the next 10 hours more than 50% of the time.",
+        "candidate": {
+          "family": "reversion",
+          "lookback": 10,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 12,
+            "end": 492,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -20.396,
+            "excess_vs_buy_hold_pct": 20.396,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "retrospective_validation": {
+            "start": 492,
+            "end": 704,
+            "returns_pct": -0.232,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -26.735,
+            "excess_vs_buy_hold_pct": 26.503,
+            "drawdown_pct": -4.924,
+            "entries": 2,
+            "closed_exits": 2
+          },
+          "cost_stress": {
+            "start": 492,
+            "end": 704,
+            "returns_pct": -1.229,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -27.102,
+            "excess_vs_buy_hold_pct": 25.873,
+            "drawdown_pct": -5.163,
+            "entries": 2,
+            "closed_exits": 2
+          },
+          "sample_first": "2026-11-06T00:00:00Z",
+          "sample_last": "2026-12-05T07:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD",
+        "validation_issue": null,
+        "falsification_test": "Identify all hours where the hourly return < -5%. For each, compute the mean return of the subsequent 10 hours. If the proportion of events with mean return >0% is <50%, reject the hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly trend persistence statistical significance after 5% return",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly mean reversion after -5% return statistical significance",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
       }
@@ -11625,6 +11738,81 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T09:01Z",
+        "id": "9c255cdd2613ac",
+        "topic": "gap_down_quality",
+        "hypothesis": "After a 2% hourly gap\u2011down in BTC\u2011USD, the price reverts to within 5% of the pre\u2011gap level within 30 hours with at least 90% probability.",
+        "candidate": {
+          "family": "reversion",
+          "lookback": 30,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 32,
+            "end": 492,
+            "returns_pct": 3.817,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -20.567,
+            "excess_vs_buy_hold_pct": 24.384,
+            "drawdown_pct": -2.766,
+            "entries": 5,
+            "closed_exits": 5
+          },
+          "retrospective_validation": {
+            "start": 492,
+            "end": 704,
+            "returns_pct": -17.372,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -26.735,
+            "excess_vs_buy_hold_pct": 9.363,
+            "drawdown_pct": -19.914,
+            "entries": 4,
+            "closed_exits": 3
+          },
+          "cost_stress": {
+            "start": 492,
+            "end": 704,
+            "returns_pct": -19.014,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -27.102,
+            "excess_vs_buy_hold_pct": 8.088,
+            "drawdown_pct": -21.308,
+            "entries": 4,
+            "closed_exits": 3
+          },
+          "sample_first": "2026-11-06T00:00:00Z",
+          "sample_last": "2026-12-05T07:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD",
+        "validation_issue": null,
+        "falsification_test": "For each hourly gap\u2011down >2% in BTC\u2011USD, check if the price fails to return within 5% of the pre\u2011gap level within 30 hours. If any such event occurs, reject the hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly gap\u2011down >2% events list",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly gap\u2011down >2% events list",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ],
     "ai_seen": {
@@ -12426,6 +12614,44 @@
         "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
         "validation_issue": null,
         "falsification_test": "If, during any 20\u2011hour period, the BTC\u2011USD/SPY ratio exceeds +0.05 or falls below \u20130.05 and does not return to within \u00b10.05 of its 20\u2011hour mean within the subsequent 10 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD SPY hourly ratio mean reversion backtest",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD SPY hourly ratio mean reversion backtest",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T09:01Z",
+        "id": "cebc286be3e74f",
+        "topic": "BTC-USD relative strength to SPY mean\u2011reversion",
+        "hypothesis": "When the 30\u2011hour mean of the BTC\u2011USD to SPY ratio deviates by more than \u00b10.08 from its 30\u2011hour rolling mean, the ratio will revert to its mean within the next 10 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Identify any 30\u2011hour period where the BTC\u2011USD/SPY ratio exceeds \u00b10.08 and fails to return to its 30\u2011hour mean within the following 10 hours.",
         "source_search": {
           "query": "BTC-USD SPY hourly ratio mean reversion backtest",
           "attempted": [
@@ -18280,6 +18506,48 @@
         "preferred_sources": [
           "web",
           "reddit"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close",
+          "social_signal"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T09:03Z",
+        "id": "24fd4ef9ce774d",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A sustained 10\u2011hour uptrend in BTC\u2011USD that crosses the 200\u2011hour SMA is followed by a trend reversal within 5\u201310 hours, and this reversal is preceded by a detectable spike in community attention (e.g., Reddit thread volume).",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close",
+            "social_signal"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "For each 10\u2011hour uptrend that crosses the 200\u2011hour SMA, check if a reversal occurs within 5\u201310 hours and whether a spike in Reddit thread volume precedes it. If either condition fails, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD community attention Reddit thread volume hourly",
+          "attempted": [
+            "web",
+            "reddit"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD Reddit thread volume hourly trend reversal",
+        "preferred_sources": [
+          "reddit",
+          "web"
         ],
         "site_domain": null,
         "research_data_requirements": [
