@@ -1,30 +1,5 @@
 [
   {
-    "worker": "S08",
-    "cycle": "2026-11-12T11:48Z",
-    "generation_index": 0,
-    "status": "RESEARCH_IDEA_NEEDS_DATA",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": null,
-    "topic": "Low hourly volatility predicts larger next\u2011hour return magnitude in BTC\u2011USD",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_DATA",
-    "experiment_id": "5d08d32fb6f8e6",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "search for empirical evidence of low hourly volatility predicting larger next\u2011hour return magnitude in BTC\u2011USD"
-  },
-  {
     "worker": "S04",
     "cycle": "2026-11-12T11:48Z",
     "generation_index": 0,
@@ -20869,5 +20844,30 @@
     "sources_found": 4,
     "source_leads": [],
     "next_search_query": "BTC-USD hourly price data 200\u2011hour SMA 10\u2011hour uptrend"
+  },
+  {
+    "worker": "S06",
+    "cycle": "2026-12-06T00:00Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD relative strength to SPY hourly mean reversion",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "46c3aeb7da0edb",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "BTC-USD SPY hourly ratio mean reversion backtest"
   }
 ]

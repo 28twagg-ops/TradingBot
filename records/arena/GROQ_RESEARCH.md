@@ -6,6 +6,7 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-06T00:00Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 46c3aeb7da0edb | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-05T22:00Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 714af914a28e90 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-05T21:59Z | S02c | BTC-USD hourly mean reversion after extreme nega | d8735e3ba261ef | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-05T21:59Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
@@ -40,7 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-05T00:56Z | S02c | BTC-USD hourly trend persistence after large pos | 87a7cd0398e8d7 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-05T00:55Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 55db3806fffd95 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-04T19:11Z | S04a | gap_down_quality | 25f5a12e68b894 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-04T19:10Z | S01a | BTC-USD hourly momentum relative to 5‑hour SMA | cf629d1768d6e6 | HOLD |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
