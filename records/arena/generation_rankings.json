@@ -1,66 +1,66 @@
 [
   {
     "generation": "S04a",
-    "equity": 102.2637,
-    "return_pct": 2.2637,
+    "equity": 102.9854,
+    "return_pct": 2.9854,
     "status": "ACTIVE",
-    "updated_at": "2026-12-06T03:20:02.596028+00:00"
+    "updated_at": "2026-12-06T13:33:34.545615+00:00"
+  },
+  {
+    "generation": "S02c",
+    "equity": 101.7755,
+    "return_pct": 1.7755,
+    "status": "ACTIVE",
+    "updated_at": "2026-12-06T13:33:34.545615+00:00"
+  },
+  {
+    "generation": "S06c",
+    "equity": 101.7755,
+    "return_pct": 1.7755,
+    "status": "ACTIVE",
+    "updated_at": "2026-12-06T13:33:34.545615+00:00"
+  },
+  {
+    "generation": "S10c",
+    "equity": 101.7755,
+    "return_pct": 1.7755,
+    "status": "ACTIVE",
+    "updated_at": "2026-12-06T13:33:34.545615+00:00"
+  },
+  {
+    "generation": "S07c",
+    "equity": 101.4693,
+    "return_pct": 1.4693,
+    "status": "ACTIVE",
+    "updated_at": "2026-12-06T13:33:34.545615+00:00"
+  },
+  {
+    "generation": "S09c",
+    "equity": 101.4693,
+    "return_pct": 1.4693,
+    "status": "ACTIVE",
+    "updated_at": "2026-12-06T13:33:34.545615+00:00"
+  },
+  {
+    "generation": "S05b",
+    "equity": 101.1666,
+    "return_pct": 1.1666,
+    "status": "ACTIVE",
+    "updated_at": "2026-12-06T13:33:34.545615+00:00"
   },
   {
     "generation": "S08a",
     "equity": 100.0,
     "return_pct": 0.0,
     "status": "ACTIVE",
-    "updated_at": "2026-12-06T03:20:02.596028+00:00"
-  },
-  {
-    "generation": "S02c",
-    "equity": 99.9208,
-    "return_pct": -0.0792,
-    "status": "ACTIVE",
-    "updated_at": "2026-12-06T03:20:02.596028+00:00"
-  },
-  {
-    "generation": "S06c",
-    "equity": 99.9208,
-    "return_pct": -0.0792,
-    "status": "ACTIVE",
-    "updated_at": "2026-12-06T03:20:02.596028+00:00"
-  },
-  {
-    "generation": "S07c",
-    "equity": 99.9208,
-    "return_pct": -0.0792,
-    "status": "ACTIVE",
-    "updated_at": "2026-12-06T03:20:02.596028+00:00"
-  },
-  {
-    "generation": "S09c",
-    "equity": 99.9208,
-    "return_pct": -0.0792,
-    "status": "ACTIVE",
-    "updated_at": "2026-12-06T03:20:02.596028+00:00"
-  },
-  {
-    "generation": "S10c",
-    "equity": 99.9208,
-    "return_pct": -0.0792,
-    "status": "ACTIVE",
-    "updated_at": "2026-12-06T03:20:02.596028+00:00"
-  },
-  {
-    "generation": "S05b",
-    "equity": 99.6227,
-    "return_pct": -0.3773,
-    "status": "ACTIVE",
-    "updated_at": "2026-12-06T03:20:02.596028+00:00"
+    "updated_at": "2026-12-06T13:33:34.545615+00:00"
   },
   {
     "generation": "S01a",
-    "equity": 98.6075,
-    "return_pct": -1.3925,
+    "equity": 98.5295,
+    "return_pct": -1.4705,
     "status": "ACTIVE",
-    "updated_at": "2026-12-06T03:20:02.596028+00:00"
+    "updated_at": "2026-12-06T13:33:34.545615+00:00"
   },
   {
     "generation": "S06a",
@@ -120,10 +120,10 @@
   },
   {
     "generation": "S03b",
-    "equity": 94.8762,
-    "return_pct": -5.1238,
+    "equity": 95.9963,
+    "return_pct": -4.0037,
     "status": "ACTIVE",
-    "updated_at": "2026-12-06T03:20:02.596028+00:00"
+    "updated_at": "2026-12-06T13:33:34.545615+00:00"
   },
   {
     "generation": "S09b",
