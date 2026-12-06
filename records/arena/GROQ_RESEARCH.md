@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-06T03:22Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 5eac943cabdf53 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-06T03:22Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 5c3708fd6ad937 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-06T03:21Z | S02c | BTC-USD hourly mean reversion after extreme nega | c4575bf7b3f93f | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-06T03:20Z | S07c | Hourly trend persistence in BTC-USD | 267d025bdd3528 | HOLD |
+| 2026-12-06T03:20Z | S10c | ETH-USD hourly mean reversion after 2% breakout | 1c1891f263a01e | HOLD |
 | 2026-12-06T00:00Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 46c3aeb7da0edb | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-05T22:00Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 714af914a28e90 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-05T21:59Z | S02c | BTC-USD hourly mean reversion after extreme nega | d8735e3ba261ef | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-05T02:33Z | S05b | BTC-USD hourly opening range breakout persistenc | 1c3e0f8a57f153 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-05T02:32Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 027d411d93996c | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-05T02:32Z | S07c | Hourly trend persistence in BTC-USD | e194f01a951432 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-05T02:31Z | S10c | ETH-USD hourly mean reversion after 3% breakout | 13f95732dfa450 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-05T00:56Z | S09c | BTC-USD hourly trend reversal after sustained 10 | ee17b15bb32fb1 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-05T00:56Z | S02c | BTC-USD hourly trend persistence after large pos | 87a7cd0398e8d7 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-05T00:55Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 55db3806fffd95 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-04T19:11Z | S04a | gap_down_quality | 25f5a12e68b894 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
