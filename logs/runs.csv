@@ -14870,3 +14870,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-07 15:42:12,exits,correction,223.23,156.24,0,0,1,2,BLK|COP,both
 2026-12-07 15:47:05,exits,correction,223.22,156.24,0,0,0,2,BLK|COP,both
 2026-12-07 15:51:51,exits,correction,223.1,156.24,0,0,0,2,BLK|COP,both
+2026-12-07 15:57:17,exits,correction,223.11,189.53,0,0,1,1,BLK,both

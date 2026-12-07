@@ -276,7 +276,18 @@
       "stop_loss": -0.75
     }
   ],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "c4bab441-319a-4a35-a251-beb85d0067d5",
+      "lot_id": "f0a06367c16a",
+      "bucket_id": 66,
+      "strategy_id": "S164",
+      "occ_symbol": "NVDA261207C00134000",
+      "qty": 1,
+      "reason": "take_profit (+53.3%)",
+      "submitted": "2026-12-07T10:57:27"
+    }
+  ],
   "bucket_open_premium": {
     "b21": 61.0,
     "b91": 20.0,
