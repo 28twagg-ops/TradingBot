@@ -1,0 +1,145 @@
+20:52:03  INFO      Mode: scan
+20:52:04  INFO        [positions] 3/3 (3 valid)
+20:52:04  INFO        SELL LIMIT ANET  qty=0.175025138  limit=$191.06  id=3f08d1af-4eb5-4202-b6a8-eaaf93dabeb0
+20:52:34  INFO        SELL LIMIT filled ANET (confirmed by position check)
+20:52:34  INFO        TX logged: SELL ANET  P&L 0.09%
+20:52:35  INFO        place_all_stops: checking 2 positions...
+20:52:35  INFO        STOP skipped SNDK: fractional (0.3688 shares) — software exit will handle it
+20:52:35  INFO        STOP skipped XYZ: fractional (0.4289 shares) — software exit will handle it
+20:52:35  INFO        place_eod_stops: updating 2 stops to current price...
+20:52:35  INFO        EOD stop skip SNDK: 0.3688 shares (fractional) — ext_exits will cover
+20:52:35  INFO        EOD stop skip XYZ: 0.4289 shares (fractional) — ext_exits will cover
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:52 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $223.17|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-07|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $223.17|
+|  Cash                                                           $122.60|
+|  Reserve                                          $11.16  (always kept)|
+|  Stock~  $100.58 / $167.38  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $66.80  (new stock buys)|
+|  Trade size             $33.48  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (3 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  ANET     Pullback50      $33.45     $190.94  $191.12  +0.1%   $+0.03  |
+|  SNDK     MomReversal     $33.67     $90.61   $91.28   +0.7%   $+0.25  |
+|  XYZ      Pullback50      $33.46     $77.91   $78.00   +0.1%   $+0.04  |
+|                                                                        |
+|  Total invested                                                 $100.58|
+|  Total open P&L                                                  $+0.32|
+|  Buys today: 0  |  entry cap: 0  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                 no (positions changed)|
+|  Use cached sig~  yes (signals fresh (16.6m); positions refreshed live)|
+|  Cached signals                                                      11|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  ANET  P&L +0.1%  $+0.03                          EXIT: midline (+0.1%)|
+|  XYZ  P&L +0.1%  $+0.04                                            HOLD|
+|  SNDK  P&L +0.7%  $+0.25                                           HOLD|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 1 | filled 1 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 2|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                          cached signals (signals fresh (16.6m))|
+|  Universe scanned in prep                                           903|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  11                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  ANET     Pullback50      eq     $190.33  51.5   -2.09   50MA bounce (+|
+|  XYZ      Pullback50      eq     $78.06   41.5   -1.10   50MA bounce (+|
+|  COIN     RSIRecovery     eq     $98.07   34.4   0.45    RSI 24.3→34.4 |
+|  SNDK     MomReversal     eq     $90.56   5.1    0.41    -94.5% drop/60|
+|  BRKR     Pullback50      eq     $60.12   49.0   -1.78   50MA bounce (+|
+|  CNO      Pullback50      eq     $55.66   40.3   -1.01   50MA bounce (+|
+|  GME      Pullback50      eq     $25.70   50.8   -0.39   50MA bounce (+|
+|  MAT      RSIRecovery     eq     $14.81   44.4   3.66    RSI 25.4→44.4 |
+|  PRI      Pullback50      eq     $282.73  31.4   -0.82   50MA bounce (-|
+|  SITM     RubberBand      eq     $129.47  27.9   0.90    RSI           |
+|  SSB      RubberBand      eq     $94.22   19.9   1.25    RSI           |
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|  Skipped                                  no entry slots (max_trades=0)|
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|20:52:35  INFO        Daily log -> logs/daily/2026-12-07.md
+20:52:35  INFO        Dashboard written → logs/dashboard.md
+
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             11|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  0 unconfirmed|
+|  Exits                                                                1|
+|  Open pos                                                             2|
+|  Equity                                                         $223.16|
+|  Cash                                                           $156.04|
++========================================================================+

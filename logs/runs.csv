@@ -14922,3 +14922,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-07 20:22:03,exits,correction,222.86,222.86,0,0,0,0,,both
 2026-12-07 20:26:51,exits,correction,222.86,222.86,0,0,0,0,,both
 2026-12-07 20:47:39,scan_evening,correction,222.9,122.6,11,0,0,3,ANET|SNDK|XYZ,both
+2026-12-07 20:52:35,scan_evening,correction,223.16,156.04,11,0,1,2,SNDK|XYZ,both
