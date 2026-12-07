@@ -142,26 +142,6 @@
       "entry_order_id": "7b82a9ea-465e-4b48-8e95-bbede8811028"
     },
     {
-      "lot_id": "07f741944f95",
-      "bucket_id": 13,
-      "profile_name": "lab0013_s350_w2_1005_1045_r1",
-      "strategy_id": "S350",
-      "occ_symbol": "TSLA261207C00385000",
-      "underlying": "TSLA",
-      "qty": 1,
-      "entry_cost": 11.0,
-      "entry_price": 0.11,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-07T15:08:28.040024+00:00",
-      "entry_order_id": "67ec1684-9ef2-41d9-becd-66d719de9bb1"
-    },
-    {
       "lot_id": "1a25e4e9a719",
       "bucket_id": 52,
       "profile_name": "lab0052_s406_w2_1005_1045_r1",
@@ -294,6 +274,22 @@
       "buy_offset": -0.01,
       "take_profit": 0.75,
       "stop_loss": -0.75
+    },
+    {
+      "order_id": "a6aa1de9-3756-412f-8064-b16ebccd8de2",
+      "bucket_id": 19,
+      "strategy_id": "S362",
+      "occ_symbol": "FSLY261211C00020000",
+      "underlying": "FSLY",
+      "qty": 1,
+      "limit": 0.52,
+      "profile_name": "lab0019_s362_w2_1005_1045_r1",
+      "submitted": "2026-12-07",
+      "detail": "RB gap -1.7% reclaim",
+      "spread_frac": 0.2083333333333334,
+      "buy_offset": -0.01,
+      "take_profit": 0.75,
+      "stop_loss": -0.75
     }
   ],
   "pending_exits": [],
@@ -305,7 +301,6 @@
     "b12": 23.0,
     "b64": 50.0,
     "b50": 45.0,
-    "b13": 11.0,
     "b52": 57.99999999999999,
     "b66": 45.0,
     "b51": 61.0,
@@ -327,7 +322,8 @@
     "6|S210|2026-12-07",
     "62|S167|2026-12-07",
     "14|S352|2026-12-07",
-    "18|S361|2026-12-07"
+    "18|S361|2026-12-07",
+    "19|S362|2026-12-07"
   ],
   "processed_orders": [
     "92716de1-a425-4bd5-8e90-e055c5f5a8ef",
@@ -765,9 +761,10 @@
     "fcf49fee-814a-4a0a-b284-991806e171c4",
     "bab10ab8-e757-46a8-ab40-6513556b10ee",
     "bfca56ee-1ba1-4ad7-a580-a958a665ce5f",
-    "4ba5e188-edd9-45ac-9eaa-7cc12be4dece"
+    "4ba5e188-edd9-45ac-9eaa-7cc12be4dece",
+    "d304c40b-f608-4e74-9d70-a0af3a8af096"
   ],
-  "submitted_today": 14,
+  "submitted_today": 15,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-07"
 }

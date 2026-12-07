@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-07
 
-_Generated 2026-12-07T10:13:25.868397_
+_Generated 2026-12-07T10:17:39.977384_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-07T10:13:25.868397_
 
 ## Attribution health
 
-- Total exits: **4185**
+- Total exits: **4186**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **10.1%** (warn if >10%)
 - **ALERT:** orphan_rate > 10% — check client_order_id tagging / fill attribution before trusting strategy P&L.
@@ -97,8 +97,8 @@ _Generated 2026-12-07T10:13:25.868397_
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 129 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |
 | S356 (GapDown_14DTE) | 14d | drop | 46 | 45.7 | -19.44 | -56.48 | -50.00 | +58.62 | 129 | 2 | 2 | $+360.00 | 43.5% | non-positive median return |
 | S174 (RubberBand long call EOD) | RubberBand (dropped) | drop | 119 | 36.1 | -25.00 | -89.83 | -71.19 | +36.67 | 154 | 0 | 0 | $-1,658.19 | 50.4% | non-positive median return |
-| S350 (GapDown_0DTE) | 0d | drop | 69 | 44.9 | -28.26 | -63.53 | -53.06 | +158.81 | 129 | 3 | 2 | $+645.00 | 23.2% | non-positive median return |
 | S361 (RubberBand_2DTE) | 2d | drop | 85 | 43.5 | -30.43 | -67.78 | -53.52 | +224.00 | 129 | 2 | 3 | $+16.00 | 16.5% | non-positive median return |
+| S350 (GapDown_0DTE) | 0d | drop | 70 | 44.3 | -30.80 | -63.14 | -52.63 | +158.35 | 129 | 3 | 3 | $+640.00 | 22.9% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 154 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
 | S165 (GapDown long call 3 DTE) | 3d ATM | drop | 255 | 32.2 | -35.29 | -63.24 | -53.42 | +93.89 | 154 | 0 | 0 | $-1,276.78 | 25.9% | non-positive median return |
 | S352 (GapDown_2DTE) | 2d | drop | 78 | 44.9 | -35.78 | -72.50 | -51.84 | +221.82 | 129 | 2 | 3 | $+235.00 | 15.4% | non-positive median return |
@@ -262,7 +262,7 @@ _Pipeline evaluation as of 2026-12-07. Auto-kill thresholds: median<-25% at n>=1
 | S219 | Volume_Climax_Up | 0 | — | — | NEW | 0 |
 | S220 | Pullback50 | 0 | — | — | NEW | 0 |
 | S221 | GoldenPocket | 0 | — | — | NEW | 0 |
-| S350 | GapDown_0DTE | 69 | -28.26% | 45% | INSUFFICIENT | 129 |
+| S350 | GapDown_0DTE | 70 | -30.80% | 44% | INSUFFICIENT | 129 |
 | S351 | GapDown_1DTE | 75 | -50.00% | 37% | INSUFFICIENT | 129 |
 | S352 | GapDown_2DTE | 78 | -35.78% | 45% | INSUFFICIENT | 129 |
 | S353 | GapDown_3DTE | 45 | -46.15% | 42% | INSUFFICIENT | 129 |
