@@ -6,6 +6,10 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-07T01:19Z | S02c | BTC-USD hourly trend persistence after large pos | 0a804d65fd4858 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-07T01:18Z | S07c | Hourly trend persistence in BTC-USD | c18407f284da58 | HOLD |
+| 2026-12-07T01:17Z | S10c | ETH-USD hourly mean reversion after 2% breakout | f22293e7a30aa8 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-07T01:17Z | S06c | BTC-USD relative strength to SPY hourly mean rev | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-06T23:22Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 302dc9b3ce349b | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-06T23:22Z | S02c | BTC-USD hourly trend reversal after extreme posi | 58131f00cc5edb | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-06T23:21Z | S07c | Hourly trend persistence in BTC-USD | 21e2b19d6e7d52 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -37,10 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-06T07:28Z | S08a | BTC-USD hourly momentum | 9f357c7436c49a | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-06T07:28Z | S05b | BTC-USD hourly opening range breakout false sign | 599dc4819a377a | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-06T03:22Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 5eac943cabdf53 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-06T03:22Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 5c3708fd6ad937 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-06T03:21Z | S02c | BTC-USD hourly mean reversion after extreme nega | c4575bf7b3f93f | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-06T03:20Z | S07c | Hourly trend persistence in BTC-USD | 267d025bdd3528 | HOLD |
-| 2026-12-06T03:20Z | S10c | ETH-USD hourly mean reversion after 2% breakout | 1c1891f263a01e | HOLD |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

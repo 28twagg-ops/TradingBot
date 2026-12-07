@@ -1,6 +1,6 @@
 {
   "status": "PAPER_EVIDENCE_REVIEW",
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "judges": {
     "J01": {
       "verdict": "NEEDS_MORE_EVIDENCE",
@@ -12,7 +12,7 @@
     },
     "J03": {
       "verdict": "NEEDS_MORE_EVIDENCE",
-      "finding": "Provider unavailable: ProviderConfigurationError"
+      "finding": "Provider unavailable: TimeoutError"
     }
   },
   "provider_requests": 0,

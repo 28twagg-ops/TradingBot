@@ -1,9 +1,9 @@
 # Edge lab — evidence, not activity
 
-Updated: 2026-12-06T21:59:11.244756+00:00
+Updated: 2026-12-07T01:20:00.761201+00:00
 
-All generation marks (including retired): 22; summed virtual P&L: $-38.81
-Active marks: 10; virtual P&L: $11.22
+All generation marks (including retired): 22; summed virtual P&L: $-46.88
+Active marks: 10; virtual P&L: $3.14
 
 ## Current books: FIFO realized loss attribution
 
@@ -20,15 +20,15 @@ Active marks: 10; virtual P&L: $11.22
 | ai_state.json:S09 | +0.00 | 0.00 | 0 |
 | ai_state.json:S10 | +0.00 | 0.00 | 0 |
 | state.json:S01 | -1.39 | 0.31 | 2 |
-| state.json:S02 | +0.00 | 0.00 | 0 |
+| state.json:S02 | +1.63 | 0.16 | 1 |
 | state.json:S03 | -1.53 | 0.11 | 3 |
 | state.json:S04 | +2.96 | 1.91 | 17 |
-| state.json:S05 | -0.30 | 0.24 | 2 |
-| state.json:S06 | +0.00 | 0.00 | 0 |
+| state.json:S05 | -0.56 | 0.30 | 3 |
+| state.json:S06 | +1.63 | 0.16 | 1 |
 | state.json:S07 | +0.00 | 0.00 | 0 |
 | state.json:S08 | +0.00 | 0.00 | 0 |
 | state.json:S09 | +0.00 | 0.00 | 0 |
-| state.json:S10 | +0.00 | 0.00 | 0 |
+| state.json:S10 | +1.63 | 0.16 | 1 |
 
 ## Fixed-pair historical proxies
 
@@ -39,7 +39,7 @@ Cash and exposure-matched long basket benchmarks; no optimization, no untouched 
 |---|---|---:|---:|---:|---:|
 | AAPL/MSFT | REJECT_OR_INSUFFICIENT | -1.13 | -1.82 | -1.62 | 2 |
 | SPY/QQQ | REJECT_OR_INSUFFICIENT | 0.67 | 2.75 | 0.15 | 2 |
-| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -0.82 | -8.7 | -2.28 | 6 |
+| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -0.64 | -9.32 | -1.86 | 5 |
 
 ## Separate prospective pair trials
 
@@ -49,6 +49,6 @@ Each starts with $100 at its first observed fresh close. Signals fill on a later
 |---|---|---:|---:|---:|
 | AAPL/MSFT | STALE_OR_INCOMPLETE_DATA | — | — | — |
 | SPY/QQQ | STALE_OR_INCOMPLETE_DATA | — | — | — |
-| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 99.04 | 90.86 | 1 |
+| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 99.04 | 90.3 | 1 |
 
 No live eligibility. The fixed prospective trials run for research independently of the historical screens; neither is proven profitable.
