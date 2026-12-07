@@ -223,7 +223,18 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "c8ba724d-976d-4ce3-a3f4-91e80d2659a3",
+      "lot_id": "78612a868159",
+      "bucket_id": 6,
+      "strategy_id": "S210",
+      "occ_symbol": "CVNA261211C00080000",
+      "qty": 1,
+      "reason": "stop_loss (-54.7%)",
+      "submitted": "2026-12-07T14:06:56"
+    }
+  ],
   "bucket_open_premium": {
     "b91": 20.0,
     "b90": 72.0,
