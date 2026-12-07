@@ -1,0 +1,196 @@
+14:46:59  INFO      Mode: morning_scan
+14:47:01  INFO        SELL LIMIT IDCC  qty=0.125744836  limit=$266.08  id=11b1bc97-37ef-4067-88e2-e4256373fe4c
+14:47:21  INFO        SELL LIMIT filled IDCC (confirmed by position check)
+14:47:21  INFO        TX logged: SELL IDCC  P&L -0.49%
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                      MORNING_SCAN|
+|  Time                                                         14:47 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $223.55|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-07|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $223.55|
+|  Cash                                                           $190.03|
+|  Reserve                                          $11.18  (always kept)|
+|  Stocks~  $33.52 / $167.66  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                    $134.14  (new stock buys)|
+|  Trade size             $33.53  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (1 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  IDCC     MomReversal     $33.52     $267.92  $266.61  -0.5%   $-0.16  |
+|                                                                        |
+|  Total invested                                                  $33.52|
+|  Total open P&L                                                  $-0.16|
+|  Buys today: 0  |  entry cap: 2  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           morning|
+|  File                                      logs/plans/morning_plan.json|
+|  Use cached plan                                    yes (fresh (11.3m))|
+|  Cached exits                                                         1|
+|  Cached signals                                                      24|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  IDCC  P&L -0.5%  $-0.16                      EXIT: max_hold 3d (-0.5%)|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 1 | filled 1 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 0|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                                                cached prep plan|
+|  Universe scanned in prep                                           902|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  24                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  ABT      Pullback50      eq     $105.13  44.5   -3.07   50MA bounce (+|
+|  BLK      Pullback50      eq     $1140.~  36.0   -2.54   50MA bounce (+|
+|  COP      Pullback50      eq     $138.61  46.2   -2.56   50MA bounce (+|
+|  HSIC     Pullback50      eq     $86.10   52.8   -2.70   50MA bounce (+|
+|  IEX      Pullback50      eq     $235.00  51.5   -1.94   50MA bounce (+|
+|  IFF      Pullback50      eq     $85.84   69.8   -2.72   50MA bounce (-|
+|  IVZ      Pullback50      eq     $28.96   53.0   -2.63   50MA bounce (+|
+|  IQV      Pullback50      eq     $264.29  49.6   -2.87   50MA bounce (+|
+|  L        Pullback50      eq     $110.54  43.8   -1.52   50MA bounce (+|
+|  MRK      Pullback50      eq     $144.50  50.1   -1.71   50MA bounce (+|
+|  PFE      Pullback50      eq     $29.02   51.9   -2.65   50MA bounce (+|
+|  SWKS     Pullback50      eq     $82.45   45.0   -2.01   50MA bounce (-|
+|  TROW     Pullback50      eq     $104.87  43.2   -2.51   50MA bounce (-|
+|  TEL      Pullback50      eq     $213.15  49.8   -1.93   50MA bounce (-|
+|  ASH      Pullback50      eq     $72.65   39.3   -0.91   50MA bounce (+|
+|  BJ       Pullback50      eq     $104.02  34.3   -1.57   50MA bounce (+|
+|  CRBG     Pullback50      eq     $34.74   43.4   -2.48   50MA bounce (-|
+|  GME      Pullback50      eq     $25.37   47.9   -1.68   50MA bounce (-|
+|  REXR     Pullback50      eq     $37.02   45.6   -2.46   50MA bounce (-|
+|  PRI      Pullback50      eq     $284.64  35.0   -2.09   50MA bounce (+|
+|  SWX      Pullback50      eq     $89.44   37.9   -2.83   50MA bounce (+|
+|  SYNA     Pullback50      eq     $115.52  37.3   -1.99   50MA bounce (-|
+|  TXNM     Pullback50      eq     $59.23   64.9   -1.29   50MA bounce (+|
+|  UTHR     Pullback50      eq     $561.33  41.8   -2.13   50MA bounce (-|
+|                                                                        |
++========================================================================+
+
++========================================================================+14:47:22  INFO        BUY  ABT  $33.53  [Pullback50]  id=fc89e739-a05b-48b7-9b90-96610503d661
+14:47:22  INFO        BUY  BLK  $33.53  [Pullback50]  id=be641f65-97ae-4f33-9f39-cc9585dd6dc3
+14:47:22  INFO        BUY  COP  $33.53  [Pullback50]  id=54436182-9f96-439d-825b-aecfb9f7313b
+14:47:53  INFO        place_all_stops: checking 3 positions...
+14:47:53  INFO        STOP skipped ABT: fractional (0.3150 shares) — software exit will handle it
+14:47:53  INFO        STOP skipped BLK: fractional (0.0295 shares) — software exit will handle it
+14:47:53  INFO        STOP skipped COP: fractional (0.2416 shares) — software exit will handle it
+14:47:53  INFO        Daily log -> logs/daily/2026-12-07.md
+14:47:53  INFO        Dashboard written → logs/dashboard.md
+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|    ENTER [eq] ABT  Pullback50                                    $33.53|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] BLK  Pullback50                                    $33.53|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] COP  Pullback50                                    $33.53|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    SKIP [eq] HSIC  Pullback50                                     cap 3|
+|    SKIP [eq] IEX  Pullback50                                      cap 3|
+|    SKIP [eq] IFF  Pullback50                                      cap 3|
+|    SKIP [eq] IVZ  Pullback50                                      cap 3|
+|    SKIP [eq] IQV  Pullback50                                      cap 3|
+|    SKIP [eq] L  Pullback50                                        cap 3|
+|    SKIP [eq] MRK  Pullback50                                      cap 3|
+|    SKIP [eq] PFE  Pullback50                                      cap 3|
+|    SKIP [eq] SWKS  Pullback50                                     cap 3|
+|    SKIP [eq] TROW  Pullback50                                     cap 3|
+|    SKIP [eq] TEL  Pullback50                                      cap 3|
+|    SKIP [eq] ASH  Pullback50                                      cap 3|
+|    SKIP [eq] BJ  Pullback50                                       cap 3|
+|    SKIP [eq] CRBG  Pullback50                                     cap 3|
+|    SKIP [eq] GME  Pullback50                                      cap 3|
+|    SKIP [eq] REXR  Pullback50                                     cap 3|
+|    SKIP [eq] PRI  Pullback50                                      cap 3|
+|    SKIP [eq] SWX  Pullback50                                      cap 3|
+|    SKIP [eq] SYNA  Pullback50                                     cap 3|
+|    SKIP [eq] TXNM  Pullback50                                     cap 3|
+|    SKIP [eq] UTHR  Pullback50                                     cap 3|
+
++========================================================================+
+|                         BUY FILL CONFIRMATION                          |
++========================================================================+
+|  Pending submits                                                      3|
++------------------------------------------------------------------------+
+|  ABT                                                  still unconfirmed|
+|  BLK                                                  still unconfirmed|
+|  COP                                                  still unconfirmed|
++========================================================================+
++========================================================================+
+
++========================================================================+
+|                           GTC STOP PLACEMENT                           |
++========================================================================+
+|  Waiting 5s for 3 buy submit(s) to settle...                           |
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             24|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  3 unconfirmed|
+|  Exits                                                                1|
+|  Open pos                                                             3|
+|  Equity                                                         $223.50|
+|  Cash                                                           $122.94|
++========================================================================+
