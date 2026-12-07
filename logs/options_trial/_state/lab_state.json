@@ -203,7 +203,18 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "ad142bc0-686f-442d-b539-144543b17c2e",
+      "lot_id": "f5d37f34f338",
+      "bucket_id": 12,
+      "strategy_id": "S403",
+      "occ_symbol": "AMZN261209C00270000",
+      "qty": 1,
+      "reason": "stop_loss (-56.5%)",
+      "submitted": "2026-12-07T14:37:06"
+    }
+  ],
   "bucket_open_premium": {
     "b91": 20.0,
     "b90": 72.0,
