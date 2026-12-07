@@ -1,0 +1,28 @@
+20:31:55  INFO      Mode: evening_prep
+20:31:55  INFO        Universe cache hit: 903 tickers (tickers_2026-12-07.json)
+20:31:56  INFO        [prep_universe] 40/903 (40 valid)
+20:31:57  INFO        [prep_universe] 80/903 (80 valid)
+20:31:58  INFO        [prep_universe] 120/903 (120 valid)
+20:31:59  INFO        [prep_universe] 160/903 (160 valid)
+20:32:01  INFO        [prep_universe] 200/903 (199 valid)
+20:32:11  INFO        [prep_universe] 240/903 (238 valid)
+20:32:21  INFO        [prep_universe] 280/903 (278 valid)
+20:32:33  INFO        [prep_universe] 320/903 (318 valid)
+20:32:46  INFO        [prep_universe] 360/903 (358 valid)
+20:32:56  INFO        [prep_universe] 400/903 (398 valid)
+20:33:09  INFO        [prep_universe] 440/903 (438 valid)
+20:33:22  INFO        [prep_universe] 480/903 (477 valid)
+20:33:32  INFO        [prep_universe] 520/903 (517 valid)
+20:33:45  INFO        [prep_universe] 560/903 (557 valid)
+20:33:58  INFO        [prep_universe] 600/903 (597 valid)
+20:34:08  INFO        [prep_universe] 640/903 (637 valid)
+20:34:21  INFO        [prep_universe] 680/903 (677 valid)
+20:34:34  INFO        [prep_universe] 720/903 (717 valid)
+20:34:44  INFO        [prep_universe] 760/903 (757 valid)
+20:34:57  INFO        [prep_universe] 800/903 (797 valid)
+20:35:10  INFO        [prep_universe] 840/903 (836 valid)
+20:35:17  ERROR     HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TXCP[35]"}}}
+20:35:17  ERROR     $TXCP[35]: possibly delisted; no timezone found
+20:35:17  ERROR     
+1 Failed download:
+20:35:17  ERROR     ['TXCP[35]']: possibly delisted; no timezone found
