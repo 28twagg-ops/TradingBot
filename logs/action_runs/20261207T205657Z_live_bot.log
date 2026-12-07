@@ -1,0 +1,166 @@
+20:56:58  INFO      Mode: scan
+20:56:59  INFO        [positions] 2/2 (2 valid)
+20:57:00  INFO        BUY  SNDK  $33.43  [MomReversal]  id=713f52b3-ecec-46f5-a556-80282793ab1d
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:56 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $222.89|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-07|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $222.89|
+|  Cash                                                           $156.04|
+|  Reserve                                          $11.14  (always kept)|
+|  Stocks~  $66.83 / $167.17  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                    $100.33  (new stock buys)|
+|  Trade size             $33.43  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (2 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  SNDK     MomReversal     $33.48     $90.61   $90.77   +0.2%   $+0.06  |
+|  XYZ      Pullback50      $33.36     $77.91   $77.76   -0.2%   $-0.06  |
+|                                                                        |
+|  Total invested                                                  $66.83|
+|  Total open P&L                                                  $-0.01|
+|  Buys today: 0  |  entry cap: 1  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                 no (positions changed)|
+|  Use cached sig~  yes (signals fresh (21.5m); positions refreshed live)|
+|  Cached signals                                                      11|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  XYZ  P&L -0.2%  $-0.06                                            HOLD|
+|  SNDK  P&L +0.2%  $+0.06                                           HOLD|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 0 | filled 0 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 2|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                          cached signals (signals fresh (21.5m))|
+|  Universe scanned in prep                                           903|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  11                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  ANET     Pullback50      eq     $190.33  51.5   -2.09   50MA bounce (+|
+|  XYZ      Pullback50      eq     $78.06   41.5   -1.10   50MA bounce (+|
+|  COIN     RSIRecovery     eq     $98.07   34.4   0.45    RSI 24.3→34.4 |
+|  SNDK     MomReversal     eq     $90.56   5.1    0.41    -94.5% drop/60|
+|  BRKR     Pullback50      eq     $60.12   49.0   -1.78   50MA bounce (+|
+|  CNO      Pullback50      eq     $55.66   40.3   -1.01   50MA bounce (+|
+|  GME      Pullback50      eq     $25.70   50.8   -0.39   50MA bounce (+|
+|  MAT      RSIRecovery     eq     $14.81   44.4   3.66    RSI 25.4→44.4 |
+|  PRI      Pullback50      eq     $282.73  31.4   -0.82   50MA bounce (-|
+|  SITM     RubberBand      eq     $129.47  27.9   0.90    RSI           |
+|  SSB      RubberBand      eq     $94.22   19.9   1.25    RSI           |
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|    ENTER [eq] SNDK  MomReversal                                  $33.43|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    SKIP [eq] ANET  Pullback50                                     cap 3|
+|    SKIP [eq] XYZ  Pullback50                                      cap 3|
+|    SKIP [eq] BRKR  Pullback50                                     cap 3|
+|    SKIP [eq] CNO  Pullback50                                      cap 3|
+|    SKIP [eq] GME  Pullback50                                      cap 3|
+|    SKIP [eq] PRI  Pullback50                                      cap 3|20:57:13  INFO        place_all_stops: checking 2 positions...
+20:57:13  INFO        STOP skipped SNDK: fractional (0.7370 shares) — software exit will handle it
+20:57:13  INFO        STOP skipped XYZ: fractional (0.4289 shares) — software exit will handle it
+20:57:13  INFO        place_eod_stops: updating 2 stops to current price...
+20:57:13  INFO        EOD stop skip SNDK: 0.7370 shares (fractional) — ext_exits will cover
+20:57:13  INFO        EOD stop skip XYZ: 0.4289 shares (fractional) — ext_exits will cover
+20:57:13  INFO        Daily log -> logs/daily/2026-12-07.md
+20:57:13  INFO        Dashboard written → logs/dashboard.md
+
+|    SKIP [eq] COIN  RSIRecovery                                    cap 3|
+|    SKIP [eq] MAT  RSIRecovery                                     cap 3|
+|    SKIP [eq] SITM  RubberBand                                     cap 3|
+|    SKIP [eq] SSB  RubberBand                                      cap 3|
+
++========================================================================+
+|                         BUY FILL CONFIRMATION                          |
++========================================================================+
+|  Pending submits                                                      1|
++------------------------------------------------------------------------+
+|  SNDK                                                 still unconfirmed|
++========================================================================+
++========================================================================+
+
++========================================================================+
+|                           GTC STOP PLACEMENT                           |
++========================================================================+
+|  Waiting 5s for 1 buy submit(s) to settle...                           |
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             11|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  1 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             2|
+|  Equity                                                         $222.86|
+|  Cash                                                           $122.62|
++========================================================================+
