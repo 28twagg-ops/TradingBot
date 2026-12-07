@@ -1,293 +1,293 @@
 {
   "mode_name": "morning",
-  "date": "2026-12-02",
+  "date": "2026-12-07",
   "month": 12,
-  "regime": "bull",
+  "regime": "correction",
   "positions_count": 1,
   "positions_snapshot": [
     {
-      "ticker": "AES",
-      "strategy": "Pullback50",
-      "dollar_amt": 34.371645,
-      "entry_price": 15.04585,
-      "current_price": 15.04,
-      "pnl_pct": -0.039,
-      "pnl_dollar": -0.01337
+      "ticker": "IDCC",
+      "strategy": "MomReversal",
+      "dollar_amt": 33.347531,
+      "entry_price": 267.918002,
+      "current_price": 265.2,
+      "pnl_pct": -1.014,
+      "pnl_dollar": -0.341774
     }
   ],
   "open_sell_orders": [],
   "scan_universe_count": 902,
   "exit_plan": [
     {
-      "ticker": "AES",
-      "why": "midline (-0.0%)"
+      "ticker": "IDCC",
+      "why": "stop_loss (-1.0%)"
     }
   ],
   "signals": [
     {
-      "ticker": "AME",
+      "ticker": "ABT",
       "strategy": "Pullback50",
-      "close": 242.42,
-      "rsi": 52.7,
-      "vol_z": -2.14,
+      "close": 105.13,
+      "rsi": 44.5,
+      "vol_z": -3.07,
+      "trigger": "50MA bounce (+0.6%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
+    },
+    {
+      "ticker": "BLK",
+      "strategy": "Pullback50",
+      "close": 1140.79,
+      "rsi": 36.0,
+      "vol_z": -2.54,
+      "trigger": "50MA bounce (+0.2%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
+    },
+    {
+      "ticker": "COP",
+      "strategy": "Pullback50",
+      "close": 138.61,
+      "rsi": 46.2,
+      "vol_z": -2.56,
       "trigger": "50MA bounce (+0.0%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
     },
     {
-      "ticker": "TECH",
+      "ticker": "HSIC",
       "strategy": "Pullback50",
-      "close": 72.99,
-      "rsi": 57.7,
-      "vol_z": 2.05,
-      "trigger": "50MA bounce (+0.5%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "TECH",
-      "strategy": "VWAP_Reclaim",
-      "close": 72.99,
-      "rsi": 57.7,
-      "vol_z": 2.05,
-      "trigger": "VWAP reclaim VZ=2.0",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "DAL",
-      "strategy": "Pullback50",
-      "close": 83.24,
-      "rsi": 32.2,
-      "vol_z": -2.44,
-      "trigger": "50MA bounce (+0.4%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "INCY",
-      "strategy": "Pullback50",
-      "close": 118.81,
-      "rsi": 42.9,
-      "vol_z": -2.49,
+      "close": 86.1,
+      "rsi": 52.8,
+      "vol_z": -2.7,
       "trigger": "50MA bounce (+0.8%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
     },
     {
-      "ticker": "JNJ",
+      "ticker": "IEX",
       "strategy": "Pullback50",
-      "close": 269.1,
-      "rsi": 39.0,
-      "vol_z": -2.71,
-      "trigger": "50MA bounce (+0.5%)",
+      "close": 235.0,
+      "rsi": 51.5,
+      "vol_z": -1.94,
+      "trigger": "50MA bounce (+0.8%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
+    },
+    {
+      "ticker": "IFF",
+      "strategy": "Pullback50",
+      "close": 85.84,
+      "rsi": 69.8,
+      "vol_z": -2.72,
+      "trigger": "50MA bounce (-0.4%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
+    },
+    {
+      "ticker": "IVZ",
+      "strategy": "Pullback50",
+      "close": 28.96,
+      "rsi": 53.0,
+      "vol_z": -2.63,
+      "trigger": "50MA bounce (+0.2%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
+    },
+    {
+      "ticker": "IQV",
+      "strategy": "Pullback50",
+      "close": 264.29,
+      "rsi": 49.6,
+      "vol_z": -2.87,
+      "trigger": "50MA bounce (+0.0%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
+    },
+    {
+      "ticker": "L",
+      "strategy": "Pullback50",
+      "close": 110.54,
+      "rsi": 43.8,
+      "vol_z": -1.52,
+      "trigger": "50MA bounce (+0.9%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
     },
     {
       "ticker": "MRK",
       "strategy": "Pullback50",
-      "close": 143.57,
-      "rsi": 44.3,
-      "vol_z": -1.74,
-      "trigger": "50MA bounce (-0.6%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "MCO",
-      "strategy": "Pullback50",
-      "close": 484.66,
-      "rsi": 32.3,
-      "vol_z": -2.57,
-      "trigger": "50MA bounce (+0.8%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "OKE",
-      "strategy": "Pullback50",
-      "close": 90.64,
-      "rsi": 57.9,
-      "vol_z": -2.39,
-      "trigger": "50MA bounce (+0.9%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "PLTR",
-      "strategy": "Pullback50",
-      "close": 183.07,
-      "rsi": 57.0,
-      "vol_z": -2.06,
-      "trigger": "50MA bounce (+0.5%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "PFE",
-      "strategy": "Pullback50",
-      "close": 28.75,
-      "rsi": 41.6,
-      "vol_z": -2.54,
-      "trigger": "50MA bounce (-0.6%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "RVTY",
-      "strategy": "Pullback50",
-      "close": 153.71,
-      "rsi": 44.2,
-      "vol_z": -2.06,
-      "trigger": "50MA bounce (-0.4%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "SWKS",
-      "strategy": "Pullback50",
-      "close": 83.59,
-      "rsi": 44.1,
+      "close": 144.5,
+      "rsi": 50.1,
       "vol_z": -1.71,
       "trigger": "50MA bounce (+0.2%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
+    },
+    {
+      "ticker": "PFE",
+      "strategy": "Pullback50",
+      "close": 29.02,
+      "rsi": 51.9,
+      "vol_z": -2.65,
+      "trigger": "50MA bounce (+0.3%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
+    },
+    {
+      "ticker": "SWKS",
+      "strategy": "Pullback50",
+      "close": 82.45,
+      "rsi": 45.0,
+      "vol_z": -2.01,
+      "trigger": "50MA bounce (-0.5%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
     },
     {
       "ticker": "TROW",
       "strategy": "Pullback50",
-      "close": 105.19,
-      "rsi": 39.1,
-      "vol_z": -2.58,
-      "trigger": "50MA bounce (+0.1%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "TMO",
-      "strategy": "Pullback50",
-      "close": 681.03,
-      "rsi": 34.7,
-      "vol_z": -3.11,
-      "trigger": "50MA bounce (-0.4%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "VRTX",
-      "strategy": "Pullback50",
-      "close": 527.67,
+      "close": 104.87,
       "rsi": 43.2,
-      "vol_z": -2.39,
-      "trigger": "50MA bounce (+0.3%)",
+      "vol_z": -2.51,
+      "trigger": "50MA bounce (-0.2%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
     },
     {
-      "ticker": "BIO",
+      "ticker": "TEL",
       "strategy": "Pullback50",
-      "close": 366.68,
-      "rsi": 38.4,
-      "vol_z": -1.87,
-      "trigger": "50MA bounce (-0.9%)",
+      "close": 213.15,
+      "rsi": 49.8,
+      "vol_z": -1.93,
+      "trigger": "50MA bounce (-0.8%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
     },
     {
-      "ticker": "CACI",
+      "ticker": "ASH",
       "strategy": "Pullback50",
-      "close": 630.48,
-      "rsi": 42.3,
-      "vol_z": 0.05,
-      "trigger": "50MA bounce (+0.9%)",
+      "close": 72.65,
+      "rsi": 39.3,
+      "vol_z": -0.91,
+      "trigger": "50MA bounce (+0.2%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
+    },
+    {
+      "ticker": "BJ",
+      "strategy": "Pullback50",
+      "close": 104.02,
+      "rsi": 34.3,
+      "vol_z": -1.57,
+      "trigger": "50MA bounce (+0.4%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
+    },
+    {
+      "ticker": "CRBG",
+      "strategy": "Pullback50",
+      "close": 34.74,
+      "rsi": 43.4,
+      "vol_z": -2.48,
+      "trigger": "50MA bounce (-0.1%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
     },
     {
       "ticker": "GME",
       "strategy": "Pullback50",
-      "close": 25.64,
-      "rsi": 50.8,
-      "vol_z": -1.83,
-      "trigger": "50MA bounce (+0.8%)",
+      "close": 25.37,
+      "rsi": 47.9,
+      "vol_z": -1.68,
+      "trigger": "50MA bounce (-0.5%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
     },
     {
-      "ticker": "OVV",
+      "ticker": "REXR",
       "strategy": "Pullback50",
-      "close": 64.31,
-      "rsi": 53.4,
-      "vol_z": -2.45,
-      "trigger": "50MA bounce (+0.1%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
-      "ticker": "PR",
-      "strategy": "Pullback50",
-      "close": 22.76,
-      "rsi": 54.5,
-      "vol_z": -2.03,
+      "close": 37.02,
+      "rsi": 45.6,
+      "vol_z": -2.46,
       "trigger": "50MA bounce (-0.4%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
     },
     {
-      "ticker": "SEIC",
+      "ticker": "PRI",
       "strategy": "Pullback50",
-      "close": 105.25,
-      "rsi": 34.9,
-      "vol_z": -2.8,
-      "trigger": "50MA bounce (+0.3%)",
+      "close": 284.64,
+      "rsi": 35.0,
+      "vol_z": -2.09,
+      "trigger": "50MA bounce (+0.0%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
     },
     {
-      "ticker": "SHC",
+      "ticker": "SWX",
       "strategy": "Pullback50",
-      "close": 17.27,
-      "rsi": 60.5,
-      "vol_z": -2.46,
-      "trigger": "50MA bounce (-0.6%)",
+      "close": 89.44,
+      "rsi": 37.9,
+      "vol_z": -2.83,
+      "trigger": "50MA bounce (+0.9%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
+    },
+    {
+      "ticker": "SYNA",
+      "strategy": "Pullback50",
+      "close": 115.52,
+      "rsi": 37.3,
+      "vol_z": -1.99,
+      "trigger": "50MA bounce (-0.7%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
     },
     {
       "ticker": "TXNM",
       "strategy": "Pullback50",
-      "close": 59.09,
-      "rsi": 66.2,
-      "vol_z": -1.38,
-      "trigger": "50MA bounce (+0.8%)",
+      "close": 59.23,
+      "rsi": 64.9,
+      "vol_z": -1.29,
+      "trigger": "50MA bounce (+1.0%)",
       "seasonal": false,
       "month": 12,
-      "regime": "bull"
+      "regime": "correction"
+    },
+    {
+      "ticker": "UTHR",
+      "strategy": "Pullback50",
+      "close": 561.33,
+      "rsi": 41.8,
+      "vol_z": -2.13,
+      "trigger": "50MA bounce (-0.7%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "correction"
     }
   ],
-  "saved_at_utc": "2026-12-02T14:35:40Z"
+  "saved_at_utc": "2026-12-07T14:35:40Z"
 }

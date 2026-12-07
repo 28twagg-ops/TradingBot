@@ -1,0 +1,27 @@
+14:32:02  INFO      Mode: morning_prep
+14:32:03  INFO        [prep_positions] 1/1 (1 valid)
+14:32:03  INFO      Fetching tickers (universe=both)...
+14:32:04  INFO        S&P 500: 503
+14:32:04  INFO        MidCap 400: 400
+14:32:04  INFO        Total: 903 tickers
+14:32:05  INFO        [prep_universe] 40/902 (40 valid)
+14:32:06  INFO        [prep_universe] 80/902 (80 valid)
+14:32:08  INFO        [prep_universe] 120/902 (120 valid)
+14:32:09  INFO        [prep_universe] 160/902 (160 valid)
+14:32:10  INFO        [prep_universe] 200/902 (199 valid)
+14:32:17  INFO        [prep_universe] 240/902 (238 valid)
+14:32:30  INFO        [prep_universe] 280/902 (278 valid)
+14:32:41  INFO        [prep_universe] 320/902 (318 valid)
+14:32:54  INFO        [prep_universe] 360/902 (358 valid)
+14:33:07  INFO        [prep_universe] 400/902 (398 valid)
+14:33:17  INFO        [prep_universe] 440/902 (438 valid)
+14:33:31  INFO        [prep_universe] 480/902 (477 valid)
+14:33:41  INFO        [prep_universe] 520/902 (517 valid)
+14:33:54  INFO        [prep_universe] 560/902 (557 valid)
+14:34:04  INFO        [prep_universe] 600/902 (597 valid)
+14:34:18  INFO        [prep_universe] 640/902 (637 valid)
+14:34:31  INFO        [prep_universe] 680/902 (677 valid)
+14:34:41  INFO        [prep_universe] 720/902 (717 valid)
+14:34:54  INFO        [prep_universe] 760/902 (757 valid)
+14:35:07  INFO        [prep_universe] 800/902 (797 valid)
+14:35:18  INFO        [prep_universe] 840/902 (836 valid)
