@@ -6,7 +6,7 @@ S357,GapDown_21DTE,21d,watch,fat left tail (p10 < -45%),65,37,25,12,23.73,52.94,
 S166,GapDown strong call,3d ATM strong,watch,fat left tail (p10 < -45%),72,29,15,14,41.73,52.27,-72.65,-50.79,140.29,799.0,18,139,1,1,16,20.7
 S403,Any_MA50_Touch,3d,watch,fat left tail (p10 < -45%),174,88,52,36,37.44,50.44,-65.13,-50.3,151.09,1294.0,36,129,2,1,30,13.6
 S397,GapDown_ITM1,3d,watch,fat left tail (p10 < -45%),190,68,37,31,18.16,42.0,-67.86,-52.44,114.94,886.0,35,129,2,2,22,13.2
-S362,RubberBand_3DTE,3d,watch,fat left tail (p10 < -45%),158,78,45,33,92.13,24.56,-69.14,-51.42,302.86,1252.0,32,129,1,2,24,16.7
+S362,RubberBand_3DTE,3d,watch,fat left tail (p10 < -45%),159,78,45,33,92.13,24.56,-69.14,-51.42,302.86,1252.0,32,129,2,2,24,16.7
 S218,BB_Lower_Touch,3d ATM BB lower touch,watch,fat left tail (p10 < -45%),225,109,55,54,36.11,22.22,-71.43,-50.0,146.0,1086.0,25,133,0,0,19,27.5
 S169,BB Squeeze Breakout call 3 DTE,3d ATM BB squeeze,watch,insufficient sample (<8 exits),0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0,,0,0,0,0.0
 S170,Golden Pocket call 3 DTE,3d ATM golden pocket,watch,insufficient sample (<8 exits),0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0,,0,0,0,0.0

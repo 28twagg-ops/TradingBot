@@ -240,6 +240,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-07T15:13:22.702993+00:00",
       "entry_order_id": "4ba5e188-edd9-45ac-9eaa-7cc12be4dece"
+    },
+    {
+      "lot_id": "a92bd8e7b5ac",
+      "bucket_id": 19,
+      "profile_name": "lab0019_s362_w2_1005_1045_r1",
+      "strategy_id": "S362",
+      "occ_symbol": "FSLY261211C00020000",
+      "underlying": "FSLY",
+      "qty": 1,
+      "entry_cost": 50.0,
+      "entry_price": 0.5,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-07T15:21:59.344270+00:00",
+      "entry_order_id": "a6aa1de9-3756-412f-8064-b16ebccd8de2"
     }
   ],
   "pending_orders": [
@@ -274,22 +294,6 @@
       "buy_offset": -0.01,
       "take_profit": 0.75,
       "stop_loss": -0.75
-    },
-    {
-      "order_id": "a6aa1de9-3756-412f-8064-b16ebccd8de2",
-      "bucket_id": 19,
-      "strategy_id": "S362",
-      "occ_symbol": "FSLY261211C00020000",
-      "underlying": "FSLY",
-      "qty": 1,
-      "limit": 0.52,
-      "profile_name": "lab0019_s362_w2_1005_1045_r1",
-      "submitted": "2026-12-07",
-      "detail": "RB gap -1.7% reclaim",
-      "spread_frac": 0.2083333333333334,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
     }
   ],
   "pending_exits": [],
@@ -305,7 +309,8 @@
     "b66": 45.0,
     "b51": 61.0,
     "b17": 7.000000000000001,
-    "b62": 69.0
+    "b62": 69.0,
+    "b19": 50.0
   },
   "session_date": "2026-12-07",
   "entries_locked": [
@@ -762,7 +767,8 @@
     "bab10ab8-e757-46a8-ab40-6513556b10ee",
     "bfca56ee-1ba1-4ad7-a580-a958a665ce5f",
     "4ba5e188-edd9-45ac-9eaa-7cc12be4dece",
-    "d304c40b-f608-4e74-9d70-a0af3a8af096"
+    "d304c40b-f608-4e74-9d70-a0af3a8af096",
+    "a6aa1de9-3756-412f-8064-b16ebccd8de2"
   ],
   "submitted_today": 15,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
