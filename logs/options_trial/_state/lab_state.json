@@ -42,26 +42,6 @@
       "entry_order_id": "eb9d6c91-46bf-4ae5-97c1-fb588e067b6c"
     },
     {
-      "lot_id": "78612a868159",
-      "bucket_id": 6,
-      "profile_name": "lab0006_s210_w2_1005_1045_r1",
-      "strategy_id": "S210",
-      "occ_symbol": "CVNA261211C00080000",
-      "underlying": "CVNA",
-      "qty": 1,
-      "entry_cost": 53.0,
-      "entry_price": 0.53,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-07T15:08:28.023948+00:00",
-      "entry_order_id": "3c5104e9-bafd-4d3d-9146-a0507e35de57"
-    },
-    {
       "lot_id": "f5d37f34f338",
       "bucket_id": 12,
       "profile_name": "lab0012_s403_w2_1005_1045_r1",
@@ -223,22 +203,10 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "c8ba724d-976d-4ce3-a3f4-91e80d2659a3",
-      "lot_id": "78612a868159",
-      "bucket_id": 6,
-      "strategy_id": "S210",
-      "occ_symbol": "CVNA261211C00080000",
-      "qty": 1,
-      "reason": "stop_loss (-54.7%)",
-      "submitted": "2026-12-07T14:06:56"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
     "b91": 20.0,
     "b90": 72.0,
-    "b6": 53.0,
     "b12": 23.0,
     "b64": 50.0,
     "b50": 45.0,
@@ -710,7 +678,8 @@
     "1dcb7bad-3a22-4bbf-98e5-54969745dc9f",
     "ff3009e9-2f5a-414e-959c-f3774b66e769",
     "db1f5d01-9dc3-4a87-99c4-0dbb7900c079",
-    "b17143e8-48e9-4f7a-89d6-6419e5b808bf"
+    "b17143e8-48e9-4f7a-89d6-6419e5b808bf",
+    "c8ba724d-976d-4ce3-a3f4-91e80d2659a3"
   ],
   "submitted_today": 15,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
