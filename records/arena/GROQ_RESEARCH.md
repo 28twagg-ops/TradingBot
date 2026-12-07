@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-07T03:37Z | S01a | BTC-USD hourly price reversion to VWAP | 35c1eefb683f49 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-07T03:37Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-07T03:36Z | S05b | BTC-USD hourly trend persistence after breakout | 07b85395b048aa | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-07T03:35Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 5bb492809e9787 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-07T03:35Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 2a70735524273f | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-07T01:19Z | S02c | BTC-USD hourly trend persistence after large pos | 0a804d65fd4858 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-07T01:18Z | S07c | Hourly trend persistence in BTC-USD | c18407f284da58 | HOLD |
 | 2026-12-07T01:17Z | S10c | ETH-USD hourly mean reversion after 2% breakout | f22293e7a30aa8 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-06T12:35Z | S07c | Hourly trend persistence in BTC-USD | 267d025bdd3528 | HOLD |
 | 2026-12-06T12:34Z | S10c | ETH-USD hourly mean reversion after 3% breakout | 0951f02f24a691 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-06T07:30Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-06T07:30Z | S04a | gap_down_quality | 36623955e67586 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-06T07:29Z | S01a | BTC-USD hourly trend persistence | f2e11e13510c87 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-06T07:28Z | S08a | BTC-USD hourly momentum | 9f357c7436c49a | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-06T07:28Z | S05b | BTC-USD hourly opening range breakout false sign | 599dc4819a377a | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-06T03:22Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 5eac943cabdf53 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
