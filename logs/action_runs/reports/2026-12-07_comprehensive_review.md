@@ -13839,3 +13839,70 @@ Wrote /home/runner/work/TradingBot/TradingBot/logs/rubber_band_report.md
 ```
 
 ---
+
+## Run 20261207T203744Z
+
+- UTC timestamp: `20261207T203744Z`
+- GitHub run: [#17824](https://github.com/28twagg-ops/TradingBot/actions/runs/47913071161)
+- Run id: `47913071161`
+- Live bot: exit=`0`, duration=`0s`
+- Live options: exit=`0`, duration=`0s`
+- Paper options: exit=`0`, duration=`0s`
+- Full logs: `logs/action_runs/20261207T203744Z_live_bot.log`, `logs/action_runs/20261207T203744Z_live_options.log`, `logs/action_runs/20261207T203744Z_options_bot.log`
+
+
+### Options data quality (CLEAN vs TAINTED vs KEEP-only)
+
+| Slice | n | Win% | Med% | Avg% | $ |
+|---|---:|---:|---:|---:|---:|
+| CLEAN | 1978 | 48.4 | -27.6 | +33.6 | $+21,045 |
+| TAINTED | 2214 | 29.4 | -44.4 | +4.8 | $-15,906 |
+| KEEP-only | 1029 | 58.9 | +50.9 | +46.4 | $+14,960 |
+| KEEP-only recent | 844 | 57.7 | +52.6 | +50.0 | $+11,451 |
+
+- KEEP strategies (23): S163, S164, S166, S167, S168, S173, S174, S210, S350, S352, S356, S357, S359, S361, S362, S364, S365, S396, S397, S403, S404, S406, S410
+- KILL strategies (24): ORPHAN, S202, S203, S207, S211, S212, S216, S217, S218, S351, S353, S354, S355, S360, S363, S366, S398, S399, S401, S405, S407, S408, S430, S432
+- Note: KILL/KEEP are advisory - all strategies still trade for ~1 week observation.
+
+- Options structured summary (latest JSON):
+```json
+{"ts_et":"2026-12-07T15:26:54.353292-05:00","date":"2026-12-07","mode":"manage-only","header":"manage-only (past entry window)","elapsed_s":3.0,"phases_s":{"reconcile":0.11,"cancel":0.05,"manage":2.23,"protective_stops":0.17},"signals":0,"placed":0,"equity":991157.71,"open_positions":10,"pending_orders":0,"open_lots":9,"submitted_today":15,"filled_today":15,"unattributed_contracts":0,"top_signals":[],"github_run":"17822","github_run_id":"47911132221","status":"ok","data_quality":{"clean":{"n":1978,"win":48.43,"med":-27.62,"avg":33.6,"pnl":21044.83},"tainted":{"n":2214,"win":29.36,"med":-44.44,"avg":4.82,"pnl":-15906.28},"keep_only":{"n":1029,"win":58.89,"med":50.85,"avg":46.4,"pnl":14960.45},"keep_only_recent":{"n":844,"win":57.7,"med":52.56,"avg":49.95,"pnl":11451.0},"keep_strategies":["S163","S164","S166","S167","S168","S173","S174","S210","S350","S352","S356","S357","S359","S361","S362","S364","S365","S396","S397","S403","S404","S406","S410"],"kill_strategies":["ORPHAN","S202","S203","S207","S211","S212","S216","S217","S218","S351","S353","S354","S355","S360","S363","S366","S398","S399","S401","S405","S407","S408","S430","S432"]}}
+```
+
+### Live bot (tail)
+
+```text
+20:37:45  INFO      Mode: evening_prep
+20:37:46  INFO        Universe cache hit: 903 tickers (tickers_2026-12-07.json)
+20:37:47  INFO        [prep_universe] 40/903 (40 valid)
+20:37:48  INFO        [prep_universe] 80/903 (80 valid)
+20:37:49  INFO        [prep_universe] 120/903 (120 valid)
+20:37:50  INFO        [prep_universe] 160/903 (160 valid)
+20:37:51  INFO        [prep_universe] 200/903 (199 valid)
+20:37:58  INFO        [prep_universe] 240/903 (238 valid)
+20:38:11  INFO        [prep_universe] 280/903 (278 valid)
+20:38:24  INFO        [prep_universe] 320/903 (318 valid)
+20:38:34  INFO        [prep_universe] 360/903 (358 valid)
+20:38:47  INFO        [prep_universe] 400/903 (398 valid)
+20:39:00  INFO        [prep_universe] 440/903 (438 valid)
+20:39:10  INFO        [prep_universe] 480/903 (477 valid)
+20:39:23  INFO        [prep_universe] 520/903 (517 valid)
+20:39:36  INFO        [prep_universe] 560/903 (557 valid)
+20:39:46  INFO        [prep_universe] 600/903 (597 valid)
+20:39:59  INFO        [prep_universe] 640/903 (637 valid)
+20:40:12  INFO        [prep_universe] 680/903 (677 valid)
+```
+
+### Live options micro (tail)
+
+```text
+
+```
+
+### Paper options bot (tail)
+
+```text
+
+```
+
+---
