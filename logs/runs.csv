@@ -14928,3 +14928,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-07 21:06:48,ext_exits,correction,222.78,122.62,0,0,0,2,SNDK|XYZ,both
 2026-12-07 21:11:46,ext_exits,correction,222.87,122.62,0,0,0,2,SNDK|XYZ,both
 2026-12-07 21:17:01,ext_exits,correction,222.6,189.03,0,0,0,1,XYZ,both
+2026-12-07 21:22:11,ext_exits,correction,222.6,189.03,0,0,0,1,XYZ,both
