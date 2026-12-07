@@ -122,26 +122,6 @@
       "entry_order_id": "7b82a9ea-465e-4b48-8e95-bbede8811028"
     },
     {
-      "lot_id": "1a25e4e9a719",
-      "bucket_id": 52,
-      "profile_name": "lab0052_s406_w2_1005_1045_r1",
-      "strategy_id": "S406",
-      "occ_symbol": "NVDA261209C00146000",
-      "underlying": "NVDA",
-      "qty": 1,
-      "entry_cost": 57.99999999999999,
-      "entry_price": 0.58,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-07T15:08:28.043763+00:00",
-      "entry_order_id": "722688be-1274-4600-95e6-a4dd62e51fad"
-    },
-    {
       "lot_id": "350cb4ff10fb",
       "bucket_id": 51,
       "profile_name": "lab0051_s404_w2_1005_1045_r1",
@@ -243,18 +223,7 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "b17143e8-48e9-4f7a-89d6-6419e5b808bf",
-      "lot_id": "1a25e4e9a719",
-      "bucket_id": 52,
-      "strategy_id": "S406",
-      "occ_symbol": "NVDA261209C00146000",
-      "qty": 1,
-      "reason": "stop_loss (-50.0%)",
-      "submitted": "2026-12-07T13:52:02"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
     "b91": 20.0,
     "b90": 72.0,
@@ -262,7 +231,6 @@
     "b12": 23.0,
     "b64": 50.0,
     "b50": 45.0,
-    "b52": 57.99999999999999,
     "b51": 61.0,
     "b62": 69.0,
     "b19": 50.0,
@@ -730,7 +698,8 @@
     "c4bab441-319a-4a35-a251-beb85d0067d5",
     "1dcb7bad-3a22-4bbf-98e5-54969745dc9f",
     "ff3009e9-2f5a-414e-959c-f3774b66e769",
-    "db1f5d01-9dc3-4a87-99c4-0dbb7900c079"
+    "db1f5d01-9dc3-4a87-99c4-0dbb7900c079",
+    "b17143e8-48e9-4f7a-89d6-6419e5b808bf"
   ],
   "submitted_today": 15,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
