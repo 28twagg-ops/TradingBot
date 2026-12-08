@@ -68,3 +68,4 @@ ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,co
 2026-12-03 15:03:56.190949+00:00,entry,91,s406_only,S406,d160f0343e50,NVDA,NVDA261207C00162500,1,0.7,0.69,69.0,,,,-0.01,,0.5,-0.4,0.08823529411764698,RB gap -3.7% reclaim,85696ccf-8089-40f2-80b2-3e0ad97a1253
 2026-12-03 16:02:18.449037+00:00,exit,91,s406_only,S406,d160f0343e50,NVDA,NVDA261207C00162500,1,,1.06,69.0,53.62,37.0,take_profit (+52.2%),,-0.01,0.5,-0.4,,,cd8f609a-4db2-4326-9127-d8d241ef4963
 2026-12-04 15:44:59.179815+00:00,entry,91,s406_only,S406,5956ab573211,MSFT,MSFT261207C00475000,1,0.2,0.2,20.0,,,,-0.01,,0.5,-0.4,0.04878048780487795,RB gap -2.0% reclaim,82ac6660-ad1c-4e6d-b073-e34e141cb5ae
+2026-12-08T14:02:12Z,reconcile,91,s406_only,S406,5956ab573211,MSFT,MSFT261207C00475000,0,,,20.0,,,missing_from_broker,,,0.5,-0.4,,lot closed outside of bot; no sell fill found,

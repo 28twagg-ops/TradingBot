@@ -14972,3 +14972,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-08 00:46:48,ext_exits,correction,222.46,189.03,0,0,0,1,XYZ,both
 2026-12-08 00:52:02,ext_exits,correction,222.46,189.03,0,0,0,1,XYZ,both
 2026-12-08 00:56:48,ext_exits,correction,222.46,189.03,0,0,0,1,XYZ,both
+2026-12-08 14:02:11,summary,correction,222.57,189.03,0,0,0,1,XYZ,both
