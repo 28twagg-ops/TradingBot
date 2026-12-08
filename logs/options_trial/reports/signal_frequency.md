@@ -1,6 +1,6 @@
 # Options signal frequency
 
-_Generated 2026-12-08T10:03:09.880623_
+_Generated 2026-12-08T10:08:29.173038_
 
 Headline counts are **unique (strategy, underlying, date)** from `ENTRY` lines in `logs/options_trial/runs/*.log`.
 Raw log-line counts (multi-bucket duplicates) are shown below for debug.
@@ -73,17 +73,18 @@ Raw log-line counts (multi-bucket duplicates) are shown below for debug.
 | 2026-12-03 |    1 |    1 |    0 |    0 |    1 |    1 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     4 |
 | 2026-12-04 |    1 |    1 |    0 |    1 |    1 |    1 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     5 |
 | 2026-12-07 |    0 |    1 |    0 |    0 |    1 |    1 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     3 |
+| 2026-12-08 |    1 |    1 |    0 |    0 |    1 |    1 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     4 |
 
 ## Per-strategy summary (unique underlyings)
 
 | Strategy | Unique entries | Active days | Avg unique / active day | Est. active days to n=30 exits* |
 |----------|---------------:|------------:|------------------------:|--------------------------------|
-| S163 | 52 | 47 | 1.1 | 0 (proxy already >=30 exits) |
-| S164 | 61 | 51 | 1.2 | 0 (proxy already >=30 exits) |
+| S163 | 53 | 48 | 1.1 | 0 (proxy already >=30 exits) |
+| S164 | 62 | 52 | 1.2 | 0 (proxy already >=30 exits) |
 | S165 | 36 | 23 | 1.6 | ~24 active signal-days |
 | S166 | 30 | 29 | 1.0 | ~37 active signal-days |
-| S167 | 52 | 43 | 1.2 | 0 (proxy already >=30 exits) |
-| S168 | 51 | 43 | 1.2 | 0 (proxy already >=30 exits) |
+| S167 | 53 | 44 | 1.2 | 0 (proxy already >=30 exits) |
+| S168 | 52 | 44 | 1.2 | 0 (proxy already >=30 exits) |
 | S169 | 0 | 0 | 0.0 | inf (no unique entries yet) |
 | S170 | 0 | 0 | 0.0 | inf (no unique entries yet) |
 | S171 | 0 | 0 | 0.0 | inf (no unique entries yet) |
@@ -99,7 +100,7 @@ Raw log-line counts (multi-bucket duplicates) are shown below for debug.
 | Window | S163 | S164 | S165 | S166 | S167 | S168 | S169 | S170 | S171 | S172 | S175 | S173 | S174 | Total |
 |--------|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|------:|
 | w1     |    8 |    7 |   11 |    4 |    7 |    7 |    0 |    0 |    0 |    0 |    0 |    7 |    1 |    52 |
-| w2     |   43 |   50 |   17 |   27 |   42 |   42 |    0 |    0 |    0 |    0 |    0 |    6 |    3 |   230 |
+| w2     |   44 |   51 |   17 |   27 |   43 |   43 |    0 |    0 |    0 |    0 |    0 |    6 |    3 |   234 |
 | w3     |   12 |   13 |   19 |    6 |   12 |    9 |    0 |    0 |    0 |    0 |    0 |    7 |    4 |    82 |
 | w4     |    7 |    6 |   12 |    3 |    7 |    8 |    0 |    0 |    0 |    0 |    0 |    6 |    3 |    52 |
 
@@ -109,12 +110,12 @@ Windows (ET): w1 09:28–10:05 · w2 10:05–10:45 · w3 10:45–11:20 · w4 11:
 
 | Strategy | Raw log lines (includes multi-bucket duplicates) | Unique underlying symbols |
 |----------|-------------------------------------------------:|--------------------------:|
-| S163 | 354 | 52 |
-| S164 | 410 | 61 |
+| S163 | 356 | 53 |
+| S164 | 411 | 62 |
 | S165 | 1761 | 36 |
 | S166 | 179 | 30 |
-| S167 | 376 | 52 |
-| S168 | 299 | 51 |
+| S167 | 378 | 53 |
+| S168 | 300 | 52 |
 | S169 | 0 | 0 |
 | S170 | 0 | 0 |
 | S171 | 0 | 0 |
@@ -193,6 +194,7 @@ Windows (ET): w1 09:28–10:05 · w2 10:05–10:45 · w3 10:45–11:20 · w4 11:
 | 2026-12-03 |    2 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
 | 2026-12-04 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
 | 2026-12-07 |    0 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     6 |
+| 2026-12-08 |    2 |    1 |    0 |    0 |    2 |    1 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     6 |
 
 ## Notes
 
