@@ -87,7 +87,7 @@ S404,GapDown_OTM2,3d,drop,non-positive median return,245,137,60,77,3.49,-39.06,-
 S430,DayTrader_ORB,3d,drop,non-positive median return,27,27,6,21,-19.07,-39.39,-44.65,-40.78,53.49,-241.0,26,53,0,0,16,18.5
 S405,GapDown_OTM3,3d,drop,manually paused — excluded from new entries & reflected P&L,115,56,19,37,-8.5,-42.86,-83.93,-65.2,103.47,-118.0,8,130,0,0,8,26.8
 S211,MA_Cross_21_50,3d ATM MA cross 21/50,drop,manually paused — excluded from new entries & reflected P&L,154,56,13,43,35.53,-43.65,-86.66,-54.73,95.51,-401.0,14,134,0,0,17,26.8
-S364,RubberBand_7DTE,7d,drop,non-positive median return,135,80,35,45,4.17,-44.23,-85.29,-57.67,81.53,-194.0,31,130,1,2,15,32.5
+S364,RubberBand_7DTE,7d,drop,non-positive median return,136,80,35,45,4.17,-44.23,-85.29,-57.67,81.53,-194.0,31,130,2,2,15,32.5
 S353,GapDown_3DTE,3d,drop,non-positive median return,116,45,19,26,61.44,-46.15,-82.61,-69.7,264.21,125.0,12,130,0,0,10,22.2
 S359,RubberBand_0DTE,0d,drop,non-positive median return,128,67,24,43,23.79,-47.06,-71.43,-53.96,125.72,-57.0,38,127,2,2,20,16.4
 S207,GapDown_AtSupport,3d ATM gap-support,drop,manually paused — excluded from new entries & reflected P&L,62,37,2,35,-38.6,-47.06,-63.64,-55.71,-6.06,-822.0,2,134,0,0,3,43.2
@@ -99,7 +99,7 @@ S217,RSI_25_Bounce,3d ATM RSI<25 bounce,drop,manually paused — excluded from n
 S351,GapDown_1DTE,1d,drop,manually paused — excluded from new entries & reflected P&L,213,75,28,47,31.61,-50.0,-75.68,-62.03,264.88,414.0,18,130,0,0,16,17.3
 S167,GapDown long call 3 DTE 1-OTM — P2C,3d 1-OTM,drop,non-positive median return,161,44,17,27,30.09,-50.0,-73.52,-59.68,164.21,132.0,31,140,3,3,20,18.2
 S399,GapDown_OTM1,3d,drop,non-positive median return,204,80,31,49,37.31,-50.72,-83.55,-66.67,141.0,-170.0,19,130,0,0,17,20.0
-S168,GapDown ATM 5-DTE — P2B arm,5d ATM,drop,non-positive median return,141,52,19,33,8.06,-50.88,-75.0,-54.97,186.2,-20.0,30,140,2,2,18,30.8
+S168,GapDown ATM 5-DTE — P2B arm,5d ATM,drop,non-positive median return,142,52,19,33,8.06,-50.88,-75.0,-54.97,186.2,-20.0,30,140,3,2,18,30.8
 S354,GapDown_5DTE,5d,drop,manually paused — excluded from new entries & reflected P&L,122,66,24,42,-3.04,-51.96,-84.87,-75.26,135.12,23.0,12,130,0,0,9,30.3
 S216,RSI_Oversold_Cross,3d ATM RSI x30,drop,manually paused — excluded from new entries & reflected P&L,183,70,14,56,-14.0,-51.97,-82.35,-70.0,66.98,-1020.0,16,134,0,0,18,22.9
 S203,GapUp_Fade,3d ATM gap-up fade (put),drop,manually paused — excluded from new entries & reflected P&L,112,40,4,36,-45.27,-55.91,-78.77,-67.43,-3.1,-797.0,8,134,0,0,8,35.0
