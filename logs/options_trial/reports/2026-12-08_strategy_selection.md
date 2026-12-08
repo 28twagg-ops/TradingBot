@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-08
 
-_Generated 2026-12-08T11:17:41.275944_
+_Generated 2026-12-08T11:22:44.094094_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-08T11:17:41.275944_
 
 ## Attribution health
 
-- Total exits: **4200**
+- Total exits: **4201**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **10.1%** (warn if >10%)
 - **ALERT:** orphan_rate > 10% — check client_order_id tagging / fill attribution before trusting strategy P&L.
@@ -91,8 +91,8 @@ _Generated 2026-12-08T11:17:41.275944_
 | S401 (Any_Gap_Down_Small) | 3d | drop | 135 | 49.6 | +0.00 | -84.10 | -51.33 | +230.91 | 130 | 0 | 0 | $+928.00 | 23.7% | non-positive median return |
 | S412 (RubberBand_OTM3) | 3d | drop | 68 | 44.1 | -3.57 | -58.23 | -50.00 | +125.40 | 130 | 0 | 0 | $+184.00 | 17.6% | non-positive median return |
 | S408 (RubberBand_ITM1) | 3d | drop | 67 | 43.3 | -6.25 | -81.48 | -59.63 | +573.13 | 127 | 0 | 0 | $+1,137.00 | 17.9% | manually paused — excluded from new entries & reflected P&L |
+| S406 (RubberBand_ITM3) | 3d | drop | 211 | 48.3 | -6.38 | -58.62 | -47.37 | +163.16 | 130 | 8 | 5 | $+2,958.00 | 12.8% | non-positive median return |
 | S210 (MA_Cross_8_21) | 3d ATM MA cross 8/21 | drop | 122 | 45.1 | -8.51 | -68.97 | -52.05 | +82.83 | 134 | 2 | 2 | $+10.00 | 15.6% | non-positive median return |
-| S406 (RubberBand_ITM3) | 3d | drop | 210 | 48.1 | -17.59 | -58.80 | -47.37 | +163.16 | 130 | 8 | 4 | $+2,938.00 | 12.9% | non-positive median return |
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 130 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |
 | S356 (GapDown_14DTE) | 14d | drop | 46 | 45.7 | -19.44 | -56.48 | -50.00 | +58.62 | 130 | 1 | 2 | $+360.00 | 43.5% | non-positive median return |
 | S365 (RubberBand_14DTE) | 14d | drop | 46 | 45.7 | -23.77 | -65.35 | -53.38 | +70.16 | 130 | 1 | 1 | $-104.00 | 30.4% | non-positive median return |
@@ -318,7 +318,7 @@ _Pipeline evaluation as of 2026-12-08. Auto-kill thresholds: median<-25% at n>=1
 | S403 | Any_MA50_Touch | 89 | +50.00% | 58% | INSUFFICIENT | 130 |
 | S404 | GapDown_OTM2 | 137 | -39.06% | 44% | INSUFFICIENT | 130 |
 | S405 | GapDown_OTM3 | 56 | -42.86% | 34% | INSUFFICIENT | 130 |
-| S406 | RubberBand_ITM3 | 210 | -17.59% | 48% | INSUFFICIENT | 130 |
+| S406 | RubberBand_ITM3 | 211 | -6.38% | 48% | INSUFFICIENT | 130 |
 | S407 | RubberBand_ITM2 | 38 | -47.73% | 29% | INSUFFICIENT | 130 |
 | S408 | RubberBand_ITM1 | 67 | -6.25% | 43% | INSUFFICIENT | 127 |
 | S409 | RubberBand_ATM | 3 | +79.17% | 100% | WATCH | 75 |
