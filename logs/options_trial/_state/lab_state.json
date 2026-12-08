@@ -140,6 +140,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-08T15:17:02.343333+00:00",
       "entry_order_id": "99e6c924-bcf3-47b9-9360-f42d0990b75a"
+    },
+    {
+      "lot_id": "6e3a83663070",
+      "bucket_id": 52,
+      "profile_name": "lab0052_s406_w2_1005_1045_r1",
+      "strategy_id": "S406",
+      "occ_symbol": "TSLA261211C00397500",
+      "underlying": "TSLA",
+      "qty": 1,
+      "entry_cost": 45.0,
+      "entry_price": 0.45,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-08T15:22:18.489824+00:00",
+      "entry_order_id": "3ddf9552-48d1-4360-a10c-75c3d89641b4"
     }
   ],
   "pending_orders": [
@@ -171,22 +191,6 @@
       "submitted": "2026-12-08",
       "detail": "gap -2.2%",
       "spread_frac": 0.03636363636363639,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
-    },
-    {
-      "order_id": "3ddf9552-48d1-4360-a10c-75c3d89641b4",
-      "bucket_id": 52,
-      "strategy_id": "S406",
-      "occ_symbol": "TSLA261211C00397500",
-      "underlying": "TSLA",
-      "qty": 1,
-      "limit": 0.45,
-      "profile_name": "lab0052_s406_w2_1005_1045_r1",
-      "submitted": "2026-12-08",
-      "detail": "RB gap -2.2% reclaim",
-      "spread_frac": 0.090909090909091,
       "buy_offset": -0.01,
       "take_profit": 0.75,
       "stop_loss": -0.75
@@ -243,7 +247,8 @@
     "b65": 26.0,
     "b62": 34.0,
     "b50": 72.0,
-    "b12": 30.0
+    "b12": 30.0,
+    "b52": 45.0
   },
   "session_date": "2026-12-08",
   "entries_locked": [
@@ -718,7 +723,8 @@
     "a55549ea-314e-4927-9aa5-52d320116f7a",
     "81ee54e9-f0ea-4509-b0f1-919a471d12d7",
     "27817e31-c33a-4a62-a8e6-f6bdb1270e80",
-    "99e6c924-bcf3-47b9-9360-f42d0990b75a"
+    "99e6c924-bcf3-47b9-9360-f42d0990b75a",
+    "3ddf9552-48d1-4360-a10c-75c3d89641b4"
   ],
   "submitted_today": 11,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
