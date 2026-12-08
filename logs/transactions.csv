@@ -1460,3 +1460,4 @@ timestamp,date,action,ticker,strategy,price,dollar_amount,pnl_pct,pnl_dollar,hol
 2026-12-07 15:57:17,2026-12-07,SELL,COP,Pullback50,137.75,33.28,-0.73,-0.24,0,stop_loss (-0.7%),correction,223.11
 2026-12-07 17:36:55,2026-12-07,SELL,BLK,Pullback50,1128.38,33.33,-0.56,-0.19,0,stop_loss (-0.6%),correction,222.86
 2026-12-07 20:52:34,2026-12-07,SELL,ANET,Pullback50,191.09,33.44,0.09,0.03,0,midline (+0.1%),correction,223.16
+2026-12-08 15:12:34,2026-12-08,SELL,HCA,Pullback50,467.96,33.24,-0.57,-0.19,0,stop_loss (-0.6%),correction,222.68
