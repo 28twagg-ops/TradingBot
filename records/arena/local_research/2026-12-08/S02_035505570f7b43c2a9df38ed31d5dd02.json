@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "035505570f7b43c2a9df38ed31d5dd02",
+  "worker": "S02",
+  "cycle": "2026-12-08T06:03Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S02",
+    "cycle": "2026-12-08T06:03Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly mean reversion after extreme negative return",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "cross_asset",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "2534e4ba6eac48",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "THERE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/there",
+        "snippet": "We can use there at the start of a clause as a type of indefinite subject. This means that we can put the actual subject at the end of the clause and so give it emphasis or focus (underlined below): …",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "There - The online virtual world that is your everyday hangout",
+        "url": "https://there.com/",
+        "snippet": "Fun is FREE, but don't miss out on the 1000's of amazing things to buy that make There, a place to DO fun things with friends. Dress up, race, explore, play cards, build, decorate and hang out.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to Use They're, There, and Their - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/how-to-use-theyre-there-their",
+        "snippet": "Their is the possessive pronoun that means “belonging to them,” as in \"their car is red\"; there is used to refer to a specific place or location as in \"get away from there\" and \"stop right there\"; they're is a contraction of \"they are,\" as ",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 132.434,
+      "load_seconds": 5.004,
+      "eval_count": 279,
+      "prompt_eval_count": 1743,
+      "tokens_per_second": 5.069,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 10.9,
+        "free_ram_gb": 7.58,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-08T06:03Z",
+    "id": "2534e4ba6eac48",
+    "topic": "BTC-USD hourly mean reversion after extreme negative return",
+    "hypothesis": "BTC-USD hourly returns below -5% are followed by mean reversion within the next 10 hours more than 50% of the time.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "cross_asset",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour when BTC-USD returns are below -5%, check whether the 10-hour return is positive (mean reversion) in at least 50% of cases, using only hourly close prices from public sources. If the result is less than 50%, the hypothesis is falsified.",
+    "source_search": {
+      "query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "THERE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/there",
+        "snippet": "We can use there at the start of a clause as a type of indefinite subject. This means that we can put the actual subject at the end of the clause and so give it emphasis or focus (underlined below): …",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "There - The online virtual world that is your everyday hangout",
+        "url": "https://there.com/",
+        "snippet": "Fun is FREE, but don't miss out on the 1000's of amazing things to buy that make There, a place to DO fun things with friends. Dress up, race, explore, play cards, build, decorate and hang out.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to Use They're, There, and Their - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/how-to-use-theyre-there-their",
+        "snippet": "Their is the possessive pronoun that means “belonging to them,” as in \"their car is red\"; there is used to refer to a specific place or location as in \"get away from there\" and \"stop right there\"; they're is a contraction of \"they are,\" as ",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "daily_bars",
+      "cross_asset",
+      "volume"
+    ],
+    "hypothesis_timeframe": "10 hours post-event",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
