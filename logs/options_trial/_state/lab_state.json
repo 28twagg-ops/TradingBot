@@ -160,26 +160,6 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-08T15:37:21.208974+00:00",
       "entry_order_id": "f2086578-9d10-41fe-af2c-df22624f6c90"
-    },
-    {
-      "lot_id": "bd6667a04ede",
-      "bucket_id": 66,
-      "profile_name": "lab0066_s164_w2_1005_1045_r1",
-      "strategy_id": "S164",
-      "occ_symbol": "TSLA261209C00390000",
-      "underlying": "TSLA",
-      "qty": 1,
-      "entry_cost": 11.0,
-      "entry_price": 0.11,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-08T15:52:14.094713+00:00",
-      "entry_order_id": "6d997a3d-3b7f-428b-81db-b930f3535b15"
     }
   ],
   "pending_orders": [],
@@ -203,8 +183,7 @@
     "b52": 45.0,
     "b20": 28.000000000000004,
     "b64": 55.00000000000001,
-    "b21": 45.0,
-    "b66": 11.0
+    "b21": 45.0
   },
   "session_date": "2026-12-08",
   "entries_locked": [
@@ -690,7 +669,8 @@
     "6d997a3d-3b7f-428b-81db-b930f3535b15",
     "a16f4e00-6faa-4337-9ce5-4d12d4e377b4",
     "6cfee44a-1d8e-41ed-a80f-6484f4d68b8e",
-    "bb9c18b7-8894-4a71-b7af-8205c0f98baf"
+    "bb9c18b7-8894-4a71-b7af-8205c0f98baf",
+    "ad0d3387-0ea7-470e-98f5-69987efd51d2"
   ],
   "submitted_today": 12,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
