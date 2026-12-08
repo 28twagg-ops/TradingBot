@@ -123,7 +123,18 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "8c836091-93f8-4cee-979f-d9460f6cdaf6",
+      "lot_id": "f7d9c124bd99",
+      "bucket_id": 64,
+      "strategy_id": "S168",
+      "occ_symbol": "TSLA261211C00395000",
+      "qty": 1,
+      "reason": "take_profit (+52.7%)",
+      "submitted": "2026-12-08T15:26:58"
+    }
+  ],
   "bucket_open_premium": {
     "b50": 72.0,
     "b12": 30.0,
