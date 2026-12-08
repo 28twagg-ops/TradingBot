@@ -1,0 +1,176 @@
+14:47:12  INFO      Mode: morning_scan
+14:47:13  INFO        BUY  AIG  $33.44  [Pullback50]  id=13effa83-99e1-49f1-a051-18133e7c801f
+14:47:13  INFO        BUY  HCA  $33.44  [Pullback50]  id=dfa829c0-cc51-47f4-b5ca-1cb6eaf27a09
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                      MORNING_SCAN|
+|  Time                                                         14:47 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $222.93|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-08|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $222.93|
+|  Cash                                                           $189.03|
+|  Reserve                                          $11.15  (always kept)|
+|  Stocks~  $33.90 / $167.20  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                    $133.29  (new stock buys)|
+|  Trade size             $33.44  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (1 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  XYZ      Pullback50      $33.90     $77.91   $79.04   +1.4%   $+0.48  |
+|                                                                        |
+|  Total invested                                                  $33.90|
+|  Total open P&L                                                  $+0.48|
+|  Buys today: 0  |  entry cap: 2  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           morning|
+|  File                                      logs/plans/morning_plan.json|
+|  Use cached plan                                    yes (fresh (11.3m))|
+|  Cached exits                                                         0|
+|  Cached signals                                                      17|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  XYZ  P&L +1.4%  $+0.48                                            HOLD|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 0 | filled 0 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 1|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                                                cached prep plan|
+|  Universe scanned in prep                                           902|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  17                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  AIG      Pullback50      eq     $79.09   40.2   -2.72   50MA bounce (-|
+|  HCA      Pullback50      eq     $473.06  40.4   -2.50   50MA bounce (+|
+|  IQV      Pullback50      eq     $264.89  58.1   -2.76   50MA bounce (+|
+|  JNJ      Pullback50      eq     $266.23  36.5   -2.49   50MA bounce (-|
+|  KDP      Pullback50      eq     $34.70   49.2   -1.49   50MA bounce (+|
+|  MRK      Pullback50      eq     $143.03  49.4   -1.76   50MA bounce (-|
+|  MET      Pullback50      eq     $99.15   41.4   -2.56   50MA bounce (-|
+|  PLTR     Pullback50      eq     $179.97  66.7   -2.35   50MA bounce (-|
+|  PFE      Pullback50      eq     $28.88   55.3   -2.90   50MA bounce (-|
+|  PNW      Pullback50      eq     $103.52  52.7   -2.67   50MA bounce (+|
+|  RJF      Pullback50      eq     $159.98  42.3   -2.52   50MA bounce (-|
+|  RMD      Pullback50      eq     $237.97  50.2   -2.52   50MA bounce (+|
+|  BIO      Pullback50      eq     $365.50  55.8   -1.73   50MA bounce (-|
+|  GME      Pullback50      eq     $25.66   52.6   -1.68   50MA bounce (+|
+|  HZN      Pullback50      eq     $78.89   43.5   -1.43   50MA bounce (-|
+|  JHX      Pullback50      eq     $27.16   54.0   -0.56   50MA bounce (+|
+|  SLAB     Pullback50      eq     $222.03  53.7   -2.00   50MA bounce (+|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|    ENTER [eq] AIG  Pullback50                                    $33.44|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] HCA  Pullback50                                    $33.44|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|14:47:35  INFO        place_all_stops: checking 3 positions...
+14:47:35  INFO        STOP skipped AIG: fractional (0.4250 shares) — software exit will handle it
+14:47:35  INFO        STOP skipped HCA: fractional (0.0710 shares) — software exit will handle it
+14:47:35  INFO        STOP skipped XYZ: fractional (0.4289 shares) — software exit will handle it
+14:47:36  INFO        Daily log -> logs/daily/2026-12-08.md
+14:47:36  INFO        Dashboard written → logs/dashboard.md
+
+|    SKIP [eq] IQV  Pullback50                                      cap 3|
+|    SKIP [eq] JNJ  Pullback50                                      cap 3|
+|    SKIP [eq] KDP  Pullback50                                      cap 3|
+|    SKIP [eq] MRK  Pullback50                                      cap 3|
+|    SKIP [eq] MET  Pullback50                                      cap 3|
+|    SKIP [eq] PLTR  Pullback50                                     cap 3|
+|    SKIP [eq] PFE  Pullback50                                      cap 3|
+|    SKIP [eq] PNW  Pullback50                                      cap 3|
+|    SKIP [eq] RJF  Pullback50                                      cap 3|
+|    SKIP [eq] RMD  Pullback50                                      cap 3|
+|    SKIP [eq] BIO  Pullback50                                      cap 3|
+|    SKIP [eq] GME  Pullback50                                      cap 3|
+|    SKIP [eq] HZN  Pullback50                                      cap 3|
+|    SKIP [eq] JHX  Pullback50                                      cap 3|
+|    SKIP [eq] SLAB  Pullback50                                     cap 3|
+
++========================================================================+
+|                         BUY FILL CONFIRMATION                          |
++========================================================================+
+|  Pending submits                                                      2|
++------------------------------------------------------------------------+
+|  AIG                                                  still unconfirmed|
+|  HCA                                                  still unconfirmed|
++========================================================================+
++========================================================================+
+
++========================================================================+
+|                           GTC STOP PLACEMENT                           |
++========================================================================+
+|  Waiting 5s for 2 buy submit(s) to settle...                           |
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             17|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  2 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             3|
+|  Equity                                                         $222.89|
+|  Cash                                                           $122.16|
++========================================================================+

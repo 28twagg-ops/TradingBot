@@ -80,31 +80,35 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-08T14:43:44.110348+00:00",
       "entry_order_id": "3fdade0a-1f1c-4494-b999-24d15157a364"
-    }
-  ],
-  "pending_orders": [
+    },
     {
-      "order_id": "a04313ac-49c5-47e4-a268-325073912d29",
+      "lot_id": "e19d40dcf3be",
       "bucket_id": 91,
+      "profile_name": "s406_only",
       "strategy_id": "S406",
       "occ_symbol": "UBER261211C00064000",
       "underlying": "UBER",
       "qty": 1,
-      "limit": 0.64,
-      "profile_name": "s406_only",
-      "submitted": "2026-12-08",
-      "detail": "RB gap -2.4% reclaim",
-      "spread_frac": 0.09677419354838718,
-      "buy_offset": -0.01,
+      "entry_cost": 63.0,
+      "entry_price": 0.63,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
       "take_profit": 0.5,
-      "stop_loss": -0.4
+      "stop_loss": -0.4,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-08T14:47:40.524357+00:00",
+      "entry_order_id": "a04313ac-49c5-47e4-a268-325073912d29"
     }
   ],
+  "pending_orders": [],
   "pending_exits": [],
   "bucket_open_premium": {
     "b90": 136.0,
     "b51": 61.0,
-    "b19": 50.0
+    "b19": 50.0,
+    "b91": 63.0
   },
   "session_date": "2026-12-08",
   "entries_locked": [
@@ -563,7 +567,8 @@
     "7271aff2-640e-46b7-83dc-9896500da6a1",
     "8dd5fb9f-f659-4624-97c7-86bdb7ee6824",
     "3fdade0a-1f1c-4494-b999-24d15157a364",
-    "e34e720c-9666-48ad-87bc-2745d4cccceb"
+    "e34e720c-9666-48ad-87bc-2745d4cccceb",
+    "a04313ac-49c5-47e4-a268-325073912d29"
   ],
   "submitted_today": 2,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",

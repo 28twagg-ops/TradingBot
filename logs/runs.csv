@@ -14978,3 +14978,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-08 14:16:58,summary,correction,222.35,189.03,0,0,0,1,XYZ,both
 2026-12-08 14:21:53,summary,correction,222.35,189.03,0,0,0,1,XYZ,both
 2026-12-08 14:27:21,summary,correction,222.49,189.03,0,0,0,1,XYZ,both
+2026-12-08 14:47:36,scan_morning,correction,222.89,122.16,17,0,0,3,AIG|HCA|XYZ,both

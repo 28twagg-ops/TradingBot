@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-08
 
-_Generated 2026-12-08T09:43:46.236225_
+_Generated 2026-12-08T09:48:13.801101_
 
 ## Summary
 
@@ -91,7 +91,7 @@ _Generated 2026-12-08T09:43:46.236225_
 | S401 (Any_Gap_Down_Small) | 3d | drop | 135 | 49.6 | +0.00 | -84.10 | -51.33 | +230.91 | 130 | 0 | 0 | $+928.00 | 23.7% | non-positive median return |
 | S412 (RubberBand_OTM3) | 3d | drop | 68 | 44.1 | -3.57 | -58.23 | -50.00 | +125.40 | 130 | 0 | 0 | $+184.00 | 17.6% | non-positive median return |
 | S408 (RubberBand_ITM1) | 3d | drop | 67 | 43.3 | -6.25 | -81.48 | -59.63 | +573.13 | 127 | 0 | 0 | $+1,137.00 | 17.9% | manually paused — excluded from new entries & reflected P&L |
-| S406 (RubberBand_ITM3) | 3d | drop | 209 | 48.3 | -6.38 | -58.99 | -47.37 | +163.16 | 130 | 5 | 3 | $+2,968.00 | 12.9% | non-positive median return |
+| S406 (RubberBand_ITM3) | 3d | drop | 209 | 48.3 | -6.38 | -58.99 | -47.37 | +163.16 | 130 | 6 | 3 | $+2,968.00 | 12.9% | non-positive median return |
 | S210 (MA_Cross_8_21) | 3d ATM MA cross 8/21 | drop | 122 | 45.1 | -8.51 | -68.97 | -52.05 | +82.83 | 134 | 2 | 2 | $+10.00 | 15.6% | non-positive median return |
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 130 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |
 | S356 (GapDown_14DTE) | 14d | drop | 46 | 45.7 | -19.44 | -56.48 | -50.00 | +58.62 | 130 | 1 | 2 | $+360.00 | 43.5% | non-positive median return |
