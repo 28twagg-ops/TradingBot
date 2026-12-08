@@ -253,6 +253,16 @@
       "qty": 1,
       "reason": "take_profit (+80.0%)",
       "submitted": "2026-12-08T09:52:17"
+    },
+    {
+      "order_id": "a16f4e00-6faa-4337-9ce5-4d12d4e377b4",
+      "lot_id": "53e5ae4b45b7",
+      "bucket_id": 90,
+      "strategy_id": "S406",
+      "occ_symbol": "T261211C00022000",
+      "qty": 1,
+      "reason": "take_profit (+50.0%)",
+      "submitted": "2026-12-08T11:17:09"
     }
   ],
   "bucket_open_premium": {
