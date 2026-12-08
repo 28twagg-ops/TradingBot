@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-08T05:07Z | S09c | BTC-USD hourly trend reversal after sustained 10 | d7ef3cf2b8e297 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-08T05:07Z | S02c | BTC-USD hourly trend persistence after large pos | 53adabba55ec41 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-08T05:06Z | S07c | Hourly trend persistence in BTC-USD | 3c7ff7f0b5dd7e | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-08T05:05Z | S10c | BTC-USD hourly mean reversion after 2% breakout | 616ccafa5a6262 | HOLD |
+| 2026-12-08T05:05Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-07T21:53Z | S01a | BTC-USD hourly momentum edge | 465ab52b3e3374 | HOLD |
 | 2026-12-07T21:53Z | S05b | BTC-USD hourly opening range breakout persistenc | 1c3e0f8a57f153 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-07T21:52Z | S03b | ETH-USD hourly mean reversion 24‑hour lag | 1a7ef5834aedee | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-07T01:17Z | S10c | ETH-USD hourly mean reversion after 2% breakout | f22293e7a30aa8 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-07T01:17Z | S06c | BTC-USD relative strength to SPY hourly mean rev | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-06T23:22Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 302dc9b3ce349b | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-06T23:22Z | S02c | BTC-USD hourly trend reversal after extreme posi | 58131f00cc5edb | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-06T23:21Z | S07c | Hourly trend persistence in BTC-USD | 21e2b19d6e7d52 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-06T23:20Z | S10c | ETH-USD hourly mean reversion after 4% breakout | 420db9b00d4963 | HOLD |
-| 2026-12-06T23:20Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | e73e4e2f3a9ba0 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-06T21:59Z | S04a | gap_down_quality | 3194302cfa6b75 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

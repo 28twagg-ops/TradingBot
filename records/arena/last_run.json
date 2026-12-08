@@ -1,31 +1,31 @@
 {
-  "timestamp": "2026-12-07T15:26:54.839767+00:00",
+  "timestamp": "2026-12-08T05:05:08.262737+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
-      "action": "SELL BTC-USD",
+      "action": "SELL ETH-USD",
       "generation_index": 0,
-      "cash": 74.89747393,
-      "equity": 98.186,
-      "ledger_events": 7,
+      "cash": 98.02508021,
+      "equity": 98.0251,
+      "ledger_events": 8,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S02": {
-      "action": "SELL BTC-USD",
+      "action": "SELL ETH-USD",
       "generation_index": 2,
-      "cash": 70.73678103,
-      "equity": 101.1438,
-      "ledger_events": 5,
+      "cash": 100.93367807,
+      "equity": 100.9337,
+      "ledger_events": 6,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S03": {
-      "action": "HOLD",
+      "action": "BUY SOL-USD",
       "generation_index": 1,
-      "cash": 34.89450962,
-      "equity": 96.0769,
-      "ledger_events": 8,
+      "cash": 21.04727738,
+      "equity": 97.0307,
+      "ledger_events": 9,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -33,35 +33,35 @@
       "action": "HOLD",
       "generation_index": 0,
       "cash": 63.32020111,
-      "equity": 102.9854,
+      "equity": 103.7522,
       "ledger_events": 35,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S05": {
-      "action": "SELL BTC-USD",
+      "action": "SELL ETH-USD",
       "generation_index": 1,
-      "cash": 45.51168801,
-      "equity": 100.3127,
-      "ledger_events": 10,
+      "cash": 59.51911653,
+      "equity": 99.4061,
+      "ledger_events": 11,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S06": {
-      "action": "SELL BTC-USD",
+      "action": "SELL ETH-USD",
       "generation_index": 2,
-      "cash": 70.73678103,
-      "equity": 101.1438,
-      "ledger_events": 5,
+      "cash": 100.93367807,
+      "equity": 100.9337,
+      "ledger_events": 6,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S07": {
-      "action": "SELL BTC-USD",
+      "action": "SELL ETH-USD",
       "generation_index": 2,
-      "cash": 45.81696722,
-      "equity": 101.0532,
-      "ledger_events": 4,
+      "cash": 60.13570396,
+      "equity": 100.1421,
+      "ledger_events": 5,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -75,20 +75,20 @@
       "missing_quotes": []
     },
     "S09": {
-      "action": "SELL BTC-USD",
+      "action": "SELL ETH-USD",
       "generation_index": 2,
-      "cash": 45.81696722,
-      "equity": 101.0532,
-      "ledger_events": 4,
+      "cash": 60.13570396,
+      "equity": 100.1421,
+      "ledger_events": 5,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S10": {
-      "action": "SELL BTC-USD",
+      "action": "SELL ETH-USD",
       "generation_index": 2,
-      "cash": 70.73678103,
-      "equity": 101.1438,
-      "ledger_events": 5,
+      "cash": 100.93367807,
+      "equity": 100.9337,
+      "ledger_events": 6,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     }
