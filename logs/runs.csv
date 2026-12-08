@@ -14994,3 +14994,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-08 15:52:10,exits,correction,222.25,155.39,0,0,0,2,AIG|XYZ,both
 2026-12-08 15:57:06,exits,correction,222.19,188.61,0,0,1,1,AIG,both
 2026-12-08 16:02:19,exits,correction,222.24,188.61,0,0,0,1,AIG,both
+2026-12-08 16:07:07,exits,correction,222.2,188.61,0,0,0,1,AIG,both
