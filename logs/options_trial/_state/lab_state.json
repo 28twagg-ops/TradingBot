@@ -173,6 +173,16 @@
       "qty": 1,
       "reason": "take_profit (+80.0%)",
       "submitted": "2026-12-08T09:52:17"
+    },
+    {
+      "order_id": "f161079d-ce69-4746-ad69-937b44a97b80",
+      "lot_id": "88adc62734cc",
+      "bucket_id": 65,
+      "strategy_id": "S163",
+      "occ_symbol": "UBER261218C00068000",
+      "qty": 1,
+      "reason": "stop_loss (-65.4%)",
+      "submitted": "2026-12-08T11:56:57"
     }
   ],
   "bucket_open_premium": {
