@@ -22,26 +22,6 @@
       "entry_order_id": "a6aa1de9-3756-412f-8064-b16ebccd8de2"
     },
     {
-      "lot_id": "88adc62734cc",
-      "bucket_id": 65,
-      "profile_name": "lab0065_s163_w2_1005_1045_r1",
-      "strategy_id": "S163",
-      "occ_symbol": "UBER261218C00068000",
-      "underlying": "UBER",
-      "qty": 1,
-      "entry_cost": 26.0,
-      "entry_price": 0.26,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-08T15:08:19.949933+00:00",
-      "entry_order_id": "a55549ea-314e-4927-9aa5-52d320116f7a"
-    },
-    {
       "lot_id": "8cc51f1d8fe0",
       "bucket_id": 50,
       "profile_name": "lab0050_s397_w2_1005_1045_r1",
@@ -173,21 +153,10 @@
       "qty": 1,
       "reason": "take_profit (+80.0%)",
       "submitted": "2026-12-08T09:52:17"
-    },
-    {
-      "order_id": "f161079d-ce69-4746-ad69-937b44a97b80",
-      "lot_id": "88adc62734cc",
-      "bucket_id": 65,
-      "strategy_id": "S163",
-      "occ_symbol": "UBER261218C00068000",
-      "qty": 1,
-      "reason": "stop_loss (-65.4%)",
-      "submitted": "2026-12-08T11:56:57"
     }
   ],
   "bucket_open_premium": {
     "b19": 50.0,
-    "b65": 26.0,
     "b50": 72.0,
     "b12": 30.0,
     "b52": 45.0,
@@ -680,7 +649,8 @@
     "a16f4e00-6faa-4337-9ce5-4d12d4e377b4",
     "6cfee44a-1d8e-41ed-a80f-6484f4d68b8e",
     "bb9c18b7-8894-4a71-b7af-8205c0f98baf",
-    "ad0d3387-0ea7-470e-98f5-69987efd51d2"
+    "ad0d3387-0ea7-470e-98f5-69987efd51d2",
+    "f161079d-ce69-4746-ad69-937b44a97b80"
   ],
   "submitted_today": 12,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
