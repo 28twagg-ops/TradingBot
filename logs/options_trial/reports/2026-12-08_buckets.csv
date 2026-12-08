@@ -65,7 +65,7 @@ bucket_id,profile,buy_rule,sell_rule,take_profit_pct,stop_loss_pct,entries,exits
 63,lab0063_s166_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-12-04,False,,,,,,,0,,,,idle
 64,lab0064_s168_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,1,2026-12-08,False,,0.0,-52.0,-52.0,-52.0,-52.0,-26.0,"SMCI,TSLA",S168,broker_fill_backfill,closed
 65,lab0065_s163_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-08,False,,,,,,,0,UBER,S163,,entered_no_exit
-66,lab0066_s164_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-12-07,False,,,,,,,0,,,,idle
+66,lab0066_s164_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-08,False,,,,,,,0,TSLA,S164,,entered_no_exit
 90,live_1to1,ask-0.01,bid-0.01,50.0,-40.0,2,2,1,2026-12-08,False,,0.0,-41.14,-41.14,-40.62,-41.67,-56.0,"HOOD,T,TSLA","S404,S406",broker_fill_backfill; broker_fill_backfill,closed
 91,s406_only,ask-0.01,bid-0.01,50.0,-40.0,1,0,1,2026-12-08,False,,,,,,,0,UBER,S406,,entered_no_exit
 2000,promising_s169_baseline,ask-0.01,bid-0.01,50.0,-40.0,0,0,0,,False,,,,,,,0,,,,idle

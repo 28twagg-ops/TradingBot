@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-08
 
-_Generated 2026-12-08T10:47:31.781517_
+_Generated 2026-12-08T10:53:03.761346_
 
 ## Summary
 
@@ -113,7 +113,7 @@ _Generated 2026-12-08T10:47:31.781517_
 | S359 (RubberBand_0DTE) | 0d | drop | 67 | 35.8 | -47.06 | -71.43 | -53.96 | +125.72 | 127 | 2 | 2 | $-57.00 | 16.4% | non-positive median return |
 | S207 (GapDown_AtSupport) | 3d ATM gap-support | drop | 37 | 5.4 | -47.06 | -63.64 | -55.71 | -6.06 | 134 | 0 | 0 | $-822.00 | 43.2% | manually paused — excluded from new entries & reflected P&L |
 | S407 (RubberBand_ITM2) | 3d | drop | 38 | 28.9 | -47.73 | -83.88 | -61.54 | +266.42 | 130 | 0 | 0 | $+33.00 | 26.3% | manually paused — excluded from new entries & reflected P&L |
-| S164 (GapDown ATM 1-DTE — P2B arm) | 1d ATM | drop | 62 | 41.9 | -48.48 | -87.78 | -51.36 | +154.61 | 140 | 2 | 2 | $+294.00 | 19.4% | non-positive median return |
+| S164 (GapDown ATM 1-DTE — P2B arm) | 1d ATM | drop | 62 | 41.9 | -48.48 | -87.78 | -51.36 | +154.61 | 140 | 3 | 2 | $+294.00 | 19.4% | non-positive median return |
 | S163 (A1 GapDown ATM call EOD) | 7d ATM | drop | 55 | 43.6 | -49.02 | -73.85 | -60.00 | +84.66 | 140 | 2 | 2 | $+742.00 | 30.9% | non-positive median return |
 | S366 (RubberBand_21DTE) | 21d | drop | 21 | 42.9 | -49.12 | -56.92 | -53.45 | +94.34 | 126 | 0 | 0 | $-63.00 | 42.9% | manually paused — excluded from new entries & reflected P&L |
 | S217 (RSI_25_Bounce) | 3d ATM RSI<25 bounce | drop | 75 | 33.3 | -49.18 | -79.00 | -60.00 | +99.05 | 134 | 0 | 0 | $+158.00 | 40.0% | manually paused — excluded from new entries & reflected P&L |
@@ -140,7 +140,7 @@ Experiment arms grouped for side-by-side decisions. INSUFFICIENT if any arm has 
 | strategy | DTE profile | exits | med% | p10% | p25% | entries 5d | exits 5d |
 |---|---|---:|---:|---:|---:|---:|---:|
 | S163 | 7d ATM | 55 | -49.02 | -73.85 | -60.00 | 2 | 2 |
-| S164 | 1d ATM | 62 | -48.48 | -87.78 | -51.36 | 2 | 2 |
+| S164 | 1d ATM | 62 | -48.48 | -87.78 | -51.36 | 3 | 2 |
 | S165 | 3d ATM | 255 | -35.29 | -63.24 | -53.42 | 0 | 0 |
 | S168 | 5d ATM | 52 | -50.88 | -75.00 | -54.97 | 3 | 2 |
 
