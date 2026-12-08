@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-08
 
-_Generated 2026-12-08T12:42:07.710669_
+_Generated 2026-12-08T12:47:01.262465_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-08T12:42:07.710669_
 
 ## Attribution health
 
-- Total exits: **4205**
+- Total exits: **4206**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **10.1%** (warn if >10%)
 - **ALERT:** orphan_rate > 10% — check client_order_id tagging / fill attribution before trusting strategy P&L.
@@ -27,7 +27,7 @@ _Generated 2026-12-08T12:42:07.710669_
 | S166 (GapDown strong call) | 3d ATM strong | watch | 29 | 51.7 | +52.27 | -72.65 | -50.79 | +140.29 | 140 | 1 | 1 | $+799.00 | 20.7% | fat left tail (p10 < -45%) |
 | S403 (Any_MA50_Touch) | 3d | watch | 89 | 58.4 | +50.00 | -64.99 | -51.22 | +148.25 | 130 | 3 | 2 | $+1,281.00 | 13.5% | fat left tail (p10 < -45%) |
 | S397 (GapDown_ITM1) | 3d | watch | 69 | 53.6 | +40.35 | -67.08 | -52.63 | +114.88 | 130 | 3 | 2 | $+858.00 | 13.0% | fat left tail (p10 < -45%) |
-| S362 (RubberBand_3DTE) | 3d | watch | 78 | 57.7 | +24.56 | -69.14 | -51.42 | +302.86 | 130 | 2 | 1 | $+1,252.00 | 16.7% | fat left tail (p10 < -45%) |
+| S362 (RubberBand_3DTE) | 3d | watch | 79 | 58.2 | +25.45 | -68.78 | -51.23 | +301.90 | 130 | 2 | 2 | $+1,297.00 | 16.5% | fat left tail (p10 < -45%) |
 | S218 (BB_Lower_Touch) | 3d ATM BB lower touch | watch | 109 | 50.5 | +22.22 | -71.43 | -50.00 | +146.00 | 134 | 0 | 0 | $+1,086.00 | 27.5% | fat left tail (p10 < -45%) |
 | S169 (BB Squeeze Breakout call 3 DTE) | 3d ATM BB squeeze | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
 | S170 (Golden Pocket call 3 DTE) | 3d ATM golden pocket | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
@@ -274,7 +274,7 @@ _Pipeline evaluation as of 2026-12-08. Auto-kill thresholds: median<-25% at n>=1
 | S359 | RubberBand_0DTE | 67 | -47.06% | 36% | INSUFFICIENT | 127 |
 | S360 | RubberBand_1DTE | 49 | -56.41% | 10% | INSUFFICIENT | 130 |
 | S361 | RubberBand_2DTE | 86 | -30.43% | 43% | INSUFFICIENT | 130 |
-| S362 | RubberBand_3DTE | 78 | +24.56% | 58% | INSUFFICIENT | 130 |
+| S362 | RubberBand_3DTE | 79 | +25.45% | 58% | INSUFFICIENT | 130 |
 | S363 | RubberBand_5DTE | 41 | -65.38% | 39% | INSUFFICIENT | 127 |
 | S364 | RubberBand_7DTE | 80 | -44.23% | 44% | INSUFFICIENT | 130 |
 | S365 | RubberBand_14DTE | 46 | -23.77% | 46% | INSUFFICIENT | 130 |
@@ -349,7 +349,7 @@ _Pipeline evaluation as of 2026-12-08. Auto-kill thresholds: median<-25% at n>=1
 | S357 | 37 | +52.94% | 68% | Tyler review |
 | S403 | 89 | +50.00% | 58% | Tyler review |
 | S397 | 69 | +40.35% | 54% | Tyler review |
-| S362 | 78 | +24.56% | 58% | Tyler review |
+| S362 | 79 | +25.45% | 58% | Tyler review |
 | S218 | 109 | +22.22% | 50% | Tyler review |
 
 ## Notes
