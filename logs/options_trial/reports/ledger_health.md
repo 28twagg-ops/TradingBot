@@ -1,6 +1,6 @@
 # Ledger health — 2026-12-09
 
-_Generated 2026-12-09T11:02:33.918974_
+_Generated 2026-12-09T11:07:22.392087_
 
 Stuck threshold: **>5** days (EXIT_DAYS_MAX=3 + buffer=2).
 
@@ -14,8 +14,8 @@ State file: OK
 | Orphaned lots (post-stable) |  1926 | WARN |
 | Missing exit records (post) |  1926 | WARN |
 | State/ledger mismatches     |     0 | OK |
-| Total open lots             |     6 | INFO |
-| Total closed lots           |  3328 | INFO |
+| Total open lots             |     5 | INFO |
+| Total closed lots           |  3329 | INFO |
 | Pre-cutoff audit debt       |     0 | INFO |
 | Transition audit debt       |   744 | INFO |
 
