@@ -1,0 +1,8 @@
+=== options_live_micro LIVE 2026-12-09T14:46:59.580530-05:00 share=25% ===
+2026-12-09 14:46:59,580 INFO === options_live_micro LIVE 2026-12-09T14:46:59.580530-05:00 share=25% ===
+Live account equity $221.53 cash $188.16 #225458845 options_level=3
+2026-12-09 14:46:59,795 INFO Live account equity $221.53 cash $188.16 #225458845 options_level=3
+Live micro: manage/exits only
+2026-12-09 14:47:00,006 INFO Live micro: manage/exits only
+Live micro done. open_options=0 lots=0
+2026-12-09 14:47:00,075 INFO Live micro done. open_options=0 lots=0
