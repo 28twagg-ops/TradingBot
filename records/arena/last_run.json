@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T18:31:13.073937+00:00",
+  "timestamp": "2026-12-09T04:51:24.468694+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -21,16 +21,16 @@
       "missing_quotes": []
     },
     "S03": {
-      "action": "SELL AAPL",
+      "action": "BUY ETH-USD",
       "generation_index": 1,
-      "cash": 45.35785947,
-      "equity": 98.2492,
-      "ledger_events": 10,
+      "cash": 27.35872224,
+      "equity": 98.6121,
+      "ledger_events": 11,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S04": {
-      "action": "SELL MSFT",
+      "action": "HOLD",
       "generation_index": 0,
       "cash": 104.75611432,
       "equity": 104.7561,
@@ -39,11 +39,11 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "BUY AAPL",
+      "action": "SELL SOL-USD",
       "generation_index": 1,
-      "cash": 35.92394243,
-      "equity": 99.6433,
-      "ledger_events": 12,
+      "cash": 75.65108661,
+      "equity": 99.364,
+      "ledger_events": 13,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -57,11 +57,11 @@
       "missing_quotes": []
     },
     "S07": {
-      "action": "BUY AAPL",
+      "action": "SELL SOL-USD",
       "generation_index": 2,
-      "cash": 36.29605314,
-      "equity": 100.3798,
-      "ledger_events": 6,
+      "cash": 76.14207862,
+      "equity": 100.1007,
+      "ledger_events": 7,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -75,11 +75,11 @@
       "missing_quotes": []
     },
     "S09": {
-      "action": "HOLD",
+      "action": "SELL SOL-USD",
       "generation_index": 2,
-      "cash": 60.13570396,
-      "equity": 100.4036,
-      "ledger_events": 5,
+      "cash": 99.98172944,
+      "equity": 99.9817,
+      "ledger_events": 6,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
