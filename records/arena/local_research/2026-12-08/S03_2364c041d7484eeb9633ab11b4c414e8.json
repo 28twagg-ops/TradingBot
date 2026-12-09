@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "2364c041d7484eeb9633ab11b4c414e8",
+  "worker": "S03",
+  "cycle": "2026-12-08T06:05Z",
+  "generation_index": 1,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S03",
+    "cycle": "2026-12-08T06:05Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "05005e62c6bd0e",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Ethereum ETH (ETH-USD) Live Price, News, Chart & Price History - Yahoo ...",
+        "url": "https://finance.yahoo.com/quote/ETH-USD/",
+        "snippet": "Find the live Ethereum USD (ETH-USD) price, history, news and other vital information to help with your cryptocurrency trading and investing.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Convert Ethereum (ETH) to United States Dollar (USD)",
+        "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+        "snippet": "Convert ETH to USD with CoinMarketCap’s live rate, conversion tables and FAQ.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "ETHUSD — Ethereum Price Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/ETHUSD/",
+        "snippet": "Watch live Ethereum to Dollar charts, follow ETH USD prices in real-time, get historical data. Check the Ethereum market cap, top trading ideas and forecasts.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices from 2023-04-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a 30% ho",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 163.331,
+      "load_seconds": 0.029,
+      "eval_count": 472,
+      "prompt_eval_count": 1772,
+      "tokens_per_second": 4.948,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 8.1,
+        "free_ram_gb": 5.06,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-08T06:05Z",
+    "id": "05005e62c6bd0e",
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "hypothesis": "The sign of the hourly return at time t is significantly correlated with the opposite sign of the return at t+24 in ETH-USD, with a p-value less than 0.05 after correcting for multiple testing.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "Test whether the correlation between the hourly return at time t and the return at t+24 is statistically significant (p-value < 0.05) after correcting for multiple testing, using only hourly close prices from 2023-04-01 to 2024-12-31, with a 30% holdout period from 2024-01-01 to 2024-12-31, and with",
+    "source_search": {
+      "query": "ETH-USD hourly close prices from 2023-04-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a 30% ho",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Ethereum ETH (ETH-USD) Live Price, News, Chart & Price History - Yahoo ...",
+        "url": "https://finance.yahoo.com/quote/ETH-USD/",
+        "snippet": "Find the live Ethereum USD (ETH-USD) price, history, news and other vital information to help with your cryptocurrency trading and investing.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Convert Ethereum (ETH) to United States Dollar (USD)",
+        "url": "https://coinmarketcap.com/converter/ethereum/usd/",
+        "snippet": "Convert ETH to USD with CoinMarketCap’s live rate, conversion tables and FAQ.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "ETHUSD — Ethereum Price Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/ETHUSD/",
+        "snippet": "Watch live Ethereum to Dollar charts, follow ETH USD prices in real-time, get historical data. Check the Ethereum market cap, top trading ideas and forecasts.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "ETH-USD hourly close prices from 2023-04-01 to 2024-12-31, in CSV or API format with timestamp and close price, including a 30% ho",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "2023-04-01 to 2024-12-31",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
