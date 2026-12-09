@@ -8104,6 +8104,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-09T20:52Z",
+        "id": "6c44a8ba6d589a",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return sign at time t is negatively correlated with return sign at t+24, with a statistically significant correlation (p<0.05 after multiple\u2011testing correction).",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute Pearson correlation between sign of hourly returns and sign of returns 24 hours ahead; reject if p\u22650.05 after Bonferroni correction.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly return series 24\u2011hour lag correlation test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -13943,6 +13981,44 @@
         "rule_expressible_as_candidate": true,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-09T20:54Z",
+        "id": "e428d6b80d524e",
+        "topic": "gap_down_quality",
+        "hypothesis": "After a BTC\u2011USD hourly gap\u2011down exceeding 2%, the price will revert to within 5% of the pre\u2011gap level within 10 hours with at least 80% probability.",
+        "candidate": {
+          "family": "reversion",
+          "lookback": 10,
+          "threshold": 0.08
+        },
+        "symbol": null,
+        "test": {
+          "status": "INSUFFICIENT_HOURLY_HISTORY"
+        },
+        "paper_action": "HOLD_INVALID_MODEL_DECISION",
+        "validation_issue": "INVALID_PAPER_DECISION",
+        "falsification_test": "For each hourly gap\u2011down >2% event, check if within the next 10 hours the price returns to within 5% of the pre\u2011gap level. If more than 20% of such events fail, reject the hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly gap\u2011down >2% events list",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly gap\u2011down >2% events list",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ],
     "ai_seen": {
@@ -15070,6 +15146,44 @@
         },
         "source_leads": [],
         "next_search_query": "BTC-USD hourly opening range breakout false signal rate 0.05%",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-09T20:53Z",
+        "id": "dc4073bc9414a4",
+        "topic": "BTC-USD hourly opening range breakout mean\u2011reversion",
+        "hypothesis": "An hourly opening\u2011range breakout above the 20\u2011hour high by at least 0.1% is followed by a mean\u2011reversion to the 20\u2011hour mean within the next three hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "For each hour in the out\u2011of\u2011sample period, check if the price exceeds the 20\u2011hour high by \u22650.1% and whether the price reverts to the 20\u2011hour mean within the next three hours. If >30% of such breakouts fail to revert, falsify.",
+        "source_search": {
+          "query": "BTC-USD hourly opening range breakout false signal rate 0.05%",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly opening range breakout mean reversion intraday data",
         "preferred_sources": [
           "web"
         ],

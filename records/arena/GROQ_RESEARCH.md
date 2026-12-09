@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-09T20:55Z | S01a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-09T20:54Z | S04a | gap_down_quality | e428d6b80d524e | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-09T20:53Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-09T20:53Z | S05b | BTC-USD hourly opening range breakout mean‑rever | dc4073bc9414a4 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-09T20:52Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 6c44a8ba6d589a | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-09T17:22Z | S02c | BTC-USD hourly mean reversion after extreme nega | d793ac07c68f5e | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-09T17:21Z | S07c | Hourly trend persistence in BTC-USD | 21e2b19d6e7d52 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-09T17:21Z | S10c | ETH-USD hourly mean reversion after 3% breakout | 15ee1f303ba360 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-08T14:54Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-08T14:53Z | S08a | Low hourly realized volatility predicts large ne | 6ac6274e80d396 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-08T14:52Z | S06c | BTC-USD relative strength to SPY hourly mean rev | bb8358e94bebe2 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-08T07:43Z | S01a | BTC-USD hourly trend persistence | 1be6dbeb03ee54 | HOLD |
-| 2026-12-08T07:42Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-08T07:41Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-08T07:41Z | S05b | BTC-USD hourly breakout persistence | 9c1d2c578d55bb | HOLD |
-| 2026-12-08T07:40Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 996c55089c5cf6 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
