@@ -15103,3 +15103,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-09 14:47:32,scan_morning,correction,222.39,121.88,23,0,0,3,AIG|AMCR|XYZ,both
 2026-12-09 14:51:55,exits,correction,222.6,121.88,0,0,0,3,AIG|AMCR|XYZ,both
 2026-12-09 14:57:01,exits,correction,222.31,121.88,0,0,0,3,AIG|AMCR|XYZ,both
+2026-12-09 15:02:00,exits,correction,222.3,121.88,0,0,0,3,AIG|AMCR|XYZ,both
