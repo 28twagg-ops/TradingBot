@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-09
 
-_Generated 2026-12-09T14:52:20.377599_
+_Generated 2026-12-09T14:57:18.849126_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-09T14:52:20.377599_
 
 ## Attribution health
 
-- Total exits: **4223**
+- Total exits: **4224**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **10.0%** (warn if >10%)
 - **ALERT:** orphan_rate > 10% — check client_order_id tagging / fill attribution before trusting strategy P&L.
@@ -91,7 +91,7 @@ _Generated 2026-12-09T14:52:20.377599_
 | S401 (Any_Gap_Down_Small) | 3d | drop | 135 | 49.6 | +0.00 | -84.10 | -51.33 | +230.91 | 131 | 0 | 0 | $+928.00 | 23.7% | non-positive median return |
 | S412 (RubberBand_OTM3) | 3d | drop | 68 | 44.1 | -3.57 | -58.23 | -50.00 | +125.40 | 131 | 0 | 0 | $+184.00 | 17.6% | non-positive median return |
 | S408 (RubberBand_ITM1) | 3d | drop | 67 | 43.3 | -6.25 | -81.48 | -59.63 | +573.13 | 128 | 0 | 0 | $+1,137.00 | 17.9% | manually paused — excluded from new entries & reflected P&L |
-| S210 (MA_Cross_8_21) | 3d ATM MA cross 8/21 | drop | 122 | 45.1 | -8.51 | -68.97 | -52.05 | +82.83 | 135 | 2 | 1 | $+10.00 | 15.6% | non-positive median return |
+| S210 (MA_Cross_8_21) | 3d ATM MA cross 8/21 | drop | 123 | 44.7 | -8.51 | -68.72 | -51.92 | +82.81 | 135 | 2 | 2 | $+5.00 | 15.4% | non-positive median return |
 | S406 (RubberBand_ITM3) | 3d | drop | 216 | 48.1 | -17.59 | -59.55 | -47.45 | +156.58 | 131 | 8 | 8 | $+2,987.00 | 12.5% | non-positive median return |
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 131 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |
 | S356 (GapDown_14DTE) | 14d | drop | 46 | 45.7 | -19.44 | -56.48 | -50.00 | +58.62 | 131 | 0 | 1 | $+360.00 | 43.5% | non-positive median return |
@@ -196,7 +196,7 @@ Experiment arms grouped for side-by-side decisions. INSUFFICIENT if any arm has 
 
 | strategy | DTE profile | exits | med% | p10% | p25% | entries 5d | exits 5d |
 |---|---|---:|---:|---:|---:|---:|---:|
-| S210 | 3d ATM MA cross 8/21 | 122 | -8.51 | -68.97 | -52.05 | 2 | 1 |
+| S210 | 3d ATM MA cross 8/21 | 123 | -8.51 | -68.72 | -51.92 | 2 | 2 |
 | S211 | 3d ATM MA cross 21/50 | 56 | -43.65 | -86.66 | -54.73 | 0 | 0 |
 | S212 | 3d ATM MA bounce 50 | 83 | -68.09 | -98.15 | -81.35 | 0 | 0 |
 | S213 | 3d ATM MA bounce 200 | 0 | +0.00 | +0.00 | +0.00 | 0 | 0 |
@@ -250,7 +250,7 @@ _Pipeline evaluation as of 2026-12-09. Auto-kill thresholds: median<-25% at n>=1
 | S207 | GapDown_AtSupport | 37 | -47.06% | 5% | INSUFFICIENT | 135 |
 | S208 | GapDown_AboveMA200 | 0 | — | — | NEW | 0 |
 | S209 | GapDown_Recovery | 7 | -64.71% | 0% | WATCH | 133 |
-| S210 | MA_Cross_8_21 | 122 | -8.51% | 45% | INSUFFICIENT | 135 |
+| S210 | MA_Cross_8_21 | 123 | -8.51% | 45% | INSUFFICIENT | 135 |
 | S211 | MA_Cross_21_50 | 56 | -43.65% | 23% | INSUFFICIENT | 135 |
 | S212 | MA_Bounce_50 | 83 | -68.09% | 13% | INSUFFICIENT | 135 |
 | S213 | MA_Bounce_200 | 0 | — | — | NEW | 0 |
