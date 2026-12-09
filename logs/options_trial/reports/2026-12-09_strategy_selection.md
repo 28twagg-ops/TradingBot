@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-09
 
-_Generated 2026-12-09T10:37:54.636539_
+_Generated 2026-12-09T10:43:12.765553_
 
 ## Summary
 
@@ -27,7 +27,7 @@ _Generated 2026-12-09T10:37:54.636539_
 | S166 (GapDown strong call) | 3d ATM strong | watch | 29 | 51.7 | +52.27 | -72.65 | -50.79 | +140.29 | 141 | 0 | 1 | $+799.00 | 20.7% | fat left tail (p10 < -45%) |
 | S403 (Any_MA50_Touch) | 3d | watch | 89 | 58.4 | +50.00 | -64.99 | -51.22 | +148.25 | 131 | 2 | 1 | $+1,281.00 | 13.5% | fat left tail (p10 < -45%) |
 | S397 (GapDown_ITM1) | 3d | watch | 71 | 52.1 | +38.60 | -65.52 | -53.30 | +114.75 | 131 | 3 | 4 | $+794.00 | 12.7% | fat left tail (p10 < -45%) |
-| S362 (RubberBand_3DTE) | 3d | watch | 79 | 58.2 | +25.45 | -68.78 | -51.23 | +301.90 | 131 | 1 | 1 | $+1,297.00 | 16.5% | fat left tail (p10 < -45%) |
+| S362 (RubberBand_3DTE) | 3d | watch | 79 | 58.2 | +25.45 | -68.78 | -51.23 | +301.90 | 131 | 2 | 1 | $+1,297.00 | 16.5% | fat left tail (p10 < -45%) |
 | S218 (BB_Lower_Touch) | 3d ATM BB lower touch | watch | 109 | 50.5 | +22.22 | -71.43 | -50.00 | +146.00 | 135 | 0 | 0 | $+1,086.00 | 27.5% | fat left tail (p10 < -45%) |
 | S169 (BB Squeeze Breakout call 3 DTE) | 3d ATM BB squeeze | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
 | S170 (Golden Pocket call 3 DTE) | 3d ATM golden pocket | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
