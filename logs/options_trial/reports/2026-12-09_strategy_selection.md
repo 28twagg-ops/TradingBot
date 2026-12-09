@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-09
 
-_Generated 2026-12-09T09:48:19.366789_
+_Generated 2026-12-09T09:52:48.676490_
 
 ## Summary
 
@@ -96,7 +96,7 @@ _Generated 2026-12-09T09:48:19.366789_
 | S356 (GapDown_14DTE) | 14d | drop | 46 | 45.7 | -19.44 | -56.48 | -50.00 | +58.62 | 131 | 0 | 1 | $+360.00 | 43.5% | non-positive median return |
 | S365 (RubberBand_14DTE) | 14d | drop | 46 | 45.7 | -23.77 | -65.35 | -53.38 | +70.16 | 131 | 1 | 1 | $-104.00 | 30.4% | non-positive median return |
 | S174 (RubberBand long call EOD) | RubberBand (dropped) | drop | 119 | 36.1 | -25.00 | -89.83 | -71.19 | +36.67 | 156 | 0 | 0 | $-1,658.19 | 50.4% | non-positive median return |
-| S406 (RubberBand_ITM3) | 3d | drop | 213 | 47.9 | -28.81 | -58.46 | -47.37 | +160.53 | 131 | 6 | 5 | $+2,909.00 | 12.7% | non-positive median return |
+| S406 (RubberBand_ITM3) | 3d | drop | 213 | 47.9 | -28.81 | -58.46 | -47.37 | +160.53 | 131 | 7 | 5 | $+2,909.00 | 12.7% | non-positive median return |
 | S361 (RubberBand_2DTE) | 2d | drop | 86 | 43.0 | -30.43 | -69.78 | -53.52 | +216.67 | 131 | 1 | 1 | $-18.00 | 16.3% | non-positive median return |
 | S350 (GapDown_0DTE) | 0d | drop | 70 | 44.3 | -30.80 | -63.14 | -52.63 | +158.35 | 131 | 1 | 1 | $+640.00 | 22.9% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 156 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
