@@ -50,7 +50,7 @@ bucket_id,profile,buy_rule,sell_rule,take_profit_pct,stop_loss_pct,entries,exits
 48,lab0048_s396_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-07-24,False,,,,,,,0,,,,idle
 49,lab0049_s397_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-09,False,,,,,,,0,FSLY,S397,,entered_no_exit
 50,lab0050_s404_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,1,0,2026-12-08,False,,0.0,-54.17,-54.17,-54.17,-54.17,-39.0,TSLA,S397,broker_fill_backfill,closed
-51,lab0051_s406_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-09,False,,,,,,,0,CRWD,S406,,entered_no_exit
+51,lab0051_s406_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,0,2026-12-09,False,,0.0,-68.75,-68.75,-68.75,-68.75,-11.0,CRWD,S406,broker_fill_backfill,closed
 52,lab0052_s409_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,1,0,2026-12-08,False,,0.0,-51.11,-51.11,-51.11,-51.11,-23.0,TSLA,S406,broker_fill_backfill,closed
 53,lab0053_s410_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-11-12,False,,,,,,,0,,,,idle
 54,lab0054_s412_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-11-17,False,,,,,,,0,,,,idle
