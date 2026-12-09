@@ -1,0 +1,2 @@
+ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,cost,return_pct,pnl_usd,reason,buy_offset,sell_offset,take_profit,stop_loss,spread_frac,detail,order_id
+2026-12-09 15:21:02.980610+00:00,entry,51,lab0051_s406_w2_1005_1045_r1,S406,e451b7ea2f33,CRWD,CRWD261211C00290000,1,0.17,0.16,16.0,,,,-0.01,,0.75,-0.75,0.18181818181818182,RB gap -3.6% reclaim,3f3dc3d1-49a1-4dfb-b93f-55717b4789a2
