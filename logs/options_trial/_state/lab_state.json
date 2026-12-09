@@ -2,26 +2,6 @@
   "version": 5,
   "lots": [
     {
-      "lot_id": "8cc51f1d8fe0",
-      "bucket_id": 50,
-      "profile_name": "lab0050_s397_w2_1005_1045_r1",
-      "strategy_id": "S397",
-      "occ_symbol": "TSLA261211C00392500",
-      "underlying": "TSLA",
-      "qty": 1,
-      "entry_cost": 72.0,
-      "entry_price": 0.72,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-08T15:08:19.958728+00:00",
-      "entry_order_id": "27817e31-c33a-4a62-a8e6-f6bdb1270e80"
-    },
-    {
       "lot_id": "17de4074f450",
       "bucket_id": 12,
       "profile_name": "lab0012_s403_w2_1005_1045_r1",
@@ -40,26 +20,6 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-08T15:17:02.343333+00:00",
       "entry_order_id": "99e6c924-bcf3-47b9-9360-f42d0990b75a"
-    },
-    {
-      "lot_id": "6e3a83663070",
-      "bucket_id": 52,
-      "profile_name": "lab0052_s406_w2_1005_1045_r1",
-      "strategy_id": "S406",
-      "occ_symbol": "TSLA261211C00397500",
-      "underlying": "TSLA",
-      "qty": 1,
-      "entry_cost": 45.0,
-      "entry_price": 0.45,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-08T15:22:18.489824+00:00",
-      "entry_order_id": "3ddf9552-48d1-4360-a10c-75c3d89641b4"
     },
     {
       "lot_id": "231ea9e7c2fe",
@@ -100,19 +60,69 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-08T15:37:21.208974+00:00",
       "entry_order_id": "f2086578-9d10-41fe-af2c-df22624f6c90"
+    },
+    {
+      "lot_id": "5a171f6e123d",
+      "bucket_id": 90,
+      "profile_name": "live_1to1",
+      "strategy_id": "S406",
+      "occ_symbol": "MDB261211C00292500",
+      "underlying": "MDB",
+      "qty": 1,
+      "entry_cost": 62.0,
+      "entry_price": 0.62,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.4,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-09T14:43:39.501144+00:00",
+      "entry_order_id": "f34c9d10-7a31-4078-9db4-88499361d231"
     }
   ],
-  "pending_orders": [],
-  "pending_exits": [],
+  "pending_orders": [
+    {
+      "order_id": "96dc333f-cf77-4cd1-8ed7-3a3807e53d69",
+      "bucket_id": 90,
+      "strategy_id": "S404",
+      "occ_symbol": "MSFT261211C00490000",
+      "underlying": "MSFT",
+      "qty": 1,
+      "limit": 0.62,
+      "profile_name": "live_1to1",
+      "submitted": "2026-12-09",
+      "detail": "gap -2.3%",
+      "spread_frac": 0.1724137931034482,
+      "buy_offset": -0.01,
+      "take_profit": 0.5,
+      "stop_loss": -0.4
+    }
+  ],
+  "pending_exits": [
+    {
+      "order_id": "5f8cf0ca-543c-456d-8bc7-81e5c3a47652",
+      "lot_id": "231ea9e7c2fe",
+      "bucket_id": 20,
+      "strategy_id": "S364",
+      "occ_symbol": "UBER261218C00067500",
+      "qty": 1,
+      "reason": "stop_loss (-53.6%)",
+      "submitted": "2026-12-09T09:43:07"
+    }
+  ],
   "bucket_open_premium": {
-    "b50": 72.0,
     "b12": 30.0,
-    "b52": 45.0,
     "b20": 28.000000000000004,
-    "b21": 45.0
+    "b21": 45.0,
+    "b90": 62.0
   },
   "session_date": "2026-12-09",
-  "entries_locked": [],
+  "entries_locked": [
+    "90|S406|2026-12-09",
+    "90|S404|2026-12-09"
+  ],
   "processed_orders": [
     "92716de1-a425-4bd5-8e90-e055c5f5a8ef",
     "acfe7102-cf0c-4f36-a01f-e1b5f3dea71e",
@@ -586,9 +596,12 @@
     "ad0d3387-0ea7-470e-98f5-69987efd51d2",
     "f161079d-ce69-4746-ad69-937b44a97b80",
     "1d585cdf-f079-4858-bb7b-f259ffa4c96d",
-    "8c836091-93f8-4cee-979f-d9460f6cdaf6"
+    "8c836091-93f8-4cee-979f-d9460f6cdaf6",
+    "e88ae72a-9af7-4db8-ad52-b505e3e9814b",
+    "b9730203-8d5e-4355-aeef-4194493a428d",
+    "f34c9d10-7a31-4078-9db4-88499361d231"
   ],
-  "submitted_today": 0,
+  "submitted_today": 2,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-09"
 }
