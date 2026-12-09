@@ -3452,3 +3452,83 @@ Wrote /home/runner/work/TradingBot/TradingBot/logs/rubber_band_report.md
 ```
 
 ---
+
+## Run 20261209T143153Z
+
+- UTC timestamp: `20261209T143153Z`
+- GitHub run: [#18014](https://github.com/28twagg-ops/TradingBot/actions/runs/48324582164)
+- Run id: `48324582164`
+- Live bot: exit=`0`, duration=`0s`
+- Live options: exit=`0`, duration=`0s`
+- Paper options: exit=`0`, duration=`0s`
+- Full logs: `logs/action_runs/20261209T143153Z_live_bot.log`, `logs/action_runs/20261209T143153Z_live_options.log`, `logs/action_runs/20261209T143153Z_options_bot.log`
+
+
+### Options data quality (CLEAN vs TAINTED vs KEEP-only)
+
+| Slice | n | Win% | Med% | Avg% | $ |
+|---|---:|---:|---:|---:|---:|
+| CLEAN | 1984 | 48.4 | -27.6 | +33.5 | $+21,078 |
+| TAINTED | 2223 | 29.2 | -44.4 | +4.6 | $-16,146 |
+| KEEP-only | 1035 | 58.8 | +50.7 | +46.2 | $+14,993 |
+| KEEP-only recent | 850 | 57.6 | +52.4 | +49.6 | $+11,484 |
+
+- KEEP strategies (23): S163, S164, S166, S167, S168, S173, S174, S210, S350, S352, S356, S357, S359, S361, S362, S364, S365, S396, S397, S403, S404, S406, S410
+- KILL strategies (24): ORPHAN, S202, S203, S207, S211, S212, S216, S217, S218, S351, S353, S354, S355, S360, S363, S366, S398, S399, S401, S405, S407, S408, S430, S432
+- Note: KILL/KEEP are advisory - all strategies still trade for ~1 week observation.
+
+- Options structured summary (latest JSON):
+```json
+{"ts_et":"2026-12-09T09:27:02.115806-05:00","date":"2026-12-09","mode":"after_hours","header":"after hours (exit summary)","elapsed_s":1.1,"phases_s":{"reconcile":0.32},"signals":0,"placed":0,"equity":990150.8,"open_positions":5,"pending_orders":0,"open_lots":5,"submitted_today":0,"filled_today":0,"unattributed_contracts":0,"top_signals":[],"github_run":"18013","github_run_id":"48323568298","status":"ok","data_quality":{"clean":{"n":1984,"win":48.44,"med":-27.62,"avg":33.51,"pnl":21077.83},"tainted":{"n":2223,"win":29.24,"med":-44.44,"avg":4.59,"pnl":-16146.28},"keep_only":{"n":1035,"win":58.84,"med":50.7,"avg":46.15,"pnl":14993.45},"keep_only_recent":{"n":850,"win":57.65,"med":52.44,"avg":49.63,"pnl":11484.0},"keep_strategies":["S163","S164","S166","S167","S168","S173","S174","S210","S350","S352","S356","S357","S359","S361","S362","S364","S365","S396","S397","S403","S404","S406","S410"],"kill_strategies":["ORPHAN","S202","S203","S207","S211","S212","S216","S217","S218","S351","S353","S354","S355","S360","S363","S366","S398","S399","S401","S405","S407","S408","S430","S432"]}}
+```
+
+### Live bot (tail)
+
+```text
+14:31:54  INFO      Mode: morning_prep
+14:31:55  INFO        [prep_positions] 1/1 (1 valid)
+14:31:55  INFO      Fetching tickers (universe=both)...
+14:31:55  INFO        S&P 500: 503
+14:31:55  INFO        MidCap 400: 400
+14:31:55  INFO        Total: 903 tickers
+14:31:55  INFO        [prep_universe] 40/902 (40 valid)
+14:31:57  INFO        [prep_universe] 80/902 (80 valid)
+14:31:58  INFO        [prep_universe] 120/902 (120 valid)
+14:31:59  INFO        [prep_universe] 160/902 (160 valid)
+14:32:00  INFO        [prep_universe] 200/902 (199 valid)
+14:32:10  INFO        [prep_universe] 240/902 (238 valid)
+14:32:19  INFO        [prep_universe] 280/902 (278 valid)
+14:32:32  INFO        [prep_universe] 320/902 (318 valid)
+14:32:45  INFO        [prep_universe] 360/902 (358 valid)
+14:32:58  INFO        [prep_universe] 400/902 (398 valid)
+14:33:07  INFO        [prep_universe] 440/902 (438 valid)
+14:33:21  INFO        [prep_universe] 480/902 (477 valid)
+14:33:33  INFO        [prep_universe] 520/902 (517 valid)
+14:33:46  INFO        [prep_universe] 560/902 (557 valid)
+14:33:56  INFO        [prep_universe] 600/902 (597 valid)
+14:34:09  INFO        [prep_universe] 640/902 (637 valid)
+14:34:21  INFO        [prep_universe] 680/902 (677 valid)
+14:34:31  INFO        [prep_universe] 720/902 (717 valid)
+14:34:44  INFO        [prep_universe] 760/902 (757 valid)
+14:34:57  INFO        [prep_universe] 800/902 (797 valid)
+14:35:10  INFO        [prep_universe] 840/902 (837 valid)
+14:35:17  ERROR     HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TXCP[35]"}}}
+14:35:17  ERROR     $TXCP[35]: possibly delisted; no timezone found
+14:35:17  ERROR     
+1 Failed download:
+14:35:17  ERROR     ['TXCP[35]']: possibly delisted; no timezone found
+```
+
+### Live options micro (tail)
+
+```text
+
+```
+
+### Paper options bot (tail)
+
+```text
+
+```
+
+---
