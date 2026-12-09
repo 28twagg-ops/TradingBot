@@ -40,60 +40,10 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-09T15:22:09.705281+00:00",
       "entry_order_id": "e406a9b0-0e7f-4e98-97a0-31f1605aaa9e"
-    },
-    {
-      "lot_id": "5b4d231eb5a2",
-      "bucket_id": 14,
-      "profile_name": "lab0014_s352_w2_1005_1045_r1",
-      "strategy_id": "S352",
-      "occ_symbol": "MSFT261211C00485000",
-      "underlying": "MSFT",
-      "qty": 1,
-      "entry_cost": 71.0,
-      "entry_price": 0.71,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-09T15:22:59.518469+00:00",
-      "entry_order_id": "c1339a24-1971-4661-8f5d-1cc58e058fc2"
-    },
-    {
-      "lot_id": "16eb267a39ae",
-      "bucket_id": 19,
-      "profile_name": "lab0019_s362_w2_1005_1045_r1",
-      "strategy_id": "S362",
-      "occ_symbol": "CRWD261211C00275000",
-      "underlying": "CRWD",
-      "qty": 1,
-      "entry_cost": 56.99999999999999,
-      "entry_price": 0.57,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-09T15:43:09.833603+00:00",
-      "entry_order_id": "2cf2739c-67ef-4eee-8f9d-16588f64f582"
     }
   ],
   "pending_orders": [],
   "pending_exits": [
-    {
-      "order_id": "81981c1d-e4c2-433b-bdfe-89c12179a3b3",
-      "lot_id": "5b4d231eb5a2",
-      "bucket_id": 14,
-      "strategy_id": "S352",
-      "occ_symbol": "MSFT261211C00485000",
-      "qty": 1,
-      "reason": "stop_loss (-50.7%)",
-      "submitted": "2026-12-09T14:02:06"
-    },
     {
       "order_id": "d738924f-cfa1-44a2-b4d7-ea39be02bf0f",
       "lot_id": "ee4e67eec4f1",
@@ -103,23 +53,11 @@
       "qty": 1,
       "reason": "stop_loss (-54.5%)",
       "submitted": "2026-12-09T14:02:06"
-    },
-    {
-      "order_id": "a9ed3b02-f57e-410c-aa36-6983f3e5bae8",
-      "lot_id": "16eb267a39ae",
-      "bucket_id": 19,
-      "strategy_id": "S362",
-      "occ_symbol": "CRWD261211C00275000",
-      "qty": 1,
-      "reason": "stop_loss (-59.6%)",
-      "submitted": "2026-12-09T14:02:07"
     }
   ],
   "bucket_open_premium": {
     "b6": 11.0,
-    "b65": 71.0,
-    "b14": 71.0,
-    "b19": 56.99999999999999
+    "b65": 71.0
   },
   "session_date": "2026-12-09",
   "entries_locked": [
@@ -635,7 +573,9 @@
     "2cf2739c-67ef-4eee-8f9d-16588f64f582",
     "1a69de0f-092d-49df-9cb0-3573a24da8e2",
     "58a899ea-2838-41f2-b1b5-86c414380561",
-    "50ece4f2-0fc1-4bc7-b249-047ee0792af3"
+    "50ece4f2-0fc1-4bc7-b249-047ee0792af3",
+    "81981c1d-e4c2-433b-bdfe-89c12179a3b3",
+    "a9ed3b02-f57e-410c-aa36-6983f3e5bae8"
   ],
   "submitted_today": 13,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
