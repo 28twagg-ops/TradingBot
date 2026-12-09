@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "7dedccfc36434c06a6a1d4696ded5912",
+  "worker": "S09",
+  "cycle": "2026-12-09T08:18Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-09T08:18Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "7ef5b20b4cc2f0",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "CAN Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/can",
+        "snippet": "The use of can to ask or grant permission has been common since the 19th century and is well established, although some feel may is more appropriate in formal contexts. May is relatively rare in negative constructions (mayn't is not common)",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "CAN | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/can",
+        "snippet": "Can is usually used in standard spoken English when asking for permission. It is acceptable in most forms of written English, although in very formal writing, such as official instructions, may is often used instead: Persons under 14 unacco",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "CAN bus - Wikipedia",
+        "url": "https://en.m.wikipedia.org/wiki/CAN_bus",
+        "snippet": "It is a message-based protocol, designed originally for multiplex electrical wiring within automobiles to save on copper, but it can also be used in many other contexts.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "How can public attention to BTC-USD be timestamped and validated in public databases without lookahead?",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 108.469,
+      "load_seconds": 0.033,
+      "eval_count": 296,
+      "prompt_eval_count": 1710,
+      "tokens_per_second": 5.686,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 19.7,
+        "free_ram_gb": 8.85,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-09T08:18Z",
+    "id": "7ef5b20b4cc2f0",
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "hypothesis": "A sustained 10-hour uptrend in BTC-USD crossing the 200-hour SMA is followed by a trend reversal within 5 hours, which is correlated with a measurable shift in public attention to BTC-USD as captured in public social media or news databases.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "A 10-hour uptrend in BTC-USD crossing the 200-hour SMA is followed by a trend reversal within 5 hours, and this event is not correlated with any timestamped public attention shift in social media or news databases (e.g., Twitter, Reddit, CoinGecko) when validated without lookahead.",
+    "source_search": {
+      "query": "How can public attention to BTC-USD be timestamped and validated in public databases without lookahead?",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "CAN Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/can",
+        "snippet": "The use of can to ask or grant permission has been common since the 19th century and is well established, although some feel may is more appropriate in formal contexts. May is relatively rare in negative constructions (mayn't is not common)",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "CAN | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/can",
+        "snippet": "Can is usually used in standard spoken English when asking for permission. It is acceptable in most forms of written English, although in very formal writing, such as official instructions, may is often used instead: Persons under 14 unacco",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "CAN bus - Wikipedia",
+        "url": "https://en.m.wikipedia.org/wiki/CAN_bus",
+        "snippet": "It is a message-based protocol, designed originally for multiplex electrical wiring within automobiles to save on copper, but it can also be used in many other contexts.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "How can public attention to BTC-USD be timestamped and validated in public databases without lookahead?",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal"
+    ],
+    "hypothesis_timeframe": "hourly",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
