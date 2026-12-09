@@ -42,26 +42,6 @@
       "entry_order_id": "f2086578-9d10-41fe-af2c-df22624f6c90"
     },
     {
-      "lot_id": "5a171f6e123d",
-      "bucket_id": 90,
-      "profile_name": "live_1to1",
-      "strategy_id": "S406",
-      "occ_symbol": "MDB261211C00292500",
-      "underlying": "MDB",
-      "qty": 1,
-      "entry_cost": 62.0,
-      "entry_price": 0.62,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.4,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-09T14:43:39.501144+00:00",
-      "entry_order_id": "f34c9d10-7a31-4078-9db4-88499361d231"
-    },
-    {
       "lot_id": "1f0c40cc633f",
       "bucket_id": 90,
       "profile_name": "live_1to1",
@@ -160,6 +140,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-09T15:13:05.800426+00:00",
       "entry_order_id": "b41fa9f0-3ed3-4b52-bcb0-7628a3ea0597"
+    },
+    {
+      "lot_id": "c63758e7bb64",
+      "bucket_id": 49,
+      "profile_name": "lab0049_s397_w2_1005_1045_r1",
+      "strategy_id": "S397",
+      "occ_symbol": "FSLY261211C00021000",
+      "underlying": "FSLY",
+      "qty": 1,
+      "entry_cost": 50.0,
+      "entry_price": 0.5,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-09T15:17:53.172474+00:00",
+      "entry_order_id": "9b713fdd-0111-4101-ab52-6abba88160d2"
     }
   ],
   "pending_orders": [
@@ -180,31 +180,32 @@
       "stop_loss": -0.75
     },
     {
-      "order_id": "9b713fdd-0111-4101-ab52-6abba88160d2",
-      "bucket_id": 49,
-      "strategy_id": "S397",
-      "occ_symbol": "FSLY261211C00021000",
-      "underlying": "FSLY",
+      "order_id": "e406a9b0-0e7f-4e98-97a0-31f1605aaa9e",
+      "bucket_id": 65,
+      "strategy_id": "S163",
+      "occ_symbol": "MSFT261218C00510000",
+      "underlying": "MSFT",
       "qty": 1,
-      "limit": 0.52,
-      "profile_name": "lab0049_s397_w2_1005_1045_r1",
+      "limit": 0.73,
+      "profile_name": "lab0065_s163_w2_1005_1045_r1",
       "submitted": "2026-12-09",
       "detail": "gap -2.3%",
-      "spread_frac": 0.23157894736842116,
+      "spread_frac": 0.09929078014184389,
       "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
+      "take_profit": 0.5,
+      "stop_loss": -0.5
     }
   ],
   "pending_exits": [],
   "bucket_open_premium": {
     "b12": 30.0,
     "b21": 45.0,
-    "b90": 124.0,
+    "b90": 62.0,
     "b62": 73.0,
     "b6": 11.0,
     "b66": 41.0,
-    "b13": 61.0
+    "b13": 61.0,
+    "b49": 50.0
   },
   "session_date": "2026-12-09",
   "entries_locked": [
@@ -216,7 +217,8 @@
     "66|S164|2026-12-09",
     "62|S167|2026-12-09",
     "49|S397|2026-12-09",
-    "13|S350|2026-12-09"
+    "13|S350|2026-12-09",
+    "65|S163|2026-12-09"
   ],
   "processed_orders": [
     "92716de1-a425-4bd5-8e90-e055c5f5a8ef",
@@ -702,9 +704,11 @@
     "d03ba853-cee6-4427-9ddc-f53ae1c669eb",
     "758be7e8-d92f-43e4-b2b2-13c17d918bcf",
     "b41fa9f0-3ed3-4b52-bcb0-7628a3ea0597",
-    "abdd7a67-439a-49d8-a58c-c175ec8a011a"
+    "abdd7a67-439a-49d8-a58c-c175ec8a011a",
+    "be36715c-6149-4e69-8704-aea701fa0788",
+    "9b713fdd-0111-4101-ab52-6abba88160d2"
   ],
-  "submitted_today": 9,
+  "submitted_today": 10,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-09"
 }

@@ -1097,3 +1097,4 @@ timestamp,date,action,ticker,strategy,expected_price,order_price,actual_price,fi
 2026-12-07 20:52:34,2026-12-07,SELL,ANET,Pullback50,191.12,191.06,191.086,33.44,-0.0178,-0.0059,limit_fill_position_check_full,midline (+0.1%),correction
 2026-12-08 15:12:34,2026-12-08,SELL,HCA,Pullback50,467.96,,467.96,33.24,0.0,0.0,market_urgent_full,stop_loss (-0.6%),correction
 2026-12-08 15:57:06,2026-12-08,SELL,XYZ,Pullback50,77.52,,77.52,33.25,0.0,0.0,market_urgent_full,stop_loss (-0.5%),correction
+2026-12-09 15:17:22,2026-12-09,SELL,AMCR,Pullback50,44.195,,44.195,33.18,0.0,0.0,market_urgent_full,stop_loss (-0.5%),correction
