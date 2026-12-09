@@ -1,0 +1,188 @@
+14:47:09  INFO      Mode: morning_scan
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                      MORNING_SCAN|
+|  Time                                                         14:47 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $222.46|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-09|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $222.46|
+|  Cash                                                           $188.61|
+|  Reserve                                          $11.12  (always kept)|
+|  Stocks~  $33.85 / $166.84  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                    $133.00  (new stock buys)|
+|  Trade size             $33.37  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (1 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  AIG      Pullback50      $33.85     $78.65   $79.64   +1.2%   $+0.42  |
+|                                                                        |
+|  Total invested                                                  $33.85|
+|  Total open P&L                                                  $+0.42|
+|  Buys today: 0  |  entry cap: 2  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           morning|
+|  File                                      logs/plans/morning_plan.json|
+|  Use cached plan                                    yes (fresh (11.7m))|
+|  Cached exits                                                         0|
+|  Cached signals                                                      23|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  AIG  P&L +1.2%  $+0.42                                            HOLD|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 0 | filled 0 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 1|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                                                cached prep plan|
+|  Universe scanned in prep                                           902|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  23                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  AMCR     Pullback50      eq     $44.09   52.4   -3.05   50MA bounce (-|
+|  XYZ      Pullback50      eq     $78.55   49.1   -1.66   50MA bounce (+|
+|  BNY      Pullback50      eq     $146.57  48.1   -2.36   50MA bounce (-|
+|  CSX      Pullback50      eq     $50.59   45.5   -2.85   50MA bounce (+|
+|  ESS      Pullback50      eq     $273.47  49.4   -1.99   50MA bounce (+|
+|  GM       Pullback50      eq     $83.78   54.2   -2.52   50MA bounce (+|
+|  HUM      Pullback50      eq     $419.38  68.6   -1.91   50MA bounce (+|
+|  INCY     Pullback50      eq     $116.38  47.4   -2.41   50MA bounce (-|
+|  IEX      Pullback50      eq     $232.97  49.8   -1.90   50MA bounce (-|
+|  IVZ      Pullback50      eq     $28.91   51.7   -2.03   50MA bounce (+|
+|  MET      Pullback50      eq     $99.73   49.8   -2.58   50MA bounce (+|
+|  NSC      Pullback50      eq     $329.42  55.8   -2.38   50MA bounce (+|
+|  ORLY     Pullback50      eq     $90.60   41.2   -2.65   50MA bounce (+|
+|  PYPL     Pullback50      eq     $57.24   47.7   -2.58   50MA bounce (+|
+|  PRU      Pullback50      eq     $117.30  34.7   -2.46   50MA bounce (-|
+|  RJF      Pullback50      eq     $160.06  45.4   -2.51   50MA bounce (-|
+|  SNPS     Pullback50      eq     $452.68  54.4   -2.42   50MA bounce (-|
+|  UNP      Pullback50      eq     $294.27  42.0   -2.63   50MA bounce (+|
+|  CNH      Pullback50      eq     $11.85   57.1   -2.66   50MA bounce (-|
+|  JHX      Pullback50      eq     $27.00   47.8   -2.84   50MA bounce (+|
+|  SYNA     Pullback50      eq     $115.92  38.8   -2.17   50MA bounce (-|
+|  TXNM     Pullback50      eq     $59.21   60.6   -1.25   50MA bounce (+|
+|  WTS      Pullback50      eq     $360.48  47.6   -2.18   50MA bounce (+|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+14:47:10  INFO        BUY  AMCR  $33.37  [Pullback50]  id=8f83999a-5521-49a6-8243-23c234dbaf90
+14:47:10  INFO        BUY  XYZ  $33.37  [Pullback50]  id=3888c78b-225b-4124-a0f7-edeb2bb07774
+14:47:32  INFO        place_all_stops: checking 3 positions...
+14:47:32  INFO        STOP skipped AIG: fractional (0.4250 shares) — software exit will handle it
+14:47:32  INFO        STOP skipped AMCR: fractional (0.7507 shares) — software exit will handle it
+14:47:32  INFO        STOP skipped XYZ: fractional (0.4206 shares) — software exit will handle it
+14:47:32  INFO        Daily log -> logs/daily/2026-12-09.md
+14:47:32  INFO        Dashboard written → logs/dashboard.md
+|                              ENTRY ORDERS                              |
++========================================================================+
+|    ENTER [eq] AMCR  Pullback50                                   $33.37|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] XYZ  Pullback50                                    $33.37|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    SKIP [eq] BNY  Pullback50                                      cap 3|
+|    SKIP [eq] CSX  Pullback50                                      cap 3|
+|    SKIP [eq] ESS  Pullback50                                      cap 3|
+|    SKIP [eq] GM  Pullback50                                       cap 3|
+|    SKIP [eq] HUM  Pullback50                                      cap 3|
+|    SKIP [eq] INCY  Pullback50                                     cap 3|
+|    SKIP [eq] IEX  Pullback50                                      cap 3|
+|    SKIP [eq] IVZ  Pullback50                                      cap 3|
+|    SKIP [eq] MET  Pullback50                                      cap 3|
+|    SKIP [eq] NSC  Pullback50                                      cap 3|
+|    SKIP [eq] ORLY  Pullback50                                     cap 3|
+|    SKIP [eq] PYPL  Pullback50                                     cap 3|
+|    SKIP [eq] PRU  Pullback50                                      cap 3|
+|    SKIP [eq] RJF  Pullback50                                      cap 3|
+|    SKIP [eq] SNPS  Pullback50                                     cap 3|
+|    SKIP [eq] UNP  Pullback50                                      cap 3|
+|    SKIP [eq] CNH  Pullback50                                      cap 3|
+|    SKIP [eq] JHX  Pullback50                                      cap 3|
+|    SKIP [eq] SYNA  Pullback50                                     cap 3|
+|    SKIP [eq] TXNM  Pullback50                                     cap 3|
+|    SKIP [eq] WTS  Pullback50                                      cap 3|
+
++========================================================================+
+|                         BUY FILL CONFIRMATION                          |
++========================================================================+
+|  Pending submits                                                      2|
++------------------------------------------------------------------------+
+|  AMCR                                                 still unconfirmed|
+|  XYZ                                                  still unconfirmed|
++========================================================================+
++========================================================================+
+
++========================================================================+
+|                           GTC STOP PLACEMENT                           |
++========================================================================+
+|  Waiting 5s for 2 buy submit(s) to settle...                           |
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             23|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  2 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             3|
+|  Equity                                                         $222.39|
+|  Cash                                                           $121.88|
++========================================================================+
