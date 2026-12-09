@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-09
 
-_Generated 2026-12-09T10:33:13.164142_
+_Generated 2026-12-09T10:37:54.636539_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-09T10:33:13.164142_
 
 ## Attribution health
 
-- Total exits: **4216**
+- Total exits: **4217**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **10.0%** (warn if >10%)
 - **ALERT:** orphan_rate > 10% — check client_order_id tagging / fill attribution before trusting strategy P&L.
@@ -26,7 +26,7 @@ _Generated 2026-12-09T10:33:13.164142_
 | S357 (GapDown_21DTE) | 21d | watch | 37 | 67.6 | +52.94 | -66.71 | -50.00 | +73.68 | 131 | 0 | 0 | $+474.00 | 40.5% | fat left tail (p10 < -45%) |
 | S166 (GapDown strong call) | 3d ATM strong | watch | 29 | 51.7 | +52.27 | -72.65 | -50.79 | +140.29 | 141 | 0 | 1 | $+799.00 | 20.7% | fat left tail (p10 < -45%) |
 | S403 (Any_MA50_Touch) | 3d | watch | 89 | 58.4 | +50.00 | -64.99 | -51.22 | +148.25 | 131 | 2 | 1 | $+1,281.00 | 13.5% | fat left tail (p10 < -45%) |
-| S397 (GapDown_ITM1) | 3d | watch | 70 | 52.9 | +39.48 | -66.30 | -53.63 | +114.81 | 131 | 3 | 3 | $+819.00 | 12.9% | fat left tail (p10 < -45%) |
+| S397 (GapDown_ITM1) | 3d | watch | 71 | 52.1 | +38.60 | -65.52 | -53.30 | +114.75 | 131 | 3 | 4 | $+794.00 | 12.7% | fat left tail (p10 < -45%) |
 | S362 (RubberBand_3DTE) | 3d | watch | 79 | 58.2 | +25.45 | -68.78 | -51.23 | +301.90 | 131 | 1 | 1 | $+1,297.00 | 16.5% | fat left tail (p10 < -45%) |
 | S218 (BB_Lower_Touch) | 3d ATM BB lower touch | watch | 109 | 50.5 | +22.22 | -71.43 | -50.00 | +146.00 | 135 | 0 | 0 | $+1,086.00 | 27.5% | fat left tail (p10 < -45%) |
 | S169 (BB Squeeze Breakout call 3 DTE) | 3d ATM BB squeeze | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
@@ -309,7 +309,7 @@ _Pipeline evaluation as of 2026-12-09. Auto-kill thresholds: median<-25% at n>=1
 | S394 | VolClimax_30DTE | 0 | — | — | NEW | 0 |
 | S395 | GapDown_ITM3 | 1 | -68.75% | 0% | WATCH | 56 |
 | S396 | GapDown_ITM2 | 20 | +53.12% | 55% | INSUFFICIENT | 125 |
-| S397 | GapDown_ITM1 | 70 | +39.48% | 53% | INSUFFICIENT | 131 |
+| S397 | GapDown_ITM1 | 71 | +38.60% | 52% | INSUFFICIENT | 131 |
 | S398 | GapDown_ATM | 65 | -18.42% | 48% | INSUFFICIENT | 131 |
 | S399 | GapDown_OTM1 | 80 | -50.72% | 39% | INSUFFICIENT | 131 |
 | S400 | Any_Green_Close | 6 | -50.00% | 17% | WATCH | 131 |
@@ -348,7 +348,7 @@ _Pipeline evaluation as of 2026-12-09. Auto-kill thresholds: median<-25% at n>=1
 |----------|---|---------|-----|----------------|
 | S357 | 37 | +52.94% | 68% | Tyler review |
 | S403 | 89 | +50.00% | 58% | Tyler review |
-| S397 | 70 | +39.48% | 53% | Tyler review |
+| S397 | 71 | +38.60% | 52% | Tyler review |
 | S362 | 79 | +25.45% | 58% | Tyler review |
 | S218 | 109 | +22.22% | 50% | Tyler review |
 
