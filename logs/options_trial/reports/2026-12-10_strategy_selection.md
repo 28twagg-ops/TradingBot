@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-10
 
-_Generated 2026-12-10T13:22:34.553500_
+_Generated 2026-12-10T13:27:36.399001_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-10T13:22:34.553500_
 
 ## Attribution health
 
-- Total exits: **4237**
+- Total exits: **4238**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **10.0%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -22,8 +22,8 @@ _Generated 2026-12-10T13:22:34.553500_
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | S409 (RubberBand_ATM) | 3d | watch | 3 | 100.0 | +79.17 | +63.37 | +69.30 | +83.61 | 77 | 0 | 0 | $+159.00 | 66.7% | insufficient sample (<8 exits) |
 | S410 (RubberBand_OTM1) | 3d | watch | 14 | 71.4 | +59.30 | -68.47 | -23.48 | +96.04 | 126 | 0 | 0 | $+292.00 | 64.3% | building sample (8-19 exits) |
-| S396 (GapDown_ITM2) | 3d | watch | 20 | 55.0 | +53.12 | -59.64 | -50.86 | +93.34 | 126 | 1 | 0 | $+163.00 | 75.0% | fat left tail (p10 < -45%) |
 | S357 (GapDown_21DTE) | 21d | watch | 37 | 67.6 | +52.94 | -66.71 | -50.00 | +73.68 | 132 | 0 | 0 | $+474.00 | 40.5% | fat left tail (p10 < -45%) |
+| S396 (GapDown_ITM2) | 3d | watch | 21 | 52.4 | +52.38 | -57.14 | -51.39 | +93.06 | 126 | 1 | 1 | $+137.00 | 76.2% | fat left tail (p10 < -45%) |
 | S166 (GapDown strong call) | 3d ATM strong | watch | 29 | 51.7 | +52.27 | -72.65 | -50.79 | +140.29 | 142 | 0 | 1 | $+799.00 | 20.7% | fat left tail (p10 < -45%) |
 | S403 (Any_MA50_Touch) | 3d | watch | 91 | 57.1 | +49.12 | -66.10 | -51.22 | +142.59 | 132 | 3 | 3 | $+1,237.00 | 13.2% | fat left tail (p10 < -45%) |
 | S397 (GapDown_ITM1) | 3d | watch | 72 | 51.4 | +28.88 | -65.46 | -52.97 | +114.14 | 132 | 4 | 5 | $+759.00 | 12.5% | fat left tail (p10 < -45%) |
@@ -308,7 +308,7 @@ _Pipeline evaluation as of 2026-12-10. Auto-kill thresholds: median<-25% at n>=1
 | S393 | VolClimax_21DTE | 0 | — | — | NEW | 0 |
 | S394 | VolClimax_30DTE | 0 | — | — | NEW | 0 |
 | S395 | GapDown_ITM3 | 1 | -68.75% | 0% | WATCH | 57 |
-| S396 | GapDown_ITM2 | 20 | +53.12% | 55% | INSUFFICIENT | 126 |
+| S396 | GapDown_ITM2 | 21 | +52.38% | 52% | INSUFFICIENT | 126 |
 | S397 | GapDown_ITM1 | 72 | +28.88% | 51% | INSUFFICIENT | 132 |
 | S398 | GapDown_ATM | 65 | -18.42% | 48% | INSUFFICIENT | 132 |
 | S399 | GapDown_OTM1 | 80 | -50.72% | 39% | INSUFFICIENT | 132 |
