@@ -220,26 +220,6 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-10T15:23:03.834569+00:00",
       "entry_order_id": "278c8bcc-1fad-46ba-ac7c-a0efbdbd1708"
-    },
-    {
-      "lot_id": "da2b3bd3313a",
-      "bucket_id": 13,
-      "profile_name": "lab0013_s350_w2_1005_1045_r1",
-      "strategy_id": "S350",
-      "occ_symbol": "CAT261211C00570000",
-      "underlying": "CAT",
-      "qty": 1,
-      "entry_cost": 52.0,
-      "entry_price": 0.52,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-10T15:26:55.946182+00:00",
-      "entry_order_id": "d4dfee51-7c22-493f-a869-0e0c447eeced"
     }
   ],
   "pending_orders": [],
@@ -255,14 +235,14 @@
       "submitted": "2026-12-10T10:32:13"
     },
     {
-      "order_id": "f0464d71-ff0c-4d57-a8a8-6560d841a0f6",
-      "lot_id": "da2b3bd3313a",
-      "bucket_id": 13,
-      "strategy_id": "S350",
-      "occ_symbol": "CAT261211C00570000",
+      "order_id": "7291d1ba-edb1-4fdf-890a-632e686f6703",
+      "lot_id": "27a55ccefe5a",
+      "bucket_id": 50,
+      "strategy_id": "S404",
+      "occ_symbol": "ARM261211C00172500",
       "qty": 1,
-      "reason": "take_profit (+57.7%)",
-      "submitted": "2026-12-10T10:52:13"
+      "reason": "stop_loss (-51.6%)",
+      "submitted": "2026-12-10T10:57:00"
     }
   ],
   "bucket_open_premium": {
@@ -276,8 +256,7 @@
     "b54": 57.99999999999999,
     "b14": 37.0,
     "b48": 50.0,
-    "b51": 3.0,
-    "b13": 52.0
+    "b51": 3.0
   },
   "session_date": "2026-12-10",
   "entries_locked": [
@@ -722,7 +701,8 @@
     "f521ea60-3b60-492e-90a4-bc5bf3ec5fd3",
     "5bd87ac3-cc45-4db9-b2b9-b67d5b57c69c",
     "d4dfee51-7c22-493f-a869-0e0c447eeced",
-    "84b588f4-14a4-45f2-9261-02a3c96fb282"
+    "84b588f4-14a4-45f2-9261-02a3c96fb282",
+    "f0464d71-ff0c-4d57-a8a8-6560d841a0f6"
   ],
   "submitted_today": 17,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
