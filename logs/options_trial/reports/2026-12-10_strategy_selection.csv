@@ -71,7 +71,7 @@ S401,Any_Gap_Down_Small,3d,drop,non-positive median return,284,135,67,68,57.31,0
 S412,RubberBand_OTM3,3d,drop,non-positive median return,167,68,30,38,39.49,-3.57,-58.23,-50.0,125.4,184.0,21,132,0,0,20,17.6
 S408,RubberBand_ITM1,3d,drop,manually paused — excluded from new entries & reflected P&L,167,67,29,38,112.6,-6.25,-81.48,-59.63,573.13,1137.0,18,129,0,0,16,17.9
 S210,MA_Cross_8_21,3d ATM MA cross 8/21,drop,non-positive median return,246,123,55,68,5.24,-8.51,-68.72,-51.92,82.81,5.0,36,136,2,2,30,15.4
-S406,RubberBand_ITM3,3d,drop,non-positive median return,318,216,104,112,68.52,-17.59,-59.55,-47.45,156.58,2987.0,64,132,8,8,43,12.5
+S406,RubberBand_ITM3,3d,drop,non-positive median return,319,216,104,112,68.52,-17.59,-59.55,-47.45,156.58,2987.0,64,132,9,8,43,12.5
 S398,GapDown_ATM,3d,drop,non-positive median return,158,65,31,34,31.49,-18.42,-68.25,-55.56,168.45,765.0,17,132,0,0,16,24.6
 S356,GapDown_14DTE,14d,drop,non-positive median return,83,46,21,25,9.73,-19.44,-56.48,-50.0,58.62,360.0,26,132,0,1,9,43.5
 S174,RubberBand long call EOD,RubberBand (dropped),drop,non-positive median return,1075,119,43,76,-23.43,-25.0,-89.83,-71.19,36.67,-1658.19,3,157,0,0,6,50.4
@@ -81,7 +81,7 @@ S350,GapDown_0DTE,0d,drop,non-positive median return,137,71,31,40,30.3,-33.33,-6
 S165,GapDown long call 3 DTE,3d ATM,drop,non-positive median return,1470,255,82,173,2.52,-35.29,-63.24,-53.42,93.89,-1276.78,11,157,0,0,16,25.9
 S355,GapDown_7DTE,7d,drop,manually paused — excluded from new entries & reflected P&L,133,71,32,39,13.44,-37.5,-77.08,-63.7,138.64,367.0,17,132,0,0,9,38.0
 S411,RubberBand_OTM2,3d,drop,non-positive median return,169,66,31,35,-8.18,-38.16,-59.11,-52.28,60.61,-278.0,28,129,0,0,18,15.2
-S404,GapDown_OTM2,3d,drop,non-positive median return,246,138,60,78,3.13,-39.23,-63.48,-50.0,88.28,458.0,53,132,4,5,31,10.1
+S404,GapDown_OTM2,3d,drop,non-positive median return,247,138,60,78,3.13,-39.23,-63.48,-50.0,88.28,458.0,53,132,5,5,31,10.1
 S430,DayTrader_ORB,3d,drop,non-positive median return,27,27,6,21,-19.07,-39.39,-44.65,-40.78,53.49,-241.0,26,55,0,0,16,18.5
 S352,GapDown_2DTE,2d,drop,non-positive median return,174,80,35,45,35.2,-41.07,-75.36,-51.85,203.57,179.0,34,132,2,2,20,15.0
 S405,GapDown_OTM3,3d,drop,manually paused — excluded from new entries & reflected P&L,115,56,19,37,-8.5,-42.86,-83.93,-65.2,103.47,-118.0,8,132,0,0,8,26.8

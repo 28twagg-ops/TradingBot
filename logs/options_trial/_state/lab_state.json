@@ -1,11 +1,75 @@
 {
   "version": 5,
-  "lots": [],
-  "pending_orders": [],
+  "lots": [
+    {
+      "lot_id": "65ad450cb9ad",
+      "bucket_id": 90,
+      "profile_name": "live_1to1",
+      "strategy_id": "S406",
+      "occ_symbol": "MARA261211C00005500",
+      "underlying": "MARA",
+      "qty": 1,
+      "entry_cost": 21.0,
+      "entry_price": 0.21,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.4,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-10T15:03:32.482646+00:00",
+      "entry_order_id": "dd64c356-0b11-40b6-9060-80f5afc96260"
+    },
+    {
+      "lot_id": "ec4ca2fd3332",
+      "bucket_id": 90,
+      "profile_name": "live_1to1",
+      "strategy_id": "S404",
+      "occ_symbol": "SMCI261211C00023500",
+      "underlying": "SMCI",
+      "qty": 1,
+      "entry_cost": 66.0,
+      "entry_price": 0.66,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.4,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-10T15:03:32.486233+00:00",
+      "entry_order_id": "4979ac3a-be91-4cef-b936-26e6d30f4d45"
+    }
+  ],
+  "pending_orders": [
+    {
+      "order_id": "d4ec4052-a0c7-43ad-aed9-b83246481951",
+      "bucket_id": 91,
+      "strategy_id": "S406",
+      "occ_symbol": "PANW261211C00487500",
+      "underlying": "PANW",
+      "qty": 1,
+      "limit": 0.65,
+      "profile_name": "s406_only",
+      "submitted": "2026-12-10",
+      "detail": "RB gap -1.8% reclaim",
+      "spread_frac": 0.1818181818181818,
+      "buy_offset": -0.01,
+      "take_profit": 0.5,
+      "stop_loss": -0.4
+    }
+  ],
   "pending_exits": [],
-  "bucket_open_premium": {},
+  "bucket_open_premium": {
+    "b90": 87.0
+  },
   "session_date": "2026-12-10",
-  "entries_locked": [],
+  "entries_locked": [
+    "90|S404|2026-12-10",
+    "90|S406|2026-12-10",
+    "91|S406|2026-12-10"
+  ],
   "processed_orders": [
     "143154a4-0fda-43b7-bfa4-c9dd0e2033d3",
     "6ec2b779-72a5-45a4-9a65-f41676985cd5",
@@ -407,9 +471,11 @@
     "81981c1d-e4c2-433b-bdfe-89c12179a3b3",
     "a9ed3b02-f57e-410c-aa36-6983f3e5bae8",
     "5d0d86b3-93a2-439e-a05e-8c0501cf9ca1",
-    "d738924f-cfa1-44a2-b4d7-ea39be02bf0f"
+    "d738924f-cfa1-44a2-b4d7-ea39be02bf0f",
+    "dd64c356-0b11-40b6-9060-80f5afc96260",
+    "4979ac3a-be91-4cef-b936-26e6d30f4d45"
   ],
-  "submitted_today": 0,
+  "submitted_today": 3,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-10"
 }
