@@ -1,0 +1,147 @@
+20:47:09  INFO      Mode: scan
+20:47:10  ERROR       BUY FAILED BF-B: {"code":42210000,"message":"asset \"BF-B\" not found"}
+20:47:11  INFO        BUY  HCA  $33.20  [Pullback50]  id=d557f0e5-9a36-4737-8f83-f3307495eae0
+20:47:11  INFO        BUY  ORLY  $33.20  [Pullback50]  id=3126ac8b-1d49-4ca9-80f8-470f4d596574
+20:47:11  INFO        BUY  BJ  $33.20  [Pullback50]  id=b3481b79-2c9b-4689-a400-45f3819322c4
+20:47:41  INFO        place_all_stops: checking 3 positions...
+20:47:41  INFO        STOP skipped BJ: fractional (0.3225 shares) — software exit will handle it
+20:47:41  INFO        STOP skipped HCA: fractional (0.0696 shares) — software exit will handle it
+20:47:41  INFO        STOP skipped ORLY: fractional (0.3649 shares) — software exit will handle it
+20:47:41  INFO        place_eod_stops: updating 3 stops to current price...
+20:47:41  INFO        EOD stop skip BJ: 0.3225 shares (fractional) — ext_exits will cover
+20:47:41  INFO        EOD stop skip HCA: 0.0696 shares (fractional) — ext_exits will cover
+20:47:41  INFO        EOD stop skip ORLY: 0.3649 shares (fractional) — ext_exits will cover
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:47 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $221.32|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-10|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $221.32|
+|  Cash                                                           $221.32|
+|  Reserve                                          $11.07  (always kept)|
+|  Stocks ~  $0.00 / $165.99  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                    $165.99  (new stock buys)|
+|  Trade size             $33.20  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (0 open)                        |
++========================================================================+
+|                                                                        |
+|  No open positions.                                                    |
+|                                                                        |
+|  Buys today: 0  |  entry cap: 3  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                    yes (fresh (11.6m))|
+|  Cached exits                                                         0|
+|  Cached signals                                                       8|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                                                cached prep plan|
+|  Universe scanned in prep                                           903|
++========================================================================+
+
++========================================================================+
+|                          SIGNALS FOUND  --  8                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  BF-B     Pullback50      eq     $28.65   41.8   -1.26   50MA bounce (-|
+|  FIS      RubberBand      eq     $23.47   34.8   0.85    4d-down       |
+|  HCA      Pullback50      eq     $474.91  56.0   -1.07   50MA bounce (+|
+|  ORLY     Pullback50      eq     $90.94   44.7   -1.50   50MA bounce (+|
+|  BJ       Pullback50      eq     $103.09  34.1   -0.91   50MA bounce (-|
+|  CXT      Pullback50      eq     $55.31   53.2   -1.31   50MA bounce (+|
+|  EWBC     RubberBand      eq     $113.79  24.9   0.83    RSI           |
+|  ZION     RubberBand      eq     $57.05   23.2   0.73    RSI           |
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|    ENTER [eq] BF-B  Pullback50                                   $33.20|
+|    ENTER [eq] HCA  Pullback50                                    $33.20|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] ORLY  Pullback50                                   $33.20|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] BJ  Pullback50                                     $33.20|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    SKIP [eq] CXT  Pullback50                                      cap 3|
+|    SKIP [eq] FIS  RubberBand                                      cap 3|
+|    SKIP [eq] EWBC  RubberBand                                     cap 3|
+|    SKIP [eq] ZION  RubberBand                                     cap 3|
+
++========================================================================+
+|                         BUY FILL CONFIRMATION                          |
++========================================================================+
+|  Pending submits                                                      3|
++------------------------------------------------------------------------+
+|  HCA                                                  still unconfirmed|
+|  ORLY                                                 still unconfirmed|
+|  BJ                                                   still unconfirmed|
++========================================================================+
++========================================================================+
+
++========================================================================+
+|                           GTC STOP PLACEMENT                           |
++========================================================================+
+|  Waiting 5s for 3 buy submit(s) to settle...                           |
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|20:47:42  INFO        Daily log -> logs/daily/2026-12-10.md
+20:47:42  INFO        Dashboard written → logs/dashboard.md
+
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                              8|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  3 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             3|
+|  Equity                                                         $221.35|
+|  Cash                                                           $121.75|
++========================================================================+
