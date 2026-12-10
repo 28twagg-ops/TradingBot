@@ -273,6 +273,16 @@
       "qty": 1,
       "reason": "stop_loss (-49.2%)",
       "submitted": "2026-12-10T10:26:58"
+    },
+    {
+      "order_id": "71456768-0831-4509-bbcd-9d54adf48210",
+      "lot_id": "f76f156b3748",
+      "bucket_id": 6,
+      "strategy_id": "S210",
+      "occ_symbol": "AMZN261214C00272500",
+      "qty": 1,
+      "reason": "stop_loss (-52.6%)",
+      "submitted": "2026-12-10T10:32:13"
     }
   ],
   "bucket_open_premium": {
