@@ -1,0 +1,2 @@
+ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,cost,return_pct,pnl_usd,reason,buy_offset,sell_offset,take_profit,stop_loss,spread_frac,detail,order_id
+2026-12-10 15:19:38.773206+00:00,entry,48,lab0048_s396_w2_1005_1045_r1,S396,0eb199d825a5,MARA,MARA261211C00005000,1,0.5,0.5,50.0,,,,-0.01,,0.75,-0.75,0.1473684210526316,gap -3.3%,9c601614-4702-4120-b9d6-90b5bbef9d88
