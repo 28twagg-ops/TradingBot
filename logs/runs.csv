@@ -15308,3 +15308,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-10 22:07:16,ext_exits,correction,221.53,121.75,0,0,0,3,BJ|HCA|ORLY,both
 2026-12-10 22:11:59,ext_exits,correction,221.53,121.75,0,0,0,3,BJ|HCA|ORLY,both
 2026-12-10 22:16:59,ext_exits,correction,221.53,121.75,0,0,0,3,BJ|HCA|ORLY,both
+2026-12-10 22:22:03,ext_exits,correction,221.53,121.75,0,0,0,3,BJ|HCA|ORLY,both
