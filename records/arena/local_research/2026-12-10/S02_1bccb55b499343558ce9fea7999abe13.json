@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "1bccb55b499343558ce9fea7999abe13",
+  "worker": "S02",
+  "cycle": "2026-12-10T08:03Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S02",
+    "cycle": "2026-12-10T08:03Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly mean reversion after extreme negative return",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "cross_asset",
+        "fundamentals"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "2534e4ba6eac48",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "THERE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/there",
+        "snippet": "THERE definition: 1. (to, at, or in) that place: 2. to arrive somewhere: 3. to succeed: . Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to Use They're, There, and Their - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/how-to-use-theyre-there-their",
+        "snippet": "They’re, their, and there are among the most commonly confused homophones. Here, some tricks and examples to help you use them correctly.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "“Their” vs. “There” vs. “They’re”: What’s the Difference?",
+        "url": "https://www.dictionary.com/articles/their-vs-there-vs-theyre",
+        "snippet": "The trio of their, there, and they’re can flummox writers of all levels. It’s confusing; they are homophones, meaning they have the same pronunciation (sound) but differ in meaning and derivation (origin).",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 92.687,
+      "load_seconds": 0.03,
+      "eval_count": 306,
+      "prompt_eval_count": 1691,
+      "tokens_per_second": 6.247,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 8.2,
+        "free_ram_gb": 13.21,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-10T08:03Z",
+    "id": "2534e4ba6eac48",
+    "topic": "BTC-USD hourly mean reversion after extreme negative return",
+    "hypothesis": "BTC-USD hourly returns below -5% are followed by mean reversion within the next 10 hours more than 50% of the time.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "cross_asset",
+        "fundamentals"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour in which BTC-USD returns fall below -5% in the prior hour, check whether the next 10 hours contain at least one hour with a return greater than 0% (i.e., mean reversion), using only hourly close prices from publicly available data. If fewer than 50% of such events show mean reversion w",
+    "source_search": {
+      "query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "THERE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/there",
+        "snippet": "THERE definition: 1. (to, at, or in) that place: 2. to arrive somewhere: 3. to succeed: . Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to Use They're, There, and Their - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/how-to-use-theyre-there-their",
+        "snippet": "They’re, their, and there are among the most commonly confused homophones. Here, some tricks and examples to help you use them correctly.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "“Their” vs. “There” vs. “They’re”: What’s the Difference?",
+        "url": "https://www.dictionary.com/articles/their-vs-there-vs-theyre",
+        "snippet": "The trio of their, there, and they’re can flummox writers of all levels. It’s confusing; they are homophones, meaning they have the same pronunciation (sound) but differ in meaning and derivation (origin).",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "daily_bars",
+      "cross_asset",
+      "fundamentals"
+    ],
+    "hypothesis_timeframe": "10 hours post-event",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
