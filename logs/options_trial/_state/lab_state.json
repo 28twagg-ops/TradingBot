@@ -53,6 +53,16 @@
       "qty": 1,
       "reason": "stop_loss (-52.6%)",
       "submitted": "2026-12-10T10:32:13"
+    },
+    {
+      "order_id": "a7f75cd3-70c7-40d2-8b8d-2c99b7b47b1f",
+      "lot_id": "39e3dc34aea1",
+      "bucket_id": 51,
+      "strategy_id": "S406",
+      "occ_symbol": "PANW261211C00530000",
+      "qty": 1,
+      "reason": "stop_loss (-100.0%)",
+      "submitted": "2026-12-10T14:17:20"
     }
   ],
   "bucket_open_premium": {
