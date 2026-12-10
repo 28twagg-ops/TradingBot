@@ -1,0 +1,141 @@
+20:57:20  INFO      Mode: scan
+20:57:20  INFO        [positions] 3/3 (3 valid)
+20:57:20  INFO        place_all_stops: checking 3 positions...
+20:57:20  INFO        STOP skipped BJ: fractional (0.3225 shares) — software exit will handle it
+20:57:20  INFO        STOP skipped HCA: fractional (0.0696 shares) — software exit will handle it
+20:57:20  INFO        STOP skipped ORLY: fractional (0.3649 shares) — software exit will handle it
+20:57:20  INFO        place_eod_stops: updating 3 stops to current price...
+20:57:20  INFO        EOD stop skip BJ: 0.3225 shares (fractional) — ext_exits will cover
+20:57:20  INFO        EOD stop skip HCA: 0.0696 shares (fractional) — ext_exits will cover
+20:57:20  INFO        EOD stop skip ORLY: 0.3649 shares (fractional) — ext_exits will cover
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:57 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $221.44|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-10|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $221.44|
+|  Cash                                                           $121.75|
+|  Reserve                                          $11.07  (always kept)|
+|  Stocks~  $99.69 / $166.08  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $66.39  (new stock buys)|
+|  Trade size             $33.22  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (3 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  BJ       Pullback50      $33.29     $102.91  $103.22  +0.3%   $+0.10  |
+|  HCA      Pullback50      $33.23     $476.86  $477.47  +0.1%   $+0.04  |
+|  ORLY     Pullback50      $33.17     $90.95   $90.91   -0.0%   $-0.02  |
+|                                                                        |
+|  Total invested                                                  $99.69|
+|  Total open P&L                                                  $+0.12|
+|  Buys today: 0  |  entry cap: 0  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                 no (positions changed)|
+|  Use cached sig~  yes (signals fresh (21.8m); positions refreshed live)|
+|  Cached signals                                                       8|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  ORLY  P&L -0.0%  $-0.02                                           HOLD|
+|  HCA  P&L +0.1%  $+0.04                                            HOLD|
+|  BJ  P&L +0.3%  $+0.10                                             HOLD|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 0 | filled 0 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 3|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                          cached signals (signals fresh (21.8m))|
+|  Universe scanned in prep                                           903|
++========================================================================+
+
++========================================================================+
+|                          SIGNALS FOUND  --  8                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  BF-B     Pullback50      eq     $28.65   41.8   -1.26   50MA bounce (-|
+|  FIS      RubberBand      eq     $23.47   34.8   0.85    4d-down       |
+|  HCA      Pullback50      eq     $474.91  56.0   -1.07   50MA bounce (+|
+|  ORLY     Pullback50      eq     $90.94   44.7   -1.50   50MA bounce (+|
+|  BJ       Pullback50      eq     $103.09  34.1   -0.91   50MA bounce (-|
+|  CXT      Pullback50      eq     $55.31   53.2   -1.31   50MA bounce (+|
+|  EWBC     RubberBand      eq     $113.79  24.9   0.83    RSI           |
+|  ZION     RubberBand      eq     $57.05   23.2   0.73    RSI           |
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|  Skipped                                  no entry slots (max_trades=0)|
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|20:57:20  INFO        Daily log -> logs/daily/2026-12-10.md
+20:57:20  INFO        Dashboard written → logs/dashboard.md
+
+|  Signals                                                              8|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  0 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             3|
+|  Equity                                                         $221.44|
+|  Cash                                                           $121.75|
++========================================================================+
