@@ -1,9 +1,9 @@
 # Edge lab — evidence, not activity
 
-Updated: 2026-12-09T21:07:30.300385+00:00
+Updated: 2026-12-10T10:30:15.162777+00:00
 
-All generation marks (including retired): 22; summed virtual P&L: $-47.82
-Active marks: 10; virtual P&L: $2.20
+All generation marks (including retired): 22; summed virtual P&L: $-52.06
+Active marks: 10; virtual P&L: $-2.04
 
 ## Current books: FIFO realized loss attribution
 
@@ -23,11 +23,11 @@ Active marks: 10; virtual P&L: $2.20
 | state.json:S02 | +0.93 | 0.38 | 3 |
 | state.json:S03 | -0.32 | 0.23 | 5 |
 | state.json:S04 | +4.76 | 1.99 | 18 |
-| state.json:S05 | -0.75 | 0.61 | 6 |
+| state.json:S05 | -2.18 | 0.72 | 7 |
 | state.json:S06 | +0.93 | 0.38 | 3 |
-| state.json:S07 | -0.02 | 0.31 | 3 |
+| state.json:S07 | -1.45 | 0.43 | 4 |
 | state.json:S08 | +0.00 | 0.00 | 0 |
-| state.json:S09 | -0.02 | 0.31 | 3 |
+| state.json:S09 | -1.90 | 0.47 | 4 |
 | state.json:S10 | +0.93 | 0.38 | 3 |
 
 ## Fixed-pair historical proxies
@@ -37,9 +37,9 @@ Cash and exposure-matched long basket benchmarks; no optimization, no untouched 
 
 | Pair | Status | Validation % | Long benchmark % | Stress % | Closed trips |
 |---|---|---:|---:|---:|---:|
-| AAPL/MSFT | REJECT_OR_INSUFFICIENT | -0.26 | -2.67 | -0.76 | 2 |
-| SPY/QQQ | REJECT_OR_INSUFFICIENT | 0.0 | 0.08 | 0.0 | 0 |
-| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -0.53 | -6.4 | -1.76 | 5 |
+| AAPL/MSFT | REJECT_OR_INSUFFICIENT | -0.99 | -2.0 | -1.48 | 2 |
+| SPY/QQQ | REJECT_OR_INSUFFICIENT | 0.0 | 0.94 | 0.0 | 0 |
+| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -0.32 | -9.12 | -1.3 | 4 |
 
 ## Separate prospective pair trials
 
@@ -47,8 +47,8 @@ Each starts with $100 at its first observed fresh close. Signals fill on a later
 
 | Pair | Status | Equity | Long basket | Completed trips |
 |---|---|---:|---:|---:|
-| AAPL/MSFT | FORWARD_INDICATIVE_ONLY | 99.13 | 99.3 | 1 |
-| SPY/QQQ | FORWARD_INDICATIVE_ONLY | 100.0 | 97.92 | 0 |
-| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 99.04 | 93.04 | 1 |
+| AAPL/MSFT | STALE_OR_INCOMPLETE_DATA | — | — | — |
+| SPY/QQQ | STALE_OR_INCOMPLETE_DATA | — | — | — |
+| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 99.04 | 91.42 | 1 |
 
 No live eligibility. The fixed prospective trials run for research independently of the historical screens; neither is proven profitable.
