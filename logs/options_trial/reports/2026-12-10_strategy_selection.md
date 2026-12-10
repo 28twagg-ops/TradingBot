@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-10
 
-_Generated 2026-12-10T12:47:26.258356_
+_Generated 2026-12-10T12:52:03.303591_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-10T12:47:26.258356_
 
 ## Attribution health
 
-- Total exits: **4236**
+- Total exits: **4237**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **10.0%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -113,7 +113,7 @@ _Generated 2026-12-10T12:47:26.258356_
 | S207 (GapDown_AtSupport) | 3d ATM gap-support | drop | 37 | 5.4 | -47.06 | -63.64 | -55.71 | -6.06 | 136 | 0 | 0 | $-822.00 | 43.2% | manually paused — excluded from new entries & reflected P&L |
 | S365 (RubberBand_14DTE) | 14d | drop | 47 | 44.7 | -47.54 | -65.30 | -54.53 | +69.59 | 132 | 1 | 2 | $-129.00 | 29.8% | non-positive median return |
 | S407 (RubberBand_ITM2) | 3d | drop | 38 | 28.9 | -47.73 | -83.88 | -61.54 | +266.42 | 132 | 0 | 0 | $+33.00 | 26.3% | manually paused — excluded from new entries & reflected P&L |
-| S164 (GapDown ATM 1-DTE — P2B arm) | 1d ATM | drop | 64 | 40.6 | -48.48 | -85.56 | -51.27 | +151.83 | 142 | 4 | 3 | $+270.00 | 18.8% | non-positive median return |
+| S164 (GapDown ATM 1-DTE — P2B arm) | 1d ATM | drop | 65 | 40.0 | -48.89 | -84.45 | -51.22 | +150.44 | 142 | 4 | 4 | $+248.00 | 18.5% | non-positive median return |
 | S163 (A1 GapDown ATM call EOD) | 7d ATM | drop | 57 | 42.1 | -49.02 | -73.54 | -60.00 | +84.02 | 142 | 2 | 2 | $+693.00 | 29.8% | non-positive median return |
 | S366 (RubberBand_21DTE) | 21d | drop | 21 | 42.9 | -49.12 | -56.92 | -53.45 | +94.34 | 128 | 0 | 0 | $-63.00 | 42.9% | manually paused — excluded from new entries & reflected P&L |
 | S217 (RSI_25_Bounce) | 3d ATM RSI<25 bounce | drop | 75 | 33.3 | -49.18 | -79.00 | -60.00 | +99.05 | 136 | 0 | 0 | $+158.00 | 40.0% | manually paused — excluded from new entries & reflected P&L |
@@ -140,7 +140,7 @@ Experiment arms grouped for side-by-side decisions. INSUFFICIENT if any arm has 
 | strategy | DTE profile | exits | med% | p10% | p25% | entries 5d | exits 5d |
 |---|---|---:|---:|---:|---:|---:|---:|
 | S163 | 7d ATM | 57 | -49.02 | -73.54 | -60.00 | 2 | 2 |
-| S164 | 1d ATM | 64 | -48.48 | -85.56 | -51.27 | 4 | 3 |
+| S164 | 1d ATM | 65 | -48.89 | -84.45 | -51.22 | 4 | 4 |
 | S165 | 3d ATM | 255 | -35.29 | -63.24 | -53.42 | 0 | 0 |
 | S168 | 5d ATM | 53 | -50.85 | -75.00 | -54.84 | 3 | 2 |
 
@@ -228,7 +228,7 @@ _Pipeline evaluation as of 2026-12-10. Auto-kill thresholds: median<-25% at n>=1
 | Strategy | Signal | n | Median% | WR% | Status | Days |
 |----------|--------|---|---------|-----|--------|------|
 | S163 | A1 GapDown ATM call EO | 57 | -49.02% | 42% | INSUFFICIENT | 142 |
-| S164 | GapDown ATM 1-DTE — P2 | 64 | -48.48% | 41% | INSUFFICIENT | 142 |
+| S164 | GapDown ATM 1-DTE — P2 | 65 | -48.89% | 40% | INSUFFICIENT | 142 |
 | S165 | GapDown long call 3 DT | 255 | -35.29% | 32% | INSUFFICIENT | 157 |
 | S166 | GapDown strong call | 29 | +52.27% | 52% | INSUFFICIENT | 142 |
 | S167 | GapDown long call 3 DT | 47 | -50.00% | 36% | INSUFFICIENT | 142 |
