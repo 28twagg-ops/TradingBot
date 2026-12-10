@@ -1099,3 +1099,4 @@ timestamp,date,action,ticker,strategy,expected_price,order_price,actual_price,fi
 2026-12-08 15:57:06,2026-12-08,SELL,XYZ,Pullback50,77.52,,77.52,33.25,0.0,0.0,market_urgent_full,stop_loss (-0.5%),correction
 2026-12-09 15:17:22,2026-12-09,SELL,AMCR,Pullback50,44.195,,44.195,33.18,0.0,0.0,market_urgent_full,stop_loss (-0.5%),correction
 2026-12-09 15:26:54,2026-12-09,SELL,XYZ,Pullback50,78.7675,,78.7675,33.13,0.0,0.0,market_urgent_full,stop_loss (-0.7%),correction
+2026-12-10 14:47:55,2026-12-10,SELL,AIG,Pullback50,78.09,,78.09,33.19,0.0,0.0,market_urgent_full,stop_loss (-0.7%),correction
