@@ -182,26 +182,6 @@
       "entry_order_id": "b0fb0228-38af-443b-a98f-b406b6c66003"
     },
     {
-      "lot_id": "6d2b81b19414",
-      "bucket_id": 18,
-      "profile_name": "lab0018_s361_w2_1005_1045_r1",
-      "strategy_id": "S361",
-      "occ_symbol": "PANW261211C00490000",
-      "underlying": "PANW",
-      "qty": 1,
-      "entry_cost": 48.0,
-      "entry_price": 0.48,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-10T15:12:04.063232+00:00",
-      "entry_order_id": "9cdb8306-da48-439c-aaec-b6f28ad70e6b"
-    },
-    {
       "lot_id": "f55eb0f84c2f",
       "bucket_id": 62,
       "profile_name": "lab0062_s167_w2_1005_1045_r1",
@@ -220,25 +200,49 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-10T15:12:04.069576+00:00",
       "entry_order_id": "bf1a2e2a-0115-47d8-8a69-7f641c3a3652"
-    }
-  ],
-  "pending_orders": [
+    },
     {
-      "order_id": "23bc3f15-a846-43d6-8e42-79ada0e118b9",
+      "lot_id": "7060795e7f47",
       "bucket_id": 64,
+      "profile_name": "lab0064_s168_w2_1005_1045_r1",
       "strategy_id": "S168",
       "occ_symbol": "SMCI261218C00025500",
       "underlying": "SMCI",
       "qty": 1,
-      "limit": 0.6,
-      "profile_name": "lab0064_s168_w2_1005_1045_r1",
-      "submitted": "2026-12-10",
-      "detail": "gap -2.2%",
-      "spread_frac": 0.21818181818181814,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
+      "entry_cost": 56.00000000000001,
+      "entry_price": 0.56,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-10T15:17:10.301951+00:00",
+      "entry_order_id": "23bc3f15-a846-43d6-8e42-79ada0e118b9"
     },
+    {
+      "lot_id": "e89730d0dab2",
+      "bucket_id": 54,
+      "profile_name": "lab0054_s412_w2_1005_1045_r1",
+      "strategy_id": "S412",
+      "occ_symbol": "PANW261211C00485000",
+      "underlying": "PANW",
+      "qty": 1,
+      "entry_cost": 57.99999999999999,
+      "entry_price": 0.58,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-10T15:17:40.836737+00:00",
+      "entry_order_id": "3b6b59dd-b561-4ad7-b919-3122fb4964e8"
+    }
+  ],
+  "pending_orders": [
     {
       "order_id": "9c601614-4702-4120-b9d6-90b5bbef9d88",
       "bucket_id": 48,
@@ -288,18 +292,7 @@
       "stop_loss": -0.75
     }
   ],
-  "pending_exits": [
-    {
-      "order_id": "55f9530d-d4e6-449d-a3e2-30054a7c1321",
-      "lot_id": "6d2b81b19414",
-      "bucket_id": 18,
-      "strategy_id": "S361",
-      "occ_symbol": "PANW261211C00490000",
-      "qty": 1,
-      "reason": "stop_loss (-52.1%)",
-      "submitted": "2026-12-10T10:12:07"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
     "b90": 87.0,
     "b91": 65.0,
@@ -309,8 +302,9 @@
     "b6": 19.0,
     "b12": 41.0,
     "b66": 43.0,
-    "b18": 48.0,
-    "b62": 47.0
+    "b62": 47.0,
+    "b64": 56.00000000000001,
+    "b54": 57.99999999999999
   },
   "session_date": "2026-12-10",
   "entries_locked": [
@@ -328,7 +322,8 @@
     "50|S404|2026-12-10",
     "18|S361|2026-12-10",
     "13|S350|2026-12-10",
-    "14|S352|2026-12-10"
+    "14|S352|2026-12-10",
+    "54|S412|2026-12-10"
   ],
   "processed_orders": [
     "143154a4-0fda-43b7-bfa4-c9dd0e2033d3",
@@ -742,9 +737,12 @@
     "350f99d2-1db6-4392-a9d5-94b9de0c29cc",
     "b0fb0228-38af-443b-a98f-b406b6c66003",
     "9cdb8306-da48-439c-aaec-b6f28ad70e6b",
-    "bf1a2e2a-0115-47d8-8a69-7f641c3a3652"
+    "bf1a2e2a-0115-47d8-8a69-7f641c3a3652",
+    "55f9530d-d4e6-449d-a3e2-30054a7c1321",
+    "23bc3f15-a846-43d6-8e42-79ada0e118b9",
+    "3b6b59dd-b561-4ad7-b919-3122fb4964e8"
   ],
-  "submitted_today": 15,
+  "submitted_today": 16,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-10"
 }
