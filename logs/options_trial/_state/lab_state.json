@@ -2,26 +2,6 @@
   "version": 5,
   "lots": [
     {
-      "lot_id": "84429a1e8f0a",
-      "bucket_id": 49,
-      "profile_name": "lab0049_s397_w2_1005_1045_r1",
-      "strategy_id": "S397",
-      "occ_symbol": "MSTR261211C00070000",
-      "underlying": "MSTR",
-      "qty": 1,
-      "entry_cost": 69.0,
-      "entry_price": 0.69,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-10T15:08:13.095118+00:00",
-      "entry_order_id": "fe51078f-2340-4b98-a0d1-03df8e1389a0"
-    },
-    {
       "lot_id": "f76f156b3748",
       "bucket_id": 6,
       "profile_name": "lab0006_s210_w2_1005_1045_r1",
@@ -156,7 +136,6 @@
     }
   ],
   "bucket_open_premium": {
-    "b49": 69.0,
     "b6": 19.0,
     "b66": 43.0,
     "b62": 47.0,
@@ -612,7 +591,8 @@
     "7291d1ba-edb1-4fdf-890a-632e686f6703",
     "83f62bda-4219-400e-a8e8-c7b45fd1157f",
     "1ee56217-37ff-4c18-a069-507d2ce331dc",
-    "6b2a5ba5-e055-4b75-a01b-033d5acf339c"
+    "6b2a5ba5-e055-4b75-a01b-033d5acf339c",
+    "498b88dc-1809-476a-ae11-f5fad2827e75"
   ],
   "submitted_today": 17,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
