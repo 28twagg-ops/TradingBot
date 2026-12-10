@@ -253,6 +253,16 @@
       "qty": 1,
       "reason": "stop_loss (-52.6%)",
       "submitted": "2026-12-10T10:32:13"
+    },
+    {
+      "order_id": "f0464d71-ff0c-4d57-a8a8-6560d841a0f6",
+      "lot_id": "da2b3bd3313a",
+      "bucket_id": 13,
+      "strategy_id": "S350",
+      "occ_symbol": "CAT261211C00570000",
+      "qty": 1,
+      "reason": "take_profit (+57.7%)",
+      "submitted": "2026-12-10T10:52:13"
     }
   ],
   "bucket_open_premium": {
