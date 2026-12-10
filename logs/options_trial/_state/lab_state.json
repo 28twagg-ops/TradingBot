@@ -2,26 +2,6 @@
   "version": 5,
   "lots": [
     {
-      "lot_id": "ec4ca2fd3332",
-      "bucket_id": 90,
-      "profile_name": "live_1to1",
-      "strategy_id": "S404",
-      "occ_symbol": "SMCI261211C00023500",
-      "underlying": "SMCI",
-      "qty": 1,
-      "entry_cost": 66.0,
-      "entry_price": 0.66,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.4,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-10T15:03:32.486233+00:00",
-      "entry_order_id": "4979ac3a-be91-4cef-b936-26e6d30f4d45"
-    },
-    {
       "lot_id": "84429a1e8f0a",
       "bucket_id": 49,
       "profile_name": "lab0049_s397_w2_1005_1045_r1",
@@ -176,7 +156,6 @@
     }
   ],
   "bucket_open_premium": {
-    "b90": 66.0,
     "b49": 69.0,
     "b6": 19.0,
     "b66": 43.0,
@@ -632,7 +611,8 @@
     "f0464d71-ff0c-4d57-a8a8-6560d841a0f6",
     "7291d1ba-edb1-4fdf-890a-632e686f6703",
     "83f62bda-4219-400e-a8e8-c7b45fd1157f",
-    "1ee56217-37ff-4c18-a069-507d2ce331dc"
+    "1ee56217-37ff-4c18-a069-507d2ce331dc",
+    "6b2a5ba5-e055-4b75-a01b-033d5acf339c"
   ],
   "submitted_today": 17,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
