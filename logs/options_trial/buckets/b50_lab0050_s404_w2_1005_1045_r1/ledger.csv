@@ -1,0 +1,2 @@
+ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,cost,return_pct,pnl_usd,reason,buy_offset,sell_offset,take_profit,stop_loss,spread_frac,detail,order_id
+2026-12-10 15:08:10.015950+00:00,entry,50,lab0050_s404_w2_1005_1045_r1,S404,27a55ccefe5a,ARM,ARM261211C00172500,1,0.65,0.64,64.0,,,,-0.01,,0.75,-0.75,0.12903225806451624,gap -2.1%,b04fd998-4602-438a-8686-fe3a26710f7c
