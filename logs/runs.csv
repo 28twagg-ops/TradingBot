@@ -15332,3 +15332,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-11 00:07:15,ext_exits,correction,221.44,121.75,0,0,0,3,BJ|HCA|ORLY,both
 2026-12-11 00:12:06,ext_exits,correction,221.44,121.75,0,0,0,3,BJ|HCA|ORLY,both
 2026-12-11 00:17:08,ext_exits,correction,221.44,121.75,0,0,0,3,BJ|HCA|ORLY,both
+2026-12-11 00:22:06,ext_exits,correction,221.44,121.75,0,0,0,3,BJ|HCA|ORLY,both
