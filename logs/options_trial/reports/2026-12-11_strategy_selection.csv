@@ -92,7 +92,7 @@ S359,RubberBand_0DTE,0d,drop,non-positive median return,130,68,24,44,23.07,-46.8
 S207,GapDown_AtSupport,3d ATM gap-support,drop,manually paused — excluded from new entries & reflected P&L,62,37,2,35,-38.6,-47.06,-63.64,-55.71,-6.06,-822.0,2,137,0,0,3,43.2
 S365,RubberBand_14DTE,14d,drop,non-positive median return,81,47,21,26,0.39,-47.54,-65.3,-54.53,69.59,-129.0,26,133,1,2,15,29.8
 S407,RubberBand_ITM2,3d,drop,manually paused — excluded from new entries & reflected P&L,96,38,11,27,29.82,-47.73,-83.88,-61.54,266.42,33.0,7,133,0,0,7,26.3
-S164,GapDown ATM 1-DTE — P2B arm,1d ATM,drop,non-positive median return,198,65,26,39,22.5,-48.89,-84.45,-51.22,150.44,248.0,46,143,5,4,21,18.5
+S164,GapDown ATM 1-DTE — P2B arm,1d ATM,drop,non-positive median return,198,66,26,40,21.56,-48.48,-83.34,-51.2,149.06,246.0,47,143,5,5,21,18.2
 S163,A1 GapDown ATM call EOD,7d ATM,drop,non-positive median return,159,57,24,33,14.27,-49.02,-73.54,-60.0,84.02,693.0,30,143,2,2,20,29.8
 S366,RubberBand_21DTE,21d,drop,manually paused — excluded from new entries & reflected P&L,50,21,9,12,0.28,-49.12,-56.92,-53.45,94.34,-63.0,8,129,0,0,3,42.9
 S217,RSI_25_Bounce,3d ATM RSI<25 bounce,drop,manually paused — excluded from new entries & reflected P&L,166,75,25,50,13.94,-49.18,-79.0,-60.0,99.05,158.0,18,137,0,0,11,40.0

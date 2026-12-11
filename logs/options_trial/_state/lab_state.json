@@ -82,26 +82,6 @@
       "entry_order_id": "92ffd0f3-abd9-447a-b72d-4963e9166fb0"
     },
     {
-      "lot_id": "c07af727fc60",
-      "bucket_id": 66,
-      "profile_name": "lab0066_s164_w2_1005_1045_r1",
-      "strategy_id": "S164",
-      "occ_symbol": "HOOD261211C00070000",
-      "underlying": "HOOD",
-      "qty": 1,
-      "entry_cost": 5.0,
-      "entry_price": 0.05,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-11T15:32:58.971002+00:00",
-      "entry_order_id": "4c279236-92af-4dc5-a56f-c23f7db701d2"
-    },
-    {
       "lot_id": "4b9193d69988",
       "bucket_id": 16,
       "profile_name": "lab0016_s357_w2_1005_1045_r1",
@@ -309,7 +289,6 @@
     "b90": 68.0,
     "b64": 44.0,
     "b13": 36.0,
-    "b66": 5.0,
     "b16": 56.00000000000001,
     "b62": 30.0,
     "b17": 9.0,
@@ -782,7 +761,8 @@
     "7306e3d0-f4a3-41a6-9137-fcf380113405",
     "78020c06-1b96-4fdf-b633-c1ff83ffd420",
     "d972e47d-d913-430d-a7ab-7b3746b7d6aa",
-    "eead2531-104a-435f-a377-6878d3412491"
+    "eead2531-104a-435f-a377-6878d3412491",
+    "a3f5f49a-ba82-40ce-a1a5-f009865de124"
   ],
   "submitted_today": 12,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
