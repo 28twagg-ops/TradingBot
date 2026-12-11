@@ -220,6 +220,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-11T15:41:59.364312+00:00",
       "entry_order_id": "eead2531-104a-435f-a377-6878d3412491"
+    },
+    {
+      "lot_id": "0ce9be7a018f",
+      "bucket_id": 65,
+      "profile_name": "lab0065_s163_w2_1005_1045_r1",
+      "strategy_id": "S163",
+      "occ_symbol": "COP261218C00140000",
+      "underlying": "COP",
+      "qty": 1,
+      "entry_cost": 10.0,
+      "entry_price": 0.1,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-11T15:57:23.442989+00:00",
+      "entry_order_id": "90296d98-3396-4739-996b-fcb41eb76ad5"
     }
   ],
   "pending_orders": [
@@ -254,22 +274,6 @@
       "buy_offset": -0.01,
       "take_profit": 0.5,
       "stop_loss": -0.5
-    },
-    {
-      "order_id": "90296d98-3396-4739-996b-fcb41eb76ad5",
-      "bucket_id": 65,
-      "strategy_id": "S163",
-      "occ_symbol": "COP261218C00140000",
-      "underlying": "COP",
-      "qty": 1,
-      "limit": 0.1,
-      "profile_name": "lab0065_s163_w2_1005_1045_r1",
-      "submitted": "2026-12-11",
-      "detail": "gap -4.6%",
-      "spread_frac": 0.09523809523809518,
-      "buy_offset": -0.01,
-      "take_profit": 0.5,
-      "stop_loss": -0.5
     }
   ],
   "pending_exits": [
@@ -295,7 +299,8 @@
     "b15": 41.0,
     "b50": 12.0,
     "b14": 27.0,
-    "b61": 13.0
+    "b61": 13.0,
+    "b65": 10.0
   },
   "session_date": "2026-12-11",
   "entries_locked": [
@@ -762,7 +767,8 @@
     "78020c06-1b96-4fdf-b633-c1ff83ffd420",
     "d972e47d-d913-430d-a7ab-7b3746b7d6aa",
     "eead2531-104a-435f-a377-6878d3412491",
-    "a3f5f49a-ba82-40ce-a1a5-f009865de124"
+    "a3f5f49a-ba82-40ce-a1a5-f009865de124",
+    "90296d98-3396-4739-996b-fcb41eb76ad5"
   ],
   "submitted_today": 12,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
