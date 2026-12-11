@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-11
 
-_Generated 2026-12-11T10:37:51.623246_
+_Generated 2026-12-11T10:42:38.316817_
 
 ## Summary
 
@@ -99,7 +99,7 @@ _Generated 2026-12-11T10:37:51.623246_
 | S350 (GapDown_0DTE) | 0d | drop | 72 | 44.4 | -30.80 | -62.61 | -51.78 | +156.68 | 133 | 4 | 3 | $+633.00 | 22.2% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 158 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
 | S406 (RubberBand_ITM3) | 3d | drop | 220 | 47.3 | -31.85 | -58.80 | -47.45 | +151.32 | 133 | 14 | 12 | $+2,912.00 | 12.3% | non-positive median return |
-| S165 (GapDown long call 3 DTE) | 3d ATM | drop | 255 | 32.2 | -35.29 | -63.24 | -53.42 | +93.89 | 158 | 0 | 0 | $-1,276.78 | 25.9% | non-positive median return |
+| S165 (GapDown long call 3 DTE) | 3d ATM | drop | 255 | 32.2 | -35.29 | -63.24 | -53.42 | +93.89 | 158 | 1 | 0 | $-1,276.78 | 25.9% | non-positive median return |
 | S355 (GapDown_7DTE) | 7d | drop | 71 | 45.1 | -37.50 | -77.08 | -63.70 | +138.64 | 133 | 0 | 0 | $+367.00 | 38.0% | manually paused — excluded from new entries & reflected P&L |
 | S411 (RubberBand_OTM2) | 3d | drop | 66 | 47.0 | -38.16 | -59.11 | -52.28 | +60.61 | 130 | 0 | 0 | $-278.00 | 15.2% | non-positive median return |
 | S404 (GapDown_OTM2) | 3d | drop | 140 | 42.9 | -39.39 | -63.13 | -50.00 | +87.35 | 133 | 7 | 7 | $+400.00 | 10.0% | non-positive median return |
@@ -141,7 +141,7 @@ Experiment arms grouped for side-by-side decisions. INSUFFICIENT if any arm has 
 |---|---|---:|---:|---:|---:|---:|---:|
 | S163 | 7d ATM | 57 | -49.02 | -73.54 | -60.00 | 2 | 2 |
 | S164 | 1d ATM | 65 | -48.89 | -84.45 | -51.22 | 5 | 4 |
-| S165 | 3d ATM | 255 | -35.29 | -63.24 | -53.42 | 0 | 0 |
+| S165 | 3d ATM | 255 | -35.29 | -63.24 | -53.42 | 1 | 0 |
 | S168 | 5d ATM | 54 | -50.42 | -75.00 | -54.84 | 4 | 3 |
 
 ### GapDown Strike comparison
@@ -150,7 +150,7 @@ Experiment arms grouped for side-by-side decisions. INSUFFICIENT if any arm has 
 
 | strategy | DTE profile | exits | med% | p10% | p25% | entries 5d | exits 5d |
 |---|---|---:|---:|---:|---:|---:|---:|
-| S165 | 3d ATM | 255 | -35.29 | -63.24 | -53.42 | 0 | 0 |
+| S165 | 3d ATM | 255 | -35.29 | -63.24 | -53.42 | 1 | 0 |
 | S167 | 3d 1-OTM | 47 | -50.00 | -72.96 | -57.96 | 5 | 5 |
 
 ### New Pattern Strategies — GapDown signal independent

@@ -220,6 +220,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-11T15:37:49.328579+00:00",
       "entry_order_id": "d972e47d-d913-430d-a7ab-7b3746b7d6aa"
+    },
+    {
+      "lot_id": "d310ee4912d7",
+      "bucket_id": 61,
+      "profile_name": "lab0061_s165_w2_1005_1045_r1",
+      "strategy_id": "S165",
+      "occ_symbol": "GOOGL261214C00285000",
+      "underlying": "GOOGL",
+      "qty": 1,
+      "entry_cost": 13.0,
+      "entry_price": 0.13,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-11T15:41:59.364312+00:00",
+      "entry_order_id": "eead2531-104a-435f-a377-6878d3412491"
     }
   ],
   "pending_orders": [
@@ -254,6 +274,22 @@
       "buy_offset": -0.01,
       "take_profit": 0.5,
       "stop_loss": -0.5
+    },
+    {
+      "order_id": "90296d98-3396-4739-996b-fcb41eb76ad5",
+      "bucket_id": 65,
+      "strategy_id": "S163",
+      "occ_symbol": "COP261218C00140000",
+      "underlying": "COP",
+      "qty": 1,
+      "limit": 0.1,
+      "profile_name": "lab0065_s163_w2_1005_1045_r1",
+      "submitted": "2026-12-11",
+      "detail": "gap -4.6%",
+      "spread_frac": 0.09523809523809518,
+      "buy_offset": -0.01,
+      "take_profit": 0.5,
+      "stop_loss": -0.5
     }
   ],
   "pending_exits": [
@@ -279,7 +315,8 @@
     "b17": 9.0,
     "b15": 41.0,
     "b50": 12.0,
-    "b14": 27.0
+    "b14": 27.0,
+    "b61": 13.0
   },
   "session_date": "2026-12-11",
   "entries_locked": [
@@ -293,7 +330,8 @@
     "63|S166|2026-12-11",
     "14|S356|2026-12-11",
     "50|S406|2026-12-11",
-    "15|S357|2026-12-11"
+    "15|S357|2026-12-11",
+    "65|S163|2026-12-11"
   ],
   "processed_orders": [
     "143154a4-0fda-43b7-bfa4-c9dd0e2033d3",
@@ -743,9 +781,10 @@
     "28e341fb-bce8-468f-9e3c-3cee3669b868",
     "7306e3d0-f4a3-41a6-9137-fcf380113405",
     "78020c06-1b96-4fdf-b633-c1ff83ffd420",
-    "d972e47d-d913-430d-a7ab-7b3746b7d6aa"
+    "d972e47d-d913-430d-a7ab-7b3746b7d6aa",
+    "eead2531-104a-435f-a377-6878d3412491"
   ],
-  "submitted_today": 11,
+  "submitted_today": 12,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-11"
 }
