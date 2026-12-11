@@ -15663,3 +15663,75 @@ Wrote /home/runner/work/TradingBot/TradingBot/logs/rubber_band_report.md
 ```
 
 ---
+
+## Run 20261211T203154Z
+
+- UTC timestamp: `20261211T203154Z`
+- GitHub run: [#18350](https://github.com/28twagg-ops/TradingBot/actions/runs/48869437467)
+- Run id: `48869437467`
+- Live bot: exit=`0`, duration=`0s`
+- Live options: exit=`0`, duration=`0s`
+- Paper options: exit=`0`, duration=`0s`
+- Full logs: `logs/action_runs/20261211T203154Z_live_bot.log`, `logs/action_runs/20261211T203154Z_live_options.log`, `logs/action_runs/20261211T203154Z_options_bot.log`
+
+
+### Options data quality (CLEAN vs TAINTED vs KEEP-only)
+
+| Slice | n | Win% | Med% | Avg% | $ |
+|---|---:|---:|---:|---:|---:|
+| CLEAN | 2007 | 48.1 | -31.0 | +32.8 | $+20,815 |
+| TAINTED | 2241 | 29.0 | -44.4 | +4.1 | $-16,512 |
+| KEEP-only | 952 | 59.0 | +50.8 | +48.6 | $+14,507 |
+| KEEP-only recent | 767 | 57.8 | +52.8 | +53.0 | $+10,998 |
+
+- KEEP strategies (21): S163, S164, S166, S167, S168, S173, S174, S350, S352, S356, S357, S359, S361, S362, S365, S396, S397, S403, S404, S406, S410
+- KILL strategies (27): ORPHAN, S202, S203, S207, S210, S211, S212, S216, S217, S218, S351, S353, S354, S355, S360, S363, S364, S366, S398, S399, S401, S405, S407, S408, S412, S430, S432
+- Note: KILL/KEEP are advisory - all strategies still trade for ~1 week observation.
+
+- Options structured summary (latest JSON):
+```json
+{"ts_et":"2026-12-11T15:27:14.979447-05:00","date":"2026-12-11","mode":"manage-only","header":"manage-only (past entry window)","elapsed_s":4.5,"phases_s":{"reconcile":0.53,"cancel":0.24,"manage":2.39,"protective_stops":0.59},"signals":0,"placed":0,"equity":985765.09,"open_positions":8,"pending_orders":0,"open_lots":8,"submitted_today":12,"filled_today":15,"unattributed_contracts":0,"top_signals":[],"github_run":"18349","github_run_id":"48868559294","status":"ok","data_quality":{"clean":{"n":2007,"win":48.08,"med":-31.03,"avg":32.78,"pnl":20814.83},"tainted":{"n":2241,"win":29.0,"med":-44.44,"avg":4.14,"pnl":-16512.28},"keep_only":{"n":952,"win":59.03,"med":50.79,"avg":48.55,"pnl":14507.45},"keep_only_recent":{"n":767,"win":57.76,"med":52.78,"avg":52.98,"pnl":10998.0},"keep_strategies":["S163","S164","S166","S167","S168","S173","S174","S350","S352","S356","S357","S359","S361","S362","S365","S396","S397","S403","S404","S406","S410"],"kill_strategies":["ORPHAN","S202","S203","S207","S210","S211","S212","S216","S217","S218","S351","S353","S354","S355","S360","S363","S364","S366","S398","S399","S401","S405","S407","S408","S412","S430","S432"]}}
+```
+
+### Live bot (tail)
+
+```text
+20:31:55  INFO      Mode: evening_prep
+20:31:55  INFO        [prep_positions] 1/1 (1 valid)
+20:31:55  INFO        Universe cache hit: 903 tickers (tickers_2026-12-11.json)
+20:31:56  INFO        [prep_universe] 40/902 (40 valid)
+20:31:57  INFO        [prep_universe] 80/902 (80 valid)
+20:31:58  INFO        [prep_universe] 120/902 (120 valid)
+20:31:59  INFO        [prep_universe] 160/902 (160 valid)
+20:32:00  INFO        [prep_universe] 200/902 (199 valid)
+20:32:10  INFO        [prep_universe] 240/902 (238 valid)
+20:32:20  INFO        [prep_universe] 280/902 (278 valid)
+20:32:33  INFO        [prep_universe] 320/902 (318 valid)
+20:32:46  INFO        [prep_universe] 360/902 (358 valid)
+20:32:56  INFO        [prep_universe] 400/902 (398 valid)
+20:33:09  INFO        [prep_universe] 440/902 (438 valid)
+20:33:21  INFO        [prep_universe] 480/902 (477 valid)
+20:33:34  INFO        [prep_universe] 520/902 (517 valid)
+20:33:44  INFO        [prep_universe] 560/902 (557 valid)
+20:33:57  INFO        [prep_universe] 600/902 (597 valid)
+20:34:10  INFO        [prep_universe] 640/902 (637 valid)
+20:34:20  INFO        [prep_universe] 680/902 (677 valid)
+20:34:33  INFO        [prep_universe] 720/902 (717 valid)
+20:34:46  INFO        [prep_universe] 760/902 (757 valid)
+20:34:59  INFO        [prep_universe] 800/902 (797 valid)
+20:35:09  INFO        [prep_universe] 840/902 (836 valid)
+```
+
+### Live options micro (tail)
+
+```text
+
+```
+
+### Paper options bot (tail)
+
+```text
+
+```
+
+---
