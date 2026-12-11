@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-11
 
-_Generated 2026-12-11T15:42:47.581647_
+_Generated 2026-12-11T15:47:27.464073_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-11T15:42:47.581647_
 
 ## Attribution health
 
-- Total exits: **4248**
+- Total exits: **4249**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **10.0%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -98,7 +98,7 @@ _Generated 2026-12-11T15:42:47.581647_
 | S350 (GapDown_0DTE) | 0d | drop | 73 | 45.2 | -28.26 | -62.47 | -51.35 | +155.46 | 133 | 4 | 4 | $+672.00 | 21.9% | non-positive median return |
 | S361 (RubberBand_2DTE) | 2d | drop | 87 | 42.5 | -30.43 | -69.53 | -53.52 | +209.33 | 133 | 2 | 2 | $-25.00 | 16.1% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 158 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
-| S406 (RubberBand_ITM3) | 3d | drop | 220 | 47.3 | -31.85 | -58.80 | -47.45 | +151.32 | 133 | 14 | 12 | $+2,912.00 | 12.3% | non-positive median return |
+| S406 (RubberBand_ITM3) | 3d | drop | 221 | 47.1 | -34.43 | -60.47 | -47.69 | +150.00 | 133 | 14 | 13 | $+2,910.00 | 12.2% | non-positive median return |
 | S165 (GapDown long call 3 DTE) | 3d ATM | drop | 256 | 32.0 | -35.29 | -63.24 | -53.38 | +93.84 | 158 | 1 | 1 | $-1,281.78 | 25.8% | non-positive median return |
 | S355 (GapDown_7DTE) | 7d | drop | 71 | 45.1 | -37.50 | -77.08 | -63.70 | +138.64 | 133 | 0 | 0 | $+367.00 | 38.0% | manually paused — excluded from new entries & reflected P&L |
 | S411 (RubberBand_OTM2) | 3d | drop | 66 | 47.0 | -38.16 | -59.11 | -52.28 | +60.61 | 130 | 0 | 0 | $-278.00 | 15.2% | non-positive median return |
@@ -318,7 +318,7 @@ _Pipeline evaluation as of 2026-12-11. Auto-kill thresholds: median<-25% at n>=1
 | S403 | Any_MA50_Touch | 91 | +49.12% | 57% | INSUFFICIENT | 133 |
 | S404 | GapDown_OTM2 | 140 | -39.39% | 43% | INSUFFICIENT | 133 |
 | S405 | GapDown_OTM3 | 56 | -42.86% | 34% | INSUFFICIENT | 133 |
-| S406 | RubberBand_ITM3 | 220 | -31.85% | 47% | INSUFFICIENT | 133 |
+| S406 | RubberBand_ITM3 | 221 | -34.43% | 47% | INSUFFICIENT | 133 |
 | S407 | RubberBand_ITM2 | 38 | -47.73% | 29% | INSUFFICIENT | 133 |
 | S408 | RubberBand_ITM1 | 67 | -6.25% | 43% | INSUFFICIENT | 130 |
 | S409 | RubberBand_ATM | 3 | +79.17% | 100% | WATCH | 78 |

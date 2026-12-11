@@ -2,26 +2,6 @@
   "version": 5,
   "lots": [
     {
-      "lot_id": "39e3dc34aea1",
-      "bucket_id": 51,
-      "profile_name": "lab0051_s406_w2_1005_1045_r1",
-      "strategy_id": "S406",
-      "occ_symbol": "PANW261211C00530000",
-      "underlying": "PANW",
-      "qty": 1,
-      "entry_cost": 3.0,
-      "entry_price": 0.03,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-10T15:23:03.834569+00:00",
-      "entry_order_id": "278c8bcc-1fad-46ba-ac7c-a0efbdbd1708"
-    },
-    {
       "lot_id": "58f179204580",
       "bucket_id": 90,
       "profile_name": "live_1to1",
@@ -163,20 +143,8 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "6e87db4d-a20a-48d3-ab2f-e9d271548bfe",
-      "lot_id": "39e3dc34aea1",
-      "bucket_id": 51,
-      "strategy_id": "S406",
-      "occ_symbol": "PANW261211C00530000",
-      "qty": 1,
-      "reason": "stop_loss (-100.0%)",
-      "submitted": "2026-12-10T16:02:05"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
-    "b51": 3.0,
     "b90": 68.0,
     "b64": 44.0,
     "b16": 56.00000000000001,
@@ -657,7 +625,8 @@
     "8d8b548c-0dbe-40cb-a866-da664f4e5b6f",
     "6810592d-3820-4ed8-8935-45cc10b8971c",
     "6caf1355-b140-46a7-a885-4a2a0c97339e",
-    "bc8b33b7-edbc-47a1-8858-c3814953430c"
+    "bc8b33b7-edbc-47a1-8858-c3814953430c",
+    "6e87db4d-a20a-48d3-ab2f-e9d271548bfe"
   ],
   "submitted_today": 12,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
