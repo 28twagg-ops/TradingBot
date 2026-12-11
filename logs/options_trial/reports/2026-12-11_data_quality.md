@@ -7,12 +7,12 @@ Splits ledger exits into **CLEAN** (natural TP/SL/EOD, healthy runtime) vs **TAI
 
 | Slice | n | Win% | Med% | Avg% | Realized $ |
 |---|---:|---:|---:|---:|---:|
-| ALL | 4239 | 38.1 | -41.0 | +17.8 | $+4,369 |
-| CLEAN (perfect running) | 2002 | 48.2 | -30.1 | +33.0 | $+20,831 |
-| TAINTED (errors/outages) | 2237 | 29.1 | -44.4 | +4.2 | $-16,462 |
-| CLEAN since 2026-08-03 | 1686 | 46.2 | -40.0 | +32.3 | $+8,531 |
-| KEEP-only (CLEAN keepers) | 1007 | 58.6 | +50.0 | +46.6 | $+14,793 |
-| KEEP-only since 2026-08-03 | 822 | 57.3 | +52.3 | +50.3 | $+11,284 |
+| ALL | 4242 | 38.0 | -41.1 | +17.7 | $+4,311 |
+| CLEAN (perfect running) | 2003 | 48.1 | -30.1 | +32.9 | $+20,813 |
+| TAINTED (errors/outages) | 2239 | 29.0 | -44.4 | +4.2 | $-16,502 |
+| CLEAN since 2026-08-03 | 1687 | 46.2 | -40.0 | +32.3 | $+8,513 |
+| KEEP-only (CLEAN keepers) | 949 | 59.1 | +50.9 | +48.8 | $+14,500 |
+| KEEP-only since 2026-08-03 | 764 | 57.9 | +52.8 | +53.2 | $+10,991 |
 
 ## Known outage / degraded days
 
@@ -115,6 +115,7 @@ Splits ledger exits into **CLEAN** (natural TP/SL/EOD, healthy runtime) vs **TAI
 | 2026-12-08 | OK | 15 | 0 | 20 | -46.1 |
 | 2026-12-09 | OK | 17 | 0 | 12 | -50.0 |
 | 2026-12-10 | OK | 15 | 0 | 7 | -48.3 |
+| 2026-12-11 | OK | 3 | 0 | 0 | -48.5 |
 
 ## CLEAN strategy kill list (n>=10, med<=-20%)
 
@@ -146,6 +147,7 @@ Splits ledger exits into **CLEAN** (natural TP/SL/EOD, healthy runtime) vs **TAI
 | S432 | 11 | 45.5 | -32.8 | +12.1 | $+33 |
 | S218 | 50 | 48.0 | -30.0 | +26.2 | $+492 |
 | S430 | 13 | 46.2 | -28.6 | +4.2 | $+15 |
+| S210 | 59 | 49.2 | -25.4 | +9.9 | $+275 |
 
 ## CLEAN strategy keep list (n>=10, med>=0, win>=50%)
 
@@ -158,8 +160,8 @@ Splits ledger exits into **CLEAN** (natural TP/SL/EOD, healthy runtime) vs **TAI
 | S361 | 46 | 54.3 | +55.2 | +109.9 | $+461 |
 | S404 | 72 | 62.5 | +54.1 | +29.3 | $+1,362 |
 | S410 | 13 | 69.2 | +53.3 | +29.3 | $+242 |
-| S168 | 35 | 54.3 | +52.9 | +42.8 | $+470 |
 | S357 | 21 | 66.7 | +52.9 | +23.6 | $+255 |
+| S168 | 35 | 54.3 | +52.9 | +42.8 | $+470 |
 | S167 | 32 | 53.1 | +52.7 | +63.9 | $+399 |
 | S356 | 24 | 66.7 | +51.7 | +38.7 | $+542 |
 | S173 | 105 | 61.9 | +51.6 | +43.1 | $+2,562 |
@@ -172,7 +174,6 @@ Splits ledger exits into **CLEAN** (natural TP/SL/EOD, healthy runtime) vs **TAI
 | S352 | 46 | 52.2 | +43.3 | +64.0 | $+288 |
 | S365 | 32 | 53.1 | +43.2 | +6.3 | $+46 |
 | S174 | 54 | 68.5 | +30.1 | +5.5 | $+325 |
-| S210 | 58 | 50.0 | +9.7 | +11.7 | $+293 |
 
 ## Notes
 
