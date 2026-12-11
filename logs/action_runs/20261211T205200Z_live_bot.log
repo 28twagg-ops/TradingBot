@@ -1,0 +1,172 @@
+20:52:00  INFO      Mode: scan
+20:52:01  INFO        [positions] 3/3 (3 valid)
+20:52:01  INFO        SELL LIMIT ANET  qty=0.175623221  limit=$188.75  id=637857cb-5196-44a2-97da-bfb4368ab6c0
+20:52:32  INFO        SELL LIMIT filled ANET (confirmed by position check)
+20:52:32  INFO        TX logged: SELL ANET  P&L 0.03%
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:52 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $221.43|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-11|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $221.43|
+|  Cash                                                           $121.93|
+|  Reserve                                          $11.07  (always kept)|
+|  Stocks~  $99.50 / $166.07  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $66.57  (new stock buys)|
+|  Trade size             $33.21  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (3 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  ABT      Pullback50      $33.20     $104.40  $104.37  -0.0%   $-0.01  |
+|  ANET     Pullback50      $33.22     $189.10  $189.16  +0.0%   $+0.01  |
+|  ORLY     Pullback50      $33.08     $90.95   $90.64   -0.3%   $-0.11  |
+|                                                                        |
+|  Total invested                                                  $99.50|
+|  Total open P&L                                                  $-0.11|
+|  Buys today: 0  |  entry cap: 0  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                 no (positions changed)|
+|  Use cached sig~  yes (signals fresh (16.5m); positions refreshed live)|
+|  Cached signals                                                      38|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  ORLY  P&L -0.3%  $-0.11                                           HOLD|
+|  ABT  P&L -0.0%  $-0.01                                            HOLD|
+|  ANET  P&L +0.0%  $+0.01                          EXIT: midline (+0.0%)|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 1 | filled 1 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 2|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                          cached signals (signals fresh (16.5m))|
+|  Universe scanned in prep                                           902|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  38                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  ABT      Pullback50      eq     $104.23  52.5   -2.12   50MA bounce (-|
+|  ANET     Pullback50      eq     $188.33  62.5   -1.90   50MA bounce (+|
+|  AVY      Pullback50      eq     $182.33  52.0   -1.66   50MA bounce (+|
+|  FAST     Pullback50      eq     $52.15   58.1   -1.18   50MA bounce (-|
+|  GM       Pullback50      eq     $84.08   63.2   -1.30   50MA bounce (+|
+|  HAL      RubberBand      eq     $27.98   34.3   1.90    3d-down       |
+|  HBAN     RubberBand      eq     $12.65   24.1   4.01    RSI           |
+|  INCY     Pullback50      eq     $116.64  53.5   -1.83   50MA bounce (-|
+|  JKHY     RubberBand      eq     $152.65  32.5   0.79    5d-down       |
+|  J        Pullback50      eq     $149.82  49.0   -1.39   50MA bounce (+|
+|  NDSN     Pullback50      eq     $325.76  62.1   -1.13   50MA bounce (-|
+|  PLTR     Pullback50      eq     $180.12  75.0   -1.13   50MA bounce (-|
+|  PKG      Pullback50      eq     $241.42  58.4   -1.46   50MA bounce (-|
+|  PFG      RubberBand      eq     $90.25   26.7   3.39    RSI           |
+|  RMD      Pullback50      eq     $236.44  51.0   -2.01   50MA bounce (-|
+|  NOW      RubberBand      eq     $76.36   29.2   0.91    RSI           |
+|  LUV      Pullback50      eq     $43.79   49.0   0.09    50MA bounce (+|
+|  UBER     RSIRecovery     eq     $60.65   35.8   1.00    RSI 28.9→35.8 |
+|  WAB      Pullback50      eq     $285.52  61.5   -2.08   50MA bounce (-|
+|  WAT      Pullback50      eq     $460.96  60.5   -1.84   50MA bounce (+|
+|  AR       RubberBand      eq     $34.05   42.0   0.52    3d-down       |
+|  AVNT     Pullback50      eq     $43.30   51.9   -1.67   50MA bounce (+|20:52:32  INFO        place_all_stops: checking 2 positions...
+20:52:32  INFO        STOP skipped ABT: fractional (0.3181 shares) — software exit will handle it
+20:52:32  INFO        STOP skipped ORLY: fractional (0.3649 shares) — software exit will handle it
+20:52:32  INFO        place_eod_stops: updating 2 stops to current price...
+20:52:32  INFO        EOD stop skip ABT: 0.3181 shares (fractional) — ext_exits will cover
+20:52:32  INFO        EOD stop skip ORLY: 0.3649 shares (fractional) — ext_exits will cover
+20:52:32  INFO        Daily log -> logs/daily/2026-12-11.md
+20:52:32  INFO        Dashboard written → logs/dashboard.md
+
+|  AYI      Pullback50      eq     $315.47  52.7   -2.27   50MA bounce (-|
+|  BHF      RubberBand      eq     $27.04   26.5   1.60    RSI           |
+|  COKE     Pullback50      eq     $208.99  57.6   -1.75   50MA bounce (+|
+|  CRBG     RubberBand      eq     $30.20   36.5   1.64    3d-down       |
+|  EQH      RubberBand      eq     $46.60   36.1   0.91    3d-down       |
+|  EWBC     RubberBand      eq     $111.84  25.5   0.56    RSI           |
+|  GME      RubberBand      eq     $21.23   17.3   3.40    RSI           |
+|  PEN      Pullback50      eq     $324.06  70.5   -1.01   50MA bounce (+|
+|  RH       RubberBand      eq     $64.36   16.0   3.77    RSI           |
+|  SARO     VWAP_Reclaim    eq     $29.16   71.1   1.10    VWAP reclaim V|
+|  SF       RubberBand      eq     $62.73   26.0   0.53    RSI           |
+|  SITM     RSIRecovery     eq     $145.41  32.7   1.05    RSI 29.5→32.7 |
+|  SSD      Pullback50      eq     $190.97  53.5   -2.12   50MA bounce (+|
+|  SYNA     Pullback50      eq     $116.51  55.1   -1.75   50MA bounce (-|
+|  TOST     Pullback50      eq     $33.20   58.8   -1.58   50MA bounce (+|
+|  WTS      Pullback50      eq     $354.99  56.3   -0.95   50MA bounce (-|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|  Skipped                                  no entry slots (max_trades=0)|
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             38|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  0 unconfirmed|
+|  Exits                                                                1|
+|  Open pos                                                             2|
+|  Equity                                                         $221.44|
+|  Cash                                                           $155.14|
++========================================================================+
