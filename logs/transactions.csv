@@ -1466,3 +1466,4 @@ timestamp,date,action,ticker,strategy,price,dollar_amount,pnl_pct,pnl_dollar,hol
 2026-12-09 15:26:54,2026-12-09,SELL,XYZ,Pullback50,78.77,33.13,-0.68,-0.23,0,stop_loss (-0.7%),correction,221.78
 2026-12-10 14:47:55,2026-12-10,SELL,AIG,Pullback50,78.09,33.19,-0.71,-0.24,2,stop_loss (-0.7%),correction,221.32
 2026-12-11 14:47:20,2026-12-11,SELL,HCA,Pullback50,483.49,33.65,1.38,0.46,1,midline (+1.0%),correction,222.36
+2026-12-11 20:12:00,2026-12-11,SELL,BJ,Pullback50,102.27,32.98,-0.63,-0.21,1,stop_loss (-0.6%),correction,221.43

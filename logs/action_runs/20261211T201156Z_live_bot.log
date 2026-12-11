@@ -1,0 +1,59 @@
+20:11:58  INFO      Mode: exits
+20:11:58  INFO        Daily log -> logs/daily/2026-12-11.md
+20:11:58  INFO        Daily log reconciled -> logs/daily/2026-12-11.md (1 ledger rows)
+20:11:58  INFO        place_all_stops: checking 2 positions...
+20:11:58  INFO        STOP skipped BJ: fractional (0.3225 shares) — software exit will handle it
+20:11:58  INFO        STOP skipped ORLY: fractional (0.3649 shares) — software exit will handle it
+20:11:58  INFO        [positions] 2/2 (2 valid)
+20:11:58  INFO        SELL MARKET [urgent] BJ closed
+20:12:00  INFO        TX logged: SELL BJ  P&L -0.63%
+20:12:00  INFO        Daily log -> logs/daily/2026-12-11.md
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                             EXITS|
+|  Time                                                         20:11 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $221.44|
++========================================================================+
+
++========================================================================+
+|                           STOCKS EXIT CHECK                            |
++========================================================================+
+|  Exit logic                   stop-0.5% / 3d max  (midline at EOD only)|
++------------------------------------------------------------------------+
+|  BJ  P&L -0.6%  $-0.21                          EXIT: stop_loss (-0.6%)|
+|  ORLY  P&L -0.3%  $-0.11                                           HOLD|
++========================================================================+
+
++========================================================================+
+|                            EXIT RUN SUMMARY                            |
++========================================================================+
+|  Mode                                                             exits|
+|  Candidates                                                           2|
+|  Deferred/Skipped                                      already logged 0|
+|  Data skips                                             no price data 0|
+|  Se~  1 attempted  |  1 filled  |  0 partial  |  0 pending  |  0 failed|
+|  Holds                                                                1|
+|  Logged exits                                                         1|
++========================================================================+
+
++========================================================================+
+|            OPTIONS SLEEVE  (managed by options_live_micro)             |
++========================================================================+
+|                                                                        |
+|  No open option positions.                                             |
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                      STOP-LOSS BREACHES THIS RUN                       |
++========================================================================+
+|  BJ                                          -0.63%  (threshold -0.50%)|
+|  Count                                                                1|
++========================================================================+
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
