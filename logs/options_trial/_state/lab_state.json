@@ -62,26 +62,6 @@
       "entry_order_id": "34443915-a485-4317-a9f9-dd5b1f38373e"
     },
     {
-      "lot_id": "5313d434d0d5",
-      "bucket_id": 13,
-      "profile_name": "lab0013_s350_w2_1005_1045_r1",
-      "strategy_id": "S350",
-      "occ_symbol": "GOOGL261211C00270000",
-      "underlying": "GOOGL",
-      "qty": 1,
-      "entry_cost": 36.0,
-      "entry_price": 0.36,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-11T15:32:58.967527+00:00",
-      "entry_order_id": "92ffd0f3-abd9-447a-b72d-4963e9166fb0"
-    },
-    {
       "lot_id": "4b9193d69988",
       "bucket_id": 16,
       "profile_name": "lab0016_s357_w2_1005_1045_r1",
@@ -276,7 +256,6 @@
     "b51": 3.0,
     "b90": 68.0,
     "b64": 44.0,
-    "b13": 36.0,
     "b16": 56.00000000000001,
     "b62": 30.0,
     "b15": 76.0,
@@ -753,7 +732,8 @@
     "a3f5f49a-ba82-40ce-a1a5-f009865de124",
     "90296d98-3396-4739-996b-fcb41eb76ad5",
     "924a1bbe-3362-4e90-8fd0-69937edc9917",
-    "efc69804-3108-4466-83dc-434ac4efef83"
+    "efc69804-3108-4466-83dc-434ac4efef83",
+    "8d8b548c-0dbe-40cb-a866-da664f4e5b6f"
   ],
   "submitted_today": 12,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
