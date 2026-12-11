@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T10:30:15.162777+00:00",
+  "updated": "2026-12-11T06:00:41.858795+00:00",
   "basis": "INDICATIVE_PROXY_ONLY",
   "generations": {
     "active_marked": 10,
-    "active_pnl": -2.0396999999999963,
+    "active_pnl": -5.751199999999997,
     "all_marked": 22,
-    "all_pnl": -52.06490000000001,
+    "all_pnl": -55.77640000000001,
     "generation_marks": {
       "S01a": 98.0251,
       "S02a": 97.301,
@@ -22,11 +22,11 @@
       "S07b": 91.516,
       "S09b": 94.0928,
       "S10b": 98.103,
-      "S03b": 97.8914,
-      "S05b": 97.8299,
+      "S03b": 95.6623,
+      "S05b": 97.0925,
       "S02c": 100.9337,
       "S06c": 100.9337,
-      "S07c": 98.5583,
+      "S07c": 97.8133,
       "S09c": 98.0984,
       "S10c": 100.9337
     }
@@ -299,76 +299,74 @@
       "status": "REJECT_OR_INSUFFICIENT",
       "bars": 206,
       "training": {
-        "return_pct": -1.2209748419477933,
+        "return_pct": -1.1269813657657153,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": -2.5928641262648284,
-        "excess_vs_long_pct": 1.3718892843170352,
+        "equal_weight_long_benchmark_pct": -1.542964716786642,
+        "excess_vs_long_pct": 0.41598335102092676,
         "closed_round_trips": 2,
         "wins": 0,
-        "drawdown_pct": -1.3653214309762518,
-        "fees": 0.4980456713943004,
-        "borrow": 0.039135456235719186,
+        "drawdown_pct": -1.4839826975315829,
+        "fees": 0.49882253884218103,
+        "borrow": 0.06626498751924156,
         "trade_pnl": [
-          -0.9677726151809765,
-          -0.2532022267668168
+          -0.9677711064219352,
+          -0.15921025934378008
         ]
       },
       "retrospective_validation": {
-        "return_pct": -0.9892954966465339,
+        "return_pct": -0.5543183069658824,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": -1.9968516166108685,
-        "excess_vs_long_pct": 1.0075561199643346,
-        "closed_round_trips": 2,
-        "wins": 1,
-        "drawdown_pct": -1.8814176582295228,
-        "fees": 0.4937598198902826,
-        "borrow": 0.0598092886509148,
+        "equal_weight_long_benchmark_pct": -3.5932954128485903,
+        "excess_vs_long_pct": 3.038977105882708,
+        "closed_round_trips": 1,
+        "wins": 0,
+        "drawdown_pct": -1.2615152059025303,
+        "fees": 0.2501350985537364,
+        "borrow": 0.03813332375184573,
         "trade_pnl": [
-          -1.6264424478399349,
-          0.6371469511934009
+          -0.5543183069658824
         ]
       },
       "cost_stress": {
-        "return_pct": -1.484012749778529,
+        "return_pct": -0.8044534055196095,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": -2.23716737632067,
-        "excess_vs_long_pct": 0.7531546265421412,
-        "closed_round_trips": 2,
-        "wins": 1,
-        "drawdown_pct": -2.1245713586479975,
-        "fees": 0.9862807287885003,
-        "borrow": 0.05975586252857771,
+        "equal_weight_long_benchmark_pct": -3.825618975866149,
+        "excess_vs_long_pct": 3.0211655703465397,
+        "closed_round_trips": 1,
+        "wins": 0,
+        "drawdown_pct": -1.3865152059025276,
+        "fees": 0.5002701971074728,
+        "borrow": 0.03813332375184573,
         "trade_pnl": [
-          -1.869909288115224,
-          0.385896538336695
+          -0.8044534055196095
         ]
       },
-      "first_bar": "2026-10-28T13:30:00+00:00",
-      "last_bar": "2026-12-09T20:30:00+00:00"
+      "first_bar": "2026-10-29T13:30:00+00:00",
+      "last_bar": "2026-12-10T20:30:00+00:00"
     },
     "SPY/QQQ": {
       "status": "REJECT_OR_INSUFFICIENT",
       "bars": 206,
       "training": {
-        "return_pct": 0.08048475073455563,
+        "return_pct": 0.5636579147819845,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": -3.480314096883788,
-        "excess_vs_long_pct": 3.5607988476183436,
+        "equal_weight_long_benchmark_pct": -1.5723308818784716,
+        "excess_vs_long_pct": 2.135988796660456,
         "closed_round_trips": 2,
-        "wins": 1,
+        "wins": 2,
         "drawdown_pct": -0.2994607465218624,
-        "fees": 0.5078767307076597,
-        "borrow": 0.016578711600689622,
+        "fees": 0.5119404501678918,
+        "borrow": 0.04421757093583577,
         "trade_pnl": [
           0.14713107564730876,
-          -0.06664632491275313
+          0.4165268391346757
         ]
       },
       "retrospective_validation": {
         "return_pct": 0.0,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": 0.9429350675522699,
-        "excess_vs_long_pct": -0.9429350675522699,
+        "equal_weight_long_benchmark_pct": -2.2257452207846313,
+        "excess_vs_long_pct": 2.2257452207846313,
         "closed_round_trips": 0,
         "wins": 0,
         "drawdown_pct": 0.0,
@@ -379,8 +377,8 @@
       "cost_stress": {
         "return_pct": 0.0,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": 0.6879020008702952,
-        "excess_vs_long_pct": -0.6879020008702952,
+        "equal_weight_long_benchmark_pct": -2.46491508189753,
+        "excess_vs_long_pct": 2.46491508189753,
         "closed_round_trips": 0,
         "wins": 0,
         "drawdown_pct": 0.0,
@@ -388,71 +386,72 @@
         "borrow": 0.0,
         "trade_pnl": []
       },
-      "first_bar": "2026-10-28T13:30:00+00:00",
-      "last_bar": "2026-12-09T20:30:00+00:00"
+      "first_bar": "2026-10-29T13:30:00+00:00",
+      "last_bar": "2026-12-10T20:30:00+00:00"
     },
     "BTC-USD/ETH-USD": {
       "status": "REJECT_OR_INSUFFICIENT",
-      "bars": 706,
+      "bars": 701,
       "training": {
-        "return_pct": -1.011466982603224,
+        "return_pct": -0.6563496111342317,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": -6.766848531581317,
-        "excess_vs_long_pct": 5.755381548978093,
-        "closed_round_trips": 10,
+        "equal_weight_long_benchmark_pct": -5.886467076961992,
+        "excess_vs_long_pct": 5.23011746582776,
+        "closed_round_trips": 9,
         "wins": 2,
-        "drawdown_pct": -1.3123693720142438,
-        "fees": 2.4970745455017376,
-        "borrow": 0.031953473536822985,
+        "drawdown_pct": -1.2469497773652138,
+        "fees": 2.249907495867636,
+        "borrow": 0.03200420335515714,
         "trade_pnl": [
-          -0.06012010401751411,
-          0.11133553757042591,
-          -0.25587573786168605,
-          0.2836399042609088,
-          -0.10818032684170475,
-          -0.031939741113205855,
-          -0.11420776837240965,
-          -0.2725350381864331,
-          -0.17406013631968165,
-          -0.38952357172192364
+          0.11351612352568452,
+          -0.25601029214531934,
+          0.28637400898108467,
+          -0.11615702700242991,
+          -0.023991275118262934,
+          -0.12447939567529431,
+          -0.2763516663569021,
+          -0.15999143578504516,
+          -0.09925865155774716
         ]
       },
       "retrospective_validation": {
-        "return_pct": -0.32216242457850797,
+        "return_pct": -0.6727093954998509,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": -9.118377810570806,
-        "excess_vs_long_pct": 8.796215385992298,
-        "closed_round_trips": 4,
+        "equal_weight_long_benchmark_pct": -9.159776154534967,
+        "excess_vs_long_pct": 8.487066759035116,
+        "closed_round_trips": 5,
         "wins": 2,
-        "drawdown_pct": -1.7505953306890198,
-        "fees": 0.9799552489730159,
-        "borrow": 0.01541900519870948,
+        "drawdown_pct": -1.7342153805465332,
+        "fees": 1.2271844069998394,
+        "borrow": 0.01812223420896279,
         "trade_pnl": [
-          -0.6999056826136467,
-          -0.21954716291777743,
-          0.5478459909767253,
-          0.04944442997619092
+          -0.7049649648839562,
+          -0.19954167041994708,
+          0.5504287984176557,
+          0.04683971747799376,
+          -0.365471276091597
         ]
       },
       "cost_stress": {
-        "return_pct": -1.3009297048411526,
+        "return_pct": -1.892732849488226,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": -9.323041430051688,
-        "excess_vs_long_pct": 8.022111725210536,
-        "closed_round_trips": 4,
+        "equal_weight_long_benchmark_pct": -9.364232523558002,
+        "excess_vs_long_pct": 7.471499674069776,
+        "closed_round_trips": 5,
         "wins": 1,
-        "drawdown_pct": -2.117792703623067,
-        "fees": 1.9526726547428273,
-        "borrow": 0.015357616889551942,
+        "drawdown_pct": -2.101469142582668,
+        "fees": 2.4422766547838517,
+        "borrow": 0.018034265938851195,
         "trade_pnl": [
-          -0.9458881446406764,
-          -0.4463311332886093,
-          0.29373726546654666,
-          -0.20244769237841354
+          -0.9509572759658056,
+          -0.42634672408082963,
+          0.2962937017072136,
+          -0.20506700984850568,
+          -0.6066555413002988
         ]
       },
-      "first_bar": "2026-11-11T00:00:00+00:00",
-      "last_bar": "2026-12-10T09:00:00+00:00"
+      "first_bar": "2026-11-12T00:00:00+00:00",
+      "last_bar": "2026-12-11T04:00:00+00:00"
     }
   },
   "pair_forward": {
@@ -467,10 +466,10 @@
     "BTC-USD/ETH-USD": {
       "status": "FORWARD_INDICATIVE_ONLY",
       "equity": 99.0402769836407,
-      "benchmark_equity": 91.41565983895052,
+      "benchmark_equity": 90.81447098249116,
       "round_trips": 1,
       "started": "2026-12-02T12:00:00+00:00",
-      "last": "2026-12-10T09:00:00+00:00",
+      "last": "2026-12-11T04:00:00+00:00",
       "side": 0,
       "fees": 0.23369535417046833,
       "borrow": 0.008759661256483826
