@@ -15358,3 +15358,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-11 16:07:33,exits,correction,222.06,155.38,0,0,0,2,BJ|ORLY,both
 2026-12-11 16:11:57,exits,correction,222.01,155.38,0,0,0,2,BJ|ORLY,both
 2026-12-11 16:17:10,exits,correction,222.04,155.38,0,0,0,2,BJ|ORLY,both
+2026-12-11 16:22:03,exits,correction,222.07,155.38,0,0,0,2,BJ|ORLY,both
