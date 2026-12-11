@@ -213,6 +213,16 @@
       "qty": 1,
       "reason": "stop_loss (-100.0%)",
       "submitted": "2026-12-10T16:02:05"
+    },
+    {
+      "order_id": "6caf1355-b140-46a7-a885-4a2a0c97339e",
+      "lot_id": "44ef300a2571",
+      "bucket_id": 15,
+      "strategy_id": "S356",
+      "occ_symbol": "SLB261224C00047500",
+      "qty": 1,
+      "reason": "stop_loss (-65.7%)",
+      "submitted": "2026-12-11T12:12:02"
     }
   ],
   "bucket_open_premium": {
