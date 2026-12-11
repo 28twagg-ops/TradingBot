@@ -14,7 +14,7 @@ bucket_id,profile,buy_rule,sell_rule,take_profit_pct,stop_loss_pct,entries,exits
 12,lab0012_s350_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-12-10,False,,,,,,,0,,,,idle
 13,lab0013_s352_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-11,False,,,,,,,0,GOOGL,S350,,entered_no_exit
 14,lab0014_s356_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-11,False,,,,,,,0,XOM,S356,,entered_no_exit
-15,lab0015_s357_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-11,False,,,,,,,0,OXY,S357,,entered_no_exit
+15,lab0015_s357_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,2,0,2,2026-12-11,False,,,,,,,0,"OXY,SLB","S356,S357",,entered_no_exit
 16,lab0016_s359_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-11,False,,,,,,,0,XOM,S357,,entered_no_exit
 17,lab0017_s361_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,0,2026-12-11,False,,0.0,-88.89,-88.89,-88.89,-88.89,-8.0,XOM,S359,broker_fill_backfill,closed
 18,lab0018_s362_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-12-10,False,,,,,,,0,,,,idle

@@ -220,25 +220,29 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-11T15:57:23.442989+00:00",
       "entry_order_id": "90296d98-3396-4739-996b-fcb41eb76ad5"
-    }
-  ],
-  "pending_orders": [
+    },
     {
-      "order_id": "efc69804-3108-4466-83dc-434ac4efef83",
+      "lot_id": "44ef300a2571",
       "bucket_id": 15,
+      "profile_name": "lab0015_s357_w2_1005_1045_r1",
       "strategy_id": "S356",
       "occ_symbol": "SLB261224C00047500",
       "underlying": "SLB",
       "qty": 1,
-      "limit": 0.35,
-      "profile_name": "lab0015_s356_w2_1005_1045_r1",
-      "submitted": "2026-12-11",
-      "detail": "gap -3.0%",
-      "spread_frac": 0.18181818181818182,
-      "buy_offset": -0.01,
+      "entry_cost": 35.0,
+      "entry_price": 0.35,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
       "take_profit": 0.5,
-      "stop_loss": -0.5
-    },
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-11T16:17:15.640733+00:00",
+      "entry_order_id": "efc69804-3108-4466-83dc-434ac4efef83"
+    }
+  ],
+  "pending_orders": [
     {
       "order_id": "bd8b1306-ae55-41c2-bffd-431b8bf2122f",
       "bucket_id": 63,
@@ -275,7 +279,7 @@
     "b13": 36.0,
     "b16": 56.00000000000001,
     "b62": 30.0,
-    "b15": 41.0,
+    "b15": 76.0,
     "b50": 12.0,
     "b14": 27.0,
     "b61": 13.0,
@@ -748,7 +752,8 @@
     "eead2531-104a-435f-a377-6878d3412491",
     "a3f5f49a-ba82-40ce-a1a5-f009865de124",
     "90296d98-3396-4739-996b-fcb41eb76ad5",
-    "924a1bbe-3362-4e90-8fd0-69937edc9917"
+    "924a1bbe-3362-4e90-8fd0-69937edc9917",
+    "efc69804-3108-4466-83dc-434ac4efef83"
   ],
   "submitted_today": 12,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
