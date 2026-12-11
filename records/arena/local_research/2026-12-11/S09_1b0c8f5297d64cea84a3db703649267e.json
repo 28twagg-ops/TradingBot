@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "1b0c8f5297d64cea84a3db703649267e",
+  "worker": "S09",
+  "cycle": "2026-12-11T06:19Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-11T06:19Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "ab4d45e7c66d36",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Login | Public.com",
+        "url": "https://public.com/login",
+        "snippet": "See full disclosure at public.com/hyca. ²This yield is the current average, annualized yield to worst (YTW) across all ten bonds in the Bond Account, before fees.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Publix: Where Shopping is a Pleasure | Publix Super Markets",
+        "url": "https://www.publix.com/",
+        "snippet": "Welcome to Publix Super Markets. We are the largest and fastest-growing employee-owned supermarket chain in the United States. We are successful because we are committed to making shopping a pleasure at our stores while striving to be the p",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Weekly Ad: View All Deals | Publix Super Markets",
+        "url": "https://www.publix.com/savings/weekly-ad/view-all",
+        "snippet": "Visit publix.com to view all the weekly ad deals at your local store. See the latest sales, BOGOs, and stacked deals in one location.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Which public databases contain timestamped, non-lookahead social media or news content about BTC-USD that can be used to validate ",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 149.73,
+      "load_seconds": 0.024,
+      "eval_count": 379,
+      "prompt_eval_count": 1741,
+      "tokens_per_second": 4.817,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 14.7,
+        "free_ram_gb": 7.77,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-11T06:19Z",
+    "id": "ab4d45e7c66d36",
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "hypothesis": "A public shift in attention to BTC-USD, as timestamped in public databases without lookahead, is correlated with BTC-USD trend reversals following a 10-hour uptrend crossing the 200-hour SMA.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour where BTC-USD closes above the 200-hour SMA after a 10-hour uptrend, check whether a public, non-lookahead social media post or news article about BTC-USD was published in the same hour or within the next 15 minutes, and whether such content is correlated with a subsequent reversal wit",
+    "source_search": {
+      "query": "Which public databases contain timestamped, non-lookahead social media or news content about BTC-USD that can be used to validate",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Login | Public.com",
+        "url": "https://public.com/login",
+        "snippet": "See full disclosure at public.com/hyca. ²This yield is the current average, annualized yield to worst (YTW) across all ten bonds in the Bond Account, before fees.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Publix: Where Shopping is a Pleasure | Publix Super Markets",
+        "url": "https://www.publix.com/",
+        "snippet": "Welcome to Publix Super Markets. We are the largest and fastest-growing employee-owned supermarket chain in the United States. We are successful because we are committed to making shopping a pleasure at our stores while striving to be the p",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Weekly Ad: View All Deals | Publix Super Markets",
+        "url": "https://www.publix.com/savings/weekly-ad/view-all",
+        "snippet": "Visit publix.com to view all the weekly ad deals at your local store. See the latest sales, BOGOs, and stacked deals in one location.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Which public databases contain timestamped, non-lookahead social media or news content about BTC-USD that can be used to validate ",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal"
+    ],
+    "hypothesis_timeframe": "1-hour intervals, from 2023-01-01 to 2026-12-11",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
