@@ -1,6 +1,6 @@
 # Options signal frequency
 
-_Generated 2026-12-11T10:33:41.825196_
+_Generated 2026-12-11T10:37:56.326922_
 
 Headline counts are **unique (strategy, underlying, date)** from `ENTRY` lines in `logs/options_trial/runs/*.log`.
 Raw log-line counts (multi-bucket duplicates) are shown below for debug.
@@ -117,7 +117,7 @@ Windows (ET): w1 09:28–10:05 · w2 10:05–10:45 · w3 10:45–11:20 · w4 11:
 | S164 | 417 | 64 |
 | S165 | 1761 | 36 |
 | S166 | 180 | 31 |
-| S167 | 383 | 56 |
+| S167 | 384 | 56 |
 | S168 | 304 | 53 |
 | S169 | 0 | 0 |
 | S170 | 0 | 0 |
@@ -200,7 +200,7 @@ Windows (ET): w1 09:28–10:05 · w2 10:05–10:45 · w3 10:45–11:20 · w4 11:
 | 2026-12-08 |    2 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
 | 2026-12-09 |    2 |    2 |    0 |    0 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     6 |
 | 2026-12-10 |    0 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     6 |
-| 2026-12-11 |    0 |    1 |    0 |    1 |    1 |    1 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     4 |
+| 2026-12-11 |    0 |    1 |    0 |    1 |    2 |    1 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     5 |
 
 ## Notes
 

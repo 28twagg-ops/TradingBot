@@ -1,0 +1,2 @@
+ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,cost,return_pct,pnl_usd,reason,buy_offset,sell_offset,take_profit,stop_loss,spread_frac,detail,order_id
+2026-12-11 15:37:41.116425+00:00,entry,14,lab0014_s356_w2_1005_1045_r1,S356,61ef1369fbba,XOM,XOM261224C00165000,1,0.28,0.27,27.0,,,,-0.01,,0.5,-0.5,0.18867924528301883,gap -4.0%,d972e47d-d913-430d-a7ab-7b3746b7d6aa
