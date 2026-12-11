@@ -3488,3 +3488,78 @@ Wrote /home/runner/work/TradingBot/TradingBot/logs/rubber_band_report.md
 ```
 
 ---
+
+## Run 20261211T143156Z
+
+- UTC timestamp: `20261211T143156Z`
+- GitHub run: [#18278](https://github.com/28twagg-ops/TradingBot/actions/runs/48802993147)
+- Run id: `48802993147`
+- Live bot: exit=`0`, duration=`0s`
+- Live options: exit=`0`, duration=`0s`
+- Paper options: exit=`0`, duration=`0s`
+- Full logs: `logs/action_runs/20261211T143156Z_live_bot.log`, `logs/action_runs/20261211T143156Z_live_options.log`, `logs/action_runs/20261211T143156Z_options_bot.log`
+
+
+### Options data quality (CLEAN vs TAINTED vs KEEP-only)
+
+| Slice | n | Win% | Med% | Avg% | $ |
+|---|---:|---:|---:|---:|---:|
+| CLEAN | 2002 | 48.2 | -30.1 | +33.0 | $+20,831 |
+| TAINTED | 2237 | 29.1 | -44.4 | +4.2 | $-16,462 |
+| KEEP-only | 1007 | 58.6 | +50.0 | +46.6 | $+14,793 |
+| KEEP-only recent | 822 | 57.3 | +52.3 | +50.3 | $+11,284 |
+
+- KEEP strategies (22): S163, S164, S166, S167, S168, S173, S174, S210, S350, S352, S356, S357, S359, S361, S362, S365, S396, S397, S403, S404, S406, S410
+- KILL strategies (26): ORPHAN, S202, S203, S207, S211, S212, S216, S217, S218, S351, S353, S354, S355, S360, S363, S364, S366, S398, S399, S401, S405, S407, S408, S412, S430, S432
+- Note: KILL/KEEP are advisory - all strategies still trade for ~1 week observation.
+
+- Options structured summary (latest JSON):
+```json
+{"ts_et":"2026-12-11T09:27:04.268455-05:00","date":"2026-12-11","mode":"after_hours","header":"after hours (exit summary)","elapsed_s":1.0,"phases_s":{"reconcile":0.36},"signals":0,"placed":0,"equity":987286.12,"open_positions":2,"pending_orders":0,"open_lots":2,"submitted_today":0,"filled_today":0,"unattributed_contracts":0,"top_signals":[],"github_run":"18277","github_run_id":"48802101010","status":"ok","data_quality":{"clean":{"n":2002,"win":48.15,"med":-30.07,"avg":32.95,"pnl":20830.83},"tainted":{"n":2237,"win":29.06,"med":-44.44,"avg":4.25,"pnl":-16462.28},"keep_only":{"n":1007,"win":58.59,"med":50.0,"avg":46.62,"pnl":14793.45},"keep_only_recent":{"n":822,"win":57.3,"med":52.34,"avg":50.31,"pnl":11284.0},"keep_strategies":["S163","S164","S166","S167","S168","S173","S174","S210","S350","S352","S356","S357","S359","S361","S362","S365","S396","S397","S403","S404","S406","S410"],"kill_strategies":["ORPHAN","S202","S203","S207","S211","S212","S216","S217","S218","S351","S353","S354","S355","S360","S363","S364","S366","S398","S399","S401","S405","S407","S408","S412","S430","S432"]}}
+```
+
+### Live bot (tail)
+
+```text
+14:31:57  INFO      Mode: morning_prep
+14:31:58  INFO        [prep_positions] 3/3 (3 valid)
+14:31:58  INFO      Fetching tickers (universe=both)...
+14:31:58  INFO        S&P 500: 503
+14:31:58  INFO        MidCap 400: 400
+14:31:58  INFO        Total: 903 tickers
+14:31:59  INFO        [prep_universe] 40/900 (40 valid)
+14:32:00  INFO        [prep_universe] 80/900 (80 valid)
+14:32:01  INFO        [prep_universe] 120/900 (120 valid)
+14:32:02  INFO        [prep_universe] 160/900 (160 valid)
+14:32:03  INFO        [prep_universe] 200/900 (199 valid)
+14:32:13  INFO        [prep_universe] 240/900 (238 valid)
+14:32:23  INFO        [prep_universe] 280/900 (278 valid)
+14:32:36  INFO        [prep_universe] 320/900 (318 valid)
+14:32:49  INFO        [prep_universe] 360/900 (358 valid)
+14:33:02  INFO        [prep_universe] 400/900 (398 valid)
+14:33:12  INFO        [prep_universe] 440/900 (438 valid)
+14:33:25  INFO        [prep_universe] 480/900 (477 valid)
+14:33:38  INFO        [prep_universe] 520/900 (517 valid)
+14:33:50  INFO        [prep_universe] 560/900 (557 valid)
+14:34:00  INFO        [prep_universe] 600/900 (597 valid)
+14:34:13  INFO        [prep_universe] 640/900 (637 valid)
+14:34:26  INFO        [prep_universe] 680/900 (677 valid)
+14:34:36  INFO        [prep_universe] 720/900 (717 valid)
+14:34:49  INFO        [prep_universe] 760/900 (757 valid)
+14:35:02  INFO        [prep_universe] 800/900 (797 valid)
+14:35:15  INFO        [prep_universe] 840/900 (836 valid)
+```
+
+### Live options micro (tail)
+
+```text
+
+```
+
+### Paper options bot (tail)
+
+```text
+
+```
+
+---
