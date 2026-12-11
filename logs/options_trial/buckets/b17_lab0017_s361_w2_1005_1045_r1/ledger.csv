@@ -1,2 +1,3 @@
 ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,cost,return_pct,pnl_usd,reason,buy_offset,sell_offset,take_profit,stop_loss,spread_frac,detail,order_id
 2026-12-11 15:33:44.635583+00:00,entry,17,lab0017_s361_w2_1005_1045_r1,S359,103ce94bbaae,XOM,XOM261211C00155000,1,0.1,0.09,9.0,,,,-0.01,,0.5,-0.5,0.20000000000000004,RB gap -4.0% reclaim,28e341fb-bce8-468f-9e3c-3cee3669b868
+2026-12-11 16:00:05.413142+00:00,exit,17,lab0017_s361_w2_1005_1045_r1,S359,103ce94bbaae,XOM,XOM261211C00155000,1,,0.01,9.0,-88.89,-8.0,broker_fill_backfill,,-0.01,0.5,-0.5,,,924a1bbe-3362-4e90-8fd0-69937edc9917
