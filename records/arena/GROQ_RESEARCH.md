@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-12T11:05Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | f34e814c20faad | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-12T11:04Z | S07c | Hourly trend persistence in BTC-USD | a6485f0d6a346b | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-12T11:03Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 48a0f302929ee5 | HOLD |
+| 2026-12-12T11:03Z | S09c | BTC-USD hourly trend reversal after 10‑hour uptr | 1c0b234f21f1c6 | HOLD |
+| 2026-12-12T11:02Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-11T23:37Z | S02c | BTC-USD hourly trend persistence after large pos | 33c5a619f14338 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-11T23:36Z | S07c | Hourly trend persistence in BTC-USD | 21e2b19d6e7d52 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-11T23:36Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-10T18:54Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-10T18:54Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 27d74d14ab4e17 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-10T18:53Z | S06c | BTC-USD relative strength to SPY hourly mean rev | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-10T10:30Z | S01a | BTC-USD hourly mean reversion to 24‑hour VWAP | 00dbe8fe8fed04 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-10T10:29Z | S04a | gap_down_quality | c8755e4c5c1df6 | HOLD |
-| 2026-12-10T10:28Z | S08a | Low hourly realized volatility predicts large ne | 5866892299e672 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-10T10:28Z | S05b | BTC-USD hourly breakout persistence | 06d4c497aaedd6 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-10T10:27Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 1ebd08d311e2c3 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
