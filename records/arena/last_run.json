@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T23:34:37.672251+00:00",
+  "timestamp": "2026-12-12T14:53:27.127841+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -21,11 +21,11 @@
       "missing_quotes": []
     },
     "S03": {
-      "action": "SELL BTC-USD",
+      "action": "SELL ETH-USD",
       "generation_index": 1,
-      "cash": 34.67740485,
-      "equity": 95.328,
-      "ledger_events": 15,
+      "cash": 45.81797085,
+      "equity": 95.6805,
+      "ledger_events": 16,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },

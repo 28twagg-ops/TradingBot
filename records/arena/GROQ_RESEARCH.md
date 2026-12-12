@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-12T14:56Z | S01a | BTC-USD hourly momentum vs 20‑hour SMA | bda0491e9d777e | HOLD_INSUFFICIENT_HISTORY |
+| 2026-12-12T14:55Z | S04a | gap_down_quality | 687bbbfe81e0b1 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-12T14:54Z | S08a | Low hourly realized volatility predicts large ne | d8f86a7f7edb85 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-12T14:54Z | S02c | BTC-USD hourly trend persistence after large pos | 4687b3d8308cc0 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-12T14:53Z | S05b | BTC-USD hourly opening range breakout persistenc | 047e9eba9c205f | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-12T11:05Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | f34e814c20faad | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-12T11:04Z | S07c | Hourly trend persistence in BTC-USD | a6485f0d6a346b | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-12T11:03Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 48a0f302929ee5 | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-11T03:25Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-11T03:24Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 0e484236e5cf3c | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-11T03:23Z | S06c | BTC-USD relative strength to SPY hourly mean rev | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-10T18:56Z | S02c | BTC-USD hourly trend persistence after large pos | 1ebc5be34517ba | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-10T18:55Z | S07c | Hourly trend persistence in BTC-USD | 51482ee7e4606f | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-10T18:54Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-10T18:54Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 27d74d14ab4e17 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-10T18:53Z | S06c | BTC-USD relative strength to SPY hourly mean rev | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
