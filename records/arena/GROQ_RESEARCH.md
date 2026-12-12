@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-12T18:57Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 61f4f4f718d40c | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-12T18:56Z | S07c | Hourly trend persistence in BTC-USD | 21e2b19d6e7d52 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-12T18:56Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | 069043c2133b84 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-12T18:55Z | S09c | BTC-USD hourly trend continuation after 10‑hour  | fe57b643f413c7 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-12T18:54Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-12T14:56Z | S01a | BTC-USD hourly momentum vs 20‑hour SMA | bda0491e9d777e | HOLD_INSUFFICIENT_HISTORY |
 | 2026-12-12T14:55Z | S04a | gap_down_quality | 687bbbfe81e0b1 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-12T14:54Z | S08a | Low hourly realized volatility predicts large ne | d8f86a7f7edb85 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-11T05:59Z | S08a | Low hourly realized volatility predicts large ne | 544c7179d57e37 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-11T05:58Z | S05b | BTC-USD hourly breakout persistence | 7a275bab921b57 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-11T05:57Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 4d12b918ec6a07 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-11T03:26Z | S02c | BTC-USD hourly mean reversion after extreme nega | bdcb1355c60de1 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-11T03:25Z | S07c | Hourly trend persistence in BTC-USD | 7ee83ae6b8f16c | HOLD |
-| 2026-12-11T03:25Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-11T03:24Z | S09c | BTC-USD hourly trend reversal after sustained 10 | 0e484236e5cf3c | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-11T03:23Z | S06c | BTC-USD relative strength to SPY hourly mean rev | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
