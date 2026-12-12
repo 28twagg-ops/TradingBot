@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "83002b1a79364137914291388e3bf6bb",
+  "worker": "S07",
+  "cycle": "2026-12-11T07:17Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S07",
+    "cycle": "2026-12-11T07:17Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "Hourly trend persistence in BTC-USD",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "7fb550eba936b4",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "PUBLICLY | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/publicly",
+        "snippet": "PUBLICLY definition: 1. If something is done publicly, it is done so that everyone can know about it: 2. done, owned…. Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Publicly vs Publically – Which is Correct? - Two Minute English",
+        "url": "https://twominenglish.com/publicly-vs-publically/",
+        "snippet": "The correct spelling is publicly. Publically” is a common misspelling of the adverb “publicly,” which means “in a public manner ” or “openly.” For example, if you speak publicly, it means you are speaking in a way that everyone can hear and",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "PUBLICLY Synonyms: 11 Similar and Opposite Words - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/thesaurus/publicly",
+        "snippet": "Synonyms for PUBLICLY: openly; Antonyms of PUBLICLY: privately, secretly, intimately, confidentially, backstage, in camera, inwardly, à deux",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Publicly available BTC-USD hourly close data from 2020-01-01 to 2026-12-03, with 20-hour trend direction and next 20-hour directio",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 148.581,
+      "load_seconds": 0.011,
+      "eval_count": 363,
+      "prompt_eval_count": 1760,
+      "tokens_per_second": 4.81,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 23.5,
+        "free_ram_gb": 8.41,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-11T07:17Z",
+    "id": "7fb550eba936b4",
+    "topic": "Hourly trend persistence in BTC-USD",
+    "hypothesis": "A 20-hour trend in BTC-USD hourly closes persists for at least 60% of the time when a 5% price threshold is applied.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each 20-hour trend segment in BTC-USD hourly closes from 2020-01-01 to 2026-12-03, compute the trend direction (up/down) and verify whether it persists in the next 20 hours with a price change magnitude exceeding 5% in the same direction. If less than 60% of such segments show persistence, the h",
+    "source_search": {
+      "query": "Publicly available BTC-USD hourly close data from 2020-01-01 to 2026-12-03, with 20-hour trend direction and next 20-hour directio",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "PUBLICLY | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/publicly",
+        "snippet": "PUBLICLY definition: 1. If something is done publicly, it is done so that everyone can know about it: 2. done, owned…. Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Publicly vs Publically – Which is Correct? - Two Minute English",
+        "url": "https://twominenglish.com/publicly-vs-publically/",
+        "snippet": "The correct spelling is publicly. Publically” is a common misspelling of the adverb “publicly,” which means “in a public manner ” or “openly.” For example, if you speak publicly, it means you are speaking in a way that everyone can hear and",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "PUBLICLY Synonyms: 11 Similar and Opposite Words - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/thesaurus/publicly",
+        "snippet": "Synonyms for PUBLICLY: openly; Antonyms of PUBLICLY: privately, secretly, intimately, confidentially, backstage, in camera, inwardly, à deux",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Publicly available BTC-USD hourly close data from 2020-01-01 to 2026-12-03, with 20-hour trend direction and next 20-hour directio",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "daily_bars",
+      "volume"
+    ],
+    "hypothesis_timeframe": "2020-01-01 to 2026-12-03",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "05230f0b044242a5917eac9f2e69f9a5",
+  "worker": "S05",
+  "cycle": "2026-12-11T08:17Z",
+  "generation_index": 1,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S05",
+    "cycle": "2026-12-11T08:17Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly opening range breakout persistence",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "240760617ca96c",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Find Hub - Google",
+        "url": "https://www.google.com/android/find/?login",
+        "snippet": "Find Hub makes it easy to locate, ring, or wipe your device from the web.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Find Devices - Apple iCloud",
+        "url": "https://www.icloud.com/find",
+        "snippet": "Find your Apple devices like iPhone, Apple Watch, AirPods and more with Find My. Play sound, activate Lost Mode, or locate devices from your Family Sharing group.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Find a Grave - Millions of Cemetery Records",
+        "url": "https://www.findagrave.com/",
+        "snippet": "Find the graves of ancestors, create virtual memorials or add photos, virtual flowers and a note to a loved one's memorial. Search or browse cemeteries and grave records for every-day and famous people from around the world.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Find publicly available hourly open, high, low, close (OHLC) data for BTC-USD spanning at least 48 hours from 2026-12-01T00:00:00Z",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 145.25,
+      "load_seconds": 0.029,
+      "eval_count": 398,
+      "prompt_eval_count": 1686,
+      "tokens_per_second": 4.965,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 30.6,
+        "free_ram_gb": 9.07,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-11T08:17Z",
+    "id": "240760617ca96c",
+    "topic": "BTC-USD hourly opening range breakout persistence",
+    "hypothesis": "An hourly opening range breakout above the 20-hour high with a 0.05% deviation from that high is followed by a persistent upward trend lasting at least four hours.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour in the out-of-sample period starting at 2026-12-01T00:00:00Z, evaluate whether the opening range breakout above the 20-hour high with a 0.05% deviation from that high occurs, and whether the price remains above that high for at least four consecutive hours. If no such event occurs in a",
+    "source_search": {
+      "query": "Find publicly available hourly open, high, low, close (OHLC) data for BTC-USD spanning at least 48 hours from 2026-12-01T00:00:00Z",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Find Hub - Google",
+        "url": "https://www.google.com/android/find/?login",
+        "snippet": "Find Hub makes it easy to locate, ring, or wipe your device from the web.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Find Devices - Apple iCloud",
+        "url": "https://www.icloud.com/find",
+        "snippet": "Find your Apple devices like iPhone, Apple Watch, AirPods and more with Find My. Play sound, activate Lost Mode, or locate devices from your Family Sharing group.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Find a Grave - Millions of Cemetery Records",
+        "url": "https://www.findagrave.com/",
+        "snippet": "Find the graves of ancestors, create virtual memorials or add photos, virtual flowers and a note to a loved one's memorial. Search or browse cemeteries and grave records for every-day and famous people from around the world.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Find publicly available hourly open, high, low, close (OHLC) data for BTC-USD spanning at least 48 hours from 2026-12-01T00:00:00Z",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "2026-12-01T00:00:00Z to 2026-12-06T00:00:00Z",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
