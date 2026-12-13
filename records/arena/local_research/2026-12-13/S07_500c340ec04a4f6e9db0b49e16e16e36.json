@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "500c340ec04a4f6e9db0b49e16e16e36",
+  "worker": "S07",
+  "cycle": "2026-12-13T15:29Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S07",
+    "cycle": "2026-12-13T15:29Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "Hourly trend persistence in BTC-USD",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "cross_asset",
+        "fundamentals",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "7c35206638dc28",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "PUBLICLY | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/publicly",
+        "snippet": "PUBLICLY definition: 1. If something is done publicly, it is done so that everyone can know about it: 2. done, owned…. Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Publicly vs Publically – Which is Correct? - Two Minute English",
+        "url": "https://twominenglish.com/publicly-vs-publically/",
+        "snippet": "The correct spelling is publicly. Publically” is a common misspelling of the adverb “publicly,” which means “in a public manner ” or “openly.” For example, if you speak publicly, it means you are speaking in a way that everyone can hear and",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Publically Or Publicly: Correct Spelling, Usage & Examples",
+        "url": "https://thoughtgenic.com/publically-or-publicly/",
+        "snippet": "Confused about publically or publicly? Learn the correct spelling, see real-life examples & discover when to use publicly in sentences. Clear guide for writers and students.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Publicly available BTC-USD hourly close data from 2020-01-01 to 2026-12-03, with 20-hour trend direction and next 20-hour directio",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 164.542,
+      "load_seconds": 0.039,
+      "eval_count": 391,
+      "prompt_eval_count": 1758,
+      "tokens_per_second": 4.447,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 25.3,
+        "free_ram_gb": 8.95,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-13T15:29Z",
+    "id": "7c35206638dc28",
+    "topic": "Hourly trend persistence in BTC-USD",
+    "hypothesis": "A 20-hour trend in BTC-USD hourly closes persists for at least 60% of the time when a 5% price threshold is applied, even during genuine regime shifts.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "cross_asset",
+        "fundamentals",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour from 2020-01-01 to 2026-12-03, compute the 20-hour trend direction (up/down) based on hourly closes, then verify whether the trend direction persists in the next 20 hours with at least 60% probability. If, in any period during a genuine regime shift (e.g., a known macro event such as a",
+    "source_search": {
+      "query": "Publicly available BTC-USD hourly close data from 2020-01-01 to 2026-12-03, with 20-hour trend direction and next 20-hour directio",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "PUBLICLY | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/publicly",
+        "snippet": "PUBLICLY definition: 1. If something is done publicly, it is done so that everyone can know about it: 2. done, owned…. Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Publicly vs Publically – Which is Correct? - Two Minute English",
+        "url": "https://twominenglish.com/publicly-vs-publically/",
+        "snippet": "The correct spelling is publicly. Publically” is a common misspelling of the adverb “publicly,” which means “in a public manner ” or “openly.” For example, if you speak publicly, it means you are speaking in a way that everyone can hear and",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Publically Or Publicly: Correct Spelling, Usage & Examples",
+        "url": "https://thoughtgenic.com/publically-or-publicly/",
+        "snippet": "Confused about publically or publicly? Learn the correct spelling, see real-life examples & discover when to use publicly in sentences. Clear guide for writers and students.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Publicly available BTC-USD hourly close data from 2020-01-01 to 2026-12-03, with 20-hour trend direction and next 20-hour directio",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "cross_asset",
+      "fundamentals",
+      "volume"
+    ],
+    "hypothesis_timeframe": "2020-01-01 to 2026-12-03",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
