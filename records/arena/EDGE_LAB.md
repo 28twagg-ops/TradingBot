@@ -1,9 +1,9 @@
 # Edge lab — evidence, not activity
 
-Updated: 2026-12-13T06:32:16.895694+00:00
+Updated: 2026-12-13T23:54:57.177079+00:00
 
-All generation marks (including retired): 22; summed virtual P&L: $-56.69
-Active marks: 10; virtual P&L: $-6.66
+All generation marks (including retired): 22; summed virtual P&L: $-60.03
+Active marks: 10; virtual P&L: $-10.00
 
 ## Current books: FIFO realized loss attribution
 
@@ -19,16 +19,16 @@ Active marks: 10; virtual P&L: $-6.66
 | ai_state.json:S08 | +0.00 | 0.00 | 0 |
 | ai_state.json:S09 | +0.00 | 0.00 | 0 |
 | ai_state.json:S10 | +0.00 | 0.00 | 0 |
-| state.json:S01 | -1.97 | 0.56 | 4 |
-| state.json:S02 | +0.93 | 0.38 | 3 |
+| state.json:S01 | -2.61 | 0.72 | 5 |
+| state.json:S02 | +0.28 | 0.54 | 4 |
 | state.json:S03 | -1.13 | 0.40 | 8 |
 | state.json:S04 | +4.76 | 1.99 | 18 |
-| state.json:S05 | -2.18 | 0.72 | 7 |
-| state.json:S06 | +0.93 | 0.38 | 3 |
-| state.json:S07 | -1.45 | 0.43 | 4 |
+| state.json:S05 | -2.56 | 0.84 | 8 |
+| state.json:S06 | +0.28 | 0.54 | 4 |
+| state.json:S07 | -1.83 | 0.55 | 5 |
 | state.json:S08 | +0.00 | 0.00 | 0 |
-| state.json:S09 | -1.90 | 0.47 | 4 |
-| state.json:S10 | +0.93 | 0.38 | 3 |
+| state.json:S09 | -2.41 | 0.62 | 5 |
+| state.json:S10 | +0.28 | 0.54 | 4 |
 
 ## Fixed-pair historical proxies
 
@@ -39,7 +39,7 @@ Cash and exposure-matched long basket benchmarks; no optimization, no untouched 
 |---|---|---:|---:|---:|---:|
 | AAPL/MSFT | REJECT_OR_INSUFFICIENT | -0.55 | -2.91 | -0.8 | 1 |
 | SPY/QQQ | REJECT_OR_INSUFFICIENT | 0.0 | -2.36 | 0.0 | 0 |
-| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | 0.55 | -3.35 | -0.21 | 3 |
+| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | 0.54 | 3.41 | -0.22 | 3 |
 
 ## Separate prospective pair trials
 
@@ -49,6 +49,6 @@ Each starts with $100 at its first observed fresh close. Signals fill on a later
 |---|---|---:|---:|---:|
 | AAPL/MSFT | STALE_OR_INCOMPLETE_DATA | — | — | — |
 | SPY/QQQ | STALE_OR_INCOMPLETE_DATA | — | — | — |
-| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 99.04 | 92.09 | 1 |
+| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 99.04 | 91.64 | 1 |
 
 No live eligibility. The fixed prospective trials run for research independently of the historical screens; neither is proven profitable.
