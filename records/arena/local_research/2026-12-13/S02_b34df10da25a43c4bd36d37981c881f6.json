@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "b34df10da25a43c4bd36d37981c881f6",
+  "worker": "S02",
+  "cycle": "2026-12-13T11:00Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S02",
+    "cycle": "2026-12-13T11:00Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly mean reversion after extreme negative return",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "cross_asset",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "2534e4ba6eac48",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "THERE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/there",
+        "snippet": "THERE definition: 1. (to, at, or in) that place: 2. to arrive somewhere: 3. to succeed: . Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to Use They're, There, and Their - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/how-to-use-theyre-there-their",
+        "snippet": "Their is the possessive pronoun that means “belonging to them,” as in \"their car is red\"; there is used to refer to a specific place or location as in \"get away from there\" and \"stop right there\"; they're is a contraction of \"they are,\" as ",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "There - The online virtual world that is your everyday hangout",
+        "url": "https://there.com/",
+        "snippet": "Dress up, race, explore, play cards, build, decorate and hang out. Win (T$) Therebucks on your first visit and enjoy. There is your everyday hangout where you can have fun with your friends and meet new ones -- all in a lush 3D environment ",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 140.637,
+      "load_seconds": 0.03,
+      "eval_count": 326,
+      "prompt_eval_count": 1718,
+      "tokens_per_second": 4.513,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 19.8,
+        "free_ram_gb": 9.25,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-13T11:00Z",
+    "id": "2534e4ba6eac48",
+    "topic": "BTC-USD hourly mean reversion after extreme negative return",
+    "hypothesis": "BTC-USD hourly returns below -5% are followed by mean reversion within the next 10 hours more than 50% of the time.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "cross_asset",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour when BTC-USD returns are below -5% (i.e., negative 5% or more), collect the 10-hour post-event period (next 10 hours) and compute the mean of the hourly returns during that period. If the mean return is statistically significantly above zero (p < 0.05) in at least 50% of such events, t",
+    "source_search": {
+      "query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "THERE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/there",
+        "snippet": "THERE definition: 1. (to, at, or in) that place: 2. to arrive somewhere: 3. to succeed: . Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to Use They're, There, and Their - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/how-to-use-theyre-there-their",
+        "snippet": "Their is the possessive pronoun that means “belonging to them,” as in \"their car is red\"; there is used to refer to a specific place or location as in \"get away from there\" and \"stop right there\"; they're is a contraction of \"they are,\" as ",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "There - The online virtual world that is your everyday hangout",
+        "url": "https://there.com/",
+        "snippet": "Dress up, race, explore, play cards, build, decorate and hang out. Win (T$) Therebucks on your first visit and enjoy. There is your everyday hangout where you can have fun with your friends and meet new ones -- all in a lush 3D environment ",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Is there any publicly available historical hourly data for BTC-USD that includes the full 10-hour post-event period for events wit",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "daily_bars",
+      "cross_asset",
+      "volume"
+    ],
+    "hypothesis_timeframe": "10 hours post-event",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
