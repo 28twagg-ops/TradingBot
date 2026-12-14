@@ -1170,3 +1170,77 @@ Wrote /home/runner/work/TradingBot/TradingBot/logs/rubber_band_report.md
 ```
 
 ---
+
+## Run 20261214T143207Z
+
+- UTC timestamp: `20261214T143207Z`
+- GitHub run: [#18409](https://github.com/28twagg-ops/TradingBot/actions/runs/49309603042)
+- Run id: `49309603042`
+- Live bot: exit=`0`, duration=`0s`
+- Live options: exit=`0`, duration=`0s`
+- Paper options: exit=`0`, duration=`0s`
+- Full logs: `logs/action_runs/20261214T143207Z_live_bot.log`, `logs/action_runs/20261214T143207Z_live_options.log`, `logs/action_runs/20261214T143207Z_options_bot.log`
+
+
+### Options data quality (CLEAN vs TAINTED vs KEEP-only)
+
+| Slice | n | Win% | Med% | Avg% | $ |
+|---|---:|---:|---:|---:|---:|
+| CLEAN | 2008 | 48.1 | -31.5 | +32.7 | $+20,813 |
+| TAINTED | 2241 | 29.0 | -44.4 | +4.1 | $-16,512 |
+| KEEP-only | 953 | 59.0 | +50.7 | +48.4 | $+14,505 |
+| KEEP-only recent | 768 | 57.7 | +52.7 | +52.8 | $+10,996 |
+
+- KEEP strategies (21): S163, S164, S166, S167, S168, S173, S174, S350, S352, S356, S357, S359, S361, S362, S365, S396, S397, S403, S404, S406, S410
+- KILL strategies (27): ORPHAN, S202, S203, S207, S210, S211, S212, S216, S217, S218, S351, S353, S354, S355, S360, S363, S364, S366, S398, S399, S401, S405, S407, S408, S412, S430, S432
+- Note: KILL/KEEP are advisory - all strategies still trade for ~1 week observation.
+
+- Options structured summary (latest JSON):
+```json
+{"ts_et":"2026-12-14T09:27:07.063604-05:00","date":"2026-12-14","mode":"after_hours","header":"after hours (exit summary)","elapsed_s":0.7,"phases_s":{"reconcile":0.09},"signals":0,"placed":0,"equity":985266.72,"open_positions":7,"pending_orders":0,"open_lots":7,"submitted_today":0,"filled_today":0,"unattributed_contracts":0,"top_signals":[],"github_run":"18408","github_run_id":"49308541179","status":"ok","data_quality":{"clean":{"n":2008,"win":48.06,"med":-31.52,"avg":32.73,"pnl":20812.83},"tainted":{"n":2241,"win":29.0,"med":-44.44,"avg":4.14,"pnl":-16512.28},"keep_only":{"n":953,"win":58.97,"med":50.7,"avg":48.43,"pnl":14505.45},"keep_only_recent":{"n":768,"win":57.68,"med":52.7,"avg":52.82,"pnl":10996.0},"keep_strategies":["S163","S164","S166","S167","S168","S173","S174","S350","S352","S356","S357","S359","S361","S362","S365","S396","S397","S403","S404","S406","S410"],"kill_strategies":["ORPHAN","S202","S203","S207","S210","S211","S212","S216","S217","S218","S351","S353","S354","S355","S360","S363","S364","S366","S398","S399","S401","S405","S407","S408","S412","S430","S432"]}}
+```
+
+### Live bot (tail)
+
+```text
+14:32:07  INFO      Mode: morning_prep
+14:32:07  INFO        [prep_positions] 1/1 (1 valid)
+14:32:07  INFO      Fetching tickers (universe=both)...
+14:32:07  INFO        S&P 500: 503
+14:32:08  INFO        MidCap 400: 400
+14:32:08  INFO        Total: 903 tickers
+14:32:08  INFO        [prep_universe] 40/902 (40 valid)
+14:32:09  INFO        [prep_universe] 80/902 (80 valid)
+14:32:10  INFO        [prep_universe] 120/902 (120 valid)
+14:32:11  INFO        [prep_universe] 160/902 (160 valid)
+14:32:12  INFO        [prep_universe] 200/902 (199 valid)
+14:32:21  INFO        [prep_universe] 240/902 (238 valid)
+14:32:34  INFO        [prep_universe] 280/902 (278 valid)
+14:32:47  INFO        [prep_universe] 320/902 (318 valid)
+14:32:56  INFO        [prep_universe] 360/902 (358 valid)
+14:33:09  INFO        [prep_universe] 400/902 (398 valid)
+14:33:22  INFO        [prep_universe] 440/902 (438 valid)
+14:33:34  INFO        [prep_universe] 480/902 (477 valid)
+14:33:44  INFO        [prep_universe] 520/902 (517 valid)
+14:33:57  INFO        [prep_universe] 560/902 (557 valid)
+14:34:09  INFO        [prep_universe] 600/902 (597 valid)
+14:34:22  INFO        [prep_universe] 640/902 (637 valid)
+14:34:35  INFO        [prep_universe] 680/902 (677 valid)
+14:34:44  INFO        [prep_universe] 720/902 (717 valid)
+14:34:57  INFO        [prep_universe] 760/902 (757 valid)
+14:35:10  INFO        [prep_universe] 800/902 (797 valid)
+```
+
+### Live options micro (tail)
+
+```text
+
+```
+
+### Paper options bot (tail)
+
+```text
+
+```
+
+---
