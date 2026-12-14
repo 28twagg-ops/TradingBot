@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-14
 
-_Generated 2026-12-14T10:18:18.227045_
+_Generated 2026-12-14T10:22:43.834611_
 
 ## Summary
 
@@ -93,7 +93,7 @@ _Generated 2026-12-14T10:18:18.227045_
 | S408 (RubberBand_ITM1) | 3d | drop | 67 | 43.3 | -6.25 | -81.48 | -59.63 | +573.13 | 133 | 0 | 0 | $+1,137.00 | 17.9% | manually paused — excluded from new entries & reflected P&L |
 | S210 (MA_Cross_8_21) | 3d ATM MA cross 8/21 | drop | 124 | 44.4 | -8.51 | -70.50 | -52.33 | +82.78 | 140 | 1 | 1 | $-13.00 | 15.3% | non-positive median return |
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 136 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |
-| S356 (GapDown_14DTE) | 14d | drop | 48 | 43.8 | -20.53 | -60.23 | -50.20 | +58.62 | 136 | 2 | 2 | $+321.00 | 41.7% | non-positive median return |
+| S356 (GapDown_14DTE) | 14d | drop | 48 | 43.8 | -20.53 | -60.23 | -50.20 | +58.62 | 136 | 3 | 2 | $+321.00 | 41.7% | non-positive median return |
 | S174 (RubberBand long call EOD) | RubberBand (dropped) | drop | 119 | 36.1 | -25.00 | -89.83 | -71.19 | +36.67 | 161 | 0 | 0 | $-1,658.19 | 50.4% | non-positive median return |
 | S350 (GapDown_0DTE) | 0d | drop | 73 | 45.2 | -28.26 | -62.47 | -51.35 | +155.46 | 136 | 2 | 2 | $+672.00 | 21.9% | non-positive median return |
 | S361 (RubberBand_2DTE) | 2d | drop | 87 | 42.5 | -30.43 | -69.53 | -53.52 | +209.33 | 136 | 2 | 1 | $-25.00 | 16.1% | non-positive median return |
