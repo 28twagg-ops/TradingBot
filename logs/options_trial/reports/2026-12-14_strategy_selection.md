@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-14
 
-_Generated 2026-12-14T10:03:09.072926_
+_Generated 2026-12-14T10:08:27.268662_
 
 ## Summary
 
@@ -96,7 +96,7 @@ _Generated 2026-12-14T10:03:09.072926_
 | S356 (GapDown_14DTE) | 14d | drop | 48 | 43.8 | -20.53 | -60.23 | -50.20 | +58.62 | 136 | 2 | 2 | $+321.00 | 41.7% | non-positive median return |
 | S174 (RubberBand long call EOD) | RubberBand (dropped) | drop | 119 | 36.1 | -25.00 | -89.83 | -71.19 | +36.67 | 161 | 0 | 0 | $-1,658.19 | 50.4% | non-positive median return |
 | S350 (GapDown_0DTE) | 0d | drop | 73 | 45.2 | -28.26 | -62.47 | -51.35 | +155.46 | 136 | 2 | 2 | $+672.00 | 21.9% | non-positive median return |
-| S361 (RubberBand_2DTE) | 2d | drop | 87 | 42.5 | -30.43 | -69.53 | -53.52 | +209.33 | 136 | 1 | 1 | $-25.00 | 16.1% | non-positive median return |
+| S361 (RubberBand_2DTE) | 2d | drop | 87 | 42.5 | -30.43 | -69.53 | -53.52 | +209.33 | 136 | 2 | 1 | $-25.00 | 16.1% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 161 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
 | S406 (RubberBand_ITM3) | 3d | drop | 223 | 46.6 | -34.62 | -60.10 | -47.71 | +148.72 | 136 | 8 | 7 | $+2,880.00 | 12.1% | non-positive median return |
 | S165 (GapDown long call 3 DTE) | 3d ATM | drop | 256 | 32.0 | -35.29 | -63.24 | -53.38 | +93.84 | 161 | 1 | 1 | $-1,281.78 | 25.8% | non-positive median return |
@@ -111,7 +111,7 @@ _Generated 2026-12-14T10:03:09.072926_
 | S353 (GapDown_3DTE) | 3d | drop | 45 | 42.2 | -46.15 | -82.61 | -69.70 | +264.21 | 136 | 0 | 0 | $+125.00 | 22.2% | non-positive median return |
 | S359 (RubberBand_0DTE) | 0d | drop | 69 | 34.8 | -47.06 | -71.43 | -54.35 | +120.00 | 133 | 2 | 2 | $-66.00 | 15.9% | non-positive median return |
 | S207 (GapDown_AtSupport) | 3d ATM gap-support | drop | 37 | 5.4 | -47.06 | -63.64 | -55.71 | -6.06 | 140 | 0 | 0 | $-822.00 | 43.2% | manually paused — excluded from new entries & reflected P&L |
-| S365 (RubberBand_14DTE) | 14d | drop | 47 | 44.7 | -47.54 | -65.30 | -54.53 | +69.59 | 136 | 0 | 0 | $-129.00 | 29.8% | non-positive median return |
+| S365 (RubberBand_14DTE) | 14d | drop | 47 | 44.7 | -47.54 | -65.30 | -54.53 | +69.59 | 136 | 1 | 0 | $-129.00 | 29.8% | non-positive median return |
 | S407 (RubberBand_ITM2) | 3d | drop | 38 | 28.9 | -47.73 | -83.88 | -61.54 | +266.42 | 136 | 0 | 0 | $+33.00 | 26.3% | manually paused — excluded from new entries & reflected P&L |
 | S164 (GapDown ATM 1-DTE — P2B arm) | 1d ATM | drop | 66 | 39.4 | -48.48 | -83.34 | -51.20 | +149.06 | 146 | 2 | 2 | $+246.00 | 18.2% | non-positive median return |
 | S163 (A1 GapDown ATM call EOD) | 7d ATM | drop | 58 | 41.4 | -49.02 | -75.64 | -60.00 | +83.71 | 146 | 1 | 1 | $+684.00 | 29.3% | non-positive median return |

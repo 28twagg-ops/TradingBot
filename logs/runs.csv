@@ -15468,3 +15468,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-14 14:52:17,exits,correction,220.42,154.35,0,0,1,2,KMB|PLTR,both
 2026-12-14 14:57:04,exits,correction,220.3,187.13,0,0,1,1,KMB,both
 2026-12-14 15:02:16,exits,correction,220.35,187.13,0,0,0,1,KMB,both
+2026-12-14 15:07:29,exits,correction,220.37,187.13,0,0,0,1,KMB,both

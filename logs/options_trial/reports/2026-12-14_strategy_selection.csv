@@ -75,7 +75,7 @@ S398,GapDown_ATM,3d,drop,non-positive median return,158,65,31,34,31.49,-18.42,-6
 S356,GapDown_14DTE,14d,drop,non-positive median return,85,48,21,27,6.72,-20.53,-60.23,-50.2,58.62,321.0,28,136,2,2,11,41.7
 S174,RubberBand long call EOD,RubberBand (dropped),drop,non-positive median return,1075,119,43,76,-23.43,-25.0,-89.83,-71.19,36.67,-1658.19,3,161,0,0,6,50.4
 S350,GapDown_0DTE,0d,drop,non-positive median return,139,73,33,40,31.58,-28.26,-62.47,-51.35,155.46,672.0,39,136,2,2,21,21.9
-S361,RubberBand_2DTE,2d,drop,non-positive median return,191,87,37,50,55.51,-30.43,-69.53,-53.52,209.33,-25.0,39,136,1,1,29,16.1
+S361,RubberBand_2DTE,2d,drop,non-positive median return,192,87,37,50,55.51,-30.43,-69.53,-53.52,209.33,-25.0,39,136,2,1,29,16.1
 S173,MomReversal long call,MomRev,drop,non-positive median return,1625,415,154,261,15.19,-31.51,-77.18,-62.95,101.9,62.64,8,161,0,0,12,27.5
 S406,RubberBand_ITM3,3d,drop,non-positive median return,326,223,104,119,64.87,-34.62,-60.1,-47.71,148.72,2880.0,67,136,8,7,45,12.1
 S165,GapDown long call 3 DTE,3d ATM,drop,non-positive median return,1471,256,82,174,2.36,-35.29,-63.24,-53.38,93.84,-1281.78,12,161,1,1,16,25.8
@@ -90,7 +90,7 @@ S364,RubberBand_7DTE,7d,drop,non-positive median return,136,81,35,46,3.5,-44.23,
 S353,GapDown_3DTE,3d,drop,non-positive median return,116,45,19,26,61.44,-46.15,-82.61,-69.7,264.21,125.0,12,136,0,0,10,22.2
 S359,RubberBand_0DTE,0d,drop,non-positive median return,130,69,24,45,21.45,-47.06,-71.43,-54.35,120.0,-66.0,40,133,2,2,21,15.9
 S207,GapDown_AtSupport,3d ATM gap-support,drop,manually paused — excluded from new entries & reflected P&L,62,37,2,35,-38.6,-47.06,-63.64,-55.71,-6.06,-822.0,2,140,0,0,3,43.2
-S365,RubberBand_14DTE,14d,drop,non-positive median return,81,47,21,26,0.39,-47.54,-65.3,-54.53,69.59,-129.0,26,136,0,0,15,29.8
+S365,RubberBand_14DTE,14d,drop,non-positive median return,82,47,21,26,0.39,-47.54,-65.3,-54.53,69.59,-129.0,26,136,1,0,15,29.8
 S407,RubberBand_ITM2,3d,drop,manually paused — excluded from new entries & reflected P&L,96,38,11,27,29.82,-47.73,-83.88,-61.54,266.42,33.0,7,136,0,0,7,26.3
 S164,GapDown ATM 1-DTE — P2B arm,1d ATM,drop,non-positive median return,198,66,26,40,21.56,-48.48,-83.34,-51.2,149.06,246.0,47,146,2,2,21,18.2
 S163,A1 GapDown ATM call EOD,7d ATM,drop,non-positive median return,160,58,24,34,12.47,-49.02,-75.64,-60.0,83.71,684.0,31,146,1,1,21,29.3
