@@ -77,7 +77,7 @@ S174,RubberBand long call EOD,RubberBand (dropped),drop,non-positive median retu
 S350,GapDown_0DTE,0d,drop,non-positive median return,139,73,33,40,31.58,-28.26,-62.47,-51.35,155.46,672.0,39,136,2,2,21,21.9
 S361,RubberBand_2DTE,2d,drop,non-positive median return,192,87,37,50,55.51,-30.43,-69.53,-53.52,209.33,-25.0,39,136,2,1,29,16.1
 S173,MomReversal long call,MomRev,drop,non-positive median return,1625,415,154,261,15.19,-31.51,-77.18,-62.95,101.9,62.64,8,161,0,0,12,27.5
-S406,RubberBand_ITM3,3d,drop,non-positive median return,326,223,104,119,64.87,-34.62,-60.1,-47.71,148.72,2880.0,67,136,8,7,45,12.1
+S406,RubberBand_ITM3,3d,drop,non-positive median return,326,224,104,120,64.4,-34.86,-59.91,-47.7,148.08,2863.0,67,136,8,8,45,12.1
 S165,GapDown long call 3 DTE,3d ATM,drop,non-positive median return,1472,256,82,174,2.36,-35.29,-63.24,-53.38,93.84,-1281.78,12,161,2,1,16,25.8
 S355,GapDown_7DTE,7d,drop,manually paused — excluded from new entries & reflected P&L,133,71,32,39,13.44,-37.5,-77.08,-63.7,138.64,367.0,17,136,0,0,9,38.0
 S411,RubberBand_OTM2,3d,drop,non-positive median return,169,66,31,35,-8.18,-38.16,-59.11,-52.28,60.61,-278.0,28,133,0,0,18,15.2
