@@ -22,26 +22,6 @@
       "entry_order_id": "20f5f22f-89d2-4847-9db3-1d449008938b"
     },
     {
-      "lot_id": "4b9193d69988",
-      "bucket_id": 16,
-      "profile_name": "lab0016_s357_w2_1005_1045_r1",
-      "strategy_id": "S357",
-      "occ_symbol": "XOM261231C00165000",
-      "underlying": "XOM",
-      "qty": 1,
-      "entry_cost": 56.00000000000001,
-      "entry_price": 0.56,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-11T15:33:34.944724+00:00",
-      "entry_order_id": "b8fba60d-1216-4447-a0bb-2f79a604bb9c"
-    },
-    {
       "lot_id": "30145d899bca",
       "bucket_id": 19,
       "profile_name": "lab0019_s365_w2_1005_1045_r1",
@@ -160,21 +140,9 @@
       "stop_loss": -0.75
     }
   ],
-  "pending_exits": [
-    {
-      "order_id": "c2c508c1-75d0-4720-a419-99eb125521bb",
-      "lot_id": "4b9193d69988",
-      "bucket_id": 16,
-      "strategy_id": "S357",
-      "occ_symbol": "XOM261231C00165000",
-      "qty": 1,
-      "reason": "stop_loss (-53.6%)",
-      "submitted": "2026-12-14T10:32:12"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
     "b90": 68.0,
-    "b16": 56.00000000000001,
     "b19": 32.0,
     "b17": 13.0,
     "b14": 70.0,
@@ -670,7 +638,8 @@
     "af2f23b2-570b-44d6-93c9-ad3b47370433",
     "fdc52551-66d1-4d96-9cdb-ba988f744a51",
     "df099fe8-c5c8-4a54-ac1d-e662beac415a",
-    "95223852-60c9-4b30-9450-83e9b9f8f297"
+    "95223852-60c9-4b30-9450-83e9b9f8f297",
+    "c2c508c1-75d0-4720-a419-99eb125521bb"
   ],
   "submitted_today": 10,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
