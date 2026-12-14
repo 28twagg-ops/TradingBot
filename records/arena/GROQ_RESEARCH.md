@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-14T07:53Z | S05b | BTC-USD hourly trend persistence after moving‑av | 083030319775a4 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-14T07:52Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | 9cbce941436353 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-14T07:51Z | S07c | Hourly trend persistence in BTC-USD | d212d6b5b9cb77 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-14T07:51Z | S10c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-14T07:50Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-13T23:54Z | S09c | BTC-USD hourly trend reversal after 5‑hour uptre | c4300d55f7797f | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-13T23:54Z | S02c | BTC-USD hourly trend persistence after large pos | 4f4973982c01dc | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-13T23:53Z | S05b | BTC-USD hourly trend persistence | 0657e4dc9f1770 | HOLD_INVALID_MODEL_DECISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-12T18:56Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | 069043c2133b84 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-12T18:55Z | S09c | BTC-USD hourly trend continuation after 10‑hour  | fe57b643f413c7 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-12T18:54Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-12T14:56Z | S01a | BTC-USD hourly momentum vs 20‑hour SMA | bda0491e9d777e | HOLD_INSUFFICIENT_HISTORY |
-| 2026-12-12T14:55Z | S04a | gap_down_quality | 687bbbfe81e0b1 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-12T14:54Z | S08a | Low hourly realized volatility predicts large ne | d8f86a7f7edb85 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-12T14:54Z | S02c | BTC-USD hourly trend persistence after large pos | 4687b3d8308cc0 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-12T14:53Z | S05b | BTC-USD hourly opening range breakout persistenc | 047e9eba9c205f | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
