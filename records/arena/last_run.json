@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-13T23:52:06.479714+00:00",
+  "timestamp": "2026-12-14T08:39:41.807983+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
-      "action": "SELL BTC-USD",
+      "action": "HOLD",
       "generation_index": 0,
       "cash": 97.38850193,
       "equity": 97.3885,
@@ -12,7 +12,7 @@
       "missing_quotes": []
     },
     "S02": {
-      "action": "SELL BTC-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 100.28438413,
       "equity": 100.2844,
@@ -21,11 +21,11 @@
       "missing_quotes": []
     },
     "S03": {
-      "action": "HOLD",
+      "action": "BUY BTC-USD",
       "generation_index": 1,
-      "cash": 59.23073196,
-      "equity": 95.6608,
-      "ledger_events": 17,
+      "cash": 35.76967648,
+      "equity": 95.6115,
+      "ledger_events": 18,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -39,16 +39,16 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "SELL ETH-USD",
+      "action": "BUY ETH-USD",
       "generation_index": 1,
-      "cash": 73.84503824,
-      "equity": 96.5144,
-      "ledger_events": 17,
+      "cash": 44.54106483,
+      "equity": 96.4559,
+      "ledger_events": 18,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S06": {
-      "action": "SELL BTC-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 100.28438413,
       "equity": 100.2844,
@@ -57,7 +57,7 @@
       "missing_quotes": []
     },
     "S07": {
-      "action": "SELL ETH-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 74.32643745,
       "equity": 97.2307,
@@ -75,7 +75,7 @@
       "missing_quotes": []
     },
     "S09": {
-      "action": "SELL ETH-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 97.59476911,
       "equity": 97.5948,
@@ -84,7 +84,7 @@
       "missing_quotes": []
     },
     "S10": {
-      "action": "SELL BTC-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 100.28438413,
       "equity": 100.2844,
