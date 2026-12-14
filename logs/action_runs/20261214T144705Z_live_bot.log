@@ -1,0 +1,180 @@
+14:47:06  INFO      Mode: morning_scan
+14:47:07  INFO        SELL LIMIT ABT  qty=0.636635914  limit=$104.30  id=dc1fc68c-aa54-4e05-9363-eac1f5246f3c
+14:47:27  INFO        SELL LIMIT filled ABT (confirmed by position check)
+14:47:27  INFO        TX logged: SELL ABT  P&L 0.19%
+14:47:27  INFO        BUY  KMB  $33.13  [Pullback50]  id=f55cb88b-f786-48ab-8597-4f3cc7b1bea7
+14:47:27  INFO        BUY  ORLY  $33.13  [Pullback50]  id=d23d692b-9771-42e5-8082-5dd7d0592278
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                      MORNING_SCAN|
+|  Time                                                         14:47 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $220.90|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-14|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $220.90|
+|  Cash                                                           $154.37|
+|  Reserve                                          $11.05  (always kept)|
+|  Stocks~  $66.53 / $165.68  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $99.14  (new stock buys)|
+|  Trade size             $33.13  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (1 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  ABT      Pullback50      $66.53     $104.31  $104.51  +0.2%   $+0.12  |
+|                                                                        |
+|  Total invested                                                  $66.53|
+|  Total open P&L                                                  $+0.12|
+|  Buys today: 0  |  entry cap: 2  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           morning|
+|  File                                      logs/plans/morning_plan.json|
+|  Use cached plan                                    yes (fresh (11.5m))|
+|  Cached exits                                                         1|
+|  Cached signals                                                      16|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  ABT  P&L +0.2%  $+0.12                       EXIT: max_hold 3d (+0.2%)|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 1 | filled 1 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 0|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                                                cached prep plan|
+|  Universe scanned in prep                                           902|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  16                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  KMB      Pullback50      eq     $105.61  42.4   -2.86   50MA bounce (-|
+|  ORLY     Pullback50      eq     $91.19   42.3   -2.70   50MA bounce (+|
+|  PLTR     Pullback50      eq     $179.29  67.1   -2.46   50MA bounce (-|
+|  PTC      Pullback50      eq     $196.38  54.4   -2.20   50MA bounce (+|
+|  SBUX     Pullback50      eq     $103.78  39.2   -2.69   50MA bounce (+|
+|  LUV      Pullback50      eq     $43.84   43.7   -1.91   50MA bounce (+|
+|  AYI      Pullback50      eq     $319.95  47.1   -3.03   50MA bounce (+|
+|  BSY      Pullback50      eq     $40.65   43.8   -2.87   50MA bounce (-|
+|  HQY      Pullback50      eq     $97.88   57.9   -2.31   50MA bounce (-|
+|  LAMR     Pullback50      eq     $155.78  52.1   -2.26   50MA bounce (+|
+|  OGE      Pullback50      eq     $49.95   35.8   -2.75   50MA bounce (+|
+|  PAYC     Pullback50      eq     $246.62  52.9   -0.80   50MA bounce (-|
+|  PEN      Pullback50      eq     $324.36  67.4   -2.48   50MA bounce (+|
+|  RRC      Pullback50      eq     $48.29   53.0   -1.97   50MA bounce (+|
+|  SYNA     Pullback50      eq     $116.61  46.9   -2.37   50MA bounce (-|
+|  TXNM     Pullback50      eq     $59.25   59.0   -1.36   50MA bounce (+|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|    ENTER [eq] KMB  Pullback50                                    $33.13|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] ORLY  Pullback50                                   $33.13|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] PLTR  Pullback50                                   $33.13|14:47:27  INFO        BUY  PLTR  $33.13  [Pullback50]  id=2cb2cdcd-28a2-4fa0-aef4-38f671228ec8
+14:47:57  INFO        place_all_stops: checking 3 positions...
+14:47:57  INFO        STOP skipped KMB: fractional (0.3168 shares) — software exit will handle it
+14:47:57  INFO        STOP skipped ORLY: fractional (0.3663 shares) — software exit will handle it
+14:47:57  INFO        STOP skipped PLTR: fractional (0.1818 shares) — software exit will handle it
+14:47:57  INFO        Daily log -> logs/daily/2026-12-14.md
+14:47:57  INFO        Dashboard written → logs/dashboard.md
+
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    SKIP [eq] PTC  Pullback50                                      cap 3|
+|    SKIP [eq] SBUX  Pullback50                                     cap 3|
+|    SKIP [eq] LUV  Pullback50                                      cap 3|
+|    SKIP [eq] AYI  Pullback50                                      cap 3|
+|    SKIP [eq] BSY  Pullback50                                      cap 3|
+|    SKIP [eq] HQY  Pullback50                                      cap 3|
+|    SKIP [eq] LAMR  Pullback50                                     cap 3|
+|    SKIP [eq] OGE  Pullback50                                      cap 3|
+|    SKIP [eq] PAYC  Pullback50                                     cap 3|
+|    SKIP [eq] PEN  Pullback50                                      cap 3|
+|    SKIP [eq] RRC  Pullback50                                      cap 3|
+|    SKIP [eq] SYNA  Pullback50                                     cap 3|
+|    SKIP [eq] TXNM  Pullback50                                     cap 3|
+
++========================================================================+
+|                         BUY FILL CONFIRMATION                          |
++========================================================================+
+|  Pending submits                                                      3|
++------------------------------------------------------------------------+
+|  KMB                                                  still unconfirmed|
+|  ORLY                                                 still unconfirmed|
+|  PLTR                                                 still unconfirmed|
++========================================================================+
++========================================================================+
+
++========================================================================+
+|                           GTC STOP PLACEMENT                           |
++========================================================================+
+|  Waiting 5s for 3 buy submit(s) to settle...                           |
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             16|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  3 unconfirmed|
+|  Exits                                                                1|
+|  Open pos                                                             3|
+|  Equity                                                         $220.74|
+|  Cash                                                           $121.42|
++========================================================================+
