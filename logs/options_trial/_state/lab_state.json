@@ -82,46 +82,6 @@
       "entry_order_id": "5c0c3437-2371-4884-b309-3dbaf6373f51"
     },
     {
-      "lot_id": "a98c515dfd88",
-      "bucket_id": 63,
-      "profile_name": "lab0063_s166_w2_1005_1045_r1",
-      "strategy_id": "S166",
-      "occ_symbol": "BA261218C00157500",
-      "underlying": "BA",
-      "qty": 1,
-      "entry_cost": 71.0,
-      "entry_price": 0.71,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-14T15:12:07.728292+00:00",
-      "entry_order_id": "eb2d80d1-c8d7-465f-ba4a-bda808e8d3a3"
-    },
-    {
-      "lot_id": "b248c11d62c7",
-      "bucket_id": 61,
-      "profile_name": "lab0061_s165_w2_1005_1045_r1",
-      "strategy_id": "S165",
-      "occ_symbol": "BA261218C00160000",
-      "underlying": "BA",
-      "qty": 1,
-      "entry_cost": 37.0,
-      "entry_price": 0.37,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-14T15:12:07.734632+00:00",
-      "entry_order_id": "9e16657a-9f67-4c88-90a5-3f4d51bb57f4"
-    },
-    {
       "lot_id": "2fa5f8a4a8e6",
       "bucket_id": 14,
       "profile_name": "lab0014_s356_w2_1005_1045_r1",
@@ -210,16 +170,6 @@
       "qty": 1,
       "reason": "stop_loss (-53.6%)",
       "submitted": "2026-12-14T10:32:12"
-    },
-    {
-      "order_id": "df099fe8-c5c8-4a54-ac1d-e662beac415a",
-      "lot_id": "b248c11d62c7",
-      "bucket_id": 61,
-      "strategy_id": "S165",
-      "occ_symbol": "BA261218C00160000",
-      "qty": 1,
-      "reason": "take_profit (+51.4%)",
-      "submitted": "2026-12-14T11:02:40"
     }
   ],
   "bucket_open_premium": {
@@ -227,8 +177,6 @@
     "b16": 56.00000000000001,
     "b19": 32.0,
     "b17": 13.0,
-    "b63": 71.0,
-    "b61": 37.0,
     "b14": 70.0,
     "b64": 13.0,
     "b65": 38.0
@@ -720,7 +668,9 @@
     "e0801b4a-0328-4023-8997-20d9d83f6164",
     "b4136b0f-ec7f-4e10-a36c-35f2d41d96a0",
     "af2f23b2-570b-44d6-93c9-ad3b47370433",
-    "fdc52551-66d1-4d96-9cdb-ba988f744a51"
+    "fdc52551-66d1-4d96-9cdb-ba988f744a51",
+    "df099fe8-c5c8-4a54-ac1d-e662beac415a",
+    "95223852-60c9-4b30-9450-83e9b9f8f297"
   ],
   "submitted_today": 10,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
