@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-14T08:44:33.106781+00:00",
+  "updated": "2026-12-14T14:12:12.660784+00:00",
   "basis": "INDICATIVE_PROXY_ONLY",
   "generations": {
     "active_marked": 10,
-    "active_pnl": -10.109299999999976,
+    "active_pnl": -11.073299999999975,
     "all_marked": 22,
-    "all_pnl": -60.13449999999999,
+    "all_pnl": -61.09849999999999,
     "generation_marks": {
       "S01a": 97.3885,
       "S02a": 97.301,
@@ -22,8 +22,8 @@
       "S07b": 91.516,
       "S09b": 94.0928,
       "S10b": 98.103,
-      "S03b": 95.6115,
-      "S05b": 96.4559,
+      "S03b": 95.364,
+      "S05b": 95.7394,
       "S02c": 100.2844,
       "S06c": 100.2844,
       "S07c": 97.2307,
@@ -162,12 +162,12 @@
     },
     "state.json:S05": {
       "crypto:ETH/USD": {
-        "closed_slices": 4,
+        "closed_slices": 5,
         "wins": 1,
-        "losses": 3,
-        "gross_pnl": 0.22164818249511725,
-        "fees": 0.3910652156813965,
-        "net_pnl": -0.16941703318627915
+        "losses": 4,
+        "gross_pnl": -0.4376730728759765,
+        "fees": 0.5067285029797364,
+        "net_pnl": -0.9444015758557127
       },
       "us_equity:QQQ": {
         "closed_slices": 1,
@@ -391,17 +391,17 @@
     },
     "BTC-USD/ETH-USD": {
       "status": "REJECT_OR_INSUFFICIENT",
-      "bars": 704,
+      "bars": 710,
       "training": {
-        "return_pct": -2.464857211801018,
+        "return_pct": -1.6665438482067003,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": -14.66675225870111,
-        "excess_vs_long_pct": 12.201895046900091,
+        "equal_weight_long_benchmark_pct": -16.356802758520303,
+        "excess_vs_long_pct": 14.690258910313602,
         "closed_round_trips": 10,
         "wins": 1,
         "drawdown_pct": -2.5194373536930437,
-        "fees": 2.469270280247304,
-        "borrow": 0.039513964841526736,
+        "fees": 2.4659829941721365,
+        "borrow": 0.040080548599688494,
         "trade_pnl": [
           -0.25572000870431566,
           0.2860492969078763,
@@ -412,45 +412,45 @@
           -0.15981002563889035,
           -0.09914610474301355,
           -0.6995438350344045,
-          -0.9963205729280702
+          -0.1980072093337526
         ]
       },
       "retrospective_validation": {
-        "return_pct": 0.046244386557930284,
+        "return_pct": 0.3839124404084231,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": 6.439449635217386,
-        "excess_vs_long_pct": -6.393205248659456,
+        "equal_weight_long_benchmark_pct": 2.9207117348516505,
+        "excess_vs_long_pct": -2.5367992944432274,
         "closed_round_trips": 4,
         "wins": 2,
-        "drawdown_pct": -0.7612759132929248,
-        "fees": 1.0134101853118622,
-        "borrow": 0.014081498219025847,
+        "drawdown_pct": -0.6360329732155501,
+        "fees": 1.011391877295133,
+        "borrow": 0.015450785403500564,
         "trade_pnl": [
           0.5554529068157876,
           0.047267252916952884,
           -0.048888403685936055,
-          -0.5075873694888742
+          -0.16991931563838136
         ]
       },
       "cost_stress": {
-        "return_pct": -0.9593814301161956,
+        "return_pct": -0.6222604647098251,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": 6.156899642696814,
-        "excess_vs_long_pct": -7.11628107281301,
+        "equal_weight_long_benchmark_pct": 2.655777423806626,
+        "excess_vs_long_pct": -3.278037888516451,
         "closed_round_trips": 4,
         "wins": 1,
-        "drawdown_pct": -1.3860475562844754,
-        "fees": 2.0191746231834578,
-        "borrow": 0.01402513189926244,
+        "drawdown_pct": -1.1365102164002217,
+        "fees": 2.0151684926850355,
+        "borrow": 0.015384077884056347,
         "trade_pnl": [
           0.3004315575670091,
           -0.20793084975959175,
           -0.2980766674317863,
-          -0.7538054704918267
+          -0.4166845050854562
         ]
       },
       "first_bar": "2026-11-15T00:00:00+00:00",
-      "last_bar": "2026-12-14T07:00:00+00:00"
+      "last_bar": "2026-12-14T13:00:00+00:00"
     }
   },
   "pair_forward": {
@@ -464,13 +464,13 @@
     },
     "BTC-USD/ETH-USD": {
       "status": "FORWARD_INDICATIVE_ONLY",
-      "equity": 99.0402769836407,
-      "benchmark_equity": 91.59100883122578,
+      "equity": 98.79267629118159,
+      "benchmark_equity": 90.91216787526275,
       "round_trips": 1,
       "started": "2026-12-02T12:00:00+00:00",
-      "last": "2026-12-14T07:00:00+00:00",
-      "side": 0,
-      "fees": 0.23369535417046833,
+      "last": "2026-12-14T13:00:00+00:00",
+      "side": 1,
+      "fees": 0.3574957004000192,
       "borrow": 0.008759661256483826
     }
   },

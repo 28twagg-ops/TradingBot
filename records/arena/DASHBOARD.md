@@ -4,15 +4,15 @@
 Stocks/crypto indicative Yahoo hourly prices; NO options executed.
 All 10 workers start at $100; no real money or new AI charges.
 
-Updated: 2026-12-14T08:39:41.807983+00:00
+Updated: 2026-12-14T14:09:20.197405+00:00
 
 | Worker | Virtual action | Equity | Cash | Council |
 |---|---|---:|---:|---|
 | S01a | HOLD | 97.39 | 97.38850193 | REVIEW_REQUIRED |
 | S02c | HOLD | 100.28 | 100.28438413 | REVIEW_REQUIRED |
-| S03b | BUY BTC-USD | 95.61 | 35.76967648 | REVIEW_REQUIRED |
+| S03b | BUY ETH-USD | 95.36 | 21.57527787 | REVIEW_REQUIRED |
 | S04a | HOLD | 104.76 | 104.75611432 | REVIEW_REQUIRED |
-| S05b | BUY ETH-USD | 96.46 | 44.54106483 | REVIEW_REQUIRED |
+| S05b | SELL ETH-USD | 95.74 | 73.07005371 | REVIEW_REQUIRED |
 | S06c | HOLD | 100.28 | 100.28438413 | REVIEW_REQUIRED |
 | S07c | HOLD | 97.23 | 74.32643745 | REVIEW_REQUIRED |
 | S08a | HOLD | 100.0 | 100.0 | REVIEW_REQUIRED |
