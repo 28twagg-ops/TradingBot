@@ -15470,3 +15470,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-14 15:02:16,exits,correction,220.35,187.13,0,0,0,1,KMB,both
 2026-12-14 15:07:29,exits,correction,220.37,187.13,0,0,0,1,KMB,both
 2026-12-14 15:12:03,exits,correction,220.35,187.13,0,0,0,1,KMB,both
+2026-12-14 15:17:21,exits,correction,220.39,187.13,0,0,0,1,KMB,both
