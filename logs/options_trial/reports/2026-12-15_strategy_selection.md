@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-15
 
-_Generated 2026-12-15T10:08:16.248733_
+_Generated 2026-12-15T10:12:46.137975_
 
 ## Summary
 
@@ -96,10 +96,10 @@ _Generated 2026-12-15T10:08:16.248733_
 | S356 (GapDown_14DTE) | 14d | drop | 48 | 43.8 | -20.53 | -60.23 | -50.20 | +58.62 | 137 | 3 | 2 | $+321.00 | 41.7% | non-positive median return |
 | S174 (RubberBand long call EOD) | RubberBand (dropped) | drop | 119 | 36.1 | -25.00 | -89.83 | -71.19 | +36.67 | 162 | 0 | 0 | $-1,658.19 | 50.4% | non-positive median return |
 | S350 (GapDown_0DTE) | 0d | drop | 73 | 45.2 | -28.26 | -62.47 | -51.35 | +155.46 | 137 | 1 | 1 | $+672.00 | 21.9% | non-positive median return |
-| S361 (RubberBand_2DTE) | 2d | drop | 88 | 42.0 | -30.43 | -69.28 | -53.52 | +202.00 | 137 | 1 | 1 | $-31.00 | 17.0% | non-positive median return |
+| S361 (RubberBand_2DTE) | 2d | drop | 88 | 42.0 | -30.43 | -69.28 | -53.52 | +202.00 | 137 | 2 | 1 | $-31.00 | 17.0% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 162 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
 | S406 (RubberBand_ITM3) | 3d | drop | 224 | 46.4 | -34.86 | -59.91 | -47.70 | +148.08 | 137 | 8 | 6 | $+2,863.00 | 12.1% | non-positive median return |
-| S165 (GapDown long call 3 DTE) | 3d ATM | drop | 257 | 32.3 | -35.29 | -63.24 | -53.33 | +93.78 | 162 | 2 | 2 | $-1,261.78 | 25.7% | non-positive median return |
+| S165 (GapDown long call 3 DTE) | 3d ATM | drop | 257 | 32.3 | -35.29 | -63.24 | -53.33 | +93.78 | 162 | 3 | 2 | $-1,261.78 | 25.7% | non-positive median return |
 | S355 (GapDown_7DTE) | 7d | drop | 71 | 45.1 | -37.50 | -77.08 | -63.70 | +138.64 | 137 | 0 | 0 | $+367.00 | 38.0% | manually paused — excluded from new entries & reflected P&L |
 | S411 (RubberBand_OTM2) | 3d | drop | 66 | 47.0 | -38.16 | -59.11 | -52.28 | +60.61 | 134 | 0 | 0 | $-278.00 | 15.2% | non-positive median return |
 | S404 (GapDown_OTM2) | 3d | drop | 142 | 42.3 | -39.39 | -62.35 | -50.00 | +86.83 | 137 | 2 | 2 | $+360.00 | 9.9% | non-positive median return |
@@ -141,7 +141,7 @@ Experiment arms grouped for side-by-side decisions. INSUFFICIENT if any arm has 
 |---|---|---:|---:|---:|---:|---:|---:|
 | S163 | 7d ATM | 58 | -49.02 | -75.64 | -60.00 | 2 | 1 |
 | S164 | 1d ATM | 66 | -48.48 | -83.34 | -51.20 | 1 | 1 |
-| S165 | 3d ATM | 257 | -35.29 | -63.24 | -53.33 | 2 | 2 |
+| S165 | 3d ATM | 257 | -35.29 | -63.24 | -53.33 | 3 | 2 |
 | S168 | 5d ATM | 56 | -50.42 | -75.00 | -54.97 | 2 | 2 |
 
 ### GapDown Strike comparison
@@ -150,7 +150,7 @@ Experiment arms grouped for side-by-side decisions. INSUFFICIENT if any arm has 
 
 | strategy | DTE profile | exits | med% | p10% | p25% | entries 5d | exits 5d |
 |---|---|---:|---:|---:|---:|---:|---:|
-| S165 | 3d ATM | 257 | -35.29 | -63.24 | -53.33 | 2 | 2 |
+| S165 | 3d ATM | 257 | -35.29 | -63.24 | -53.33 | 3 | 2 |
 | S167 | 3d 1-OTM | 48 | -50.00 | -72.77 | -57.87 | 1 | 1 |
 
 ### New Pattern Strategies — GapDown signal independent
