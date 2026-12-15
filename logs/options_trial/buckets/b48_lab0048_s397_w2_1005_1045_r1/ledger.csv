@@ -1,0 +1,2 @@
+ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,cost,return_pct,pnl_usd,reason,buy_offset,sell_offset,take_profit,stop_loss,spread_frac,detail,order_id
+2026-12-15 15:12:46.683729+00:00,entry,48,lab0048_s397_w2_1005_1045_r1,S397,4adc8a80b6a0,PFE,PFE261218C00027000,1,0.31,0.31,31.0,,,,-0.01,,0.5,-0.5,0.13333333333333325,gap -2.4%,1e2c10cf-a705-4fa5-b00f-95c7b1c1ced1
