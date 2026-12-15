@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-15T23:49Z | S05b | BTC-USD hourly opening range breakout persistenc | bda2abcea3532d | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-15T23:48Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | a0ec8d783f7d73 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-15T23:47Z | S07c | Hourly trend persistence in BTC-USD | d4e8d5bba3495b | HOLD |
+| 2026-12-15T23:47Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | 5b62f7229feb25 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-15T23:46Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-15T11:33Z | S04a | gap_down_quality | 27753361e1ee0f | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-15T11:32Z | S01a | BTC-USD hourly price reversion to 20‑hour SMA | 55b0c580af4aba | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-15T11:32Z | S08a | Low hourly realized volatility predicts large ne | c070eda5c25deb | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-14T07:51Z | S07c | Hourly trend persistence in BTC-USD | d212d6b5b9cb77 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-14T07:51Z | S10c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-14T07:50Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-13T23:54Z | S09c | BTC-USD hourly trend reversal after 5‑hour uptre | c4300d55f7797f | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-13T23:54Z | S02c | BTC-USD hourly trend persistence after large pos | 4f4973982c01dc | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-13T23:53Z | S05b | BTC-USD hourly trend persistence | 0657e4dc9f1770 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-13T23:52Z | S01a | BTC-USD hourly price reversion to VWAP | 483244afd0b827 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-13T23:52Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
