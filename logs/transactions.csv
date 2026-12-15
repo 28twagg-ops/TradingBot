@@ -1473,3 +1473,4 @@ timestamp,date,action,ticker,strategy,price,dollar_amount,pnl_pct,pnl_dollar,hol
 2026-12-14 14:57:04,2026-12-14,SELL,PLTR,Pullback50,180.39,32.79,-0.98,-0.33,0,stop_loss (-1.0%),correction,220.3
 2026-12-15 14:57:06,2026-12-15,SELL,EL,Pullback50,107.82,32.82,-0.67,-0.22,0,stop_loss (-0.7%),correction,220.1
 2026-12-15 15:07:25,2026-12-15,SELL,ABT,Pullback50,103.15,32.83,-0.63,-0.21,0,stop_loss (-0.6%),correction,219.81
+2026-12-15 17:42:12,2026-12-15,SELL,KMB,Pullback50,103.99,32.94,-0.55,-0.18,1,stop_loss (-0.5%),correction,219.56
