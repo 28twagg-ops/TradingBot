@@ -1,0 +1,147 @@
+20:51:59  INFO      Mode: scan
+20:51:59  INFO        [positions] 3/3 (3 valid)
+20:51:59  INFO        place_all_stops: checking 3 positions...
+20:51:59  INFO        STOP skipped A: fractional (0.1869 shares) — software exit will handle it
+20:51:59  INFO        STOP skipped BXP: fractional (0.5258 shares) — software exit will handle it
+20:51:59  INFO        STOP skipped CAH: fractional (0.1242 shares) — software exit will handle it
+20:51:59  INFO        place_eod_stops: updating 3 stops to current price...
+20:51:59  INFO        EOD stop skip A: 0.1869 shares (fractional) — ext_exits will cover
+20:51:59  INFO        EOD stop skip BXP: 0.5258 shares (fractional) — ext_exits will cover
+20:51:59  INFO        EOD stop skip CAH: 0.1242 shares (fractional) — ext_exits will cover
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:51 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $219.40|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-15|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $219.40|
+|  Cash                                                           $120.80|
+|  Reserve                                          $10.97  (always kept)|
+|  Stocks~  $98.60 / $164.55  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $65.95  (new stock buys)|
+|  Trade size             $32.91  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (3 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  A        Pullback50      $32.90     $176.12  $176.00  -0.1%   $-0.02  |
+|  BXP      Pullback50      $32.87     $62.60   $62.51   -0.2%   $-0.05  |
+|  CAH      Pullback50      $32.84     $265.06  $264.38  -0.3%   $-0.08  |
+|                                                                        |
+|  Total invested                                                  $98.60|
+|  Total open P&L                                                  $-0.16|
+|  Buys today: 0  |  entry cap: 0  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                 no (positions changed)|
+|  Use cached sig~  yes (signals fresh (16.6m); positions refreshed live)|
+|  Cached signals                                                      14|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  CAH  P&L -0.3%  $-0.08                                            HOLD|
+|  BXP  P&L -0.2%  $-0.05                                            HOLD|
+|  A  P&L -0.1%  $-0.02                                              HOLD|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 0 | filled 0 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 3|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                          cached signals (signals fresh (16.6m))|
+|  Universe scanned in prep                                           903|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  14                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  A        Pullback50      eq     $176.17  38.0   -1.66   50MA bounce (+|
+|  BXP      Pullback50      eq     $62.59   49.6   -1.42   50MA bounce (+|
+|  CAH      Pullback50      eq     $264.38  28.9   -1.48   50MA bounce (+|
+|  KO       Pullback50      eq     $93.55   30.5   -1.87   50MA bounce (-|
+|  D        RubberBand      eq     $63.02   27.9   0.63    RSI           |
+|  EQT      RubberBand      eq     $46.20   36.7   0.57    4d-down       |
+|  HUM      Pullback50      eq     $415.46  58.5   -1.17   50MA bounce (-|
+|  PFE      RubberBand      eq     $26.55   27.9   3.40    RSI           |
+|  PPL      RubberBand      eq     $32.31   19.5   0.84    RSI           |
+|  UHS      Pullback50      eq     $182.23  49.0   -0.36   50MA bounce (-|
+|  ACI      RubberBand      eq     $10.63   24.0   1.84    RSI           |
+|  PB       RubberBand      eq     $61.88   0.0    0.80    RSI           |
+|  RH       RubberBand      eq     $56.65   15.3   0.73    RSI           |
+|  SYNA     Pullback50      eq     $116.64  49.1   -1.27   50MA bounce (-|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|  Skipped                                  no entry slots (max_trades=0)|
++========================================================================+
+
++========================================================================+20:51:59  INFO        Daily log -> logs/daily/2026-12-15.md
+20:51:59  INFO        Dashboard written → logs/dashboard.md
+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             14|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  0 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             3|
+|  Equity                                                         $219.40|
+|  Cash                                                           $120.80|
++========================================================================+
