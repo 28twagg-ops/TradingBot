@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-15
 
-_Generated 2026-12-15T11:07:57.300183_
+_Generated 2026-12-15T11:23:43.820870_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-15T11:07:57.300183_
 
 ## Attribution health
 
-- Total exits: **4267**
+- Total exits: **4268**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **9.9%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -96,7 +96,7 @@ _Generated 2026-12-15T11:07:57.300183_
 | S356 (GapDown_14DTE) | 14d | drop | 48 | 43.8 | -20.53 | -60.23 | -50.20 | +58.62 | 137 | 3 | 2 | $+321.00 | 41.7% | non-positive median return |
 | S174 (RubberBand long call EOD) | RubberBand (dropped) | drop | 119 | 36.1 | -25.00 | -89.83 | -71.19 | +36.67 | 162 | 0 | 0 | $-1,658.19 | 50.4% | non-positive median return |
 | S350 (GapDown_0DTE) | 0d | drop | 73 | 45.2 | -28.26 | -62.47 | -51.35 | +155.46 | 137 | 1 | 1 | $+672.00 | 21.9% | non-positive median return |
-| S361 (RubberBand_2DTE) | 2d | drop | 88 | 42.0 | -30.43 | -69.28 | -53.52 | +202.00 | 137 | 2 | 1 | $-31.00 | 17.0% | non-positive median return |
+| S361 (RubberBand_2DTE) | 2d | drop | 89 | 41.6 | -30.43 | -69.03 | -53.52 | +194.67 | 137 | 2 | 2 | $-67.00 | 16.9% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 162 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
 | S165 (GapDown long call 3 DTE) | 3d ATM | drop | 257 | 32.3 | -35.29 | -63.24 | -53.33 | +93.78 | 162 | 3 | 2 | $-1,261.78 | 25.7% | non-positive median return |
 | S406 (RubberBand_ITM3) | 3d | drop | 227 | 45.8 | -35.62 | -59.36 | -48.00 | +146.15 | 137 | 8 | 9 | $+2,826.00 | 11.9% | non-positive median return |
@@ -273,7 +273,7 @@ _Pipeline evaluation as of 2026-12-15. Auto-kill thresholds: median<-25% at n>=1
 | S358 | GapDown_30DTE | 5 | -50.00% | 40% | WATCH | 133 |
 | S359 | RubberBand_0DTE | 69 | -47.06% | 35% | INSUFFICIENT | 134 |
 | S360 | RubberBand_1DTE | 49 | -56.41% | 10% | INSUFFICIENT | 137 |
-| S361 | RubberBand_2DTE | 88 | -30.43% | 42% | INSUFFICIENT | 137 |
+| S361 | RubberBand_2DTE | 89 | -30.43% | 42% | INSUFFICIENT | 137 |
 | S362 | RubberBand_3DTE | 80 | +24.56% | 58% | INSUFFICIENT | 137 |
 | S363 | RubberBand_5DTE | 41 | -65.38% | 39% | INSUFFICIENT | 134 |
 | S364 | RubberBand_7DTE | 81 | -44.23% | 43% | INSUFFICIENT | 137 |
