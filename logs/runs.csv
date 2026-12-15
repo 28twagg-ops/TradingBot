@@ -15657,3 +15657,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-15 20:47:35,scan_evening,correction,219.53,120.8,14,0,0,3,A|BXP|CAH,both
 2026-12-15 20:51:59,scan_evening,correction,219.4,120.8,14,0,0,3,A|BXP|CAH,both
 2026-12-15 20:56:51,scan_evening,correction,219.24,120.8,14,0,0,3,A|BXP|CAH,both
+2026-12-15 21:02:21,ext_exits,correction,219.16,120.8,0,0,0,3,A|BXP|CAH,both
