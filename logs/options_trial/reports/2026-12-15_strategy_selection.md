@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-15
 
-_Generated 2026-12-15T10:17:58.810962_
+_Generated 2026-12-15T10:23:08.409884_
 
 ## Summary
 
@@ -22,12 +22,12 @@ _Generated 2026-12-15T10:17:58.810962_
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | S409 (RubberBand_ATM) | 3d | watch | 3 | 100.0 | +79.17 | +63.37 | +69.30 | +83.61 | 82 | 0 | 0 | $+159.00 | 66.7% | insufficient sample (<8 exits) |
 | S410 (RubberBand_OTM1) | 3d | watch | 14 | 71.4 | +59.30 | -68.47 | -23.48 | +96.04 | 131 | 0 | 0 | $+292.00 | 64.3% | building sample (8-19 exits) |
-| S357 (GapDown_21DTE) | 21d | watch | 39 | 64.1 | +52.83 | -64.13 | -50.00 | +73.68 | 137 | 2 | 2 | $+421.00 | 38.5% | fat left tail (p10 < -45%) |
+| S357 (GapDown_21DTE) | 21d | watch | 39 | 64.1 | +52.83 | -64.13 | -50.00 | +73.68 | 137 | 3 | 2 | $+421.00 | 38.5% | fat left tail (p10 < -45%) |
 | S396 (GapDown_ITM2) | 3d | watch | 21 | 52.4 | +52.38 | -57.14 | -51.39 | +93.06 | 131 | 0 | 0 | $+137.00 | 76.2% | fat left tail (p10 < -45%) |
 | S166 (GapDown strong call) | 3d ATM strong | watch | 30 | 53.3 | +52.19 | -70.70 | -50.59 | +137.71 | 147 | 1 | 1 | $+836.00 | 20.0% | fat left tail (p10 < -45%) |
 | S403 (Any_MA50_Touch) | 3d | watch | 91 | 57.1 | +49.12 | -66.10 | -51.22 | +142.59 | 137 | 0 | 0 | $+1,237.00 | 13.2% | fat left tail (p10 < -45%) |
 | S397 (GapDown_ITM1) | 3d | watch | 72 | 51.4 | +28.88 | -65.46 | -52.97 | +114.14 | 137 | 1 | 0 | $+759.00 | 12.5% | fat left tail (p10 < -45%) |
-| S362 (RubberBand_3DTE) | 3d | watch | 80 | 57.5 | +24.56 | -68.42 | -51.04 | +300.95 | 137 | 0 | 0 | $+1,275.00 | 16.2% | fat left tail (p10 < -45%) |
+| S362 (RubberBand_3DTE) | 3d | watch | 80 | 57.5 | +24.56 | -68.42 | -51.04 | +300.95 | 137 | 1 | 0 | $+1,275.00 | 16.2% | fat left tail (p10 < -45%) |
 | S218 (BB_Lower_Touch) | 3d ATM BB lower touch | watch | 109 | 50.5 | +22.22 | -71.43 | -50.00 | +146.00 | 141 | 0 | 0 | $+1,086.00 | 27.5% | fat left tail (p10 < -45%) |
 | S169 (BB Squeeze Breakout call 3 DTE) | 3d ATM BB squeeze | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
 | S170 (Golden Pocket call 3 DTE) | 3d ATM golden pocket | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |

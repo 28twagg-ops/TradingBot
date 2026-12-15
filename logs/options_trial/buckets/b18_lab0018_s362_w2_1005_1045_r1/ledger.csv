@@ -1,0 +1,2 @@
+ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,cost,return_pct,pnl_usd,reason,buy_offset,sell_offset,take_profit,stop_loss,spread_frac,detail,order_id
+2026-12-15 15:18:10.803749+00:00,entry,18,lab0018_s362_w2_1005_1045_r1,S362,c7f176a11aaa,XOM,XOM261218C00152500,1,0.71,0.69,69.0,,,,-0.01,,0.5,-0.5,0.10218978102189773,RB gap -1.8% reclaim,1da076f5-253f-4735-acfa-c068f326a1f4
