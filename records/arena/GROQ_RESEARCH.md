@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-15T11:33Z | S04a | gap_down_quality | 27753361e1ee0f | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-15T11:32Z | S01a | BTC-USD hourly price reversion to 20‑hour SMA | 55b0c580af4aba | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-15T11:32Z | S08a | Low hourly realized volatility predicts large ne | c070eda5c25deb | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-15T11:31Z | S09c | BTC-USD hourly trend reversal after 5‑hour uptre | a6eaad18be8d96 | HOLD |
+| 2026-12-15T11:30Z | S02c | BTC-USD hourly trend persistence after large pos | 7eccc3c8871842 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-15T05:05Z | S05b | BTC-USD hourly opening range breakout persistenc | bda2abcea3532d | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-15T05:04Z | S03b | ETH-USD hourly mean reversion at 48‑hour lag | 5b1491c879903c | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-15T05:03Z | S07c | Hourly trend persistence in BTC-USD | 7f97997035f8cc | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-13T23:53Z | S05b | BTC-USD hourly trend persistence | 0657e4dc9f1770 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-13T23:52Z | S01a | BTC-USD hourly price reversion to VWAP | 483244afd0b827 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-13T23:52Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-13T18:27Z | S01a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-13T18:26Z | S04a | gap_down_quality | 68b50b6ae86d05 | HOLD |
-| 2026-12-13T18:26Z | S08a | Low hourly realized volatility predicts large ne | 1771f0c7a08e55 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-13T18:25Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | c53f8e6193b241 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-13T18:24Z | S07c | Hourly trend persistence in BTC-USD | 51482ee7e4606f | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
