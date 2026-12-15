@@ -80,6 +80,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-15T14:43:24.930949+00:00",
       "entry_order_id": "a3225118-0596-425f-adba-af2dc0c17dd4"
+    },
+    {
+      "lot_id": "dd804ba8d8cf",
+      "bucket_id": 91,
+      "profile_name": "s406_only",
+      "strategy_id": "S406",
+      "occ_symbol": "XOM261218C00155000",
+      "underlying": "XOM",
+      "qty": 1,
+      "entry_cost": 34.0,
+      "entry_price": 0.34,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.4,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-15T14:48:27.641041+00:00",
+      "entry_order_id": "d0dfd8b6-6d67-4bca-9a65-c39888e1d01f"
     }
   ],
   "pending_orders": [],
@@ -87,12 +107,14 @@
   "bucket_open_premium": {
     "b14": 70.0,
     "b65": 38.0,
-    "b90": 59.0
+    "b90": 59.0,
+    "b91": 34.0
   },
   "session_date": "2026-12-15",
   "entries_locked": [
     "90|S406|2026-12-15",
-    "90|S404|2026-12-15"
+    "90|S404|2026-12-15",
+    "91|S406|2026-12-15"
   ],
   "processed_orders": [
     "143154a4-0fda-43b7-bfa4-c9dd0e2033d3",
@@ -577,9 +599,10 @@
     "bd4f0231-7f37-4d14-957a-85c13b171c4d",
     "5f7632de-059f-40fc-bcf4-77c9b2de6d76",
     "19dd8a5b-e129-4607-b8fb-2d35b69c342b",
-    "a3225118-0596-425f-adba-af2dc0c17dd4"
+    "a3225118-0596-425f-adba-af2dc0c17dd4",
+    "d0dfd8b6-6d67-4bca-9a65-c39888e1d01f"
   ],
-  "submitted_today": 2,
+  "submitted_today": 3,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-15"
 }
