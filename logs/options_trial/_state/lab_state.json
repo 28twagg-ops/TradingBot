@@ -42,26 +42,6 @@
       "entry_order_id": "fdc52551-66d1-4d96-9cdb-ba988f744a51"
     },
     {
-      "lot_id": "a21cb8a1d002",
-      "bucket_id": 90,
-      "profile_name": "live_1to1",
-      "strategy_id": "S406",
-      "occ_symbol": "CVX261218C00202500",
-      "underlying": "CVX",
-      "qty": 1,
-      "entry_cost": 36.0,
-      "entry_price": 0.36,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.4,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-15T14:43:24.930949+00:00",
-      "entry_order_id": "a3225118-0596-425f-adba-af2dc0c17dd4"
-    },
-    {
       "lot_id": "c40c7082ceeb",
       "bucket_id": 19,
       "profile_name": "lab0019_s365_w2_1005_1045_r1",
@@ -207,7 +187,6 @@
   "bucket_open_premium": {
     "b14": 70.0,
     "b65": 38.0,
-    "b90": 36.0,
     "b19": 54.0,
     "b50": 11.0,
     "b17": 73.0,
@@ -722,7 +701,8 @@
     "1e2c10cf-a705-4fa5-b00f-95c7b1c1ced1",
     "1da076f5-253f-4735-acfa-c068f326a1f4",
     "d44a018e-eef2-4ee4-bc23-af7d0e18a2af",
-    "f7cb0b0c-1ce5-4200-82cb-a199e24f3cc8"
+    "f7cb0b0c-1ce5-4200-82cb-a199e24f3cc8",
+    "5aae71f4-5207-46cd-85c8-5434b3ed47bb"
   ],
   "submitted_today": 10,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
