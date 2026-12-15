@@ -116,8 +116,8 @@
   {
     "bucket_id": 19,
     "profile": "lab0019_s365_w2_1005_1045_r1",
-    "open_premium": 0.0,
-    "open_lots": 0
+    "open_premium": 54.0,
+    "open_lots": 1
   },
   {
     "bucket_id": 20,
@@ -302,8 +302,8 @@
   {
     "bucket_id": 50,
     "profile": "lab0050_s406_w2_1005_1045_r1",
-    "open_premium": 0.0,
-    "open_lots": 0
+    "open_premium": 11.0,
+    "open_lots": 1
   },
   {
     "bucket_id": 51,
@@ -404,8 +404,8 @@
   {
     "bucket_id": 90,
     "profile": "live_1to1",
-    "open_premium": 59.0,
-    "open_lots": 2
+    "open_premium": 36.0,
+    "open_lots": 1
   },
   {
     "bucket_id": 91,

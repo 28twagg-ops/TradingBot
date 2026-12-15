@@ -1,3 +1,4 @@
 ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,cost,return_pct,pnl_usd,reason,buy_offset,sell_offset,take_profit,stop_loss,spread_frac,detail,order_id
 2026-12-14 15:08:10.928088+00:00,entry,19,lab0019_s365_w2_1005_1045_r1,S365,30145d899bca,MARA,MARA261231C00005000,1,0.33,0.32,32.0,,,,-0.01,,0.75,-0.75,0.1250000000000001,RB gap -2.6% reclaim,acb1f1af-7d40-40e4-8b58-339e28781647
 2026-12-14 18:01:21.391698+00:00,exit,19,lab0019_s365_w2_1005_1045_r1,S365,30145d899bca,MARA,MARA261231C00005000,1,,0.17,32.0,-46.88,-15.0,stop_loss (-50.0%),,-0.01,0.5,-0.5,,,bd4f0231-7f37-4d14-957a-85c13b171c4d
+2026-12-15 15:08:08.806124+00:00,entry,19,lab0019_s365_w2_1005_1045_r1,S365,c40c7082ceeb,OXY,OXY261231C00051000,1,0.56,0.54,54.0,,,,-0.01,,0.5,-0.5,0.1714285714285714,RB gap -1.7% reclaim,4d7f2703-5d93-4570-8e19-5a9a1e208b3d
