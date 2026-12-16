@@ -31,9 +31,9 @@
       ]
     },
     "S03": {
-      "index": 1,
-      "active": "S03b",
-      "started_at": "2026-11-30T01:27:16.896363+00:00",
+      "index": 2,
+      "active": "S03c",
+      "started_at": "2026-12-16T06:04:59.117900+00:00",
       "history": [
         {
           "generation": "S03a",
@@ -42,6 +42,14 @@
           "equity": 93.021,
           "closed_at": "2026-11-30T01:27:16.896363+00:00",
           "decision": "ROTATE_PERSISTENT_PAPER_LOSS"
+        },
+        {
+          "generation": "S03b",
+          "archive": "generations/S03b.json",
+          "sha256": "3b1cab6effac336c6363a65cc599e01afd5d444e52bf2b20f177bd64de83e322",
+          "equity": 92.5653,
+          "closed_at": "2026-12-16T06:04:59.117900+00:00",
+          "decision": "ROTATE_EARLY_SEVERE_PAPER_LOSS"
         }
       ]
     },

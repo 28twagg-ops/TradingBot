@@ -1,0 +1,2409 @@
+{
+  "schema": 1,
+  "generation": "S03b",
+  "started_at": "2026-11-30T01:27:16.896363+00:00",
+  "closed_at": "2026-12-16T06:04:59.117900+00:00",
+  "decision": "ROTATE_EARLY_SEVERE_PAPER_LOSS",
+  "last_indicative_equity": 92.5653,
+  "includes_open_paper_positions_without_fictitious_closing": true,
+  "real_money_trades": false,
+  "rule_book": {
+    "events": [
+      {
+        "worker": "S03",
+        "seq": 1,
+        "timestamp": "2026-12-01T16:07:53.483784Z",
+        "asset_class": "us_equity",
+        "symbol": "MSFT",
+        "side": "BUY",
+        "qty": 0.082837,
+        "price": 478.0899963378906,
+        "fee": 0.03960354102664184,
+        "multiplier": 1,
+        "source_id": "YAHOO:MSFT:2026-12-01T14:30:00Z",
+        "balance_after": 60.35685543,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837
+        },
+        "previous_hash": "GENESIS",
+        "hash": "a7f99cf7a86f6840be3f18c24cb71d9e64cdc20dc7f1acefa4904e056eee0561"
+      },
+      {
+        "worker": "S03",
+        "seq": 2,
+        "timestamp": "2026-12-03T16:38:47.115647Z",
+        "asset_class": "us_equity",
+        "symbol": "AAPL",
+        "side": "BUY",
+        "qty": 0.069149,
+        "price": 345.6820068359375,
+        "fee": 0.023903565090698246,
+        "multiplier": 1,
+        "source_id": "YAHOO:AAPL:2026-12-03T15:30:00Z",
+        "balance_after": 36.42938677,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.069149
+        },
+        "previous_hash": "a7f99cf7a86f6840be3f18c24cb71d9e64cdc20dc7f1acefa4904e056eee0561",
+        "hash": "b69a0a58dfc42e82c021486aa87c86f5d6bb2747eee4a07770e9920cbc6ab2bd"
+      },
+      {
+        "worker": "S03",
+        "seq": 3,
+        "timestamp": "2026-12-04T09:45:31.053783Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "BUY",
+        "qty": 0.000282,
+        "price": 51091.390625,
+        "fee": 0.028815544312500004,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-04T08:00:00Z",
+        "balance_after": 21.99279907,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.069149,
+          "crypto:BTC/USD": 0.000282
+        },
+        "previous_hash": "b69a0a58dfc42e82c021486aa87c86f5d6bb2747eee4a07770e9920cbc6ab2bd",
+        "hash": "a28c7c3bbac2f9246d499c96306e81ef9b18f63d3b3ead7c41e0844cbe9598e1"
+      },
+      {
+        "worker": "S03",
+        "seq": 4,
+        "timestamp": "2026-12-04T19:08:30.831769Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "BUY",
+        "qty": 0.005661,
+        "price": 1538.4100341796875,
+        "fee": 0.01741787840698242,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-04T18:00:00Z",
+        "balance_after": 13.26644199,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.069149,
+          "crypto:BTC/USD": 0.000282,
+          "crypto:ETH/USD": 0.005661
+        },
+        "previous_hash": "a28c7c3bbac2f9246d499c96306e81ef9b18f63d3b3ead7c41e0844cbe9598e1",
+        "hash": "127fcf9aadc0e527e8afff2a19eaa21ab00613175ca4410f828e9dde8b5fbaa7"
+      },
+      {
+        "worker": "S03",
+        "seq": 5,
+        "timestamp": "2026-12-05T02:31:20.782336Z",
+        "asset_class": "crypto",
+        "symbol": "SOL/USD",
+        "side": "BUY",
+        "qty": 0.095458,
+        "price": 55.040000915527344,
+        "fee": 0.01050801681478882,
+        "multiplier": 1,
+        "source_id": "YAHOO:SOL-USD:2026-12-05T01:00:00Z",
+        "balance_after": 8.00192556,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.069149,
+          "crypto:BTC/USD": 0.000282,
+          "crypto:ETH/USD": 0.005661,
+          "crypto:SOL/USD": 0.095458
+        },
+        "previous_hash": "127fcf9aadc0e527e8afff2a19eaa21ab00613175ca4410f828e9dde8b5fbaa7",
+        "hash": "e953cf07ccfbfa655c2ece2d509316aa8e7e1629a6ff4ec923109cfa7ac2427f"
+      },
+      {
+        "worker": "S03",
+        "seq": 6,
+        "timestamp": "2026-12-06T03:20:02.596028Z",
+        "asset_class": "crypto",
+        "symbol": "SOL/USD",
+        "side": "SELL",
+        "qty": 0.095458,
+        "price": 59.04999923706055,
+        "fee": 0.011273589654342652,
+        "multiplier": 1,
+        "source_id": "YAHOO:SOL-USD:2026-12-06T02:00:00Z",
+        "balance_after": 13.6274468,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.069149,
+          "crypto:BTC/USD": 0.000282,
+          "crypto:ETH/USD": 0.005661,
+          "crypto:SOL/USD": 0.0
+        },
+        "previous_hash": "e953cf07ccfbfa655c2ece2d509316aa8e7e1629a6ff4ec923109cfa7ac2427f",
+        "hash": "ba9aaa8ba2bb4876ec120b4b1e5b3b47369730b71a88c835c1448071820e9eb7"
+      },
+      {
+        "worker": "S03",
+        "seq": 7,
+        "timestamp": "2026-12-06T13:33:34.545615Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "SELL",
+        "qty": 0.000282,
+        "price": 46439.80078125,
+        "fee": 0.026192047640625004,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-06T12:00:00Z",
+        "balance_after": 26.69727857,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.069149,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.005661,
+          "crypto:SOL/USD": 0.0
+        },
+        "previous_hash": "ba9aaa8ba2bb4876ec120b4b1e5b3b47369730b71a88c835c1448071820e9eb7",
+        "hash": "6c7998ee52791bb777cc936a6f0cf04258b8f42efa63608d600b248008799620"
+      },
+      {
+        "worker": "S03",
+        "seq": 8,
+        "timestamp": "2026-12-06T21:56:22.879613Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "SELL",
+        "qty": 0.005661,
+        "price": 1450.9200439453125,
+        "fee": 0.01642731673754883,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-06T20:00:00Z",
+        "balance_after": 34.89450962,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.069149,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0,
+          "crypto:SOL/USD": 0.0
+        },
+        "previous_hash": "6c7998ee52791bb777cc936a6f0cf04258b8f42efa63608d600b248008799620",
+        "hash": "a2825014592e3dad0897f275453446046d348a604f983d3347854c999b0c24f6"
+      },
+      {
+        "worker": "S03",
+        "seq": 9,
+        "timestamp": "2026-12-08T05:05:08.262737Z",
+        "asset_class": "crypto",
+        "symbol": "SOL/USD",
+        "side": "BUY",
+        "qty": 0.231678,
+        "price": 59.650001525878906,
+        "fee": 0.02763918610702515,
+        "multiplier": 1,
+        "source_id": "YAHOO:SOL-USD:2026-12-08T04:00:00Z",
+        "balance_after": 21.04727738,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.069149,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0,
+          "crypto:SOL/USD": 0.231678
+        },
+        "previous_hash": "a2825014592e3dad0897f275453446046d348a604f983d3347854c999b0c24f6",
+        "hash": "38256a9aacc9d8c1372812b4fcbce84467fd41cc898228b7dd7ff12f2bcbe6a0"
+      },
+      {
+        "worker": "S03",
+        "seq": 10,
+        "timestamp": "2026-12-08T18:31:13.073937Z",
+        "asset_class": "us_equity",
+        "symbol": "AAPL",
+        "side": "SELL",
+        "qty": 0.069149,
+        "price": 351.9200134277344,
+        "fee": 0.024334917008514406,
+        "multiplier": 1,
+        "source_id": "YAHOO:AAPL:2026-12-08T16:30:00Z",
+        "balance_after": 45.35785947,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0,
+          "crypto:SOL/USD": 0.231678
+        },
+        "previous_hash": "38256a9aacc9d8c1372812b4fcbce84467fd41cc898228b7dd7ff12f2bcbe6a0",
+        "hash": "b58cdc0bc1b1d2832fc8145997df3e39f769105d12db3725ca8ef5935ce9e10e"
+      },
+      {
+        "worker": "S03",
+        "seq": 11,
+        "timestamp": "2026-12-09T04:51:24.468694Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "BUY",
+        "qty": 0.012636,
+        "price": 1421.5899658203125,
+        "fee": 0.035926421616210936,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-09T03:00:00Z",
+        "balance_after": 27.35872224,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.012636,
+          "crypto:SOL/USD": 0.231678
+        },
+        "previous_hash": "b58cdc0bc1b1d2832fc8145997df3e39f769105d12db3725ca8ef5935ce9e10e",
+        "hash": "d451745dd80488374fda38dca38edeefdb67a131fdfb8cdd85f0668c4ad5f76e"
+      },
+      {
+        "worker": "S03",
+        "seq": 12,
+        "timestamp": "2026-12-09T21:04:40.290421Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "SELL",
+        "qty": 0.012636,
+        "price": 1493.1500244140625,
+        "fee": 0.037734887416992186,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-09T19:00:00Z",
+        "balance_after": 46.18843106,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0,
+          "crypto:SOL/USD": 0.231678
+        },
+        "previous_hash": "d451745dd80488374fda38dca38edeefdb67a131fdfb8cdd85f0668c4ad5f76e",
+        "hash": "7152d86df1d7bd155e0698c9b2b38a9fc8541df24327b9a95b33b066f81bf9c8"
+      },
+      {
+        "worker": "S03",
+        "seq": 13,
+        "timestamp": "2026-12-10T10:27:26.050146Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "BUY",
+        "qty": 0.000383,
+        "price": 47747.4296875,
+        "fee": 0.036574531140625,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-10T09:00:00Z",
+        "balance_after": 27.86459096,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.000383,
+          "crypto:ETH/USD": 0.0,
+          "crypto:SOL/USD": 0.231678
+        },
+        "previous_hash": "7152d86df1d7bd155e0698c9b2b38a9fc8541df24327b9a95b33b066f81bf9c8",
+        "hash": "802ed398a4908f1ad86e5048192646cd8e95d1d2933c5e89ca70f94146aa892d"
+      },
+      {
+        "worker": "S03",
+        "seq": 14,
+        "timestamp": "2026-12-11T05:57:48.731903Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "BUY",
+        "qty": 0.007607,
+        "price": 1450.6300048828125,
+        "fee": 0.02206988489428711,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-11T04:00:00Z",
+        "balance_after": 16.80757863,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.000383,
+          "crypto:ETH/USD": 0.007607,
+          "crypto:SOL/USD": 0.231678
+        },
+        "previous_hash": "802ed398a4908f1ad86e5048192646cd8e95d1d2933c5e89ca70f94146aa892d",
+        "hash": "9bb49ec821018d01d0c0a6af66291598203eec241b322b6c37191840a032761b"
+      },
+      {
+        "worker": "S03",
+        "seq": 15,
+        "timestamp": "2026-12-11T23:34:37.672251Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "SELL",
+        "qty": 0.000383,
+        "price": 46751.01171875,
+        "fee": 0.0358112749765625,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-11T22:00:00Z",
+        "balance_after": 34.67740485,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.007607,
+          "crypto:SOL/USD": 0.231678
+        },
+        "previous_hash": "9bb49ec821018d01d0c0a6af66291598203eec241b322b6c37191840a032761b",
+        "hash": "9889ab178ba9f2cf3e450fac755d3a532cbf2a76b45c9e0f6f3017beb845fd3c"
+      },
+      {
+        "worker": "S03",
+        "seq": 16,
+        "timestamp": "2026-12-12T14:53:27.127841Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "SELL",
+        "qty": 0.007607,
+        "price": 1467.449951171875,
+        "fee": 0.022325783557128907,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-12T13:00:00Z",
+        "balance_after": 45.81797085,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0,
+          "crypto:SOL/USD": 0.231678
+        },
+        "previous_hash": "9889ab178ba9f2cf3e450fac755d3a532cbf2a76b45c9e0f6f3017beb845fd3c",
+        "hash": "be6ff639507d48f50ee0a3c9a7397bf46587b24d76192f828c488a5178388116"
+      },
+      {
+        "worker": "S03",
+        "seq": 17,
+        "timestamp": "2026-12-13T06:29:24.084563Z",
+        "asset_class": "crypto",
+        "symbol": "SOL/USD",
+        "side": "SELL",
+        "qty": 0.231678,
+        "price": 58.0099983215332,
+        "fee": 0.02687928078227234,
+        "multiplier": 1,
+        "source_id": "YAHOO:SOL-USD:2026-12-13T05:00:00Z",
+        "balance_after": 59.23073196,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0,
+          "crypto:SOL/USD": 0.0
+        },
+        "previous_hash": "be6ff639507d48f50ee0a3c9a7397bf46587b24d76192f828c488a5178388116",
+        "hash": "10600b40ce1377dcecdb1ba2a706ea655d80e707447c3b2ab2d61e79d7433dd5"
+      },
+      {
+        "worker": "S03",
+        "seq": 18,
+        "timestamp": "2026-12-14T08:39:41.807983Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "BUY",
+        "qty": 0.000495,
+        "price": 47301.46875,
+        "fee": 0.046828454062500004,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-14T07:00:00Z",
+        "balance_after": 35.76967648,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.000495,
+          "crypto:ETH/USD": 0.0,
+          "crypto:SOL/USD": 0.0
+        },
+        "previous_hash": "10600b40ce1377dcecdb1ba2a706ea655d80e707447c3b2ab2d61e79d7433dd5",
+        "hash": "64ab2b7768838fdbaea7561a8d34f373a55aa8f71556cd823714f22628bb00ad"
+      },
+      {
+        "worker": "S03",
+        "seq": 19,
+        "timestamp": "2026-12-14T14:09:20.197405Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "BUY",
+        "qty": 0.009759,
+        "price": 1451.5899658203125,
+        "fee": 0.028332132952880864,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-14T13:00:00Z",
+        "balance_after": 21.57527787,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.000495,
+          "crypto:ETH/USD": 0.009759,
+          "crypto:SOL/USD": 0.0
+        },
+        "previous_hash": "64ab2b7768838fdbaea7561a8d34f373a55aa8f71556cd823714f22628bb00ad",
+        "hash": "d98d557135f5aac3b622e0d974eeefab20ce314f2c952314d713dc9347e0a246"
+      },
+      {
+        "worker": "S03",
+        "seq": 20,
+        "timestamp": "2026-12-15T11:30:50.682431Z",
+        "asset_class": "crypto",
+        "symbol": "SOL/USD",
+        "side": "BUY",
+        "qty": 0.153322,
+        "price": 55.72999954223633,
+        "fee": 0.017089269979629517,
+        "multiplier": 1,
+        "source_id": "YAHOO:SOL-USD:2026-12-15T10:00:00Z",
+        "balance_after": 13.01355361,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.000495,
+          "crypto:ETH/USD": 0.009759,
+          "crypto:SOL/USD": 0.153322
+        },
+        "previous_hash": "d98d557135f5aac3b622e0d974eeefab20ce314f2c952314d713dc9347e0a246",
+        "hash": "ede712de62f8ca7462a1d2c482eb239f02d85e6bdb97415aa1dcc6bf1d829526"
+      },
+      {
+        "worker": "S03",
+        "seq": 21,
+        "timestamp": "2026-12-16T06:02:10.514919Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "SELL",
+        "qty": 0.009759,
+        "price": 1408.199951171875,
+        "fee": 0.02748524664697266,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-16T04:00:00Z",
+        "balance_after": 26.72869168,
+        "positions_after": {
+          "us_equity:MSFT": 0.082837,
+          "us_equity:AAPL": 0.0,
+          "crypto:BTC/USD": 0.000495,
+          "crypto:ETH/USD": 0.0,
+          "crypto:SOL/USD": 0.153322
+        },
+        "previous_hash": "ede712de62f8ca7462a1d2c482eb239f02d85e6bdb97415aa1dcc6bf1d829526",
+        "hash": "fcebeb024c291026396a46594a3699aa86e7e47ef94d7a90fc189b399e37fcf8"
+      }
+    ],
+    "cash": 26.72869168,
+    "positions": {
+      "us_equity:MSFT": 0.082837,
+      "us_equity:AAPL": 0.0,
+      "crypto:BTC/USD": 0.000495,
+      "crypto:ETH/USD": 0.0,
+      "crypto:SOL/USD": 0.153322
+    },
+    "seen": {
+      "BTC-USD": "2026-12-16T04:00:00Z",
+      "ETH-USD": "2026-12-16T04:00:00Z",
+      "SOL-USD": "2026-12-16T04:00:00Z",
+      "SPY": "2026-12-08T16:30:00Z",
+      "QQQ": "2026-12-08T16:30:00Z",
+      "AAPL": "2026-12-08T16:30:00Z",
+      "MSFT": "2026-12-08T16:30:00Z"
+    },
+    "generation_index": 1
+  },
+  "ai_book": {
+    "events": [],
+    "cash": 100.0,
+    "positions": {},
+    "seen": {},
+    "generation_index": 1,
+    "previous_generation_context": {
+      "previous_generation": "S03a",
+      "previous_equity": 93.021,
+      "review_reason": "ROTATE_PERSISTENT_PAPER_LOSS",
+      "warning": "Prior paper performance is not forward proof.",
+      "topics": [
+        "ETH-USD hourly mean reversion at 48\u2011hour lag",
+        "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "ETH-USD hourly mean reversion at 24\u2011hour lag"
+      ]
+    },
+    "groq_experiments": [
+      {
+        "cycle": "2026-11-30T08:19Z",
+        "id": "6f7f0a8ec8416f",
+        "topic": "ETH-USD hourly mean reversion",
+        "hypothesis": "ETH-USD hourly closing price tends to revert to its 48\u2011hour moving average within \u00b15% of the average, with a higher probability of reversion when the current price is >1.5\u03c3 above the average.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If the rule fails to produce a statistically significant positive Sharpe ratio over a 12\u2011month holdout period, the hypothesis is falsified.",
+        "source_search": {
+          "query": "mean_reversion",
+          "attempted": [
+            "web",
+            "github",
+            "reddit"
+          ],
+          "matches": 8
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly mean reversion 48h",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2026-11-30T14:23Z",
+        "id": "618ca80179ee1d",
+        "topic": "ETH-USD hourly mean reversion 48\u2011hour lag",
+        "hypothesis": "Hourly ETH\u2011USD price tends to revert toward its 48\u2011hour moving average; when the current price deviates by more than 5% above or below the 48\u2011hour mean, the next hour\u2019s return is more likely to move back toward the mean.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compare the sign of the hourly return to the sign of the deviation from the 48\u2011hour mean; compute the proportion of correct reversion predictions and test against a 50% null hypothesis using a binomial test.",
+        "source_search": {
+          "query": "ETH-USD hourly mean reversion 48h",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly mean reversion 48h statistical significance",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2026-11-30T22:30Z",
+        "id": "defdeb6cd491bd",
+        "topic": "ETH-USD hourly mean reversion 48\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD exhibit significant mean reversion at a 48\u2011hour lag, such that the sign of the return at time t predicts the opposite sign of the return at t+48 with probability >0.55.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compare 48\u2011hour lag sign correlation against a shuffled null model and adjust for multiple\u2011testing across lags 5\u201380.",
+        "source_search": {
+          "query": "ETH-USD hourly mean reversion 48h statistical significance",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly mean reversion 48h statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2026-12-01T11:46Z",
+        "id": "c6753c91bf12a9",
+        "topic": "ETH-USD hourly mean reversion 48\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH-USD exhibit a statistically significant mean\u2011reverting pattern at a 48\u2011hour lag, such that the sign of the return at time t predicts the opposite sign of the return at t+48h.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Test whether the sign of the 48\u2011hour lagged return predicts the opposite sign of the current return using a 5\u2011hour lookback and a 0.05 threshold on the absolute return; reject if the predictive accuracy is not >55% and the p\u2011value >0.01.",
+        "source_search": {
+          "query": "ETH-USD hourly mean reversion 48h statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly mean reversion 48h statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2026-12-01T19:46Z",
+        "id": "ceecbb70f2d9ec",
+        "topic": "ETH-USD hourly mean reversion 48\u2011hour lag",
+        "hypothesis": "Hourly ETH\u2011USD returns revert toward the mean after a 48\u2011hour lag; a 48\u2011hour lookback reversion rule with a 5% threshold will generate excess returns beyond the benchmark.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Apply the 48\u2011hour reversion rule to a hold\u2011out period and compare PnL to a buy\u2011and\u2011hold benchmark; failure to beat the benchmark will falsify the hypothesis.",
+        "source_search": {
+          "query": "ETH-USD hourly mean reversion 48h statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly mean reversion 48h statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2026-12-01T21:56Z",
+        "id": "5074aa353246be",
+        "topic": "ETH-USD hourly mean reversion at 48\u2011hour lag",
+        "hypothesis": "Hourly ETH\u2011USD price reverts toward its 48\u2011hour simple moving average; deviations beyond 5% predict a reversal within the next hour.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Compute the 48\u2011hour SMA and flag hours where |price\u2011SMA|/SMA>0.05. Test whether the next hour\u2019s return is negative (for positive deviations) or positive (for negative deviations) at a 95% confidence level using a binomial test. If the success rate is not significantly above 50%, reject the hypothesi",
+        "source_search": {
+          "query": "ETH-USD hourly mean reversion 48h statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly price data 2025-2026",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2026-12-02T10:48Z",
+        "id": "1d87338879532d",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD revert to the mean after a 24\u2011hour lag, producing a statistically significant negative autocorrelation that can be exploited with a simple reversion rule.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Run a 24\u2011hour lag mean\u2011reversion backtest on 2025\u20112026 hourly data; if the out\u2011of\u2011sample mean\u2011reversion signal fails to generate a positive Sharpe ratio above 0.5, reject the hypothesis.",
+        "source_search": {
+          "query": "ETH-USD hourly price data 2025-2026",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly mean reversion 24h lag statistical significance",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2026-12-03T13:21Z",
+        "id": "25d9bb27120f73",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return sign predicts opposite sign 24 hours later with >55% accuracy",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Test independence of sign(t) and sign(t+24) in holdout 2023\u201110\u201101 to 2023\u201112\u201131 via permutation test",
+        "source_search": {
+          "query": "ETH-USD hourly mean reversion 24h lag statistical significance",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-04T08:35Z",
+        "id": "ff7ea2c55d1c4e",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return sign at time t predicts the opposite sign at t+24 with probability >0.55",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Compute hourly returns for t=2023\u201104\u201101 to 2024\u201112\u201131; test if sign(t) \u2260 sign(t+24) occurs >55% of the time and is statistically significant (e.g., binomial test p<0.05).",
+        "source_search": {
+          "query": "ETH-USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly mean reversion 24h lag statistical significance",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-04T16:23Z",
+        "id": "97a551771499c2",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD are negatively correlated with returns 24 hours later, with a lag\u2011specific mean\u2011reversion effect that survives a later holdout and multiple\u2011testing adjustment.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute the sign of hourly return at time t and compare with the sign at t+24 over the period 2023\u201104\u201101 to 2024\u201112\u201131; test whether the proportion of opposite signs exceeds 0.55 using a binomial test at 5% significance. If the null hypothesis of independence is not rejected, the hypothesis is falsi",
+        "source_search": {
+          "query": "ETH-USD hourly mean reversion 24h lag statistical significance",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-04T19:08Z",
+        "id": "69bb3188b916ee",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "The sign of the hourly return at time t predicts the opposite sign of the return at t+24 with probability greater than 0.55.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Compute hourly returns for all t in 2023\u201104\u201101 to 2024\u201112\u201131; test if P(sign(r_t)\u2260sign(r_{t+24}))>0.55 using a binomial test at 5% significance.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T02:32Z",
+        "id": "027d411d93996c",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return sign predicts opposite sign 24\u202fh later with probability >0.55",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Compute hourly returns for t and t+24; count cases where sign(t)\u2260sign(t+24). If proportion>0.55, hypothesis holds; otherwise falsified",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T12:36Z",
+        "id": "049ef427051662",
+        "topic": "ETH-USD hourly mean reversion at 24h lag",
+        "hypothesis": "The sign of the hourly return at time t predicts the opposite sign of the return at t+24 with probability >0.55.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Test whether sign of hourly return at t predicts opposite sign at t+24 with probability >0.55 using a 30% holdout.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T17:58Z",
+        "id": "049ef427051662",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "The sign of the hourly return at time t predicts the opposite sign of the return at t+24 with probability >0.55.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute hourly returns from 2023\u201104\u201101 to 2024\u201112\u201131; count instances where sign(t) \u2260 sign(t+24). If proportion >0.55, hypothesis holds; otherwise reject.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-06T03:22Z",
+        "id": "5eac943cabdf53",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return sign at time t is negatively correlated with sign at t+24 in ETH\u2011USD, with probability of opposite sign >0.55 after multiple\u2011testing correction.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute sign correlation between t and t+24; reject if p\u2011value >0.05 after Bonferroni correction.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-06T12:37Z",
+        "id": "6b7d1c4bda90c0",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return sign at time t is significantly correlated with the opposite sign at t+24, with a p\u2011value <0.05 after multiple\u2011testing correction.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Chi\u2011squared test of independence on sign of hourly returns versus 24\u2011hour lagged sign, using a 30% hold\u2011out and Bonferroni adjustment.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-06T21:56Z",
+        "id": "6043d850300cb7",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return sign at time t predicts opposite sign at t+24 with probability >0.55",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute sign correlation between t and t+24; reject if p>0.05 after multiple\u2011testing correction",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-07T03:35Z",
+        "id": "5bb492809e9787",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD exhibit significant mean\u2011reversion at a 24\u2011hour lag, such that the sign of the return at time t predicts the opposite sign at t+24 with probability >0.55.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Chi\u2011square test of independence between sign of hourly return at t and sign at t+24 on a 30% holdout, with Bonferroni correction for multiple lags.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-07T14:11Z",
+        "id": "9baf8a5f12a141",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD exhibit significant mean\u2011reversion at a 24\u2011hour lag, i.e. the sign of the return at time t predicts the opposite sign at t+24 with probability >0.55 after multiple\u2011testing correction.",
+        "candidate": {
+          "family": "reversion",
+          "lookback": 24,
+          "threshold": 0.05
+        },
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 26,
+            "end": 496,
+            "returns_pct": 3.105,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -23.235,
+            "excess_vs_buy_hold_pct": 26.339,
+            "drawdown_pct": -3.411,
+            "entries": 4,
+            "closed_exits": 4
+          },
+          "retrospective_validation": {
+            "start": 496,
+            "end": 710,
+            "returns_pct": -7.522,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -11.932,
+            "excess_vs_buy_hold_pct": 4.41,
+            "drawdown_pct": -11.546,
+            "entries": 4,
+            "closed_exits": 4
+          },
+          "cost_stress": {
+            "start": 496,
+            "end": 710,
+            "returns_pct": -9.36,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -12.373,
+            "excess_vs_buy_hold_pct": 3.013,
+            "drawdown_pct": -12.649,
+            "entries": 4,
+            "closed_exits": 4
+          },
+          "sample_first": "2026-11-08T00:00:00Z",
+          "sample_last": "2026-12-07T13:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD_INVALID_MODEL_DECISION",
+        "validation_issue": "INVALID_PAPER_DECISION",
+        "falsification_test": "Compute the proportion of opposite\u2011sign pairs over a 30% hold\u2011out; reject if \u22640.5 or p\u2011value >0.05 after Bonferroni correction.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-07T21:52Z",
+        "id": "1a7ef5834aedee",
+        "topic": "ETH-USD hourly mean reversion 24\u2011hour lag",
+        "hypothesis": "Hourly return sign at time t predicts opposite sign at t+24 with probability >0.5",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Chi\u2011squared test of independence between sign(t) and sign(t+24) on full sample",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-08T07:40Z",
+        "id": "996c55089c5cf6",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return sign at time t is inversely related to the sign at t+24, with probability >0.55 after multiple\u2011testing correction",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Chi\u2011squared test of independence between sign(t) and sign(t+24) on a 30% holdout, with Bonferroni correction for multiple lags",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-08T18:32Z",
+        "id": "0ba6e95a943bf1",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly sign predicts opposite sign 24h later with >55% accuracy",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Compute probability of opposite sign at t+24 using 30% holdout and multiple\u2011testing adjustment",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-09T05:41Z",
+        "id": "9cbce941436353",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD are negatively correlated with returns 24 hours ahead, implying a mean\u2011reversion effect that can be exploited with a simple reversion rule.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute the correlation between hourly returns and returns 24\u202fh ahead over a rolling window of 1000 hours; reject the hypothesis if the p\u2011value exceeds 0.05 after Bonferroni correction.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-09T20:52Z",
+        "id": "6c44a8ba6d589a",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return sign at time t is negatively correlated with return sign at t+24, with a statistically significant correlation (p<0.05 after multiple\u2011testing correction).",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute Pearson correlation between sign of hourly returns and sign of returns 24 hours ahead; reject if p\u22650.05 after Bonferroni correction.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly mean reversion 24h lag statistical significance test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly return series 24\u2011hour lag correlation test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-10T10:27Z",
+        "id": "1ebd08d311e2c3",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD are negatively correlated with returns 24 hours later, implying a mean\u2011reversion effect that can be exploited with a simple reversion rule.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Test whether the sign of the hourly return at time t is significantly correlated with the opposite sign of the return at t+24, using a p\u2011value <0.05 after multiple\u2011testing correction.",
+        "source_search": {
+          "query": "ETH-USD hourly return series 24\u2011hour lag correlation test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [
+          {
+            "platform": "web",
+            "title": "Ethereum price today, ETH to USD live price, marketcap and chart ...",
+            "url": "https://coinmarketcap.com/currencies/ethereum/",
+            "snippet": "The live Ethereum price today is $1,497.07 USD with a 24-hour trading volume of $13,897,177,919.88 USD. We update our ETH to USD price in real-time.",
+            "read_level": "public_search_result_only"
+          },
+          {
+            "platform": "web",
+            "title": "Ethereum ETH (ETH-USD) Live Price, News, Chart & Price History - Yahoo ...",
+            "url": "https://finance.yahoo.com/quote/ETH-USD/",
+            "snippet": "Find the live Ethereum USD (ETH-USD) price, history, news and other vital information to help with your cryptocurrency trading and investing.",
+            "read_level": "public_search_result_only"
+          },
+          {
+            "platform": "web",
+            "title": "ETHUSD \u2014 Ethereum Price Chart \u2014 TradingView",
+            "url": "https://www.tradingview.com/symbols/ETHUSD/",
+            "snippet": "Watch live Ethereum to Dollar charts, follow ETH USD prices in real-time, get historical data. Check the Ethereum market cap, top trading ideas and forecasts.",
+            "read_level": "public_search_result_only"
+          }
+        ],
+        "next_search_query": "ETH\u2011USD hourly return series 24\u2011hour lag correlation test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-11T05:57Z",
+        "id": "4d12b918ec6a07",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD exhibit significant mean\u2011reversion: the sign of the return at time t is negatively correlated with the sign of the return at t+24, with a correlation magnitude exceeding 0.05 in absolute value.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute the Pearson correlation between hourly return signs at lag 24 and test if |corr|>0.05; reject if p\u2011value>0.05 after Bonferroni correction.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly return series 24\u2011hour lag correlation test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly return series 24\u2011hour lag correlation test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-11T20:48Z",
+        "id": "9cbce941436353",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD are negatively correlated with returns 24 hours ahead, implying a mean\u2011reversion effect that can be exploited with a simple reversion rule.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute the Pearson correlation between hourly returns and the opposite\u2011sign returns 24 hours ahead; reject the hypothesis if |corr|<0.05 after multiple\u2011testing correction.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly return series 24\u2011hour lag correlation test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH-USD hourly close price data 2020\u20112026",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-12T11:05Z",
+        "id": "f34e814c20faad",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return of ETH\u2011USD at time t is negatively correlated with return at t+24, indicating mean reversion.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute Pearson correlation between hourly returns at t and t+24; reject if |r|<0.05 or p>0.05 after multiple\u2011testing correction.",
+        "source_search": {
+          "query": "ETH-USD hourly close price data 2020\u20112026",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly return series 24\u2011hour lag correlation test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-12T18:57Z",
+        "id": "61f4f4f718d40c",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return of ETH\u2011USD at time t is negatively correlated with return at t+24, significant after multiple\u2011testing correction",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute Pearson correlation between r_t and -r_{t+24} and test p<0.05 after Bonferroni correction",
+        "source_search": {
+          "query": "ETH\u2011USD hourly return series 24\u2011hour lag correlation test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly close price data 2020\u20112026",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-13T06:30Z",
+        "id": "61f4f4f718d40c",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return of ETH\u2011USD at time t is negatively correlated with return at t+24, significant after multiple\u2011testing correction",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute Pearson correlation between hourly returns at t and t+24; reject hypothesis if p\u2011value >0.05 after Bonferroni correction",
+        "source_search": {
+          "query": "ETH\u2011USD hourly close price data 2020\u20112026",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly close price data 2020\u20112026",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-13T18:25Z",
+        "id": "c53f8e6193b241",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD exhibit significant mean\u2011reversion at a 24\u2011hour lag, i.e. the sign of the return at time t is negatively correlated with the sign at t+24.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute the Pearson correlation between hourly returns at t and t+24; if |r|<0.05 or p\u2011value>0.05 after Bonferroni correction, reject the hypothesis.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly close price data 2020\u20112026",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly return series 2020\u20112026 correlation 24\u2011hour lag",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-14T07:52Z",
+        "id": "9cbce941436353",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD are negatively correlated with returns 24 hours ahead, implying a mean\u2011reversion effect that can be exploited with a simple reversion rule.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute the Pearson correlation between hourly log\u2011returns at time t and the opposite sign of returns at t+24. Reject the hypothesis if the two\u2011tailed p\u2011value is >0.05 after Bonferroni correction for 48 lags.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly return series 2020\u20112026 correlation 24\u2011hour lag",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly close price data 2020\u20112026",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-14T14:11Z",
+        "id": "0d8bfa0d490b72",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly returns of ETH\u2011USD are negatively correlated with returns 24 hours ahead, indicating a mean\u2011reversion effect that can be exploited with a simple reversion rule.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute the Pearson correlation between hourly returns at time t and returns at t+24; reject the hypothesis if |r|<0.05 or p\u2011value>0.05 after Bonferroni correction.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly close price data 2020\u20112026",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly close price data 2020\u20112026",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-15T05:04Z",
+        "id": "5b1491c879903c",
+        "topic": "ETH-USD hourly mean reversion at 48\u2011hour lag",
+        "hypothesis": "Hourly return of ETH\u2011USD at time t is negatively correlated with return at t+48, significant after multiple\u2011testing correction.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute Pearson correlation between r_t and r_{t+48} on full 2020\u20112026 hourly series; reject if p\u2011value \u22650.05 after Bonferroni adjustment.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly close price data 2020\u20112026",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly close price data 2020\u20112026",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-15T23:48Z",
+        "id": "a0ec8d783f7d73",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return at time t is negatively correlated with return at t+24, with a statistically significant magnitude after multiple\u2011testing correction.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute Pearson correlation between r_t and -r_{t+24} over 2020\u20112026 hourly data; test p<0.05 after Bonferroni correction.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly close price data 2020\u20112026",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly close price data 2020\u20112026",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-16T06:02Z",
+        "id": "c0eeb772eedf9d",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly return of ETH\u2011USD at time t is negatively correlated with return at t+24 after multiple\u2011testing correction.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Compute Pearson correlation between r_t and -r_{t+24} on 2020\u20112026 hourly data, adjust p\u2011value for 24 lags, reject if p>0.05.",
+        "source_search": {
+          "query": "ETH\u2011USD hourly close price data 2020\u20112026",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH\u2011USD hourly close price data 2020\u20112026",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      }
+    ]
+  },
+  "paper_observations": [
+    {
+      "timestamp": "2026-11-30T08:43:45.346342+00:00",
+      "generation": "S03b",
+      "equity": 100.0,
+      "ledger_events": 0,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-11-30T23:27:06.486035+00:00",
+      "generation": "S03b",
+      "equity": 100.0,
+      "ledger_events": 0,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-01T16:07:53.483784+00:00",
+      "generation": "S03b",
+      "equity": 99.9604,
+      "ledger_events": 1,
+      "action": "BUY MSFT",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-02T13:56:39.597866+00:00",
+      "generation": "S03b",
+      "equity": 99.7525,
+      "ledger_events": 1,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-03T16:38:47.115647+00:00",
+      "generation": "S03b",
+      "equity": 99.0029,
+      "ledger_events": 2,
+      "action": "BUY AAPL",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-04T09:45:31.053783+00:00",
+      "generation": "S03b",
+      "equity": 99.0697,
+      "ledger_events": 3,
+      "action": "BUY BTC-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-04T19:08:30.831769+00:00",
+      "generation": "S03b",
+      "equity": 96.922,
+      "ledger_events": 4,
+      "action": "BUY ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-05T02:31:20.782336+00:00",
+      "generation": "S03b",
+      "equity": 94.3568,
+      "ledger_events": 5,
+      "action": "BUY SOL-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-05T13:25:32.919721+00:00",
+      "generation": "S03b",
+      "equity": 93.2063,
+      "ledger_events": 5,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-05T21:57:32.303309+00:00",
+      "generation": "S03b",
+      "equity": 94.2134,
+      "ledger_events": 5,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-06T03:20:02.596028+00:00",
+      "generation": "S03b",
+      "equity": 94.8762,
+      "ledger_events": 6,
+      "action": "SELL SOL-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-06T13:33:34.545615+00:00",
+      "generation": "S03b",
+      "equity": 95.9963,
+      "ledger_events": 7,
+      "action": "SELL BTC-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-06T21:56:22.879613+00:00",
+      "generation": "S03b",
+      "equity": 96.0769,
+      "ledger_events": 8,
+      "action": "SELL ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-07T01:17:00.585465+00:00",
+      "generation": "S03b",
+      "equity": 96.0769,
+      "ledger_events": 8,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-07T03:34:59.161828+00:00",
+      "generation": "S03b",
+      "equity": 96.0769,
+      "ledger_events": 8,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-07T15:26:54.839767+00:00",
+      "generation": "S03b",
+      "equity": 96.0769,
+      "ledger_events": 8,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-08T05:05:08.262737+00:00",
+      "generation": "S03b",
+      "equity": 97.0307,
+      "ledger_events": 9,
+      "action": "BUY SOL-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-08T18:31:13.073937+00:00",
+      "generation": "S03b",
+      "equity": 98.2492,
+      "ledger_events": 10,
+      "action": "SELL AAPL",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-09T04:51:24.468694+00:00",
+      "generation": "S03b",
+      "equity": 98.6121,
+      "ledger_events": 11,
+      "action": "BUY ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-09T21:04:40.290421+00:00",
+      "generation": "S03b",
+      "equity": 98.1105,
+      "ledger_events": 12,
+      "action": "SELL ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-10T10:27:26.050146+00:00",
+      "generation": "S03b",
+      "equity": 97.8914,
+      "ledger_events": 13,
+      "action": "BUY BTC-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-11T05:57:48.731903+00:00",
+      "generation": "S03b",
+      "equity": 95.6623,
+      "ledger_events": 14,
+      "action": "BUY ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-11T23:34:37.672251+00:00",
+      "generation": "S03b",
+      "equity": 95.328,
+      "ledger_events": 15,
+      "action": "SELL BTC-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-12T14:53:27.127841+00:00",
+      "generation": "S03b",
+      "equity": 95.6805,
+      "ledger_events": 16,
+      "action": "SELL ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-13T06:29:24.084563+00:00",
+      "generation": "S03b",
+      "equity": 95.6583,
+      "ledger_events": 17,
+      "action": "SELL SOL-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-13T23:52:06.479714+00:00",
+      "generation": "S03b",
+      "equity": 95.6608,
+      "ledger_events": 17,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-14T08:39:41.807983+00:00",
+      "generation": "S03b",
+      "equity": 95.6115,
+      "ledger_events": 18,
+      "action": "BUY BTC-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-14T14:09:20.197405+00:00",
+      "generation": "S03b",
+      "equity": 95.364,
+      "ledger_events": 19,
+      "action": "BUY ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-15T11:30:50.682431+00:00",
+      "generation": "S03b",
+      "equity": 92.9683,
+      "ledger_events": 20,
+      "action": "BUY SOL-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-16T06:02:10.514919+00:00",
+      "generation": "S03b",
+      "equity": 92.5653,
+      "ledger_events": 21,
+      "action": "SELL ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    }
+  ],
+  "deterministic_council": {
+    "rules": {
+      "status": "REVIEW_REQUIRED",
+      "vote_count": 2,
+      "judges": [
+        {
+          "judge": "J01",
+          "passes": true,
+          "findings": []
+        },
+        {
+          "judge": "J02",
+          "passes": null,
+          "findings": [
+            "unverified observation: YAHOO:MSFT:2026-12-01T14:30:00Z",
+            "unverified observation: YAHOO:AAPL:2026-12-03T15:30:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-04T08:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-04T18:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-05T01:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-06T02:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-06T12:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-06T20:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-08T04:00:00Z",
+            "unverified observation: YAHOO:AAPL:2026-12-08T16:30:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-09T03:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-09T19:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-10T09:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-11T04:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-11T22:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-12T13:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-13T05:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-14T07:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-14T13:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-15T10:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-16T04:00:00Z"
+          ]
+        },
+        {
+          "judge": "J03",
+          "passes": true,
+          "findings": []
+        }
+      ],
+      "disagreement_training": [
+        {
+          "judge": "J01",
+          "lesson": [
+            "unverified observation: YAHOO:MSFT:2026-12-01T14:30:00Z",
+            "unverified observation: YAHOO:AAPL:2026-12-03T15:30:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-04T08:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-04T18:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-05T01:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-06T02:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-06T12:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-06T20:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-08T04:00:00Z",
+            "unverified observation: YAHOO:AAPL:2026-12-08T16:30:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-09T03:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-09T19:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-10T09:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-11T04:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-11T22:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-12T13:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-13T05:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-14T07:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-14T13:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-15T10:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-16T04:00:00Z"
+          ]
+        },
+        {
+          "judge": "J02",
+          "lesson": []
+        },
+        {
+          "judge": "J02",
+          "lesson": []
+        },
+        {
+          "judge": "J03",
+          "lesson": [
+            "unverified observation: YAHOO:MSFT:2026-12-01T14:30:00Z",
+            "unverified observation: YAHOO:AAPL:2026-12-03T15:30:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-04T08:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-04T18:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-05T01:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-06T02:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-06T12:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-06T20:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-08T04:00:00Z",
+            "unverified observation: YAHOO:AAPL:2026-12-08T16:30:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-09T03:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-09T19:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-10T09:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-11T04:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-11T22:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-12T13:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-13T05:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-14T07:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-14T13:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-15T10:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-16T04:00:00Z"
+          ]
+        }
+      ],
+      "note": "Deterministic reviewer roles, NOT 3 separate LLMs. Ledger hash chain is not an externally signed provenance guarantee."
+    },
+    "ai": {
+      "status": "REVIEW_REQUIRED",
+      "vote_count": 2,
+      "judges": [
+        {
+          "judge": "J01",
+          "passes": true,
+          "findings": []
+        },
+        {
+          "judge": "J02",
+          "passes": null,
+          "findings": [
+            "no trade observations yet"
+          ]
+        },
+        {
+          "judge": "J03",
+          "passes": true,
+          "findings": []
+        }
+      ],
+      "disagreement_training": [
+        {
+          "judge": "J01",
+          "lesson": [
+            "no trade observations yet"
+          ]
+        },
+        {
+          "judge": "J02",
+          "lesson": []
+        },
+        {
+          "judge": "J02",
+          "lesson": []
+        },
+        {
+          "judge": "J03",
+          "lesson": [
+            "no trade observations yet"
+          ]
+        }
+      ],
+      "note": "Deterministic reviewer roles, NOT 3 separate LLMs. Ledger hash chain is not an externally signed provenance guarantee."
+    }
+  },
+  "gemini_advisory": {
+    "status": "PAPER_EVIDENCE_REVIEW",
+    "date": "2026-12-14",
+    "judges": {
+      "J01": {
+        "verdict": "NEEDS_MORE_EVIDENCE",
+        "finding": "Provider unavailable: TimeoutError"
+      },
+      "J02": {
+        "verdict": "NEEDS_MORE_EVIDENCE",
+        "finding": "Provider unavailable: TimeoutError"
+      },
+      "J03": {
+        "verdict": "NEEDS_MORE_EVIDENCE",
+        "finding": "Provider unavailable: TimeoutError"
+      }
+    },
+    "provider_requests": 0,
+    "source_counts": {
+      "groq": 12,
+      "local_llama": 10
+    },
+    "disagreement_note": "Disagreeing judges request supporting evidence; a majority is NOT ground truth.",
+    "note": "Historical hourly bars and virtual orders are unverified proxy data, not broker fills.",
+    "paper_promotions": 0,
+    "live_trading_authorized": false
+  },
+  "ollama_source_branch": "arena-local-research",
+  "sha256_content": "3b1cab6effac336c6363a65cc599e01afd5d444e52bf2b20f177bd64de83e322"
+}
