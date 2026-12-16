@@ -182,26 +182,6 @@
       "entry_order_id": "7eb46e52-379f-452c-bbe1-80d94672f62b"
     },
     {
-      "lot_id": "1e32eb887c2c",
-      "bucket_id": 17,
-      "profile_name": "lab0017_s361_w2_1005_1045_r1",
-      "strategy_id": "S361",
-      "occ_symbol": "UNH261218C00362500",
-      "underlying": "UNH",
-      "qty": 1,
-      "entry_cost": 17.0,
-      "entry_price": 0.17,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-16T15:12:58.668983+00:00",
-      "entry_order_id": "ef55f8cb-d47a-4084-98a3-a4aa18aa9294"
-    },
-    {
       "lot_id": "2c12d8bd8809",
       "bucket_id": 65,
       "profile_name": "lab0065_s163_w2_1005_1045_r1",
@@ -317,7 +297,6 @@
     "b61": 46.0,
     "b48": 40.0,
     "b13": 19.0,
-    "b17": 17.0,
     "b65": 12.0,
     "b19": 35.0,
     "b64": 26.0
@@ -758,7 +737,8 @@
     "ef55f8cb-d47a-4084-98a3-a4aa18aa9294",
     "90d39316-4b3b-450a-8d37-eb750b85418c",
     "d9ba2b2f-6a08-4b6a-871b-d9c02f90fe49",
-    "22e21cd4-79e2-48df-b594-5e1d8a91b181"
+    "22e21cd4-79e2-48df-b594-5e1d8a91b181",
+    "c70a1565-69fc-4722-a85c-49a1c6c3b809"
   ],
   "submitted_today": 16,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
