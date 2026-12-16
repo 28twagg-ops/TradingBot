@@ -1109,3 +1109,5 @@ timestamp,date,action,ticker,strategy,expected_price,order_price,actual_price,fi
 2026-12-15 14:57:06,2026-12-15,SELL,EL,Pullback50,107.8225,,107.8225,32.82,0.0,0.0,market_urgent_full,stop_loss (-0.7%),correction
 2026-12-15 15:07:25,2026-12-15,SELL,ABT,Pullback50,103.1451,,103.1451,32.83,0.0,0.0,market_urgent_full,stop_loss (-0.6%),correction
 2026-12-15 17:42:12,2026-12-15,SELL,KMB,Pullback50,103.99,,103.99,32.94,0.0,0.0,market_urgent_full,stop_loss (-0.5%),correction
+2026-12-16 14:46:57,2026-12-16,SELL,BXP,Pullback50,61.38,,61.38,32.28,0.0,0.0,market_urgent_full,stop_loss (-2.0%),correction
+2026-12-16 14:46:59,2026-12-16,SELL,CAH,Pullback50,263.3175,,263.3175,32.7,0.0,0.0,market_urgent_full,stop_loss (-0.7%),correction

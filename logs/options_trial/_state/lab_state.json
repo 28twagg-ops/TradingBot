@@ -17,13 +17,47 @@
       "buy_offset": -0.01,
       "take_profit": 0.5,
       "stop_loss": -0.4
+    },
+    {
+      "order_id": "ea5e3483-dd2c-4a3c-9bda-9002ef4ad3d4",
+      "bucket_id": 90,
+      "strategy_id": "S406",
+      "occ_symbol": "COIN261218C00095000",
+      "underlying": "COIN",
+      "qty": 1,
+      "limit": 0.57,
+      "profile_name": "live_1to1",
+      "submitted": "2026-12-16",
+      "detail": "RB gap -2.6% reclaim",
+      "spread_frac": 0.20952380952380953,
+      "buy_offset": -0.01,
+      "take_profit": 0.5,
+      "stop_loss": -0.4
+    },
+    {
+      "order_id": "bd24bc17-4abe-4b40-94ee-08130c374d89",
+      "bucket_id": 91,
+      "strategy_id": "S406",
+      "occ_symbol": "TTD261218C00014000",
+      "underlying": "TTD",
+      "qty": 1,
+      "limit": 0.28,
+      "profile_name": "s406_only",
+      "submitted": "2026-12-16",
+      "detail": "RB gap -3.8% reclaim",
+      "spread_frac": 0.23076923076923064,
+      "buy_offset": -0.01,
+      "take_profit": 0.5,
+      "stop_loss": -0.4
     }
   ],
   "pending_exits": [],
   "bucket_open_premium": {},
   "session_date": "2026-12-16",
   "entries_locked": [
-    "90|S404|2026-12-16"
+    "90|S404|2026-12-16",
+    "90|S406|2026-12-16",
+    "91|S406|2026-12-16"
   ],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
@@ -429,7 +463,7 @@
     "32ab846d-898c-4218-8916-7d7554438eac",
     "78e04fb2-23f2-4806-a4b7-ee5e1dac80ca"
   ],
-  "submitted_today": 1,
+  "submitted_today": 3,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-16"
 }
