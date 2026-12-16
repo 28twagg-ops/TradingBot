@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-16
 
-_Generated 2026-12-16T10:13:01.526069_
+_Generated 2026-12-16T10:18:30.712071_
 
 ## Summary
 
@@ -119,7 +119,7 @@ _Generated 2026-12-16T10:13:01.526069_
 | S217 (RSI_25_Bounce) | 3d ATM RSI<25 bounce | drop | 75 | 33.3 | -49.18 | -79.00 | -60.00 | +99.05 | 142 | 0 | 0 | $+158.00 | 40.0% | manually paused — excluded from new entries & reflected P&L |
 | S351 (GapDown_1DTE) | 1d | drop | 75 | 37.3 | -50.00 | -75.68 | -62.03 | +264.88 | 138 | 0 | 0 | $+414.00 | 17.3% | manually paused — excluded from new entries & reflected P&L |
 | S167 (GapDown long call 3 DTE 1-OTM — P2C) | 3d 1-OTM | drop | 48 | 35.4 | -50.00 | -72.77 | -57.87 | +151.58 | 148 | 1 | 1 | $+41.00 | 16.7% | non-positive median return |
-| S168 (GapDown ATM 5-DTE — P2B arm) | 5d ATM | drop | 56 | 35.7 | -50.42 | -75.00 | -54.97 | +173.12 | 148 | 1 | 2 | $-43.00 | 28.6% | non-positive median return |
+| S168 (GapDown ATM 5-DTE — P2B arm) | 5d ATM | drop | 56 | 35.7 | -50.42 | -75.00 | -54.97 | +173.12 | 148 | 2 | 2 | $-43.00 | 28.6% | non-positive median return |
 | S399 (GapDown_OTM1) | 3d | drop | 80 | 38.8 | -50.72 | -83.55 | -66.67 | +141.00 | 138 | 0 | 0 | $-170.00 | 20.0% | non-positive median return |
 | S354 (GapDown_5DTE) | 5d | drop | 66 | 36.4 | -51.96 | -84.87 | -75.26 | +135.12 | 138 | 0 | 0 | $+23.00 | 30.3% | manually paused — excluded from new entries & reflected P&L |
 | S216 (RSI_Oversold_Cross) | 3d ATM RSI x30 | drop | 70 | 20.0 | -51.97 | -82.35 | -70.00 | +66.98 | 142 | 0 | 0 | $-1,020.00 | 22.9% | manually paused — excluded from new entries & reflected P&L |
@@ -142,7 +142,7 @@ Experiment arms grouped for side-by-side decisions. INSUFFICIENT if any arm has 
 | S163 | 7d ATM | 59 | -49.02 | -75.25 | -60.00 | 2 | 1 |
 | S164 | 1d ATM | 66 | -48.48 | -83.34 | -51.20 | 1 | 0 |
 | S165 | 3d ATM | 258 | -35.29 | -63.31 | -53.47 | 3 | 2 |
-| S168 | 5d ATM | 56 | -50.42 | -75.00 | -54.97 | 1 | 2 |
+| S168 | 5d ATM | 56 | -50.42 | -75.00 | -54.97 | 2 | 2 |
 
 ### GapDown Strike comparison
 
