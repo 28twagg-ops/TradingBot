@@ -2,26 +2,6 @@
   "version": 5,
   "lots": [
     {
-      "lot_id": "99815b1b7e5f",
-      "bucket_id": 14,
-      "profile_name": "lab0014_s356_w2_1005_1045_r1",
-      "strategy_id": "S356",
-      "occ_symbol": "PFE261231C00028000",
-      "underlying": "PFE",
-      "qty": 1,
-      "entry_cost": 6.0,
-      "entry_price": 0.06,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-16T15:08:10.235080+00:00",
-      "entry_order_id": "7c8d751b-1cc0-4434-88c7-24b8344cf461"
-    },
-    {
       "lot_id": "1280ee13994d",
       "bucket_id": 62,
       "profile_name": "lab0062_s167_w2_1005_1045_r1",
@@ -123,20 +103,8 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "9dde831d-568a-4ab1-94ea-863860926fb2",
-      "lot_id": "99815b1b7e5f",
-      "bucket_id": 14,
-      "strategy_id": "S356",
-      "occ_symbol": "PFE261231C00028000",
-      "qty": 1,
-      "reason": "stop_loss (-50.0%)",
-      "submitted": "2026-12-16T15:27:09"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
-    "b14": 6.0,
     "b62": 20.0,
     "b66": 18.0,
     "b49": 62.0,
@@ -592,7 +560,8 @@
     "ac5da8aa-7572-409f-b77e-140bfadca949",
     "11e38cd1-a41c-4dfa-a03d-5a5987b7b481",
     "83ca20b1-99dc-4b00-b7c2-b31c3e1b2956",
-    "3e865931-0103-4231-95f6-8e94ea61f4c0"
+    "3e865931-0103-4231-95f6-8e94ea61f4c0",
+    "9dde831d-568a-4ab1-94ea-863860926fb2"
   ],
   "submitted_today": 18,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
