@@ -1,0 +1,202 @@
+20:51:52  INFO      Mode: scan
+20:51:53  INFO        [positions] 3/3 (3 valid)
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:51 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $220.16|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-16|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $220.16|
+|  Cash                                                           $120.99|
+|  Reserve                                          $11.01  (always kept)|
+|  Stocks~  $99.17 / $165.12  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $65.95  (new stock buys)|
+|  Trade size             $33.02  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (3 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  ABT      Pullback50      $33.00     $104.62  $104.67  +0.1%   $+0.02  |
+|  FICO     MomReversal     $33.16     $657.31  $660.93  +0.5%   $+0.18  |
+|  MMM      Pullback50      $33.01     $178.95  $179.11  +0.1%   $+0.03  |
+|                                                                        |
+|  Total invested                                                  $99.17|
+|  Total open P&L                                                  $+0.23|
+|  Buys today: 0  |  entry cap: 0  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                 no (positions changed)|
+|  Use cached sig~  yes (signals fresh (16.0m); positions refreshed live)|
+|  Cached signals                                                      69|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  ABT  P&L +0.1%  $+0.02                                            HOLD|
+|  MMM  P&L +0.1%  $+0.03                                            HOLD|
+|  FICO  P&L +0.5%  $+0.18                                           HOLD|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 0 | filled 0 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 3|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                          cached signals (signals fresh (16.0m))|
+|  Universe scanned in prep                                           902|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  69                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  MMM      Pullback50      eq     $179.20  31.5   -1.71   50MA bounce (-|
+|  ABT      Pullback50      eq     $104.52  41.8   -0.99   50MA bounce (-|
+|  ABBV     Pullback50      eq     $285.17  37.3   -1.00   50MA bounce (-|
+|  ALLE     Pullback50      eq     $180.26  28.6   -1.23   50MA bounce (+|
+|  AMCR     RubberBand      eq     $40.34   14.9   0.79    RSI           |
+|  BAX      Pullback50      eq     $25.55   34.2   -1.60   50MA bounce (+|
+|  BRO      Pullback50      eq     $71.74   25.9   -1.18   50MA bounce (+|
+|  BRK-B    Pullback50      eq     $556.73  28.9   -1.18   50MA bounce (-|
+|  CAH      Pullback50      eq     $265.05  24.2   -1.15   50MA bounce (+|
+|  CTAS     Pullback50      eq     $217.58  35.8   -1.62   50MA bounce (-|
+|  DHR      Pullback50      eq     $230.29  53.5   -1.26   50MA bounce (+|
+|  ECL      Pullback50      eq     $297.80  36.9   -1.14   50MA bounce (-|
+|  EXPD     Pullback50      eq     $197.25  48.5   -1.31   50MA bounce (+|
+|  FICO     MomReversal     eq     $657.57  38.2   0.52    -28.1% drop/60|
+|  FICO     RSIRecovery     eq     $657.57  38.2   0.52    RSI 15.2→38.2 |
+|  GEHC     Pullback50      eq     $77.19   31.5   -1.72   50MA bounce (-|
+|  GD       Pullback50      eq     $359.62  49.3   0.57    50MA bounce (+|
+|  GM       Pullback50      eq     $82.73   46.9   0.93    50MA bounce (-|
+|  HCA      Pullback50      eq     $480.46  45.5   -1.60   50MA bounce (+|
+|  DOC      Pullback50      eq     $19.80   34.6   -1.71   50MA bounce (+|
+|  HUM      Pullback50      eq     $421.81  59.9   -0.60   50MA bounce (+|
+|  INCY     Pullback50      eq     $116.69  41.2   -1.17   50MA bounce (-|20:51:53  INFO        place_all_stops: checking 3 positions...
+20:51:53  INFO        STOP skipped ABT: fractional (0.3152 shares) — software exit will handle it
+20:51:53  INFO        STOP skipped FICO: fractional (0.0502 shares) — software exit will handle it
+20:51:53  INFO        STOP skipped MMM: fractional (0.1843 shares) — software exit will handle it
+20:51:53  INFO        place_eod_stops: updating 3 stops to current price...
+20:51:53  INFO        EOD stop skip ABT: 0.3152 shares (fractional) — ext_exits will cover
+20:51:53  INFO        EOD stop skip FICO: 0.0502 shares (fractional) — ext_exits will cover
+20:51:53  INFO        EOD stop skip MMM: 0.1843 shares (fractional) — ext_exits will cover
+20:51:53  INFO        Daily log -> logs/daily/2026-12-16.md
+20:51:53  INFO        Dashboard written → logs/dashboard.md
+
+|  IR       Pullback50      eq     $82.38   48.1   -1.71   50MA bounce (+|
+|  IQV      Pullback50      eq     $266.15  65.1   -1.57   50MA bounce (+|
+|  KIM      Pullback50      eq     $24.37   13.2   -0.97   50MA bounce (-|
+|  KR       Pullback50      eq     $66.99   40.7   -1.41   50MA bounce (+|
+|  LEN      RubberBand      eq     $69.57   15.1   0.81    RSI           |
+|  LYB      RubberBand      eq     $44.72   7.5    2.21    RSI           |
+|  MCK      Pullback50      eq     $1039.~  36.2   -1.99   50MA bounce (+|
+|  MA       Pullback50      eq     $642.39  38.9   -1.09   50MA bounce (+|
+|  MU       Pullback50      eq     $802.01  69.7   -0.72   50MA bounce (+|
+|  MSCI     Pullback50      eq     $630.92  48.9   -1.40   50MA bounce (+|
+|  PFE      RubberBand      eq     $25.48   22.4   0.55    RSI           |
+|  PTC      Pullback50      eq     $196.63  56.5   -1.30   50MA bounce (+|
+|  PSA      Pullback50      eq     $323.15  33.5   -1.47   50MA bounce (+|
+|  RMD      Pullback50      eq     $238.21  40.2   -1.80   50MA bounce (-|
+|  RSG      Pullback50      eq     $242.64  28.5   -1.23   50MA bounce (+|
+|  ROP      Pullback50      eq     $446.46  22.3   -1.12   50MA bounce (-|
+|  SPGI     Pullback50      eq     $448.06  42.3   -0.93   50MA bounce (-|
+|  RTX      Pullback50      eq     $197.62  52.7   -1.43   50MA bounce (+|
+|  SOLV     Pullback50      eq     $87.03   49.5   -1.74   50MA bounce (+|
+|  TGT      Pullback50      eq     $162.34  35.2   -0.87   50MA bounce (+|
+|  TMO      Pullback50      eq     $693.71  52.6   -2.37   50MA bounce (+|
+|  UPS      Pullback50      eq     $107.30  39.8   -1.84   50MA bounce (+|
+|  UHS      Pullback50      eq     $183.31  41.1   -0.04   50MA bounce (-|
+|  VTRS     Pullback50      eq     $19.30   44.6   -0.79   50MA bounce (+|
+|  V        Pullback50      eq     $418.38  44.4   -1.21   50MA bounce (+|
+|  GWW      Pullback50      eq     $1392.~  42.6   -1.43   50MA bounce (-|
+|  WM       Pullback50      eq     $234.51  22.5   -1.39   50MA bounce (-|
+|  WEC      Pullback50      eq     $113.56  20.9   -1.82   50MA bounce (-|
+|  ALV      RubberBand      eq     $112.45  34.9   0.63    3d-down       |
+|  ATR      Pullback50      eq     $136.31  21.6   -1.53   50MA bounce (+|
+|  CCK      Pullback50      eq     $118.88  35.6   -1.16   50MA bounce (-|
+|  CROX     Pullback50      eq     $144.51  26.4   -1.24   50MA bounce (-|
+|  CUBE     Pullback50      eq     $43.03   31.0   -0.29   50MA bounce (+|
+|  EPR      Pullback50      eq     $58.28   36.0   0.57    50MA bounce (-|
+|  EXLS     Pullback50      eq     $42.53   34.5   0.03    50MA bounce (+|
+|  FBIN     Pullback50      eq     $45.44   29.1   -0.59   50MA bounce (-|
+|  FLS      Pullback50      eq     $78.25   39.8   0.48    50MA bounce (-|
+|  H        Pullback50      eq     $181.96  43.7   -1.21   50MA bounce (+|
+|  PAG      Pullback50      eq     $212.49  39.5   -1.06   50MA bounce (+|
+|  PCTY     Pullback50      eq     $173.26  42.5   -1.12   50MA bounce (-|
+|  PVH      Pullback50      eq     $90.91   38.5   -1.59   50MA bounce (+|
+|  RYAN     Pullback50      eq     $45.07   22.1   0.17    50MA bounce (-|
+|  SIGI     Pullback50      eq     $99.21   31.3   -1.70   50MA bounce (+|
+|  SYNA     Pullback50      eq     $117.01  52.5   -1.65   50MA bounce (-|
+|  TXNM     Pullback50      eq     $59.20   58.2   -1.35   50MA bounce (+|
+|  TTC      RubberBand      eq     $95.51   19.4   1.96    RSI           |
+|  TXRH     Pullback50      eq     $180.45  42.8   -1.60   50MA bounce (-|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|  Skipped                                  no entry slots (max_trades=0)|
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             69|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  0 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             3|
+|  Equity                                                         $220.16|
+|  Cash                                                           $120.99|
++========================================================================+
