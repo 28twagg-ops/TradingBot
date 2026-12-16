@@ -180,25 +180,29 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-16T15:27:33.330101+00:00",
       "entry_order_id": "4a2dfc88-9b6a-4a31-bf97-c563c28e170c"
-    }
-  ],
-  "pending_orders": [
+    },
     {
-      "order_id": "bd24bc17-4abe-4b40-94ee-08130c374d89",
+      "lot_id": "63c9ea43750a",
       "bucket_id": 91,
+      "profile_name": "s406_only",
       "strategy_id": "S406",
       "occ_symbol": "TTD261218C00014000",
       "underlying": "TTD",
       "qty": 1,
-      "limit": 0.28,
-      "profile_name": "s406_only",
-      "submitted": "2026-12-16",
-      "detail": "RB gap -3.8% reclaim",
-      "spread_frac": 0.23076923076923064,
-      "buy_offset": -0.01,
+      "entry_cost": 27.0,
+      "entry_price": 0.27,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
       "take_profit": 0.5,
-      "stop_loss": -0.4
-    },
+      "stop_loss": -0.4,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-16T16:07:19.699013+00:00",
+      "entry_order_id": "bd24bc17-4abe-4b40-94ee-08130c374d89"
+    }
+  ],
+  "pending_orders": [
     {
       "order_id": "c2361543-061a-4006-8756-3fa8d7fef92f",
       "bucket_id": 53,
@@ -253,7 +257,8 @@
     "b13": 19.0,
     "b65": 12.0,
     "b19": 35.0,
-    "b15": 10.0
+    "b15": 10.0,
+    "b91": 27.0
   },
   "session_date": "2026-12-16",
   "entries_locked": [
@@ -699,7 +704,8 @@
     "4a2dfc88-9b6a-4a31-bf97-c563c28e170c",
     "260671bf-3601-4ad3-8eaf-ae821d0f0bf0",
     "e471b304-9283-49ac-8c50-e8b05e5877fd",
-    "944dff2a-16e2-4c98-9e73-82e5318aa9e4"
+    "944dff2a-16e2-4c98-9e73-82e5318aa9e4",
+    "bd24bc17-4abe-4b40-94ee-08130c374d89"
   ],
   "submitted_today": 18,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
