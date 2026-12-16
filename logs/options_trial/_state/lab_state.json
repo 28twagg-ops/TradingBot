@@ -183,7 +183,18 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "11e38cd1-a41c-4dfa-a03d-5a5987b7b481",
+      "lot_id": "63c9ea43750a",
+      "bucket_id": 91,
+      "strategy_id": "S406",
+      "occ_symbol": "TTD261218C00014000",
+      "qty": 1,
+      "reason": "take_profit (+59.3%)",
+      "submitted": "2026-12-16T12:12:04"
+    }
+  ],
   "bucket_open_premium": {
     "b14": 6.0,
     "b62": 20.0,
