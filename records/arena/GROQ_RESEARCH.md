@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-16T14:52Z | S01a | BTC-USD hourly momentum vs 20‑hour SMA | fd7cdb72415ebd | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-16T14:52Z | S08a | Low hourly realized volatility predicts large ne | 3f5e3f07d9c729 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-16T14:51Z | S05b | BTC-USD hourly opening range breakout persistenc | bda2abcea3532d | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-16T14:50Z | S07c | Hourly trend persistence in BTC-USD | d212d6b5b9cb77 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-16T14:50Z | S09c | BTC-USD hourly trend reversal after 10‑hour uptr | cbce58671e0bd1 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-16T12:24Z | S02c | BTC-USD hourly mean reversion after extreme nega | df8a95c6c2fad8 | HOLD |
 | 2026-12-16T12:23Z | S10c | ETH-USD hourly mean reversion after 4% breakout  | 379c37d79e45ae | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-16T12:23Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 2f09153b8ce184 | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-15T05:03Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 48a0f302929ee5 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-15T05:02Z | S06c | BTC-USD relative strength to SPY hourly mean rev | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-14T20:02Z | S04a | gap_down_quality | 12a8550d491a2b | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-14T20:01Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-14T20:00Z | S09c | BTC-USD hourly trend reversal after 10‑hour uptr | 746542c41631ee | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-14T19:59Z | S02c | BTC-USD hourly trend persistence after large pos | c846e6cfa0a88e | HOLD |
-| 2026-12-14T19:59Z | S06c | BTC-USD relative strength to SPY hourly mean rev | ead41cddcd7ba2 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-14T14:12Z | S05b | BTC-USD hourly opening range breakout persistenc | bda2abcea3532d | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
