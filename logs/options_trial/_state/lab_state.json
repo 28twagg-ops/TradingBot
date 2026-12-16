@@ -2,26 +2,6 @@
   "version": 5,
   "lots": [
     {
-      "lot_id": "57e3c030e8a7",
-      "bucket_id": 90,
-      "profile_name": "live_1to1",
-      "strategy_id": "S406",
-      "occ_symbol": "COIN261218C00095000",
-      "underlying": "COIN",
-      "qty": 1,
-      "entry_cost": 56.99999999999999,
-      "entry_price": 0.57,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.4,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-16T14:52:03.921796+00:00",
-      "entry_order_id": "ea5e3483-dd2c-4a3c-9bda-9002ef4ad3d4"
-    },
-    {
       "lot_id": "99815b1b7e5f",
       "bucket_id": 14,
       "profile_name": "lab0014_s356_w2_1005_1045_r1",
@@ -299,7 +279,6 @@
     }
   ],
   "bucket_open_premium": {
-    "b90": 56.99999999999999,
     "b14": 6.0,
     "b62": 20.0,
     "b66": 18.0,
@@ -752,7 +731,8 @@
     "22e21cd4-79e2-48df-b594-5e1d8a91b181",
     "c70a1565-69fc-4722-a85c-49a1c6c3b809",
     "102d5568-9302-4595-9a77-9e1d3afb88c9",
-    "4a2dfc88-9b6a-4a31-bf97-c563c28e170c"
+    "4a2dfc88-9b6a-4a31-bf97-c563c28e170c",
+    "260671bf-3601-4ad3-8eaf-ae821d0f0bf0"
   ],
   "submitted_today": 17,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
