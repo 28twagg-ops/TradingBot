@@ -1,17 +1,17 @@
 # Options strategy selection report — 2026-12-16
 
-_Generated 2026-12-16T10:37:42.016528_
+_Generated 2026-12-16T10:43:12.013459_
 
 ## Summary
 
 - Strategies analyzed: **108**
 - Keep: **0**
-- Watch: **68**
-- Drop: **40**
+- Watch: **67**
+- Drop: **41**
 
 ## Attribution health
 
-- Total exits: **4279**
+- Total exits: **4281**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **9.9%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -28,7 +28,6 @@ _Generated 2026-12-16T10:37:42.016528_
 | S403 (Any_MA50_Touch) | 3d | watch | 91 | 57.1 | +49.12 | -66.10 | -51.22 | +142.59 | 138 | 0 | 0 | $+1,237.00 | 13.2% | fat left tail (p10 < -45%) |
 | S362 (RubberBand_3DTE) | 3d | watch | 81 | 56.8 | +23.68 | -68.06 | -51.61 | +300.00 | 138 | 1 | 1 | $+1,237.00 | 16.0% | fat left tail (p10 < -45%) |
 | S218 (BB_Lower_Touch) | 3d ATM BB lower touch | watch | 109 | 50.5 | +22.22 | -71.43 | -50.00 | +146.00 | 142 | 0 | 0 | $+1,086.00 | 27.5% | fat left tail (p10 < -45%) |
-| S397 (GapDown_ITM1) | 3d | watch | 73 | 50.7 | +19.15 | -65.40 | -52.63 | +113.52 | 138 | 2 | 1 | $+743.00 | 12.3% | fat left tail (p10 < -45%) |
 | S169 (BB Squeeze Breakout call 3 DTE) | 3d ATM BB squeeze | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
 | S170 (Golden Pocket call 3 DTE) | 3d ATM golden pocket | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
 | S171 (VWAP Reclaim call 3 DTE) | 3d ATM VWAP reclaim | watch | 0 | 0.0 | +0.00 | +0.00 | +0.00 | +0.00 | — | 0 | 0 | $+0.00 | 0.0% | insufficient sample (<8 exits) |
@@ -90,6 +89,7 @@ _Generated 2026-12-16T10:37:42.016528_
 | S395 (GapDown_ITM3) | 3d | watch | 1 | 0.0 | -68.75 | -68.75 | -68.75 | -68.75 | 63 | 0 | 0 | $-44.00 | 100.0% | insufficient sample (<8 exits) |
 | S401 (Any_Gap_Down_Small) | 3d | drop | 135 | 49.6 | +0.00 | -84.10 | -51.33 | +230.91 | 138 | 0 | 0 | $+928.00 | 23.7% | non-positive median return |
 | S412 (RubberBand_OTM3) | 3d | drop | 69 | 43.5 | -3.57 | -57.79 | -50.00 | +125.26 | 138 | 0 | 0 | $+156.00 | 17.4% | non-positive median return |
+| S397 (GapDown_ITM1) | 3d | drop | 74 | 50.0 | -4.61 | -65.34 | -53.63 | +112.91 | 138 | 2 | 2 | $+719.00 | 13.5% | non-positive median return |
 | S408 (RubberBand_ITM1) | 3d | drop | 67 | 43.3 | -6.25 | -81.48 | -59.63 | +573.13 | 135 | 0 | 0 | $+1,137.00 | 17.9% | manually paused — excluded from new entries & reflected P&L |
 | S210 (MA_Cross_8_21) | 3d ATM MA cross 8/21 | drop | 124 | 44.4 | -8.51 | -70.50 | -52.33 | +82.78 | 142 | 0 | 0 | $-13.00 | 15.3% | non-positive median return |
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 138 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |
@@ -118,8 +118,8 @@ _Generated 2026-12-16T10:37:42.016528_
 | S366 (RubberBand_21DTE) | 21d | drop | 21 | 42.9 | -49.12 | -56.92 | -53.45 | +94.34 | 134 | 0 | 0 | $-63.00 | 42.9% | manually paused — excluded from new entries & reflected P&L |
 | S217 (RSI_25_Bounce) | 3d ATM RSI<25 bounce | drop | 75 | 33.3 | -49.18 | -79.00 | -60.00 | +99.05 | 142 | 0 | 0 | $+158.00 | 40.0% | manually paused — excluded from new entries & reflected P&L |
 | S351 (GapDown_1DTE) | 1d | drop | 75 | 37.3 | -50.00 | -75.68 | -62.03 | +264.88 | 138 | 0 | 0 | $+414.00 | 17.3% | manually paused — excluded from new entries & reflected P&L |
+| S168 (GapDown ATM 5-DTE — P2B arm) | 5d ATM | drop | 57 | 35.1 | -50.00 | -75.00 | -54.84 | +169.84 | 148 | 2 | 3 | $-56.00 | 28.1% | non-positive median return |
 | S167 (GapDown long call 3 DTE 1-OTM — P2C) | 3d 1-OTM | drop | 48 | 35.4 | -50.00 | -72.77 | -57.87 | +151.58 | 148 | 1 | 1 | $+41.00 | 16.7% | non-positive median return |
-| S168 (GapDown ATM 5-DTE — P2B arm) | 5d ATM | drop | 56 | 35.7 | -50.42 | -75.00 | -54.97 | +173.12 | 148 | 2 | 2 | $-43.00 | 28.6% | non-positive median return |
 | S399 (GapDown_OTM1) | 3d | drop | 80 | 38.8 | -50.72 | -83.55 | -66.67 | +141.00 | 138 | 0 | 0 | $-170.00 | 20.0% | non-positive median return |
 | S354 (GapDown_5DTE) | 5d | drop | 66 | 36.4 | -51.96 | -84.87 | -75.26 | +135.12 | 138 | 0 | 0 | $+23.00 | 30.3% | manually paused — excluded from new entries & reflected P&L |
 | S216 (RSI_Oversold_Cross) | 3d ATM RSI x30 | drop | 70 | 20.0 | -51.97 | -82.35 | -70.00 | +66.98 | 142 | 0 | 0 | $-1,020.00 | 22.9% | manually paused — excluded from new entries & reflected P&L |
@@ -142,7 +142,7 @@ Experiment arms grouped for side-by-side decisions. INSUFFICIENT if any arm has 
 | S163 | 7d ATM | 59 | -49.02 | -75.25 | -60.00 | 2 | 1 |
 | S164 | 1d ATM | 66 | -48.48 | -83.34 | -51.20 | 1 | 0 |
 | S165 | 3d ATM | 258 | -35.29 | -63.31 | -53.47 | 3 | 2 |
-| S168 | 5d ATM | 56 | -50.42 | -75.00 | -54.97 | 2 | 2 |
+| S168 | 5d ATM | 57 | -50.00 | -75.00 | -54.84 | 2 | 3 |
 
 ### GapDown Strike comparison
 
@@ -232,7 +232,7 @@ _Pipeline evaluation as of 2026-12-16. Auto-kill thresholds: median<-25% at n>=1
 | S165 | GapDown long call 3 DT | 258 | -35.29% | 32% | INSUFFICIENT | 163 |
 | S166 | GapDown strong call | 30 | +52.19% | 53% | INSUFFICIENT | 148 |
 | S167 | GapDown long call 3 DT | 48 | -50.00% | 35% | INSUFFICIENT | 148 |
-| S168 | GapDown ATM 5-DTE — P2 | 56 | -50.42% | 36% | INSUFFICIENT | 148 |
+| S168 | GapDown ATM 5-DTE — P2 | 57 | -50.00% | 35% | INSUFFICIENT | 148 |
 | S169 | BB Squeeze Breakout ca | 0 | — | — | NEW | 0 |
 | S170 | Golden Pocket call 3 D | 0 | — | — | NEW | 0 |
 | S171 | VWAP Reclaim call 3 DT | 0 | — | — | NEW | 0 |
@@ -309,7 +309,7 @@ _Pipeline evaluation as of 2026-12-16. Auto-kill thresholds: median<-25% at n>=1
 | S394 | VolClimax_30DTE | 0 | — | — | NEW | 0 |
 | S395 | GapDown_ITM3 | 1 | -68.75% | 0% | WATCH | 63 |
 | S396 | GapDown_ITM2 | 21 | +52.38% | 52% | INSUFFICIENT | 132 |
-| S397 | GapDown_ITM1 | 73 | +19.15% | 51% | INSUFFICIENT | 138 |
+| S397 | GapDown_ITM1 | 74 | -4.61% | 50% | INSUFFICIENT | 138 |
 | S398 | GapDown_ATM | 65 | -18.42% | 48% | INSUFFICIENT | 138 |
 | S399 | GapDown_OTM1 | 80 | -50.72% | 39% | INSUFFICIENT | 138 |
 | S400 | Any_Green_Close | 6 | -50.00% | 17% | WATCH | 138 |
@@ -351,7 +351,6 @@ _Pipeline evaluation as of 2026-12-16. Auto-kill thresholds: median<-25% at n>=1
 | S403 | 91 | +49.12% | 57% | Tyler review |
 | S362 | 81 | +23.68% | 57% | Tyler review |
 | S218 | 109 | +22.22% | 50% | Tyler review |
-| S397 | 73 | +19.15% | 51% | Tyler review |
 
 ## Notes
 

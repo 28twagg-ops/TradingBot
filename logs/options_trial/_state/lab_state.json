@@ -102,26 +102,6 @@
       "entry_order_id": "4e61b2fd-306d-4e0b-a5bb-a570deac79e7"
     },
     {
-      "lot_id": "8a5960e79c9b",
-      "bucket_id": 48,
-      "profile_name": "lab0048_s397_w2_1005_1045_r1",
-      "strategy_id": "S397",
-      "occ_symbol": "COIN261218C00096000",
-      "underlying": "COIN",
-      "qty": 1,
-      "entry_cost": 40.0,
-      "entry_price": 0.4,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-16T15:08:10.256707+00:00",
-      "entry_order_id": "1ceaacae-33c1-4e05-81ba-d9c688b97268"
-    },
-    {
       "lot_id": "c6ae3c3d0356",
       "bucket_id": 13,
       "profile_name": "lab0013_s352_w2_1005_1045_r1",
@@ -182,26 +162,6 @@
       "entry_order_id": "d9ba2b2f-6a08-4b6a-871b-d9c02f90fe49"
     },
     {
-      "lot_id": "d064ada729f1",
-      "bucket_id": 64,
-      "profile_name": "lab0064_s168_w2_1005_1045_r1",
-      "strategy_id": "S168",
-      "occ_symbol": "DIS261224C00133000",
-      "underlying": "DIS",
-      "qty": 1,
-      "entry_cost": 26.0,
-      "entry_price": 0.26,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-16T15:18:28.017813+00:00",
-      "entry_order_id": "22e21cd4-79e2-48df-b594-5e1d8a91b181"
-    },
-    {
       "lot_id": "40579b65b041",
       "bucket_id": 15,
       "profile_name": "lab0015_s357_w2_1005_1045_r1",
@@ -254,6 +214,22 @@
       "buy_offset": -0.01,
       "take_profit": 0.75,
       "stop_loss": -0.75
+    },
+    {
+      "order_id": "ea484ee4-05eb-4652-8732-2f0ca1244ed2",
+      "bucket_id": 12,
+      "strategy_id": "S350",
+      "occ_symbol": "MSTR261218C00057000",
+      "underlying": "MSTR",
+      "qty": 1,
+      "limit": 0.52,
+      "profile_name": "lab0012_s350_w2_1005_1045_r1",
+      "submitted": "2026-12-16",
+      "detail": "gap -2.8%",
+      "spread_frac": 0.05825242718446607,
+      "buy_offset": -0.01,
+      "take_profit": 0.75,
+      "stop_loss": -0.75
     }
   ],
   "pending_exits": [
@@ -266,16 +242,6 @@
       "qty": 1,
       "reason": "stop_loss (-58.3%)",
       "submitted": "2026-12-16T10:17:35"
-    },
-    {
-      "order_id": "e471b304-9283-49ac-8c50-e8b05e5877fd",
-      "lot_id": "d064ada729f1",
-      "bucket_id": 64,
-      "strategy_id": "S168",
-      "occ_symbol": "DIS261224C00133000",
-      "qty": 1,
-      "reason": "stop_loss (-69.2%)",
-      "submitted": "2026-12-16T10:32:31"
     }
   ],
   "bucket_open_premium": {
@@ -284,11 +250,9 @@
     "b66": 18.0,
     "b49": 62.0,
     "b61": 46.0,
-    "b48": 40.0,
     "b13": 19.0,
     "b65": 12.0,
     "b19": 35.0,
-    "b64": 26.0,
     "b15": 10.0
   },
   "session_date": "2026-12-16",
@@ -309,7 +273,8 @@
     "17|S361|2026-12-16",
     "13|S352|2026-12-16",
     "64|S168|2026-12-16",
-    "15|S357|2026-12-16"
+    "15|S357|2026-12-16",
+    "12|S350|2026-12-16"
   ],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
@@ -732,9 +697,11 @@
     "c70a1565-69fc-4722-a85c-49a1c6c3b809",
     "102d5568-9302-4595-9a77-9e1d3afb88c9",
     "4a2dfc88-9b6a-4a31-bf97-c563c28e170c",
-    "260671bf-3601-4ad3-8eaf-ae821d0f0bf0"
+    "260671bf-3601-4ad3-8eaf-ae821d0f0bf0",
+    "e471b304-9283-49ac-8c50-e8b05e5877fd",
+    "944dff2a-16e2-4c98-9e73-82e5318aa9e4"
   ],
-  "submitted_today": 17,
+  "submitted_today": 18,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-16"
 }
