@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-16
 
-_Generated 2026-12-16T09:47:30.674289_
+_Generated 2026-12-16T09:52:53.040668_
 
 ## Summary
 
@@ -99,10 +99,10 @@ _Generated 2026-12-16T09:47:30.674289_
 | S361 (RubberBand_2DTE) | 2d | drop | 89 | 41.6 | -30.43 | -69.03 | -53.52 | +194.67 | 138 | 2 | 2 | $-67.00 | 16.9% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 163 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
 | S165 (GapDown long call 3 DTE) | 3d ATM | drop | 258 | 32.2 | -35.29 | -63.31 | -53.47 | +93.72 | 163 | 2 | 2 | $-1,275.78 | 25.6% | non-positive median return |
-| S406 (RubberBand_ITM3) | 3d | drop | 227 | 45.8 | -35.62 | -59.36 | -48.00 | +146.15 | 138 | 5 | 6 | $+2,826.00 | 11.9% | non-positive median return |
+| S406 (RubberBand_ITM3) | 3d | drop | 227 | 45.8 | -35.62 | -59.36 | -48.00 | +146.15 | 138 | 6 | 6 | $+2,826.00 | 11.9% | non-positive median return |
 | S355 (GapDown_7DTE) | 7d | drop | 71 | 45.1 | -37.50 | -77.08 | -63.70 | +138.64 | 138 | 0 | 0 | $+367.00 | 38.0% | manually paused — excluded from new entries & reflected P&L |
 | S411 (RubberBand_OTM2) | 3d | drop | 66 | 47.0 | -38.16 | -59.11 | -52.28 | +60.61 | 135 | 0 | 0 | $-278.00 | 15.2% | non-positive median return |
-| S404 (GapDown_OTM2) | 3d | drop | 142 | 42.3 | -39.39 | -62.35 | -50.00 | +86.83 | 138 | 1 | 2 | $+360.00 | 9.9% | non-positive median return |
+| S404 (GapDown_OTM2) | 3d | drop | 142 | 42.3 | -39.39 | -62.35 | -50.00 | +86.83 | 138 | 2 | 2 | $+360.00 | 9.9% | non-positive median return |
 | S430 (DayTrader_ORB) | 3d | drop | 27 | 22.2 | -39.39 | -44.65 | -40.78 | +53.49 | 61 | 0 | 0 | $-241.00 | 18.5% | non-positive median return |
 | S405 (GapDown_OTM3) | 3d | drop | 56 | 33.9 | -42.86 | -83.93 | -65.20 | +103.47 | 138 | 0 | 0 | $-118.00 | 26.8% | manually paused — excluded from new entries & reflected P&L |
 | S211 (MA_Cross_21_50) | 3d ATM MA cross 21/50 | drop | 56 | 23.2 | -43.65 | -86.66 | -54.73 | +95.51 | 142 | 0 | 0 | $-401.00 | 26.8% | manually paused — excluded from new entries & reflected P&L |

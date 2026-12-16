@@ -1,39 +1,48 @@
 {
   "version": 5,
-  "lots": [],
-  "pending_orders": [
+  "lots": [
     {
-      "order_id": "13709426-708e-4825-b8b9-268b26dbabc5",
+      "lot_id": "57e3c030e8a7",
       "bucket_id": 90,
-      "strategy_id": "S404",
-      "occ_symbol": "MSTR261218C00060000",
-      "underlying": "MSTR",
-      "qty": 1,
-      "limit": 0.49,
       "profile_name": "live_1to1",
-      "submitted": "2026-12-16",
-      "detail": "gap -2.8%",
-      "spread_frac": 0.02020202020202022,
-      "buy_offset": -0.01,
-      "take_profit": 0.5,
-      "stop_loss": -0.4
-    },
-    {
-      "order_id": "ea5e3483-dd2c-4a3c-9bda-9002ef4ad3d4",
-      "bucket_id": 90,
       "strategy_id": "S406",
       "occ_symbol": "COIN261218C00095000",
       "underlying": "COIN",
       "qty": 1,
-      "limit": 0.57,
-      "profile_name": "live_1to1",
-      "submitted": "2026-12-16",
-      "detail": "RB gap -2.6% reclaim",
-      "spread_frac": 0.20952380952380953,
-      "buy_offset": -0.01,
+      "entry_cost": 56.99999999999999,
+      "entry_price": 0.57,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
       "take_profit": 0.5,
-      "stop_loss": -0.4
+      "stop_loss": -0.4,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-16T14:52:03.921796+00:00",
+      "entry_order_id": "ea5e3483-dd2c-4a3c-9bda-9002ef4ad3d4"
     },
+    {
+      "lot_id": "f89cf7e32096",
+      "bucket_id": 90,
+      "profile_name": "live_1to1",
+      "strategy_id": "S404",
+      "occ_symbol": "MSTR261218C00060000",
+      "underlying": "MSTR",
+      "qty": 1,
+      "entry_cost": 49.0,
+      "entry_price": 0.49,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.4,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-16T14:52:03.927453+00:00",
+      "entry_order_id": "13709426-708e-4825-b8b9-268b26dbabc5"
+    }
+  ],
+  "pending_orders": [
     {
       "order_id": "bd24bc17-4abe-4b40-94ee-08130c374d89",
       "bucket_id": 91,
@@ -52,7 +61,9 @@
     }
   ],
   "pending_exits": [],
-  "bucket_open_premium": {},
+  "bucket_open_premium": {
+    "b90": 106.0
+  },
   "session_date": "2026-12-16",
   "entries_locked": [
     "90|S404|2026-12-16",
@@ -461,7 +472,9 @@
     "e94f8e47-c0b0-4052-bb86-8ccca51a645a",
     "f6babe69-944f-4a2c-bcc9-0101606a2e64",
     "32ab846d-898c-4218-8916-7d7554438eac",
-    "78e04fb2-23f2-4806-a4b7-ee5e1dac80ca"
+    "78e04fb2-23f2-4806-a4b7-ee5e1dac80ca",
+    "ea5e3483-dd2c-4a3c-9bda-9002ef4ad3d4",
+    "13709426-708e-4825-b8b9-268b26dbabc5"
   ],
   "submitted_today": 3,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
