@@ -182,40 +182,7 @@
       "entry_order_id": "bd24bc17-4abe-4b40-94ee-08130c374d89"
     }
   ],
-  "pending_orders": [
-    {
-      "order_id": "c2361543-061a-4006-8756-3fa8d7fef92f",
-      "bucket_id": 53,
-      "strategy_id": "S411",
-      "occ_symbol": "TTD261218C00013500",
-      "underlying": "TTD",
-      "qty": 1,
-      "limit": 0.74,
-      "profile_name": "lab0053_s411_w2_1005_1045_r1",
-      "submitted": "2026-12-16",
-      "detail": "RB gap -3.8% reclaim",
-      "spread_frac": 0.20588235294117652,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
-    },
-    {
-      "order_id": "ea484ee4-05eb-4652-8732-2f0ca1244ed2",
-      "bucket_id": 12,
-      "strategy_id": "S350",
-      "occ_symbol": "MSTR261218C00057000",
-      "underlying": "MSTR",
-      "qty": 1,
-      "limit": 0.52,
-      "profile_name": "lab0012_s350_w2_1005_1045_r1",
-      "submitted": "2026-12-16",
-      "detail": "gap -2.8%",
-      "spread_frac": 0.05825242718446607,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
-    }
-  ],
+  "pending_orders": [],
   "pending_exits": [],
   "bucket_open_premium": {
     "b14": 6.0,
