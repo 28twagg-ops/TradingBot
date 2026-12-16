@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T06:02:10.514919+00:00",
+  "timestamp": "2026-12-16T17:18:45.540366+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -21,11 +21,11 @@
       "missing_quotes": []
     },
     "S03": {
-      "action": "SELL ETH-USD",
-      "generation_index": 1,
-      "cash": 26.72869168,
-      "equity": 92.5653,
-      "ledger_events": 21,
+      "action": "BUY SPY",
+      "generation_index": 2,
+      "cash": 60.35670211,
+      "equity": 99.9604,
+      "ledger_events": 1,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -39,11 +39,11 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "HOLD",
+      "action": "SELL AAPL",
       "generation_index": 1,
-      "cash": 73.07005371,
-      "equity": 95.0147,
-      "ledger_events": 19,
+      "cash": 94.77061507,
+      "equity": 94.7706,
+      "ledger_events": 20,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -57,11 +57,11 @@
       "missing_quotes": []
     },
     "S07": {
-      "action": "BUY ETH-USD",
+      "action": "SELL AAPL",
       "generation_index": 2,
-      "cash": 44.83196266,
-      "equity": 96.4396,
-      "ledger_events": 12,
+      "cash": 66.75737008,
+      "equity": 94.1587,
+      "ledger_events": 13,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -75,11 +75,11 @@
       "missing_quotes": []
     },
     "S09": {
-      "action": "BUY ETH-USD",
+      "action": "SELL ETH-USD",
       "generation_index": 2,
-      "cash": 58.86660332,
-      "equity": 97.5175,
-      "ledger_events": 11,
+      "cash": 94.77436736,
+      "equity": 94.7744,
+      "ledger_events": 12,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },

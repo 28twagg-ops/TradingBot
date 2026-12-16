@@ -8310,6 +8310,44 @@
         "rule_expressible_as_candidate": true,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-16T17:21Z",
+        "id": "56cdf8e270b50d",
+        "topic": "BTC-USD hourly mean reversion after extreme negative return",
+        "hypothesis": "Hourly BTC-USD returns below -5% are followed by a mean reversion within the next 10 hours more than 50% of the time.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "For each hour where BTC-USD return < -5%, check if the cumulative return over the next 10 hours exceeds +5%. If less than 50% of such events satisfy this, falsify hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly return distribution large negative events trend persistence",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly return distribution large negative events reversion",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -8396,6 +8434,81 @@
         },
         "source_leads": [],
         "next_search_query": "ETH hourly mean reversion 48 hour lag statistical test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2026-12-16T17:20Z",
+        "id": "7596ab2c97b621",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly ETH-USD price reverts to its 24\u2011hour lagged mean with a threshold of 5% over a 48\u2011hour lookback.",
+        "candidate": {
+          "family": "reversion",
+          "lookback": 48,
+          "threshold": 0.05
+        },
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 50,
+            "end": 499,
+            "returns_pct": -2.377,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -19.176,
+            "excess_vs_buy_hold_pct": 16.799,
+            "drawdown_pct": -9.918,
+            "entries": 5,
+            "closed_exits": 5
+          },
+          "retrospective_validation": {
+            "start": 499,
+            "end": 713,
+            "returns_pct": -0.823,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -10.454,
+            "excess_vs_buy_hold_pct": 9.631,
+            "drawdown_pct": -2.399,
+            "entries": 2,
+            "closed_exits": 1
+          },
+          "cost_stress": {
+            "start": 499,
+            "end": 713,
+            "returns_pct": -1.814,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -10.902,
+            "excess_vs_buy_hold_pct": 9.089,
+            "drawdown_pct": -2.478,
+            "entries": 2,
+            "closed_exits": 1
+          },
+          "sample_first": "2026-11-17T00:00:00Z",
+          "sample_last": "2026-12-16T16:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD_INVALID_MODEL_DECISION",
+        "validation_issue": "INVALID_PAPER_DECISION",
+        "falsification_test": "Apply the 48\u2011hour lookback reversion rule to 2026\u201112\u201101 to 2026\u201112\u201115 hourly close data and compare PnL to a random\u2011walk null; reject if PnL < 0.5\u00d7 benchmark excess.",
+        "source_search": {
+          "query": "ETH hourly mean reversion 48 hour lag statistical test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH hourly mean reversion 24 hour lag statistical significance",
         "preferred_sources": [
           "web"
         ],
@@ -14849,6 +14962,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-16T17:18Z",
+        "id": "182f7cea40c72a",
+        "topic": "gap_down_quality",
+        "hypothesis": "After a >2% hourly gap\u2011down in BTC\u2011USD, the following hour\u2019s return is positive in >70% of cases.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Count all hourly gap\u2011down events >2% and compute the proportion where the next hour\u2019s return is >0%. If this proportion <70%, reject the hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly gap\u2011down >2% events list",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly gap\u2011down >2% events list",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ],
     "ai_seen": {
@@ -14860,1704 +15011,18 @@
     "cash": 100.0,
     "positions": {},
     "seen": {},
-    "generation_index": 1,
+    "generation_index": 2,
     "previous_generation_context": {
-      "previous_generation": "S05a",
-      "previous_equity": 88.549,
-      "review_reason": "ROTATE_PERSISTENT_PAPER_LOSS",
+      "previous_generation": "S05b",
+      "previous_equity": 94.7706,
+      "review_reason": "ROTATE_EARLY_SEVERE_PAPER_LOSS",
       "warning": "Prior paper performance is not forward proof.",
       "topics": [
-        "BTC-USD hourly trend persistence",
-        "BTC-USD hourly trend persistence",
-        "BTC-USD hourly trend persistence"
+        "BTC-USD hourly opening range breakout persistence",
+        "BTC-USD hourly opening range breakout persistence",
+        "BTC-USD hourly opening range breakout persistence"
       ]
-    },
-    "groq_experiments": [
-      {
-        "cycle": "2026-11-30T08:19Z",
-        "id": "e931b0419b2ca2",
-        "topic": "BTC-USD hourly trend persistence",
-        "hypothesis": "Hourly price series of BTC-USD exhibits a statistically significant mean\u2011reverting tendency around the 24\u2011hour moving average, such that deviations exceeding 0.08 of the average return are more likely to revert within the next 24 hours than to contin",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "Compare observed reversal rate of >0.08 deviations to a 50/50 random walk baseline; reject if reversal rate <55% over 1000\u2011hour sample.",
-        "source_search": {
-          "query": "opening_range_breakout",
-          "attempted": [
-            "web",
-            "github",
-            "reddit"
-          ],
-          "matches": 8
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly mean reversion study",
-        "preferred_sources": [
-          "web",
-          "academic"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 0
-      },
-      {
-        "cycle": "2026-11-30T14:24Z",
-        "id": "af1c7dd3ad0ef6",
-        "topic": "BTC-USD hourly mean reversion",
-        "hypothesis": "Hourly BTC price reverts to its recent mean after a 20\u2011hour spike exceeding 5% of the mean.",
-        "candidate": {
-          "family": "reversion",
-          "lookback": 20,
-          "threshold": 0.05
-        },
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "HISTORICAL_PROXY_ONLY",
-          "research": {
-            "start": 22,
-            "end": 496,
-            "returns_pct": -0.147,
-            "drawdown_pct": -3.661,
-            "entries": 4
-          },
-          "retrospective_validation": {
-            "start": 496,
-            "end": 710,
-            "returns_pct": 0.0,
-            "drawdown_pct": 0.0,
-            "entries": 0
-          },
-          "note": "Next-hour-close proxy, 25bp each side; repeated searches overfit the shared history."
-        },
-        "paper_action": "HOLD",
-        "validation_issue": null,
-        "falsification_test": "Compare 20\u2011hour mean reversion rule against historical hourly BTC\u2011USD data; reject if cumulative return <0% or profit factor <1.0",
-        "source_search": {
-          "query": "BTC-USD hourly mean reversion study",
-          "attempted": [
-            "web",
-            "academic"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly mean reversion study",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": true,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 0
-      },
-      {
-        "cycle": "2026-11-30T22:30Z",
-        "id": "a374c924524492",
-        "topic": "BTC-USD hourly mean reversion",
-        "hypothesis": "Hourly BTC-USD returns exhibit a statistically significant mean\u2011reverting pattern when the price deviates more than 0.05 from its 20\u2011hour moving average.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "Compare the distribution of hourly returns to a normal distribution; reject if the mean of returns conditioned on a >0.05 deviation from the 20\u2011hour MA is not statistically different from zero.",
-        "source_search": {
-          "query": "BTC-USD hourly mean reversion study",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly mean reversion statistical test",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 0
-      },
-      {
-        "cycle": "2026-12-01T11:46Z",
-        "id": "658393a2d6160e",
-        "topic": "BTC-USD hourly mean reversion after breakout",
-        "hypothesis": "BTC-USD hourly price reverts toward its 24\u2011hour mean after a breakout above the 2\u2011sigma upper band of the same 24\u2011hour window",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
-        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-        "falsification_test": "compare post\u2011breakout returns to a random\u2011walk benchmark",
-        "source_search": {
-          "query": "BTC-USD hourly mean reversion statistical test",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout mean reversion hypothesis literature",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 0
-      },
-      {
-        "cycle": "2026-12-01T19:47Z",
-        "id": "40bc299de7c095",
-        "topic": "BTC-USD hourly breakout mean reversion",
-        "hypothesis": "A 5\u2011hour breakout above the 5\u2011hour high followed by a mean\u2011reversion within 3 hours yields excess returns.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
-        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-        "falsification_test": "If after a breakout the price fails to revert to the 5\u2011hour mean within 3 hours, the hypothesis is falsified.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout mean reversion hypothesis literature",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout mean reversion statistical evidence",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 0
-      },
-      {
-        "cycle": "2026-12-01T21:56Z",
-        "id": "15acb5b7a95c6d",
-        "topic": "BTC-USD hourly breakout mean reversion",
-        "hypothesis": "A 5\u2011hour breakout above the 5\u2011hour high by >1% predicts a mean\u2011reversion within the next 10 hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
-        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-        "falsification_test": "If >70% of breakouts fail to revert within 10 hours, hypothesis is falsified",
-        "source_search": {
-          "query": "BTC-USD hourly breakout mean reversion statistical evidence",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout mean reversion statistical evidence",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 0
-      },
-      {
-        "cycle": "2026-12-02T10:49Z",
-        "id": "5d8192344e7a9a",
-        "topic": "BTC-USD hourly breakout mean reversion",
-        "hypothesis": "Hourly breakouts of BTC-USD are followed by a statistically significant mean reversion that is eroded by transaction costs and false signals, rendering the edge non\u2011profitable.",
-        "candidate": {
-          "family": "breakout",
-          "lookback": 20,
-          "threshold": 0.05
-        },
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "HISTORICAL_PROXY_ONLY",
-          "research": {
-            "start": 22,
-            "end": 494,
-            "returns_pct": 0.0,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -17.932,
-            "excess_vs_buy_hold_pct": 17.932,
-            "drawdown_pct": 0.0,
-            "entries": 0,
-            "closed_exits": 0
-          },
-          "retrospective_validation": {
-            "start": 494,
-            "end": 706,
-            "returns_pct": 0.0,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -5.544,
-            "excess_vs_buy_hold_pct": 5.544,
-            "drawdown_pct": 0.0,
-            "entries": 0,
-            "closed_exits": 0
-          },
-          "cost_stress": {
-            "start": 494,
-            "end": 706,
-            "returns_pct": 0.0,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -6.017,
-            "excess_vs_buy_hold_pct": 6.017,
-            "drawdown_pct": 0.0,
-            "entries": 0,
-            "closed_exits": 0
-          },
-          "sample_first": "2026-11-03T00:00:00Z",
-          "sample_last": "2026-12-02T09:00:00Z",
-          "benchmark_gate_pass": false,
-          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
-        },
-        "paper_action": "HOLD_INVALID_MODEL_DECISION",
-        "validation_issue": "INVALID_PAPER_DECISION",
-        "falsification_test": "If the strategy\u2019s net PnL falls below the risk\u2011free rate after applying realistic 0.1% commission per trade and a 0.05% slippage buffer, the hypothesis is falsified.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout mean reversion statistical evidence",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout mean reversion cost impact false signals",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": true,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 0
-      },
-      {
-        "cycle": "2026-12-03T13:21Z",
-        "id": "ae007772dfa6f3",
-        "topic": "BTC-USD hourly breakout persistence",
-        "hypothesis": "A price breakout above the 20\u2011hour high by at least 0.05% of the high is followed by an upward trend lasting at least 4 consecutive hours",
-        "candidate": {
-          "family": "breakout",
-          "lookback": 20,
-          "threshold": 0.0005
-        },
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "HISTORICAL_PROXY_ONLY",
-          "research": {
-            "start": 22,
-            "end": 496,
-            "returns_pct": -9.747,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -26.208,
-            "excess_vs_buy_hold_pct": 16.46,
-            "drawdown_pct": -9.747,
-            "entries": 14,
-            "closed_exits": 14
-          },
-          "retrospective_validation": {
-            "start": 496,
-            "end": 709,
-            "returns_pct": -3.051,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -15.01,
-            "excess_vs_buy_hold_pct": 11.96,
-            "drawdown_pct": -3.303,
-            "entries": 9,
-            "closed_exits": 9
-          },
-          "cost_stress": {
-            "start": 496,
-            "end": 709,
-            "returns_pct": -7.332,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -15.436,
-            "excess_vs_buy_hold_pct": 8.103,
-            "drawdown_pct": -7.342,
-            "entries": 9,
-            "closed_exits": 9
-          },
-          "sample_first": "2026-11-04T00:00:00Z",
-          "sample_last": "2026-12-03T12:00:00Z",
-          "benchmark_gate_pass": false,
-          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
-        },
-        "paper_action": "HOLD",
-        "validation_issue": null,
-        "falsification_test": "For each hour, compute the 20\u2011hour high. If the close exceeds that high by \u22650.05%, count the next 4 hours. If any of those 4 hours close lower than the breakout hour, the hypothesis fails. Compute the proportion of failures; if >50% the hypothesis is falsified.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout mean reversion cost impact false signals",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout persistence false signal rate",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": true,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-04T08:35Z",
-        "id": "e0756f7ba93340",
-        "topic": "BTC-USD hourly breakout persistence",
-        "hypothesis": "A BTC\u2011USD hourly breakout above the 20\u2011hour high by at least 0.1% is followed by a trend that stays above that breakout level for at least 4 consecutive hours.",
-        "candidate": {
-          "family": "breakout",
-          "lookback": 20,
-          "threshold": 0.001
-        },
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "HISTORICAL_PROXY_ONLY",
-          "research": {
-            "start": 22,
-            "end": 492,
-            "returns_pct": -8.488,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -23.309,
-            "excess_vs_buy_hold_pct": 14.82,
-            "drawdown_pct": -8.488,
-            "entries": 12,
-            "closed_exits": 12
-          },
-          "retrospective_validation": {
-            "start": 492,
-            "end": 704,
-            "returns_pct": -3.725,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -13.351,
-            "excess_vs_buy_hold_pct": 9.626,
-            "drawdown_pct": -3.98,
-            "entries": 11,
-            "closed_exits": 11
-          },
-          "cost_stress": {
-            "start": 492,
-            "end": 704,
-            "returns_pct": -8.896,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -13.784,
-            "excess_vs_buy_hold_pct": 4.888,
-            "drawdown_pct": -8.909,
-            "entries": 11,
-            "closed_exits": 11
-          },
-          "sample_first": "2026-11-05T00:00:00Z",
-          "sample_last": "2026-12-04T07:00:00Z",
-          "benchmark_gate_pass": false,
-          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
-        },
-        "paper_action": "HOLD_INVALID_MODEL_DECISION",
-        "validation_issue": "INVALID_PAPER_DECISION",
-        "falsification_test": "Count all hourly breakouts over the 20\u2011hour high by \u22650.1% and record how many fail to stay above that level for \u22654 hours. If >30% fail, reject the hypothesis.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout persistence false signal rate",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout persistence false signal rate 0.1%",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": true,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-04T16:24Z",
-        "id": "736d81bad2452f",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "A BTC\u2011USD hourly opening\u2011range breakout above the 20\u2011hour high by at least 0.05% is followed by a persistent upward trend of at least 4 consecutive hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each 24\u2011hour period, identify hours where the close exceeds the 20\u2011hour high by \u22650.05%. Count the number of subsequent hours the price stays above that high. If <4 hours in >30% of cases, hypothesis is falsified.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout persistence false signal rate 0.1%",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout persistence false signal rate 0.1%",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-04T19:09Z",
-        "id": "49a0c557c54d30",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "A BTC\u2011USD hourly opening\u2011range breakout above the 20\u2011hour high with a 0.05% deviation is followed by a persistent upward trend lasting at least 4 hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "Compute the hourly false\u2011signal rate for the breakout rule over the last 12 months and confirm it is below 10%.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout persistence false signal rate 0.1%",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly opening range breakout false signal rate",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-05T02:33Z",
-        "id": "1c3e0f8a57f153",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "A BTC-USD hourly opening range breakout above the 20\u2011hour high with a 0.05% deviation from that high is followed by a persistent upward trend lasting at least 4 hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the out\u2011of\u2011sample period, check if the price exceeds the 20\u2011hour high by \u22650.05% and then verify that the price stays above the breakout level for \u22654 consecutive hours. If any instance fails, falsify the hypothesis.",
-        "source_search": {
-          "query": "BTC-USD hourly opening range breakout false signal rate",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly opening range breakout false signal rate",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-05T12:37Z",
-        "id": "b7e6a0b3c04c18",
-        "topic": "BTC-USD hourly opening range breakout false signal rate",
-        "hypothesis": "A BTC-USD hourly opening range breakout above the 20\u2011hour high with a 0.05% deviation is followed by a persistent upward trend lasting at least 4 hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the out\u2011of\u2011sample period, check if the hourly close exceeds the 20\u2011hour high by \u22650.05% and whether the next 4 hourly closes are all higher than the breakout close. If any instance fails, falsify the hypothesis.",
-        "source_search": {
-          "query": "BTC-USD hourly opening range breakout false signal rate",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly opening range breakout false signal rate",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-05T17:58Z",
-        "id": "b7e6a0b3c04c18",
-        "topic": "BTC-USD hourly opening range breakout false signal rate",
-        "hypothesis": "A BTC-USD hourly opening range breakout above the 20\u2011hour high with a 0.05% deviation is followed by a persistent upward trend lasting at least 4 hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the out\u2011of\u2011sample period, check if the price exceeds the 20\u2011hour high by 0.05% and then remains above that high for \u22654 consecutive hours. Count false positives and compute false signal rate.",
-        "source_search": {
-          "query": "BTC-USD hourly opening range breakout false signal rate",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly opening range breakout false signal rate",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-06T07:28Z",
-        "id": "599dc4819a377a",
-        "topic": "BTC-USD hourly opening range breakout false signal rate",
-        "hypothesis": "A BTC\u2011USD hourly opening range breakout above the 20\u2011hour high with a 0.05% deviation from that high is followed by a persistent upward trend lasting at least 4 hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the dataset, check if the close exceeds the 20\u2011hour high by 0.05% and then verify a 4\u2011hour upward trend. However, without open/high data this test cannot be performed.",
-        "source_search": {
-          "query": "BTC-USD hourly opening range breakout false signal rate",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly opening range breakout false signal rate",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-06T13:33Z",
-        "id": "fda1881eb25036",
-        "topic": "BTC-USD hourly trend persistence after breakout",
-        "hypothesis": "A BTC\u2011USD hourly breakout above the 20\u2011hour high with a 0.10% deviation is followed by at least 3 consecutive hours of upward trend.",
-        "candidate": {
-          "family": "trend",
-          "lookback": 20,
-          "threshold": 0.001
-        },
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "HISTORICAL_PROXY_ONLY",
-          "research": {
-            "start": 22,
-            "end": 496,
-            "returns_pct": -20.724,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -21.12,
-            "excess_vs_buy_hold_pct": 0.396,
-            "drawdown_pct": -21.771,
-            "entries": 25,
-            "closed_exits": 25
-          },
-          "retrospective_validation": {
-            "start": 496,
-            "end": 709,
-            "returns_pct": -0.767,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -22.819,
-            "excess_vs_buy_hold_pct": 22.052,
-            "drawdown_pct": -6.649,
-            "entries": 7,
-            "closed_exits": 6
-          },
-          "cost_stress": {
-            "start": 496,
-            "end": 709,
-            "returns_pct": -4.193,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -23.205,
-            "excess_vs_buy_hold_pct": 19.012,
-            "drawdown_pct": -9.645,
-            "entries": 7,
-            "closed_exits": 6
-          },
-          "sample_first": "2026-11-07T00:00:00Z",
-          "sample_last": "2026-12-06T12:00:00Z",
-          "benchmark_gate_pass": false,
-          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
-        },
-        "paper_action": "HOLD",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the dataset from 2026\u201112\u201101T00:00:00Z to 2026\u201112\u201105T14:00:00Z, check if the close exceeds the 20\u2011hour high by \u22650.10%. If so, verify that the next 3 hourly closes are all higher than the breakout close. Count failures.",
-        "source_search": {
-          "query": "BTC-USD hourly opening range breakout false signal rate",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout false signal rate 0.10%",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": true,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-06T21:57Z",
-        "id": "e1fa9636e156e7",
-        "topic": "BTC-USD hourly breakout false signal rate",
-        "hypothesis": "A BTC-USD hourly breakout that exceeds the 20\u2011hour high by at least 0.10% is followed by a sustained upward trend of at least 3 consecutive hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
-        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-        "falsification_test": "For each hour in the out\u2011of\u2011sample period, check if the close > 20\u2011hour high *1.001 and then verify that the next 3 hourly closes are all higher than the breakout close. Count the proportion of such events. If the proportion is <5%, the hypothesis is falsified.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout false signal rate 0.10%",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout false signal rate 0.10%",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-07T03:36Z",
-        "id": "07b85395b048aa",
-        "topic": "BTC-USD hourly trend persistence after breakout",
-        "hypothesis": "A BTC\u2011USD hourly breakout above the 20\u2011hour high that exceeds the high by at least 0.05% is followed by a trend that persists for at least 4 consecutive hours, with each subsequent hour closing above the previous hour\u2019s close.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the dataset, identify a breakout above the 20\u2011hour high by \u22650.05%. Then check the next 4 consecutive hourly closes; if any of those closes is not higher than the previous close, the breakout is considered a false persistence. Count the proportion of such false persistences to estima",
-        "source_search": {
-          "query": "BTC-USD hourly breakout false signal rate 0.10%",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout false signal rate 0.05%",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-07T14:12Z",
-        "id": "3ba0e705012328",
-        "topic": "BTC-USD hourly breakout false signal rate",
-        "hypothesis": "An hourly breakout above the 20\u2011hour high by 0.05% is followed by an upward trend lasting at least 4 hours.",
-        "candidate": {
-          "family": "breakout",
-          "lookback": 20,
-          "threshold": 0.0005
-        },
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "HISTORICAL_PROXY_ONLY",
-          "research": {
-            "start": 22,
-            "end": 496,
-            "returns_pct": -10.003,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -20.844,
-            "excess_vs_buy_hold_pct": 10.841,
-            "drawdown_pct": -10.003,
-            "entries": 16,
-            "closed_exits": 16
-          },
-          "retrospective_validation": {
-            "start": 496,
-            "end": 710,
-            "returns_pct": -2.794,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -21.886,
-            "excess_vs_buy_hold_pct": 19.091,
-            "drawdown_pct": -4.898,
-            "entries": 10,
-            "closed_exits": 10
-          },
-          "cost_stress": {
-            "start": 496,
-            "end": 710,
-            "returns_pct": -7.552,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -22.277,
-            "excess_vs_buy_hold_pct": 14.724,
-            "drawdown_pct": -7.704,
-            "entries": 10,
-            "closed_exits": 10
-          },
-          "sample_first": "2026-11-08T00:00:00Z",
-          "sample_last": "2026-12-07T13:00:00Z",
-          "benchmark_gate_pass": false,
-          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
-        },
-        "paper_action": "HOLD",
-        "validation_issue": null,
-        "falsification_test": "Count the number of hourly breakouts that do not produce a 4\u2011hour upward trend and compute the false\u2011signal rate; if >5% the hypothesis is rejected.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout false signal rate 0.05%",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout false signal rate 0.05%",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": true,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-07T21:53Z",
-        "id": "1c3e0f8a57f153",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "A BTC-USD hourly opening range breakout above the 20\u2011hour high with a 0.05% deviation from that high is followed by a persistent upward trend lasting at least 4 hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the dataset, check if price > 20\u2011hour high *1.0005; if true, verify that the next 4 hourly closes are all higher than the breakout price. Count failures to estimate false\u2011signal rate.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout false signal rate 0.05%",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout false signal rate 0.05%",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-08T07:41Z",
-        "id": "9c1d2c578d55bb",
-        "topic": "BTC-USD hourly breakout persistence",
-        "hypothesis": "A BTC\u2011USD hourly breakout above the 20\u2011hour high with a 0.1% deviation triggers a trend that persists for at least 3 consecutive hours.",
-        "candidate": {
-          "family": "trend",
-          "lookback": 20,
-          "threshold": 0.001
-        },
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "HISTORICAL_PROXY_ONLY",
-          "research": {
-            "start": 22,
-            "end": 492,
-            "returns_pct": -20.171,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -21.951,
-            "excess_vs_buy_hold_pct": 1.781,
-            "drawdown_pct": -20.171,
-            "entries": 23,
-            "closed_exits": 23
-          },
-          "retrospective_validation": {
-            "start": 492,
-            "end": 703,
-            "returns_pct": -0.799,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -20.601,
-            "excess_vs_buy_hold_pct": 19.801,
-            "drawdown_pct": -6.311,
-            "entries": 8,
-            "closed_exits": 7
-          },
-          "cost_stress": {
-            "start": 492,
-            "end": 703,
-            "returns_pct": -4.703,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -20.998,
-            "excess_vs_buy_hold_pct": 16.295,
-            "drawdown_pct": -8.201,
-            "entries": 8,
-            "closed_exits": 7
-          },
-          "sample_first": "2026-11-09T00:00:00Z",
-          "sample_last": "2026-12-08T06:00:00Z",
-          "benchmark_gate_pass": false,
-          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
-        },
-        "paper_action": "HOLD",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the dataset, if the price exceeds the 20\u2011hour high by \u22650.1%, check if the next 3 hourly closes all move in the same direction as the breakout. Count failures where any of the 3 closes move opposite or flat.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout false signal rate 0.05%",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout false signal rate 0.1%",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": true,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-08T18:32Z",
-        "id": "49a0c557c54d30",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "A BTC\u2011USD hourly opening\u2011range breakout above the 20\u2011hour high with a 0.05% deviation is followed by a persistent upward trend lasting at least 4 hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour, compute the 20\u2011hour high from available close data (proxy for high) and test if the next hour\u2019s close exceeds that high by \u22650.05%. Then check if the following 4 hours\u2019 closes all exceed the breakout close. Count failures to falsify the hypothesis.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout false signal rate 0.1%",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly opening range breakout persistence data requirements",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-09T05:41Z",
-        "id": "f7e90ec2d41265",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "A BTC\u2011USD hourly opening\u2011range breakout above the 20\u2011hour high with a 0.05% deviation from that high is followed by a persistent upward trend lasting at least four consecutive hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the out\u2011of\u2011sample period, compute the 20\u2011hour high and check if the opening price exceeds that high by \u22650.05%. If the subsequent four hours do not all close higher than the breakout price, the hypothesis is falsified.",
-        "source_search": {
-          "query": "BTC-USD hourly opening range breakout persistence data requirements",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly opening range breakout false signal rate 0.05%",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-09T20:53Z",
-        "id": "dc4073bc9414a4",
-        "topic": "BTC-USD hourly opening range breakout mean\u2011reversion",
-        "hypothesis": "An hourly opening\u2011range breakout above the 20\u2011hour high by at least 0.1% is followed by a mean\u2011reversion to the 20\u2011hour mean within the next three hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the out\u2011of\u2011sample period, check if the price exceeds the 20\u2011hour high by \u22650.1% and whether the price reverts to the 20\u2011hour mean within the next three hours. If >30% of such breakouts fail to revert, falsify.",
-        "source_search": {
-          "query": "BTC-USD hourly opening range breakout false signal rate 0.05%",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly opening range breakout mean reversion intraday data",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-10T10:28Z",
-        "id": "06d4c497aaedd6",
-        "topic": "BTC-USD hourly breakout persistence",
-        "hypothesis": "A BTC\u2011USD hourly breakout above the 20\u2011hour high by 0.1% is followed by a sustained upward trend of at least three consecutive hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
-        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-        "falsification_test": "For each hour, compute the 20\u2011hour high. If the close exceeds that high by \u22650.1%, check the next three hourly closes; if all are higher than the breakout close, count as success. Compute success rate and compare to a 5\u2011hour trend benchmark. If success rate < 5% or benchmark excess < 0.5%, falsify.",
-        "source_search": {
-          "query": "BTC-USD hourly opening range breakout mean reversion intraday data",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout 20\u2011hour high 0.1% persistence",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-11T05:58Z",
-        "id": "7a275bab921b57",
-        "topic": "BTC-USD hourly breakout persistence",
-        "hypothesis": "A BTC\u2011USD hourly breakout above the 20\u2011hour high by at least 0.1% is followed by a persistent upward trend lasting at least four consecutive hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
-        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-        "falsification_test": "For each hour in a holdout period, identify if the close exceeds the prior 20\u2011hour high by \u22650.1%. Then check if the next four consecutive hourly closes are all higher than the breakout hour close. Count failures to assess persistence rate.",
-        "source_search": {
-          "query": "BTC-USD hourly breakout 20\u2011hour high 0.1% persistence",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly breakout 20\u2011hour high 0.1% persistence backtest",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-11T20:49Z",
-        "id": "713f7d51fd8472",
-        "topic": "BTC-USD hourly breakout persistence",
-        "hypothesis": "An hourly close that exceeds the 20\u2011hour high by at least 0.1% is followed by a persistent upward trend for the next four hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
-        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
-        "falsification_test": "For each hour in the out\u2011of\u2011sample period, identify if the close > 20\u2011hour high * 1.001. If so, check whether the next four hourly closes are all higher than the breakout close. Count the proportion of such events that satisfy the persistence condition. If the proportion is below the benchmark thres",
-        "source_search": {
-          "query": "BTC-USD hourly breakout 20\u2011hour high 0.1% persistence backtest",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-12T14:53Z",
-        "id": "047e9eba9c205f",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "An hourly opening range breakout above the 20\u2011hour high by at least 0.05% is followed by a persistent upward trend lasting at least four consecutive hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the 48\u2011hour window starting 2026\u201112\u201101T00:00:00Z, compute the 20\u2011hour high of prior closes. If the current open exceeds that high by \u22650.05%, record the next four hourly closes. If any of those four closes fall below the breakout level, count as a falsification. If \u226550% of breakouts ",
-        "source_search": {
-          "query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-13T02:51Z",
-        "id": "bda2abcea3532d",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "An hourly opening range breakout above the 20\u2011hour high with a 0.05% deviation from that high is followed by a persistent upward trend lasting at least four hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour, compute if open > 20\u2011hour high *1.0005 and then check if the next four hourly closes are all higher than the breakout hour close. If any fail, falsify.",
-        "source_search": {
-          "query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-13T17:34Z",
-        "id": "89c1baa9da3436",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "An hourly opening range breakout above the 20\u2011hour high by 0.05% is followed by a persistent upward trend lasting at least four hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in a 48\u2011hour window starting 2026\u201112\u201101, compute the 20\u2011hour high and verify that an opening price exceeding that high by \u22650.05% is not followed by \u22654 consecutive hourly gains. If any such case exists, falsify the hypothesis.",
-        "source_search": {
-          "query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-13T23:53Z",
-        "id": "0657e4dc9f1770",
-        "topic": "BTC-USD hourly trend persistence",
-        "hypothesis": "If BTC-USD hourly close exceeds the 20\u2011hour moving average by 0.1% then a bullish trend persists for at least four consecutive hours",
-        "candidate": {
-          "family": "trend",
-          "lookback": 20,
-          "threshold": 0.001
-        },
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "HISTORICAL_PROXY_ONLY",
-          "research": {
-            "start": 22,
-            "end": 503,
-            "returns_pct": -19.641,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": -28.668,
-            "excess_vs_buy_hold_pct": 9.026,
-            "drawdown_pct": -20.634,
-            "entries": 22,
-            "closed_exits": 22
-          },
-          "retrospective_validation": {
-            "start": 503,
-            "end": 719,
-            "returns_pct": -0.515,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": 8.304,
-            "excess_vs_buy_hold_pct": -8.82,
-            "drawdown_pct": -10.065,
-            "entries": 10,
-            "closed_exits": 10
-          },
-          "cost_stress": {
-            "start": 503,
-            "end": 719,
-            "returns_pct": -5.385,
-            "cash_benchmark_pct": 0.0,
-            "buy_hold_pct": 7.762,
-            "excess_vs_buy_hold_pct": -13.147,
-            "drawdown_pct": -12.059,
-            "entries": 10,
-            "closed_exits": 10
-          },
-          "sample_first": "2026-11-14T00:00:00Z",
-          "sample_last": "2026-12-13T22:00:00Z",
-          "benchmark_gate_pass": false,
-          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
-        },
-        "paper_action": "HOLD_INVALID_MODEL_DECISION",
-        "validation_issue": "INVALID_PAPER_DECISION",
-        "falsification_test": "Identify any hour where close > 20\u2011hour MA *1.001 but the next four hourly closes do not all increase relative to the entry close",
-        "source_search": {
-          "query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": true,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-14T07:53Z",
-        "id": "083030319775a4",
-        "topic": "BTC-USD hourly trend persistence after moving\u2011average crossover",
-        "hypothesis": "A bullish 5\u2011hour moving\u2011average crossover (5\u2011hour MA crosses above 20\u2011hour MA) is followed by an upward trend lasting at least three consecutive hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the 48\u2011hour window starting 2026\u201112\u201101T00:00:00Z, compute the 5\u2011hour and 20\u2011hour moving averages from hourly close data. If the 5\u2011hour MA crosses above the 20\u2011hour MA, check whether the close price increases for the next three hours. If any of those increases fail, the hypothesis is",
-        "source_search": {
-          "query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-14T14:12Z",
-        "id": "bda2abcea3532d",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "An hourly opening range breakout above the 20\u2011hour high with a 0.05% deviation from that high is followed by a persistent upward trend lasting at least four hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour, if the opening price exceeds the 20\u2011hour high by \u22650.05%, check whether the close remains above that high for the next four hours. If any such breakout fails this persistence, the hypothesis is falsified.",
-        "source_search": {
-          "query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-15T05:05Z",
-        "id": "bda2abcea3532d",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "An hourly opening range breakout above the 20\u2011hour high with a 0.05% deviation from that high is followed by a persistent upward trend lasting at least four hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in a 48\u2011hour window, identify if the opening price exceeds the 20\u2011hour high by \u22650.05%. Then check if the price remains above that high for the next four hours. If any instance fails, falsify the hypothesis.",
-        "source_search": {
-          "query": "BTC-USD hourly close data 2026-12-01 to 2026-12-03",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly OHLC data 2026-12-01 to 2026-12-03",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-15T23:49Z",
-        "id": "bda2abcea3532d",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "An hourly opening range breakout above the 20\u2011hour high with a 0.05% deviation from that high is followed by a persistent upward trend lasting at least four hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in an out\u2011of\u2011sample period, compute the 20\u2011hour high from OHLC data, identify a 0.05% breakout at the open, then check if the next four hourly closes are all higher than the breakout level. Count the proportion of such events that meet the persistence criterion.",
-        "source_search": {
-          "query": "BTC-USD hourly OHLC data 2026-12-01 to 2026-12-03",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly OHLC data 2026-12-01 to 2026-12-03",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-16T06:03Z",
-        "id": "bda2abcea3532d",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "An hourly opening range breakout above the 20\u2011hour high with a 0.05% deviation from that high is followed by a persistent upward trend lasting at least four hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the out\u2011of\u2011sample period, compute the 20\u2011hour high, identify a 0.05% deviation above that high at the hour\u2019s open, and then verify that the close price remains above the breakout level for at least four consecutive hours.",
-        "source_search": {
-          "query": "BTC-USD hourly OHLC data 2026-12-01 to 2026-12-03",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly OHLC data 2026-12-01 to 2026-12-03",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      },
-      {
-        "cycle": "2026-12-16T14:51Z",
-        "id": "bda2abcea3532d",
-        "topic": "BTC-USD hourly opening range breakout persistence",
-        "hypothesis": "An hourly opening range breakout above the 20\u2011hour high with a 0.05% deviation from that high is followed by a persistent upward trend lasting at least four hours.",
-        "candidate": null,
-        "symbol": "BTC-USD",
-        "test": {
-          "status": "PENDING_PROPER_HISTORICAL_DATA",
-          "needed": [
-            "hourly_close"
-          ],
-          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-        },
-        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
-        "validation_issue": null,
-        "falsification_test": "For each hour in the out\u2011of\u2011sample period, compute the 20\u2011hour high from available close data, then check whether the next hour\u2019s close exceeds that high by \u22650.05% and whether the subsequent three hourly closes remain above the high. Count failures to assess persistence.",
-        "source_search": {
-          "query": "BTC-USD hourly OHLC data 2026-12-01 to 2026-12-03",
-          "attempted": [
-            "web"
-          ],
-          "matches": 4
-        },
-        "source_leads": [],
-        "next_search_query": "BTC-USD hourly OHLC data 2026-12-01 to 2026-12-03",
-        "preferred_sources": [
-          "web"
-        ],
-        "site_domain": null,
-        "research_data_requirements": [
-          "hourly_close"
-        ],
-        "hypothesis_timeframe": "hourly",
-        "rule_expressible_as_candidate": false,
-        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
-        "local_llama_leads_considered": 2
-      }
-    ]
+    }
   },
   "S06": {
     "events": [],
@@ -17525,6 +15990,46 @@
         "site_domain": null,
         "research_data_requirements": [
           "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-16T17:19Z",
+        "id": "88ce1bb5a2ea97",
+        "topic": "BTC-USD relative strength to SPY hourly mean reversion",
+        "hypothesis": "BTC-USD relative strength to SPY over a 20\u2011hour lookback exceeding \u00b10.05 will revert to the mean within the next 10 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close",
+            "cross_asset"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "For each 20\u2011hour window from 2023\u201101\u201101 to 2026\u201112\u201103, compute the hourly relative\u2011strength index (RSI) between BTC\u2011USD and SPY. If the index exceeds \u00b10.05 in absolute value, check whether the next 10 hours return to the 20\u2011hour mean. Count the proportion of reversion events. If the proportion is no",
+        "source_search": {
+          "query": "BTC-USD SPY hourly log return relative strength data",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD SPY hourly relative strength mean reversion data",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close",
+          "cross_asset"
         ],
         "hypothesis_timeframe": "hourly",
         "rule_expressible_as_candidate": false,
@@ -28705,6 +27210,81 @@
         },
         "source_leads": [],
         "next_search_query": "ETH hourly mean reversion after 4% breakout backtest data",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-16T17:20Z",
+        "id": "fba2841caaef55",
+        "topic": "ETH-USD hourly mean reversion after 3% breakout above 12\u2011hour SMA",
+        "hypothesis": "After a 3% breakout above the 12\u2011hour SMA, ETH\u2011USD hourly prices will revert to the 12\u2011hour SMA within the next 24 hours.",
+        "candidate": {
+          "family": "reversion",
+          "lookback": 12,
+          "threshold": 0.03
+        },
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 14,
+            "end": 499,
+            "returns_pct": -0.234,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -18.808,
+            "excess_vs_buy_hold_pct": 18.573,
+            "drawdown_pct": -7.595,
+            "entries": 8,
+            "closed_exits": 8
+          },
+          "retrospective_validation": {
+            "start": 499,
+            "end": 713,
+            "returns_pct": -1.588,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -10.454,
+            "excess_vs_buy_hold_pct": 8.866,
+            "drawdown_pct": -1.755,
+            "entries": 3,
+            "closed_exits": 2
+          },
+          "cost_stress": {
+            "start": 499,
+            "end": 713,
+            "returns_pct": -3.059,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -10.902,
+            "excess_vs_buy_hold_pct": 7.844,
+            "drawdown_pct": -3.059,
+            "entries": 3,
+            "closed_exits": 2
+          },
+          "sample_first": "2026-11-17T00:00:00Z",
+          "sample_last": "2026-12-16T16:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD",
+        "validation_issue": null,
+        "falsification_test": "For each hour where ETH\u2011USD closes \u22653% above its 12\u2011hour SMA, check if within the next 24 hours the price returns within \u00b11% of that SMA. If \u226510% of such events fail to revert, reject hypothesis.",
+        "source_search": {
+          "query": "ETH hourly mean reversion after 4% breakout backtest data",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH hourly mean reversion after 3% breakout backtest data",
         "preferred_sources": [
           "web"
         ],

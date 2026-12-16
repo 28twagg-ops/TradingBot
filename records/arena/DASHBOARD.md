@@ -4,19 +4,19 @@
 Stocks/crypto indicative Yahoo hourly prices; NO options executed.
 All 10 workers start at $100; no real money or new AI charges.
 
-Updated: 2026-12-16T06:02:10.514919+00:00
+Updated: 2026-12-16T17:18:45.540366+00:00
 
 | Worker | Virtual action | Equity | Cash | Council |
 |---|---|---:|---:|---|
 | S01a | HOLD | 97.39 | 97.38850193 | REVIEW_REQUIRED |
 | S02c | HOLD | 100.28 | 100.28438413 | REVIEW_REQUIRED |
-| S03b | SELL ETH-USD | 92.57 | 26.72869168 | REVIEW_REQUIRED |
+| S03c | BUY SPY | 99.96 | 60.35670211 | REVIEW_REQUIRED |
 | S04a | HOLD | 104.76 | 104.75611432 | REVIEW_REQUIRED |
-| S05b | HOLD | 95.01 | 73.07005371 | REVIEW_REQUIRED |
+| S05b | SELL AAPL | 94.77 | 94.77061507 | REVIEW_REQUIRED |
 | S06c | HOLD | 100.28 | 100.28438413 | REVIEW_REQUIRED |
-| S07c | BUY ETH-USD | 96.44 | 44.83196266 | REVIEW_REQUIRED |
+| S07c | SELL AAPL | 94.16 | 66.75737008 | REVIEW_REQUIRED |
 | S08a | HOLD | 100.0 | 100.0 | REVIEW_REQUIRED |
-| S09c | BUY ETH-USD | 97.52 | 58.86660332 | REVIEW_REQUIRED |
+| S09c | SELL ETH-USD | 94.77 | 94.77436736 | REVIEW_REQUIRED |
 | S10c | HOLD | 100.28 | 100.28438413 | REVIEW_REQUIRED |
 
 **Review status:** Missing independently executable market quotes means

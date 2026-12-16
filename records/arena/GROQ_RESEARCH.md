@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-16T17:21Z | S02c | BTC-USD hourly mean reversion after extreme nega | 56cdf8e270b50d | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-16T17:20Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | fba2841caaef55 | HOLD |
+| 2026-12-16T17:20Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 7596ab2c97b621 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-16T17:19Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 88ce1bb5a2ea97 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-16T17:18Z | S04a | gap_down_quality | 182f7cea40c72a | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-16T14:52Z | S01a | BTC-USD hourly momentum vs 20‑hour SMA | fd7cdb72415ebd | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-16T14:52Z | S08a | Low hourly realized volatility predicts large ne | 3f5e3f07d9c729 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-16T14:51Z | S05b | BTC-USD hourly opening range breakout persistenc | bda2abcea3532d | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-15T11:31Z | S09c | BTC-USD hourly trend reversal after 5‑hour uptre | a6eaad18be8d96 | HOLD |
 | 2026-12-15T11:30Z | S02c | BTC-USD hourly trend persistence after large pos | 7eccc3c8871842 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-15T05:05Z | S05b | BTC-USD hourly opening range breakout persistenc | bda2abcea3532d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-15T05:04Z | S03b | ETH-USD hourly mean reversion at 48‑hour lag | 5b1491c879903c | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-15T05:03Z | S07c | Hourly trend persistence in BTC-USD | 7f97997035f8cc | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-15T05:03Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 48a0f302929ee5 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-15T05:02Z | S06c | BTC-USD relative strength to SPY hourly mean rev | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-14T20:02Z | S04a | gap_down_quality | 12a8550d491a2b | HOLD_INVALID_MODEL_DECISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
