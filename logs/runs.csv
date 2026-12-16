@@ -15803,3 +15803,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-16 22:27:02,ext_exits,correction,219.84,120.99,0,0,0,3,ABT|FICO|MMM,both
 2026-12-16 22:32:15,ext_exits,correction,219.84,120.99,0,0,0,3,ABT|FICO|MMM,both
 2026-12-16 22:37:03,ext_exits,correction,219.84,120.99,0,0,0,3,ABT|FICO|MMM,both
+2026-12-16 22:41:56,ext_exits,correction,219.84,120.99,0,0,0,3,ABT|FICO|MMM,both
