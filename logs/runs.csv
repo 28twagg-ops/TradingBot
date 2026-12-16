@@ -15699,3 +15699,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-16 00:16:47,ext_exits,correction,219.16,120.8,0,0,0,3,A|BXP|CAH,both
 2026-12-16 00:21:55,ext_exits,correction,219.16,120.8,0,0,0,3,A|BXP|CAH,both
 2026-12-16 00:26:52,ext_exits,correction,219.16,120.8,0,0,0,3,A|BXP|CAH,both
+2026-12-16 00:31:54,ext_exits,correction,219.16,120.8,0,0,0,3,A|BXP|CAH,both
