@@ -64,7 +64,7 @@ bucket_id,profile,buy_rule,sell_rule,take_profit_pct,stop_loss_pct,entries,exits
 62,lab0062_s167_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-16,False,,,,,,,0,DIS,S167,,entered_no_exit
 63,lab0063_s166_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,0,0,0,2026-12-14,False,,,,,,,0,,,,idle
 64,lab0064_s168_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,0,2026-12-16,False,,0.0,-50.0,-50.0,-50.0,-50.0,-13.0,DIS,S168,stop_loss (-69.2%),closed
-65,lab0065_s163_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,1,1,2026-12-16,False,,0.0,-50.0,-50.0,-50.0,-50.0,-19.0,"DIS,MARA",S163,broker_fill_backfill,closed
+65,lab0065_s163_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,2,0,2026-12-16,False,,0.0,-29.16,-29.16,-8.33,-50.0,-20.0,"DIS,MARA",S163,broker_fill_backfill; stop_loss (-58.3%),closed
 66,lab0066_s164_w2_1005_1045_r1,ask-0.01,bid-0.01,50.0,-50.0,1,0,1,2026-12-16,False,,,,,,,0,TTD,S164,,entered_no_exit
 90,live_1to1,ask-0.01,bid-0.01,50.0,-40.0,2,2,0,2026-12-16,False,,0.0,-41.61,-41.61,-40.35,-42.86,-44.0,"COIN,MSTR","S404,S406",broker_fill_backfill; stop_loss (-40.4%),closed
 91,s406_only,ask-0.01,bid-0.01,50.0,-40.0,1,0,1,2026-12-16,False,,,,,,,0,TTD,S406,,entered_no_exit
