@@ -286,6 +286,16 @@
       "qty": 1,
       "reason": "stop_loss (-58.3%)",
       "submitted": "2026-12-16T10:17:35"
+    },
+    {
+      "order_id": "e471b304-9283-49ac-8c50-e8b05e5877fd",
+      "lot_id": "d064ada729f1",
+      "bucket_id": 64,
+      "strategy_id": "S168",
+      "occ_symbol": "DIS261224C00133000",
+      "qty": 1,
+      "reason": "stop_loss (-69.2%)",
+      "submitted": "2026-12-16T10:32:31"
     }
   ],
   "bucket_open_premium": {
