@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "d2b87d9b9e2c496bb3041ee9f621a36e",
+  "worker": "S03",
+  "cycle": "2026-12-16T07:05Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S03",
+    "cycle": "2026-12-16T07:05Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "5fa4ddd368059f",
+    "sources_found": 8,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Mean reversion (finance) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mean_reversion_(finance)",
+        "snippet": "Using mean reversion as a timing strategy involves both the identification of the trading range for a security and the computation of the average price using quantitative methods.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "What Is Mean Reversion? Statistics and Finance Guide",
+        "url": "https://www.datacamp.com/tutorial/mean-reversion",
+        "snippet": "Learn what mean reversion is, how to spot mean-reverting behavior in time-series data, and how the concept applies in trading and quantitative finance.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Mean Reversion | Definition, Theory, Strategies, and Limitations",
+        "url": "https://www.financestrategists.com/wealth-management/fundamental-vs-technical-analysis/mean-reversion/",
+        "snippet": "Mean reversion is a key financial concept that hypothesizes that asset prices and returns eventually return towards their long-term mean or average. In other words, it's the idea that extreme fluctuations in price—whether high or low—are li",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "github",
+        "title": "jamesmawm/High-Frequency-Trading-Model-with-IB",
+        "url": "https://github.com/jamesmawm/High-Frequency-Trading-Model-with-IB",
+        "snippet": "A high-frequency trading model using Interactive Brokers API with pairs and mean-reversion in Python",
+        "read_level": "repository_metadata_only"
+      }
+    ],
+    "next_search_query": "hourly close data for ETH-USD from 2023-01-01 to 2026-12-16",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 117.817,
+      "load_seconds": 0.031,
+      "eval_count": 293,
+      "prompt_eval_count": 1661,
+      "tokens_per_second": 5.207,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 10.8,
+        "free_ram_gb": 12.99,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-16T07:05Z",
+    "id": "5fa4ddd368059f",
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "hypothesis": "ETH-USD hourly prices exhibit mean reversion at a 24-hour lag, such that prices deviate from their 24-hour moving average by more than 5% and subsequently revert to the mean within the next 24 hours.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "Test whether the 24-hour mean reversion signal for ETH-USD hourly closes fails to produce a statistically significant reversal in price after a 48-hour holdout period, using a simple null model of random walk with drift.",
+    "source_search": {
+      "query": "mean_reversion",
+      "attempted": [
+        "web",
+        "github",
+        "reddit"
+      ],
+      "matches": 8
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Mean reversion (finance) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mean_reversion_(finance)",
+        "snippet": "Using mean reversion as a timing strategy involves both the identification of the trading range for a security and the computation of the average price using quantitative methods.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "What Is Mean Reversion? Statistics and Finance Guide",
+        "url": "https://www.datacamp.com/tutorial/mean-reversion",
+        "snippet": "Learn what mean reversion is, how to spot mean-reverting behavior in time-series data, and how the concept applies in trading and quantitative finance.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Mean Reversion | Definition, Theory, Strategies, and Limitations",
+        "url": "https://www.financestrategists.com/wealth-management/fundamental-vs-technical-analysis/mean-reversion/",
+        "snippet": "Mean reversion is a key financial concept that hypothesizes that asset prices and returns eventually return towards their long-term mean or average. In other words, it's the idea that extreme fluctuations in price—whether high or low—are li",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "github",
+        "title": "jamesmawm/High-Frequency-Trading-Model-with-IB",
+        "url": "https://github.com/jamesmawm/High-Frequency-Trading-Model-with-IB",
+        "snippet": "A high-frequency trading model using Interactive Brokers API with pairs and mean-reversion in Python",
+        "read_level": "repository_metadata_only"
+      }
+    ],
+    "next_search_query": "hourly close data for ETH-USD from 2023-01-01 to 2026-12-16",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "24-hour lag, 24-hour reversal window",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
