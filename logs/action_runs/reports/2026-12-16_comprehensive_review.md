@@ -3488,3 +3488,77 @@ Wrote /home/runner/work/TradingBot/TradingBot/logs/rubber_band_report.md
 ```
 
 ---
+
+## Run 20261216T143210Z
+
+- UTC timestamp: `20261216T143210Z`
+- GitHub run: [#18673](https://github.com/28twagg-ops/TradingBot/actions/runs/49820308696)
+- Run id: `49820308696`
+- Live bot: exit=`0`, duration=`0s`
+- Live options: exit=`0`, duration=`0s`
+- Paper options: exit=`0`, duration=`0s`
+- Full logs: `logs/action_runs/20261216T143210Z_live_bot.log`, `logs/action_runs/20261216T143210Z_live_options.log`, `logs/action_runs/20261216T143210Z_options_bot.log`
+
+
+### Options data quality (CLEAN vs TAINTED vs KEEP-only)
+
+| Slice | n | Win% | Med% | Avg% | $ |
+|---|---:|---:|---:|---:|---:|
+| CLEAN | 2023 | 47.8 | -33.3 | +32.2 | $+20,619 |
+| TAINTED | 2249 | 28.9 | -44.4 | +4.0 | $-16,651 |
+| KEEP-only | 933 | 58.5 | +50.0 | +48.7 | $+14,288 |
+| KEEP-only recent | 748 | 57.1 | +52.4 | +53.3 | $+10,779 |
+
+- KEEP strategies (20): S163, S164, S166, S167, S168, S173, S174, S350, S352, S356, S357, S359, S361, S362, S396, S397, S403, S404, S406, S410
+- KILL strategies (27): ORPHAN, S202, S203, S207, S210, S211, S212, S216, S217, S218, S351, S353, S354, S355, S360, S363, S364, S366, S398, S399, S401, S405, S407, S408, S412, S430, S432
+- Note: KILL/KEEP are advisory - all strategies still trade for ~1 week observation.
+
+- Options structured summary (latest JSON):
+```json
+{"ts_et":"2026-12-16T09:27:17.443676-05:00","date":"2026-12-16","mode":"after_hours","header":"after hours (exit summary)","elapsed_s":1.6,"phases_s":{"reconcile":0.53},"signals":0,"placed":0,"equity":982671.22,"open_positions":3,"pending_orders":0,"open_lots":3,"submitted_today":0,"filled_today":0,"unattributed_contracts":0,"top_signals":[],"github_run":"18672","github_run_id":"49819248814","status":"ok","data_quality":{"clean":{"n":2023,"win":47.8,"med":-33.33,"avg":32.21,"pnl":20618.83},"tainted":{"n":2249,"win":28.9,"med":-44.44,"avg":3.96,"pnl":-16651.28},"keep_only":{"n":933,"win":58.52,"med":50.0,"avg":48.69,"pnl":14288.45},"keep_only_recent":{"n":748,"win":57.09,"med":52.38,"avg":53.27,"pnl":10779.0},"keep_strategies":["S163","S164","S166","S167","S168","S173","S174","S350","S352","S356","S357","S359","S361","S362","S396","S397","S403","S404","S406","S410"],"kill_strategies":["ORPHAN","S202","S203","S207","S210","S211","S212","S216","S217","S218","S351","S353","S354","S355","S360","S363","S364","S366","S398","S399","S401","S405","S407","S408","S412","S430","S432"]}}
+```
+
+### Live bot (tail)
+
+```text
+14:32:11  INFO      Mode: morning_prep
+14:32:11  INFO        [prep_positions] 3/3 (3 valid)
+14:32:11  INFO      Fetching tickers (universe=both)...
+14:32:11  INFO        S&P 500: 503
+14:32:11  INFO        MidCap 400: 400
+14:32:11  INFO        Total: 903 tickers
+14:32:12  INFO        [prep_universe] 40/900 (40 valid)
+14:32:13  INFO        [prep_universe] 80/900 (80 valid)
+14:32:14  INFO        [prep_universe] 120/900 (120 valid)
+14:32:14  INFO        [prep_universe] 160/900 (160 valid)
+14:32:15  INFO        [prep_universe] 200/900 (199 valid)
+14:32:25  INFO        [prep_universe] 240/900 (238 valid)
+14:32:38  INFO        [prep_universe] 280/900 (278 valid)
+14:32:51  INFO        [prep_universe] 320/900 (318 valid)
+14:33:00  INFO        [prep_universe] 360/900 (358 valid)
+14:33:13  INFO        [prep_universe] 400/900 (398 valid)
+14:33:26  INFO        [prep_universe] 440/900 (438 valid)
+14:33:39  INFO        [prep_universe] 480/900 (477 valid)
+14:33:49  INFO        [prep_universe] 520/900 (517 valid)
+14:34:01  INFO        [prep_universe] 560/900 (557 valid)
+14:34:14  INFO        [prep_universe] 600/900 (597 valid)
+14:34:27  INFO        [prep_universe] 640/900 (637 valid)
+14:34:36  INFO        [prep_universe] 680/900 (677 valid)
+14:34:49  INFO        [prep_universe] 720/900 (717 valid)
+14:35:02  INFO        [prep_universe] 760/900 (757 valid)
+14:35:15  INFO        [prep_universe] 800/900 (797 valid)
+```
+
+### Live options micro (tail)
+
+```text
+
+```
+
+### Paper options bot (tail)
+
+```text
+
+```
+
+---
