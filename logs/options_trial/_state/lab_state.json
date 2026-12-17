@@ -22,46 +22,6 @@
       "entry_order_id": "50e5db16-8690-4eea-91b2-86d3811284a2"
     },
     {
-      "lot_id": "8c9ea2f1fd5b",
-      "bucket_id": 49,
-      "profile_name": "lab0049_s404_w2_1005_1045_r1",
-      "strategy_id": "S404",
-      "occ_symbol": "MSTR261218C00058000",
-      "underlying": "MSTR",
-      "qty": 1,
-      "entry_cost": 62.0,
-      "entry_price": 0.62,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-16T15:08:10.249852+00:00",
-      "entry_order_id": "f3618b3d-3c0e-4fb8-8db3-f56a5a69731b"
-    },
-    {
-      "lot_id": "10f0a6409762",
-      "bucket_id": 61,
-      "profile_name": "lab0061_s165_w2_1005_1045_r1",
-      "strategy_id": "S165",
-      "occ_symbol": "MSTR261218C00059000",
-      "underlying": "MSTR",
-      "qty": 1,
-      "entry_cost": 46.0,
-      "entry_price": 0.46,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-16T15:08:10.253330+00:00",
-      "entry_order_id": "4e61b2fd-306d-4e0b-a5bb-a570deac79e7"
-    },
-    {
       "lot_id": "f6447a2880b3",
       "bucket_id": 19,
       "profile_name": "lab0019_s365_w2_1005_1045_r1",
@@ -83,32 +43,9 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "e8d1bdd2-d1e0-40ff-950e-fe0fa865b097",
-      "lot_id": "10f0a6409762",
-      "bucket_id": 61,
-      "strategy_id": "S165",
-      "occ_symbol": "MSTR261218C00059000",
-      "qty": 1,
-      "reason": "take_profit (+113.0%)",
-      "submitted": "2026-12-17T09:43:08"
-    },
-    {
-      "order_id": "66faf08d-695e-4cbd-97f6-d7b3a7e854d6",
-      "lot_id": "8c9ea2f1fd5b",
-      "bucket_id": 49,
-      "strategy_id": "S404",
-      "occ_symbol": "MSTR261218C00058000",
-      "qty": 1,
-      "reason": "take_profit (+116.1%)",
-      "submitted": "2026-12-17T09:43:08"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
     "b66": 18.0,
-    "b49": 62.0,
-    "b61": 46.0,
     "b19": 35.0
   },
   "session_date": "2026-12-17",
@@ -543,7 +480,9 @@
     "83ca20b1-99dc-4b00-b7c2-b31c3e1b2956",
     "3e865931-0103-4231-95f6-8e94ea61f4c0",
     "9dde831d-568a-4ab1-94ea-863860926fb2",
-    "d00f03e5-3239-43d8-8776-81180424f937"
+    "d00f03e5-3239-43d8-8776-81180424f937",
+    "66faf08d-695e-4cbd-97f6-d7b3a7e854d6",
+    "e8d1bdd2-d1e0-40ff-950e-fe0fa865b097"
   ],
   "submitted_today": 0,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
