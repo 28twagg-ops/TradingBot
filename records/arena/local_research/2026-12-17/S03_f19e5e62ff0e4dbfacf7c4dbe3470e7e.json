@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "f19e5e62ff0e4dbfacf7c4dbe3470e7e",
+  "worker": "S03",
+  "cycle": "2026-12-17T08:04Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S03",
+    "cycle": "2026-12-17T08:04Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "volume",
+        "options_chain"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "b061f3e1592fb9",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Payroll App: Run payroll in seconds with the Hourly Mobile Payroll App",
+        "url": "https://www.hourly.io/payroll",
+        "snippet": "Hourly brings together time tracking and payroll, making payday simpler and quicker than ever. One click and everybody gets paid, employees and contractors.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Hourly App",
+        "url": "https://app.hourly.io/login",
+        "snippet": "Hourly App We'll email you a magic link to complete your login",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Hourly Paycheck Calculator · Hourly Calculator · PaycheckCity",
+        "url": "https://www.paycheckcity.com/calculator/hourly",
+        "snippet": "Our hourly calculator is designed to help you accurately estimate your take-home pay based on your hourly wage. Follow these steps to get the most out of this tool.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "hourly close data for ETH-USD from 2023-01-01 to 2024-12-31",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 107.6,
+      "load_seconds": 0.031,
+      "eval_count": 344,
+      "prompt_eval_count": 1654,
+      "tokens_per_second": 6.271,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 24.2,
+        "free_ram_gb": 12.46,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-17T08:04Z",
+    "id": "b061f3e1592fb9",
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "hypothesis": "ETH-USD hourly prices exhibit mean reversion at a 24-hour lag: when the price deviates from its 24-hour moving average by more than 5%, it will revert to the moving average within the next 24 hours.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "volume",
+        "options_chain"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "In a holdout period from 2024-01-01 to 2026-12-16, with hourly ETH-USD close data, if the price deviation from the 24-hour moving average exceeds 5% on at least 100 instances, and none of those instances show a subsequent reversion to the moving average within the next 24 hours, the hypothesis is fa",
+    "source_search": {
+      "query": "hourly close data for ETH-USD from 2023-01-01 to 2026-12-16",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Payroll App: Run payroll in seconds with the Hourly Mobile Payroll App",
+        "url": "https://www.hourly.io/payroll",
+        "snippet": "Hourly brings together time tracking and payroll, making payday simpler and quicker than ever. One click and everybody gets paid, employees and contractors.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Hourly App",
+        "url": "https://app.hourly.io/login",
+        "snippet": "Hourly App We'll email you a magic link to complete your login",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Hourly Paycheck Calculator · Hourly Calculator · PaycheckCity",
+        "url": "https://www.paycheckcity.com/calculator/hourly",
+        "snippet": "Our hourly calculator is designed to help you accurately estimate your take-home pay based on your hourly wage. Follow these steps to get the most out of this tool.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "hourly close data for ETH-USD from 2023-01-01 to 2024-12-31",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "daily_bars",
+      "volume",
+      "options_chain"
+    ],
+    "hypothesis_timeframe": "2023-01-01 to 2026-12-16",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
