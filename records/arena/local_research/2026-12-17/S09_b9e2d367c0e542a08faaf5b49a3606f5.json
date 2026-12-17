@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "b9e2d367c0e542a08faaf5b49a3606f5",
+  "worker": "S09",
+  "cycle": "2026-12-17T12:09Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-17T12:09Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset",
+        "fundamentals"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "235dc0dad09fa4",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Login | Public.com",
+        "url": "https://public.com/login",
+        "snippet": "See full disclosure at public.com/hyca. ²This yield is the current average, annualized yield to worst (YTW) across all ten bonds in the Bond Account, before fees.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Publix: Where Shopping is a Pleasure | Publix Super Markets",
+        "url": "https://www.publix.com/",
+        "snippet": "Welcome to Publix Super Markets. We are the largest and fastest-growing employee-owned supermarket chain in the United States. We are successful because we are committed to making shopping a pleasure at our stores while striving to be the p",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "PUBLIC Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/public",
+        "snippet": "The meaning of PUBLIC is exposed to general view : open. How to use public in a sentence.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Which public databases contain timestamped, non-lookahead social media or news content about BTC-USD that can be used to validate ",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 121.941,
+      "load_seconds": 0.032,
+      "eval_count": 318,
+      "prompt_eval_count": 1730,
+      "tokens_per_second": 5.177,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 24.4,
+        "free_ram_gb": 11.21,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-17T12:09Z",
+    "id": "235dc0dad09fa4",
+    "topic": "BTC-USD hourly trend reversal after sustained 10-hour uptrend crossing 200-hour SMA",
+    "hypothesis": "A shift in public community sentiment, as captured in timestamped, non-lookahead social media or news content, precedes and is correlated with BTC-USD trend reversals following a 10-hour uptrend crossing the 200-hour SMA.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset",
+        "fundamentals"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For a 10-hour uptrend crossing the 200-hour SMA in BTC-USD, if no publicly timestamped, non-lookahead social media or news content appears within 15 minutes of the reversal, then the hypothesis that community sentiment shifts precede reversals is falsified.",
+    "source_search": {
+      "query": "Which public databases contain timestamped, non-lookahead social media or news content about BTC-USD that can be used to validate",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Login | Public.com",
+        "url": "https://public.com/login",
+        "snippet": "See full disclosure at public.com/hyca. ²This yield is the current average, annualized yield to worst (YTW) across all ten bonds in the Bond Account, before fees.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Publix: Where Shopping is a Pleasure | Publix Super Markets",
+        "url": "https://www.publix.com/",
+        "snippet": "Welcome to Publix Super Markets. We are the largest and fastest-growing employee-owned supermarket chain in the United States. We are successful because we are committed to making shopping a pleasure at our stores while striving to be the p",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "PUBLIC Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/public",
+        "snippet": "The meaning of PUBLIC is exposed to general view : open. How to use public in a sentence.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Which public databases contain timestamped, non-lookahead social media or news content about BTC-USD that can be used to validate ",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal",
+      "cross_asset",
+      "fundamentals"
+    ],
+    "hypothesis_timeframe": "15 minutes post-reversal",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
