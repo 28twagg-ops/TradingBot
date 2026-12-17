@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-17T17:22Z | S02c | BTC-USD hourly mean reversion after extreme nega | c0b813ded14bf1 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-17T17:22Z | S10c | ETH-USD hourly mean reversion after 7% breakout  | b994caf9b3149e | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-17T17:21Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-17T17:20Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 79303f25668f7c | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-17T17:19Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-17T16:34Z | S05c | BTC-USD hourly opening range breakout | 4759b029b35f0d | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-17T16:33Z | S01a | BTC-USD hourly SMA20 reversion | ace5cdb0d6280a | HOLD |
 | 2026-12-17T16:32Z | S04a | gap_down_quality | 9146855cff315d | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-17T02:23Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 0e2a556d062966 | HOLD |
 | 2026-12-17T02:22Z | S06c | BTC-USD relative strength to SPY hourly mean rev | a0505ed258c92f | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-17T02:21Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 52379448f4fbab | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-17T00:09Z | S05c | BTC-USD hourly opening range breakout | 4dc895e06641ca | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-16T21:45Z | S01a | BTC-USD hourly price reversion to 20‑hour SMA | 6307fdbe14b3a1 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-16T21:44Z | S08a | Low hourly realized volatility predicts large ne | 406fa8d4e02d1d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-16T21:43Z | S09c | BTC-USD hourly trend reversal after 10‑hour uptr | 15e136a5462e92 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-16T21:43Z | S07c | Hourly trend persistence in BTC-USD | 3fa0e6835b11e1 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
