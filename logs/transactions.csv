@@ -1479,3 +1479,4 @@ timestamp,date,action,ticker,strategy,price,dollar_amount,pnl_pct,pnl_dollar,hol
 2026-12-16 20:47:48,2026-12-16,SELL,A,Pullback50,183.1,34.23,3.98,1.31,1,midline (+3.8%),correction,219.93
 2026-12-17 14:47:25,2026-12-17,SELL,FICO,MomReversal,648.37,32.53,-1.36,-0.45,1,stop_loss (-1.4%),correction,218.85
 2026-12-17 14:47:56,2026-12-17,SELL,MMM,Pullback50,178.33,32.87,-0.32,-0.1,1,stop_loss (-0.5%),correction,218.84
+2026-12-17 17:17:05,2026-12-17,SELL,CME,Pullback50,305.95,32.66,-0.5,-0.16,0,stop_loss (-0.5%),correction,219.29
