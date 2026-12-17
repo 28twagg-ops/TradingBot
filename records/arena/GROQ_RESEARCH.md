@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-17T19:08Z | S01a | BTC-USD hourly VWAP reversion mechanism | a17b37080e54a0 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-17T19:07Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-17T19:06Z | S09c | BTC-USD hourly trend reversal after 5‑hour uptre | 8888deb9529f43 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-17T19:06Z | S07c | Hourly trend persistence in BTC-USD | b74375e64a9716 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-17T19:05Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-17T17:22Z | S02c | BTC-USD hourly mean reversion after extreme nega | c0b813ded14bf1 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-17T17:22Z | S10c | ETH-USD hourly mean reversion after 7% breakout  | b994caf9b3149e | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-17T17:21Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-17T05:59Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-17T05:59Z | S08a | Low hourly realized volatility predicts large ne | 3806346f020639 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-17T05:58Z | S09c | BTC-USD hourly trend reversal after 20‑hour uptr | 644e5353d68263 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-17T02:24Z | S07c | Hourly trend persistence in BTC-USD | 915e3eea1b9f26 | HOLD |
-| 2026-12-17T02:23Z | S02c | BTC-USD hourly mean reversion after extreme nega | c0b813ded14bf1 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-17T02:23Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 0e2a556d062966 | HOLD |
-| 2026-12-17T02:22Z | S06c | BTC-USD relative strength to SPY hourly mean rev | a0505ed258c92f | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-17T02:21Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 52379448f4fbab | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
