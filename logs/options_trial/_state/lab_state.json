@@ -62,7 +62,24 @@
       "entry_order_id": "2c8bbd38-9442-475a-8356-02ecf7085e14"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "order_id": "a66cc332-03c7-42a6-8712-373f3c965ad9",
+      "bucket_id": 11,
+      "strategy_id": "S403",
+      "occ_symbol": "T261218C00022000",
+      "underlying": "T",
+      "qty": 1,
+      "limit": 0.46,
+      "profile_name": "lab0011_s403_w2_1005_1045_r1",
+      "submitted": "2026-12-17",
+      "detail": "touch MA50 green",
+      "spread_frac": 0.08888888888888885,
+      "buy_offset": -0.01,
+      "take_profit": 0.3,
+      "stop_loss": -0.3
+    }
+  ],
   "pending_exits": [],
   "bucket_open_premium": {
     "b66": 18.0,
@@ -71,7 +88,8 @@
   },
   "session_date": "2026-12-17",
   "entries_locked": [
-    "90|S404|2026-12-17"
+    "90|S404|2026-12-17",
+    "11|S403|2026-12-17"
   ],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
@@ -508,7 +526,7 @@
     "e8d1bdd2-d1e0-40ff-950e-fe0fa865b097",
     "2c8bbd38-9442-475a-8356-02ecf7085e14"
   ],
-  "submitted_today": 1,
+  "submitted_today": 2,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-17"
 }
