@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-17T02:24Z | S07c | Hourly trend persistence in BTC-USD | 915e3eea1b9f26 | HOLD |
+| 2026-12-17T02:23Z | S02c | BTC-USD hourly mean reversion after extreme nega | c0b813ded14bf1 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-17T02:23Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 0e2a556d062966 | HOLD |
+| 2026-12-17T02:22Z | S06c | BTC-USD relative strength to SPY hourly mean rev | a0505ed258c92f | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-17T02:21Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 52379448f4fbab | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-17T00:09Z | S05c | BTC-USD hourly opening range breakout | 4dc895e06641ca | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-16T21:45Z | S01a | BTC-USD hourly price reversion to 20‑hour SMA | 6307fdbe14b3a1 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-16T21:44Z | S08a | Low hourly realized volatility predicts large ne | 406fa8d4e02d1d | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-16T01:09Z | S02c | BTC-USD hourly trend persistence after large neg | fc145aaca9de6b | HOLD |
 | 2026-12-16T01:08Z | S10c | ETH-USD hourly momentum after 1% breakout above  | 24f9916641df4d | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-16T01:07Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-15T23:49Z | S05b | BTC-USD hourly opening range breakout persistenc | bda2abcea3532d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-15T23:48Z | S03b | ETH-USD hourly mean reversion at 24‑hour lag | a0ec8d783f7d73 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-15T23:47Z | S07c | Hourly trend persistence in BTC-USD | d4e8d5bba3495b | HOLD |
-| 2026-12-15T23:47Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | 5b62f7229feb25 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-15T23:46Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
