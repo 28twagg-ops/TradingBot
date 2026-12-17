@@ -20,44 +20,12 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-16T15:12:58.676663+00:00",
       "entry_order_id": "d9ba2b2f-6a08-4b6a-871b-d9c02f90fe49"
-    },
-    {
-      "lot_id": "a844cae97243",
-      "bucket_id": 90,
-      "profile_name": "live_1to1",
-      "strategy_id": "S404",
-      "occ_symbol": "SHOP261218C00175000",
-      "underlying": "SHOP",
-      "qty": 1,
-      "entry_cost": 17.0,
-      "entry_price": 0.17,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.4,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-17T14:52:39.561220+00:00",
-      "entry_order_id": "2c8bbd38-9442-475a-8356-02ecf7085e14"
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "b4b690da-a43f-4ef0-88a1-85879ef2603b",
-      "lot_id": "a844cae97243",
-      "bucket_id": 90,
-      "strategy_id": "S404",
-      "occ_symbol": "SHOP261218C00175000",
-      "qty": 1,
-      "reason": "take_profit (+52.9%)",
-      "submitted": "2026-12-17T15:06:58"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
-    "b19": 35.0,
-    "b90": 17.0
+    "b19": 35.0
   },
   "session_date": "2026-12-17",
   "entries_locked": [
@@ -498,7 +466,8 @@
     "66faf08d-695e-4cbd-97f6-d7b3a7e854d6",
     "e8d1bdd2-d1e0-40ff-950e-fe0fa865b097",
     "2c8bbd38-9442-475a-8356-02ecf7085e14",
-    "fe65de16-fb53-425c-8146-81ddb8b1d26e"
+    "fe65de16-fb53-425c-8146-81ddb8b1d26e",
+    "b4b690da-a43f-4ef0-88a1-85879ef2603b"
   ],
   "submitted_today": 2,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
