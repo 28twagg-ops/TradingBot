@@ -15101,6 +15101,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2026-12-17T00:09Z",
+        "id": "4dc895e06641ca",
+        "topic": "BTC-USD hourly opening range breakout",
+        "hypothesis": "A breakout above the 1\u2011hour opening range high with a 5\u2011hour lookback and a 5% threshold yields excess returns after accounting for fees and slippage.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "If the strategy fails to produce positive excess returns when the threshold is increased to 8% or when the lookback is shortened to 3 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly opening range breakout backtest results",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly opening range breakout threshold sensitivity",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
       }
     ]
   },

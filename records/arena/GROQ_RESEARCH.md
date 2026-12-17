@@ -6,6 +6,7 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-17T00:09Z | S05c | BTC-USD hourly opening range breakout | 4dc895e06641ca | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-16T21:45Z | S01a | BTC-USD hourly price reversion to 20‑hour SMA | 6307fdbe14b3a1 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-16T21:44Z | S08a | Low hourly realized volatility predicts large ne | 406fa8d4e02d1d | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-16T21:43Z | S09c | BTC-USD hourly trend reversal after 10‑hour uptr | 15e136a5462e92 | HOLD_INVALID_MODEL_DECISION |
@@ -40,7 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-15T23:47Z | S07c | Hourly trend persistence in BTC-USD | d4e8d5bba3495b | HOLD |
 | 2026-12-15T23:47Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | 5b62f7229feb25 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-15T23:46Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-15T11:33Z | S04a | gap_down_quality | 27753361e1ee0f | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
