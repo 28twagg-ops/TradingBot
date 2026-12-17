@@ -15871,3 +15871,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-17 17:22:19,exits,correction,219.31,153.03,0,0,0,2,ADP|ALLE,both
 2026-12-17 17:27:14,exits,correction,219.29,153.03,0,0,0,2,ADP|ALLE,both
 2026-12-17 17:32:03,exits,correction,219.34,153.03,0,0,0,2,ADP|ALLE,both
+2026-12-17 17:37:04,exits,correction,219.36,153.03,0,0,0,2,ADP|ALLE,both
