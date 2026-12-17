@@ -2,26 +2,6 @@
   "version": 5,
   "lots": [
     {
-      "lot_id": "0a463a1b366e",
-      "bucket_id": 66,
-      "profile_name": "lab0066_s164_w2_1005_1045_r1",
-      "strategy_id": "S164",
-      "occ_symbol": "TTD261218C00014500",
-      "underlying": "TTD",
-      "qty": 1,
-      "entry_cost": 18.0,
-      "entry_price": 0.18,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-16T15:08:10.246395+00:00",
-      "entry_order_id": "50e5db16-8690-4eea-91b2-86d3811284a2"
-    },
-    {
       "lot_id": "f6447a2880b3",
       "bucket_id": 19,
       "profile_name": "lab0019_s365_w2_1005_1045_r1",
@@ -80,20 +60,8 @@
       "stop_loss": -0.3
     }
   ],
-  "pending_exits": [
-    {
-      "order_id": "fe65de16-fb53-425c-8146-81ddb8b1d26e",
-      "lot_id": "0a463a1b366e",
-      "bucket_id": 66,
-      "strategy_id": "S164",
-      "occ_symbol": "TTD261218C00014500",
-      "qty": 1,
-      "reason": "take_profit (+61.1%)",
-      "submitted": "2026-12-17T11:32:12"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
-    "b66": 18.0,
     "b19": 35.0,
     "b90": 17.0
   },
@@ -535,7 +503,8 @@
     "d00f03e5-3239-43d8-8776-81180424f937",
     "66faf08d-695e-4cbd-97f6-d7b3a7e854d6",
     "e8d1bdd2-d1e0-40ff-950e-fe0fa865b097",
-    "2c8bbd38-9442-475a-8356-02ecf7085e14"
+    "2c8bbd38-9442-475a-8356-02ecf7085e14",
+    "fe65de16-fb53-425c-8146-81ddb8b1d26e"
   ],
   "submitted_today": 2,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
