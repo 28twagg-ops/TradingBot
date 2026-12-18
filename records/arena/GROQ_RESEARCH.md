@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-18T06:35Z | S05c | BTC-USD hourly opening range breakout persistenc | 0db0df7bf7883e | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-18T06:34Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 1950a507a6ef4b | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-18T06:33Z | S04a | gap_down_quality | 61597df1d8456d | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-18T06:33Z | S01a | BTC-USD hourly VWAP reversion with volatility fi | f5591d3e41f605 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-18T06:32Z | S08a | Volatility Compression Edge in BTC-USD | f698eef30eab47 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-18T05:31Z | S09c | BTC-USD hourly trend reversal after 5‑hour uptre | 13e61c7e322365 | HOLD |
 | 2026-12-18T05:31Z | S07c | Hourly trend persistence in BTC-USD | 06d50f8bcde483 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-18T05:30Z | S02c | BTC-USD hourly mean reversion after extreme nega | 894adf175a1bd4 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-17T16:34Z | S05c | BTC-USD hourly opening range breakout | 4759b029b35f0d | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-17T16:33Z | S01a | BTC-USD hourly SMA20 reversion | ace5cdb0d6280a | HOLD |
 | 2026-12-17T16:32Z | S04a | gap_down_quality | 9146855cff315d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-17T16:32Z | S09c | BTC-USD hourly trend reversal after 10‑hour uptr | d02b5eb51a1349 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-17T16:31Z | S07c | Hourly trend persistence in BTC-USD | 6741b21864f603 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-17T13:13Z | S02c | BTC-USD hourly mean reversion after extreme nega | d6ee3a7c5bd694 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-17T13:13Z | S10c | ETH-USD hourly momentum after 7% breakout | 13c5c975e5fa78 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-17T13:12Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 4963f0388efde3 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
