@@ -42,26 +42,6 @@
       "entry_order_id": "959363ec-6525-4b23-b09f-b01e9d50d583"
     },
     {
-      "lot_id": "a3c9270ef3d9",
-      "bucket_id": 62,
-      "profile_name": "lab0062_s165_w2_1005_1045_r1",
-      "strategy_id": "S165",
-      "occ_symbol": "NKE261224C00033000",
-      "underlying": "NKE",
-      "qty": 1,
-      "entry_cost": 49.0,
-      "entry_price": 0.49,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-18T15:08:42.979678+00:00",
-      "entry_order_id": "e7ba9ed8-9f9c-418e-bb01-70bc25f17c58"
-    },
-    {
       "lot_id": "3070b114c5a3",
       "bucket_id": 18,
       "profile_name": "lab0018_s362_w2_1005_1045_r1",
@@ -142,26 +122,6 @@
       "entry_order_id": "f81bc7e5-7622-47c1-adf2-cede3b06805a"
     },
     {
-      "lot_id": "e15ec45a56e3",
-      "bucket_id": 14,
-      "profile_name": "lab0014_s356_w2_1005_1045_r1",
-      "strategy_id": "S356",
-      "occ_symbol": "NKE261231C00034000",
-      "underlying": "NKE",
-      "qty": 1,
-      "entry_cost": 33.0,
-      "entry_price": 0.33,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-18T15:13:27.671350+00:00",
-      "entry_order_id": "ab9ee1e1-369a-4f4c-9f13-bb583effd84c"
-    },
-    {
       "lot_id": "b736b9d93555",
       "bucket_id": 49,
       "profile_name": "lab0049_s397_w2_1005_1045_r1",
@@ -183,16 +143,25 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "7c842ca8-4e91-4c85-bd5d-223619707ebb",
+      "lot_id": "dc84c37ef045",
+      "bucket_id": 15,
+      "strategy_id": "S357",
+      "occ_symbol": "NKE270108C00034000",
+      "qty": 1,
+      "reason": "stop_loss (-50.9%)",
+      "submitted": "2026-12-18T16:03:16"
+    }
+  ],
   "bucket_open_premium": {
     "b91": 18.0,
     "b90": 49.0,
-    "b62": 49.0,
     "b18": 54.0,
     "b54": 59.0,
     "b51": 30.0,
     "b15": 53.0,
-    "b14": 33.0,
     "b49": 68.0
   },
   "session_date": "2026-12-18",
@@ -663,7 +632,9 @@
     "b6b6debc-ac76-447f-a881-8ddc534c72ca",
     "62508d4f-6f4a-4bf7-834b-fe225e7613b8",
     "ef9b7082-2efc-478e-a44f-5945d5667a20",
-    "57355725-c044-4527-84c2-7f1eba8f5315"
+    "57355725-c044-4527-84c2-7f1eba8f5315",
+    "2c5949c1-5b9d-4f3d-bedf-7403e549092b",
+    "ec20a6b2-c87f-4edd-be33-9ef3cd93eead"
   ],
   "submitted_today": 14,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
