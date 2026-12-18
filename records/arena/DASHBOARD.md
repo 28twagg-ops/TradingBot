@@ -4,20 +4,20 @@
 Stocks/crypto indicative Yahoo hourly prices; NO options executed.
 All 10 workers start at $100; no real money or new AI charges.
 
-Updated: 2026-12-18T12:50:05.889388+00:00
+Updated: 2026-12-18T19:00:00.118884+00:00
 
 | Worker | Virtual action | Equity | Cash | Council |
 |---|---|---:|---:|---|
 | S01a | HOLD | 97.39 | 97.38850193 | REVIEW_REQUIRED |
-| S02c | HOLD | 100.28 | 100.28438413 | REVIEW_REQUIRED |
-| S03c | BUY SOL-USD | 101.51 | 61.90191878 | REVIEW_REQUIRED |
+| S02c | BUY SOL-USD | 100.21 | 60.6012718 | REVIEW_REQUIRED |
+| S03c | SELL SOL-USD | 102.9 | 102.90031168 | REVIEW_REQUIRED |
 | S04a | HOLD | 104.76 | 104.75611432 | REVIEW_REQUIRED |
-| S05c | HOLD | 100.15 | 85.70129599 | REVIEW_REQUIRED |
-| S06c | HOLD | 100.28 | 100.28438413 | REVIEW_REQUIRED |
-| S07c | SELL SOL-USD | 96.29 | 86.64119527 | REVIEW_REQUIRED |
+| S05c | BUY QQQ | 100.26 | 51.72649584 | REVIEW_REQUIRED |
+| S06c | BUY SOL-USD | 100.21 | 60.6012718 | REVIEW_REQUIRED |
+| S07c | BUY QQQ | 96.35 | 52.2936404 | REVIEW_REQUIRED |
 | S08a | HOLD | 100.0 | 100.0 | REVIEW_REQUIRED |
-| S09d | HOLD | 100.0 | 100.0 | REVIEW_REQUIRED |
-| S10c | HOLD | 100.28 | 100.28438413 | REVIEW_REQUIRED |
+| S09d | BUY BTC-USD | 99.92 | 60.33502723 | REVIEW_REQUIRED |
+| S10c | BUY SOL-USD | 100.21 | 60.6012718 | REVIEW_REQUIRED |
 
 **Review status:** Missing independently executable market quotes means
 the evidence council cannot certify a real-world trading edge.

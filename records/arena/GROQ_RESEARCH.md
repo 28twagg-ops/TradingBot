@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-18T19:02Z | S05c | BTC-USD hourly opening range breakout persistenc | c95cedfadfc372 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-18T19:02Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 687a19043e5999 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-18T19:01Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-18T19:00Z | S08a | Volatility Compression Edge in BTC-USD | ad6d44fc5a1119 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-18T19:00Z | S07c | Hourly trend persistence in BTC-USD | 35bf7d79c7b18a | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-18T18:55Z | S02c | BTC-USD hourly mean reversion after extreme nega | e488fe40d0d495 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-18T18:54Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-18T18:54Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 25450c84eece07 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-18T06:33Z | S04a | gap_down_quality | 61597df1d8456d | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-18T06:33Z | S01a | BTC-USD hourly VWAP reversion with volatility fi | f5591d3e41f605 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-18T06:32Z | S08a | Volatility Compression Edge in BTC-USD | f698eef30eab47 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-18T05:31Z | S09c | BTC-USD hourly trend reversal after 5‑hour uptre | 13e61c7e322365 | HOLD |
-| 2026-12-18T05:31Z | S07c | Hourly trend persistence in BTC-USD | 06d50f8bcde483 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-18T05:30Z | S02c | BTC-USD hourly mean reversion after extreme nega | 894adf175a1bd4 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-18T05:29Z | S10c | ETH-USD hourly mean reversion after 10% breakout | 03168a34f75299 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-18T05:29Z | S06c | BTC-USD hourly momentum trigger | 18310eaaede6de | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
