@@ -1,0 +1,2941 @@
+{
+  "schema": 1,
+  "generation": "S09c",
+  "started_at": "2026-12-02T13:59:30.466478+00:00",
+  "closed_at": "2026-12-18T05:31:50.833853+00:00",
+  "decision": "ROTATE_EARLY_SEVERE_PAPER_LOSS",
+  "last_indicative_equity": 94.3056,
+  "includes_open_paper_positions_without_fictitious_closing": true,
+  "real_money_trades": false,
+  "rule_book": {
+    "events": [
+      {
+        "worker": "S09",
+        "seq": 1,
+        "timestamp": "2026-12-06T03:20:02.596028Z",
+        "asset_class": "crypto",
+        "symbol": "SOL/USD",
+        "side": "BUY",
+        "qty": 0.670685,
+        "price": 59.04999923706055,
+        "fee": 0.0792078974766159,
+        "multiplier": 1,
+        "source_id": "YAHOO:SOL-USD:2026-12-06T02:00:00Z",
+        "balance_after": 60.31684336,
+        "positions_after": {
+          "crypto:SOL/USD": 0.670685
+        },
+        "previous_hash": "GENESIS",
+        "hash": "d76200979096178e34b1aca18c7aa4ef787530ddb2baba748f224221f3aed4e4"
+      },
+      {
+        "worker": "S09",
+        "seq": 2,
+        "timestamp": "2026-12-06T13:33:34.545615Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "BUY",
+        "qty": 0.000514,
+        "price": 46439.80078125,
+        "fee": 0.047740115203125,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-06T12:00:00Z",
+        "balance_after": 36.39904564,
+        "positions_after": {
+          "crypto:SOL/USD": 0.670685,
+          "crypto:BTC/USD": 0.000514
+        },
+        "previous_hash": "d76200979096178e34b1aca18c7aa4ef787530ddb2baba748f224221f3aed4e4",
+        "hash": "4f4925f38bbadc00782ce7173da589589b8bd6a80f16a4092d6ff4c34f09db83"
+      },
+      {
+        "worker": "S09",
+        "seq": 3,
+        "timestamp": "2026-12-06T21:56:22.879613Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "BUY",
+        "qty": 0.009935,
+        "price": 1450.9200439453125,
+        "fee": 0.02882978127319336,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-06T20:00:00Z",
+        "balance_after": 21.95532522,
+        "positions_after": {
+          "crypto:SOL/USD": 0.670685,
+          "crypto:BTC/USD": 0.000514,
+          "crypto:ETH/USD": 0.009935
+        },
+        "previous_hash": "4f4925f38bbadc00782ce7173da589589b8bd6a80f16a4092d6ff4c34f09db83",
+        "hash": "2da1c0222b114c52f19a5f935f5209fc0c7058c056ca1f0b6ea95fe86ad241cd"
+      },
+      {
+        "worker": "S09",
+        "seq": 4,
+        "timestamp": "2026-12-07T15:26:54.839767Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "SELL",
+        "qty": 0.000514,
+        "price": 46516.4609375,
+        "fee": 0.04781892184375001,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-07T14:00:00Z",
+        "balance_after": 45.81696722,
+        "positions_after": {
+          "crypto:SOL/USD": 0.670685,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.009935
+        },
+        "previous_hash": "2da1c0222b114c52f19a5f935f5209fc0c7058c056ca1f0b6ea95fe86ad241cd",
+        "hash": "b92062d2c7266f4de413ace89fbe9f304e1c94581acf0331e5a65eeff27577f7"
+      },
+      {
+        "worker": "S09",
+        "seq": 5,
+        "timestamp": "2026-12-08T05:05:08.262737Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "SELL",
+        "qty": 0.009935,
+        "price": 1444.1300048828125,
+        "fee": 0.028694863197021483,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-08T04:00:00Z",
+        "balance_after": 60.13570396,
+        "positions_after": {
+          "crypto:SOL/USD": 0.670685,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0
+        },
+        "previous_hash": "b92062d2c7266f4de413ace89fbe9f304e1c94581acf0331e5a65eeff27577f7",
+        "hash": "0113b2259112c59855b22a224470323a95ff62c2edd09f830c14585d6e836df5"
+      },
+      {
+        "worker": "S09",
+        "seq": 6,
+        "timestamp": "2026-12-09T04:51:24.468694Z",
+        "asset_class": "crypto",
+        "symbol": "SOL/USD",
+        "side": "SELL",
+        "qty": 0.670685,
+        "price": 59.529998779296875,
+        "fee": 0.07985175446258545,
+        "multiplier": 1,
+        "source_id": "YAHOO:SOL-USD:2026-12-09T03:00:00Z",
+        "balance_after": 99.98172944,
+        "positions_after": {
+          "crypto:SOL/USD": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0
+        },
+        "previous_hash": "0113b2259112c59855b22a224470323a95ff62c2edd09f830c14585d6e836df5",
+        "hash": "0b50a5f96f9fcb6f46ac2122f64daa4c45c2736e0f6fc3e4bda281bf8b5d5b7d"
+      },
+      {
+        "worker": "S09",
+        "seq": 7,
+        "timestamp": "2026-12-09T21:04:40.290421Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "BUY",
+        "qty": 0.000793,
+        "price": 49926.9609375,
+        "fee": 0.079184160046875,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-09T19:00:00Z",
+        "balance_after": 60.31046526,
+        "positions_after": {
+          "crypto:SOL/USD": 0.0,
+          "crypto:BTC/USD": 0.000793,
+          "crypto:ETH/USD": 0.0
+        },
+        "previous_hash": "0b50a5f96f9fcb6f46ac2122f64daa4c45c2736e0f6fc3e4bda281bf8b5d5b7d",
+        "hash": "73dbdb2cff9b2fc72a3e0b169f20b1a1c7087e1fe17af9493c8a8039cd3e5f93"
+      },
+      {
+        "worker": "S09",
+        "seq": 8,
+        "timestamp": "2026-12-10T10:27:26.050146Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "SELL",
+        "qty": 0.000793,
+        "price": 47747.4296875,
+        "fee": 0.075727423484375,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-10T09:00:00Z",
+        "balance_after": 98.09844958,
+        "positions_after": {
+          "crypto:SOL/USD": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0
+        },
+        "previous_hash": "73dbdb2cff9b2fc72a3e0b169f20b1a1c7087e1fe17af9493c8a8039cd3e5f93",
+        "hash": "7c008946fd3fafcd485034d217029dada1a9de7eda02818505784a26d4692cb2"
+      },
+      {
+        "worker": "S09",
+        "seq": 9,
+        "timestamp": "2026-12-13T06:29:24.084563Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "BUY",
+        "qty": 0.026121,
+        "price": 1487.300048828125,
+        "fee": 0.07769952915087891,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-13T05:00:00Z",
+        "balance_after": 59.17098547,
+        "positions_after": {
+          "crypto:SOL/USD": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.026121
+        },
+        "previous_hash": "7c008946fd3fafcd485034d217029dada1a9de7eda02818505784a26d4692cb2",
+        "hash": "35a2a8f26cf657e1fd48dfdd6e9989ce525145b8af21257c19e2393d8643b8b9"
+      },
+      {
+        "worker": "S09",
+        "seq": 10,
+        "timestamp": "2026-12-13T23:52:06.479714Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "SELL",
+        "qty": 0.026121,
+        "price": 1473.93994140625,
+        "fee": 0.07700157041894531,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-13T22:00:00Z",
+        "balance_after": 97.59476911,
+        "positions_after": {
+          "crypto:SOL/USD": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0
+        },
+        "previous_hash": "35a2a8f26cf657e1fd48dfdd6e9989ce525145b8af21257c19e2393d8643b8b9",
+        "hash": "31a1a5f5b75349e6d8b550d27181406e43da7a42adff98e69c57e45267cf0dfa"
+      },
+      {
+        "worker": "S09",
+        "seq": 11,
+        "timestamp": "2026-12-16T06:02:10.514919Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "BUY",
+        "qty": 0.027447,
+        "price": 1408.199951171875,
+        "fee": 0.0773017281196289,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-16T04:00:00Z",
+        "balance_after": 58.86660332,
+        "positions_after": {
+          "crypto:SOL/USD": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.027447
+        },
+        "previous_hash": "31a1a5f5b75349e6d8b550d27181406e43da7a42adff98e69c57e45267cf0dfa",
+        "hash": "6b704509e9c76bac1c65b338cf07e036a277b106a21fcccd66b54f7c5b50f100"
+      },
+      {
+        "worker": "S09",
+        "seq": 12,
+        "timestamp": "2026-12-16T17:18:45.540366Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "SELL",
+        "qty": 0.027447,
+        "price": 1310.8800048828125,
+        "fee": 0.0719594469880371,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-16T16:00:00Z",
+        "balance_after": 94.77436736,
+        "positions_after": {
+          "crypto:SOL/USD": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0
+        },
+        "previous_hash": "6b704509e9c76bac1c65b338cf07e036a277b106a21fcccd66b54f7c5b50f100",
+        "hash": "68cfa6ff963897cfe72f8aa3cd010279f2ffa29404baca0c36f53748d39a27a2"
+      },
+      {
+        "worker": "S09",
+        "seq": 13,
+        "timestamp": "2026-12-17T05:58:32.493888Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "BUY",
+        "qty": 0.000834,
+        "price": 44965.5703125,
+        "fee": 0.07500257128125,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-17T04:00:00Z",
+        "balance_after": 57.19807915,
+        "positions_after": {
+          "crypto:SOL/USD": 0.0,
+          "crypto:BTC/USD": 0.000834,
+          "crypto:ETH/USD": 0.0
+        },
+        "previous_hash": "68cfa6ff963897cfe72f8aa3cd010279f2ffa29404baca0c36f53748d39a27a2",
+        "hash": "c92d71bab31c36020543ed5962873ae6ca3556dc44380a9bf2c1f2ab0575a9f0"
+      },
+      {
+        "worker": "S09",
+        "seq": 14,
+        "timestamp": "2026-12-17T13:10:56.403120Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "BUY",
+        "qty": 0.015738,
+        "price": 1439.2900390625,
+        "fee": 0.04530309326953125,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-17T12:00:00Z",
+        "balance_after": 34.50122943,
+        "positions_after": {
+          "crypto:SOL/USD": 0.0,
+          "crypto:BTC/USD": 0.000834,
+          "crypto:ETH/USD": 0.015738
+        },
+        "previous_hash": "c92d71bab31c36020543ed5962873ae6ca3556dc44380a9bf2c1f2ab0575a9f0",
+        "hash": "85502466159d9859725c9b943ddad9560a926c6198636f599796be113a37a32f"
+      },
+      {
+        "worker": "S09",
+        "seq": 15,
+        "timestamp": "2026-12-17T19:05:29.997237Z",
+        "asset_class": "crypto",
+        "symbol": "SOL/USD",
+        "side": "BUY",
+        "qty": 0.236153,
+        "price": 57.86000061035156,
+        "fee": 0.027327625448272705,
+        "multiplier": 1,
+        "source_id": "YAHOO:SOL-USD:2026-12-17T18:00:00Z",
+        "balance_after": 20.81008908,
+        "positions_after": {
+          "crypto:SOL/USD": 0.236153,
+          "crypto:BTC/USD": 0.000834,
+          "crypto:ETH/USD": 0.015738
+        },
+        "previous_hash": "85502466159d9859725c9b943ddad9560a926c6198636f599796be113a37a32f",
+        "hash": "ca3dcbf8f61b50dd35c213cf752c389f119c768eef71b3a69361c9197c95911f"
+      },
+      {
+        "worker": "S09",
+        "seq": 16,
+        "timestamp": "2026-12-17T23:42:37.822744Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "SELL",
+        "qty": 0.000834,
+        "price": 45668.5,
+        "fee": 0.07617505799999999,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-17T22:00:00Z",
+        "balance_after": 58.82144302,
+        "positions_after": {
+          "crypto:SOL/USD": 0.236153,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.015738
+        },
+        "previous_hash": "ca3dcbf8f61b50dd35c213cf752c389f119c768eef71b3a69361c9197c95911f",
+        "hash": "c5a2e12e26c37c2f1617ed5ef04dda66b30c8d3cc8f5b47a6248149b8df5fa1f"
+      },
+      {
+        "worker": "S09",
+        "seq": 17,
+        "timestamp": "2026-12-18T05:29:02.109605Z",
+        "asset_class": "crypto",
+        "symbol": "ETH/USD",
+        "side": "SELL",
+        "qty": 0.015738,
+        "price": 1425.3399658203125,
+        "fee": 0.04486400076416015,
+        "multiplier": 1,
+        "source_id": "YAHOO:ETH-USD:2026-12-18T04:00:00Z",
+        "balance_after": 81.2085794,
+        "positions_after": {
+          "crypto:SOL/USD": 0.236153,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0
+        },
+        "previous_hash": "c5a2e12e26c37c2f1617ed5ef04dda66b30c8d3cc8f5b47a6248149b8df5fa1f",
+        "hash": "e04ceb888785f06caccb89ef736305faabba02181a43e369aef37179e5e5e9bc"
+      }
+    ],
+    "cash": 81.2085794,
+    "positions": {
+      "crypto:SOL/USD": 0.236153,
+      "crypto:BTC/USD": 0.0,
+      "crypto:ETH/USD": 0.0
+    },
+    "seen": {
+      "BTC-USD": "2026-12-18T04:00:00Z",
+      "ETH-USD": "2026-12-18T04:00:00Z",
+      "SOL-USD": "2026-12-18T04:00:00Z"
+    },
+    "generation_index": 2
+  },
+  "ai_book": {
+    "events": [],
+    "cash": 100.0,
+    "positions": {},
+    "seen": {},
+    "generation_index": 2,
+    "previous_generation_context": {
+      "previous_generation": "S09b",
+      "previous_equity": 94.0928,
+      "review_reason": "ROTATE_EARLY_SEVERE_PAPER_LOSS",
+      "warning": "Prior paper performance is not forward proof.",
+      "topics": [
+        "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA"
+      ]
+    },
+    "groq_experiments": [
+      {
+        "cycle": "2026-12-03T03:06Z",
+        "id": "e617b43cbda3a6",
+        "topic": "BTC-USD trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour sustained uptrend that crosses the 200\u2011hour SMA predicts a trend reversal within the next 5\u201310 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "If a 10\u2011hour uptrend crossing the 200\u2011hour SMA fails to precede a reversal in >50% of observed instances over the past 2 years, the hypothesis is falsified.",
+        "source_search": {
+          "query": "btc_eth_trend",
+          "attempted": [
+            "web",
+            "github",
+            "reddit"
+          ],
+          "matches": 8
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD 10\u2011hour uptrend 200\u2011hour SMA reversal",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2026-12-03T16:40Z",
+        "id": "1da318071c9749",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "After a 10\u2011hour consecutive uptrend that crosses above the 200\u2011hour SMA, BTC\u2011USD will revert by at least 5\u202f% within the next 10 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If a 10\u2011hour uptrend crossing the 200\u2011hour SMA is followed by a price drop of \u22655\u202f% within 10 hours, the hypothesis is supported; otherwise it is falsified.",
+        "source_search": {
+          "query": "BTC-USD 10\u2011hour uptrend 200\u2011hour SMA reversal",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD 10\u2011hour uptrend 200\u2011hour SMA reversal hourly data",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-04T04:48Z",
+        "id": "8cc280b41fa84a",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "After a 10\u2011hour uptrend in BTC\u2011USD that crosses above its 200\u2011hour SMA, the price will reverse (downward trend) within 5\u201310 hours.",
+        "candidate": {
+          "family": "trend",
+          "lookback": 10,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 12,
+            "end": 489,
+            "returns_pct": -1.175,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -25.792,
+            "excess_vs_buy_hold_pct": 24.617,
+            "drawdown_pct": -1.175,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "retrospective_validation": {
+            "start": 489,
+            "end": 700,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -12.15,
+            "excess_vs_buy_hold_pct": 12.15,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "cost_stress": {
+            "start": 489,
+            "end": 700,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -12.59,
+            "excess_vs_buy_hold_pct": 12.59,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "sample_first": "2026-11-05T00:00:00Z",
+          "sample_last": "2026-12-04T03:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD",
+        "validation_issue": null,
+        "falsification_test": "If a 10\u2011hour uptrend crossing the 200\u2011hour SMA is not followed by a downward trend within 5\u201310 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD 10\u2011hour uptrend 200\u2011hour SMA reversal hourly data",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly price data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-04T09:47Z",
+        "id": "cc2bc4dc025d76",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "After a 10\u2011hour uptrend in BTC\u2011USD that crosses the 200\u2011hour SMA, the price will reverse (drop \u22655%) within the next 5 hours.",
+        "candidate": {
+          "family": "trend",
+          "lookback": 10,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 12,
+            "end": 493,
+            "returns_pct": -1.175,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -26.641,
+            "excess_vs_buy_hold_pct": 25.467,
+            "drawdown_pct": -1.175,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "retrospective_validation": {
+            "start": 493,
+            "end": 705,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -12.573,
+            "excess_vs_buy_hold_pct": 12.573,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "cost_stress": {
+            "start": 493,
+            "end": 705,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -13.011,
+            "excess_vs_buy_hold_pct": 13.011,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "sample_first": "2026-11-05T00:00:00Z",
+          "sample_last": "2026-12-04T08:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD_INVALID_MODEL_DECISION",
+        "validation_issue": "INVALID_PAPER_DECISION",
+        "falsification_test": "If a 10\u2011hour uptrend crossing the 200\u2011hour SMA is not followed by a \u22655% drop within the next 5 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly price data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD 10\u2011hour uptrend 200\u2011hour SMA reversal test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-04T17:57Z",
+        "id": "2aae10064a8cc1",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour uptrend that crosses the 200\u2011hour SMA is followed by a trend reversal within 5\u201310 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Identify all 10\u2011hour uptrend events where the 200\u2011hour SMA is crossed. Verify whether the price reverses (downward trend) within the next 5\u201310 hours. If >50% of such events reverse, hypothesis supported; otherwise falsified.",
+        "source_search": {
+          "query": "BTC-USD 10\u2011hour uptrend 200\u2011hour SMA reversal test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly price data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T00:56Z",
+        "id": "ee17b15bb32fb1",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A sustained 10\u2011hour uptrend in BTC\u2011USD that crosses the 200\u2011hour SMA is followed by a trend reversal within 5\u201310 hours, and this reversal is preceded by a measurable spike in community attention (e.g., Reddit thread volume).",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close",
+            "social_signal"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "For each 10\u2011hour uptrend that crosses the 200\u2011hour SMA, check if a reversal occurs within 5\u201310 hours AND if a spike in Reddit thread volume is observed in the hour preceding the reversal. If either condition fails, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly price data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD community attention Reddit thread volume hourly",
+        "preferred_sources": [
+          "web",
+          "reddit"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close",
+          "social_signal"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T09:03Z",
+        "id": "24fd4ef9ce774d",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A sustained 10\u2011hour uptrend in BTC\u2011USD that crosses the 200\u2011hour SMA is followed by a trend reversal within 5\u201310 hours, and this reversal is preceded by a detectable spike in community attention (e.g., Reddit thread volume).",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close",
+            "social_signal"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "For each 10\u2011hour uptrend that crosses the 200\u2011hour SMA, check if a reversal occurs within 5\u201310 hours and whether a spike in Reddit thread volume precedes it. If either condition fails, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD community attention Reddit thread volume hourly",
+          "attempted": [
+            "web",
+            "reddit"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD Reddit thread volume hourly trend reversal",
+        "preferred_sources": [
+          "reddit",
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close",
+          "social_signal"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T13:28Z",
+        "id": "dcaff3f1253f4a",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A sustained 10\u2011hour uptrend in BTC\u2011USD that crosses the 200\u2011hour SMA is followed by a trend reversal within 5\u201310 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "For every 10\u2011hour uptrend that crosses the 200\u2011hour SMA, check whether a reversal (price change opposite to the uptrend) occurs within the next 5\u201310 hours using only hourly close data. If any instance fails, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD Reddit thread volume hourly trend reversal",
+          "attempted": [
+            "reddit",
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly price data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-05T22:00Z",
+        "id": "714af914a28e90",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour sustained uptrend that crosses the 200\u2011hour SMA is followed by a trend reversal within 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If no reversal occurs within 5 hours after the SMA cross, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly price data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly price data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-06T03:22Z",
+        "id": "5c3708fd6ad937",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour sustained uptrend that crosses above the 200\u2011hour SMA is followed by a price reversal within the next 5 hours, with the closing price falling at least 5% from the peak of the uptrend.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "If no price reversal of at least 5% occurs within 5 hours after a 10\u2011hour uptrend crossing the 200\u2011hour SMA, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly price data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly price data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-06T12:36Z",
+        "id": "e2f3a5e3c294cd",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A sustained 10\u2011hour uptrend that crosses the 200\u2011hour SMA is followed by a trend reversal within 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If no reversal occurs within 5 hours after a 10\u2011hour uptrend crossing the 200\u2011hour SMA, the hypothesis is falsified",
+        "source_search": {
+          "query": "BTC-USD hourly price data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [
+          {
+            "platform": "web",
+            "title": "Bitcoin price today, BTC to USD live price, marketcap and chart ...",
+            "url": "https://coinmarketcap.com/currencies/bitcoin/",
+            "snippet": "The live Bitcoin price today is $43,881.20 USD with a 24-hour trading volume of $64,956,808,620.86 USD. We update our BTC to USD price in real-time.",
+            "read_level": "public_search_result_only"
+          },
+          {
+            "platform": "web",
+            "title": "BTC USD \u2014 Bitcoin Price and Chart \u2014 TradingView",
+            "url": "https://www.tradingview.com/symbols/BTCUSD/",
+            "snippet": "Watch live Bitcoin to Dollar chart, follow BTCUSD prices in real-time and get bitcoin price history. Check the Bitcoin technical analysis and forecasts.",
+            "read_level": "public_search_result_only"
+          },
+          {
+            "platform": "web",
+            "title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History - Yahoo ...",
+            "url": "https://finance.yahoo.com/quote/BTC-USD/",
+            "snippet": "Find the live Bitcoin USD (BTC-USD) price, history, news and other vital information to help with your cryptocurrency trading and investing.",
+            "read_level": "public_search_result_only"
+          }
+        ],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-06T17:08Z",
+        "id": "d7ef3cf2b8e297",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A sustained 10\u2011hour uptrend that crosses the 200\u2011hour SMA is followed by a trend reversal within 5 hours",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If no reversal occurs within 5 hours after a 10\u2011hour uptrend crossing the 200\u2011hour SMA, the hypothesis is falsified",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-06T23:22Z",
+        "id": "302dc9b3ce349b",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour sustained uptrend that crosses the 200\u2011hour SMA is followed by a trend reversal within 5 hours",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If no reversal occurs within 5 hours after the 200\u2011hour SMA cross, the hypothesis is falsified",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-07T03:35Z",
+        "id": "2a70735524273f",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A sustained 10\u2011hour uptrend that crosses the 200\u2011hour SMA is followed by a trend reversal (price lower than the last up\u2011trend close) within the next 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If any 10\u2011hour uptrend crossing the 200\u2011hour SMA is not followed by a lower close within the next 5 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [
+          {
+            "platform": "web",
+            "title": "Bitcoin price today, BTC to USD live price, marketcap and chart ...",
+            "url": "https://coinmarketcap.com/currencies/bitcoin/",
+            "snippet": "The live Bitcoin price today is $46,121.28 USD with a 24-hour trading volume of $40,732,941,206.44 USD. We update our BTC to USD price in real-time.",
+            "read_level": "public_search_result_only"
+          },
+          {
+            "platform": "web",
+            "title": "BTC USD \u2014 Bitcoin Price and Chart \u2014 TradingView",
+            "url": "https://www.tradingview.com/symbols/BTCUSD/",
+            "snippet": "Watch live Bitcoin to Dollar chart, follow BTCUSD prices in real-time and get bitcoin price history. Check the Bitcoin technical analysis and forecasts.",
+            "read_level": "public_search_result_only"
+          },
+          {
+            "platform": "web",
+            "title": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History - Yahoo ...",
+            "url": "https://finance.yahoo.com/quote/BTC-USD/",
+            "snippet": "Find the live Bitcoin USD (BTC-USD) price, history, news and other vital information to help with your cryptocurrency trading and investing.",
+            "read_level": "public_search_result_only"
+          },
+          {
+            "platform": "web",
+            "title": "$46,133.99 Bitcoin Price (BTC/USD) Today | Live Chart - Binance",
+            "url": "https://www.binance.com/en/price/bitcoin",
+            "snippet": "(Use our BTC to USD conversion table to check how much Bitcoin is worth in US dollars at the current live rate). BTC rebounded 6.1% to $46,187 in 24h as quantum security assurances triggered short-term dip buying. Track Bitcoin price moveme",
+            "read_level": "public_search_result_only"
+          }
+        ],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-07T14:10Z",
+        "id": "e2f3a5e3c294cd",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A sustained 10\u2011hour uptrend that crosses the 200\u2011hour SMA is followed by a trend reversal within 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If no reversal occurs within 5 hours after a 10\u2011hour uptrend crossing the 200\u2011hour SMA, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-07T21:51Z",
+        "id": "714af914a28e90",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour sustained uptrend that crosses the 200\u2011hour SMA is followed by a trend reversal within 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If no reversal occurs within 5 hours after the 200\u2011hour SMA crossing, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-08T05:07Z",
+        "id": "d7ef3cf2b8e297",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A sustained 10\u2011hour uptrend that crosses the 200\u2011hour SMA is followed by a trend reversal within 5 hours",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "If no reversal occurs within 5 hours after a 10\u2011hour uptrend crossing the 200\u2011hour SMA, the hypothesis is falsified",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-08T18:31Z",
+        "id": "94ad2a930a2c55",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour uptrend that crosses above the 200\u2011hour SMA is followed by a \u22651% decline within the next 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "For every 1\u2011hour close where a 10\u2011hour uptrend crosses the 200\u2011hour SMA, check if the price falls \u22651% within the next 5 hours. If any instance fails, reject the hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-09T04:52Z",
+        "id": "ea74056651c284",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A sustained 10\u2011hour uptrend that crosses above the 200\u2011hour SMA is followed by a trend reversal within 5 hours, measurable as a change in sign of the 1\u2011hour return. The reversal is not a random event and occurs more often than chance.",
+        "candidate": {
+          "family": "trend",
+          "lookback": 10,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 12,
+            "end": 489,
+            "returns_pct": -1.168,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -19.648,
+            "excess_vs_buy_hold_pct": 18.48,
+            "drawdown_pct": -1.168,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "retrospective_validation": {
+            "start": 489,
+            "end": 700,
+            "returns_pct": -0.638,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -20.886,
+            "excess_vs_buy_hold_pct": 20.248,
+            "drawdown_pct": -0.638,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "cost_stress": {
+            "start": 489,
+            "end": 700,
+            "returns_pct": -1.135,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -21.282,
+            "excess_vs_buy_hold_pct": 20.146,
+            "drawdown_pct": -1.135,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "sample_first": "2026-11-10T00:00:00Z",
+          "sample_last": "2026-12-09T03:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD",
+        "validation_issue": null,
+        "falsification_test": "If no reversal (sign change in hourly return) occurs within 5 hours after the 200\u2011hour SMA crossing, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-09T17:20Z",
+        "id": "fd7bbb523afcda",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A sustained 10\u2011hour uptrend in BTC\u2011USD that crosses above its 200\u2011hour SMA is *not* followed by a trend reversal within the next 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Identify all 10\u2011hour uptrend events where BTC\u2011USD crosses above its 200\u2011hour SMA and verify that no reversal (price drop > threshold) occurs within the subsequent 5 hours.",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-09T21:05Z",
+        "id": "b8e125d1fd836f",
+        "topic": "BTC-USD hourly momentum after 5\u2011hour break above 50\u2011hour SMA",
+        "hypothesis": "A 5\u2011hour upward momentum in BTC\u2011USD that crosses above its 50\u2011hour SMA is followed by a 1\u2011hour price increase of at least 0.5% within the next 3 hours.",
+        "candidate": {
+          "family": "momentum",
+          "lookback": 5,
+          "threshold": 0.005
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 7,
+            "end": 501,
+            "returns_pct": -31.324,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -22.359,
+            "excess_vs_buy_hold_pct": -8.965,
+            "drawdown_pct": -31.324,
+            "entries": 45,
+            "closed_exits": 45
+          },
+          "retrospective_validation": {
+            "start": 501,
+            "end": 716,
+            "returns_pct": -13.424,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -16.145,
+            "excess_vs_buy_hold_pct": 2.72,
+            "drawdown_pct": -18.414,
+            "entries": 21,
+            "closed_exits": 20
+          },
+          "cost_stress": {
+            "start": 501,
+            "end": 716,
+            "returns_pct": -22.085,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -16.564,
+            "excess_vs_buy_hold_pct": -5.52,
+            "drawdown_pct": -26.205,
+            "entries": 21,
+            "closed_exits": 20
+          },
+          "sample_first": "2026-11-10T00:00:00Z",
+          "sample_last": "2026-12-09T19:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD",
+        "validation_issue": null,
+        "falsification_test": "If a 5\u2011hour upward momentum crossing the 50\u2011hour SMA is not followed by a 1\u2011hour price increase of \u22650.5% within 3 hours in at least 70% of occurrences, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data 50\u2011hour SMA momentum",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-10T09:33Z",
+        "id": "9799a92cc9c018",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "Public attention shifts to BTC\u2011USD, as timestamped in public databases without lookahead, are correlated with BTC\u2011USD trend reversals following a 10\u2011hour uptrend crossing the 200\u2011hour SMA.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close",
+            "social_signal"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "For each 10\u2011hour uptrend in BTC\u2011USD closing prices that crosses the 200\u2011hour SMA, check whether public social media or news content about BTC\u2011USD (timestamped and non\u2011lookahead) shows a measurable shift in attention. If no such shift precedes the reversal, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close data 50\u2011hour SMA momentum",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC\u2011USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend social media attention shift",
+        "preferred_sources": [
+          "web",
+          "reddit",
+          "youtube"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close",
+          "social_signal"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-10T18:54Z",
+        "id": "27d74d14ab4e17",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "BTC-USD closes above its 200\u2011hour SMA following a 10\u2011hour consecutive uptrend are followed by a trend reversal within the next 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Identify all hours where BTC-USD closes above the 200\u2011hour SMA after a 10\u2011hour uptrend and check if the next 5 hours contain a reversal (price drop > threshold). If >50% of such events reverse, hypothesis holds; otherwise falsified.",
+        "source_search": {
+          "query": "BTC\u2011USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend social media attention shift",
+          "attempted": [
+            "web",
+            "reddit",
+            "youtube"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-11T03:24Z",
+        "id": "0e484236e5cf3c",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "After BTC\u2011USD experiences a 10\u2011hour uptrend that crosses above its 200\u2011hour SMA, the price will reverse direction within the next 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "For each 10\u2011hour uptrend crossing the 200\u2011hour SMA, verify if the price closes below the SMA within the next 5 hours; record reversal rate.",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC\u2011USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-11T20:05Z",
+        "id": "1566eb20641d76",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour uptrend that crosses above the 200\u2011hour SMA is followed by a trend reversal (price falls) within the next 3 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Count events where price continues to rise for >3 hours after the SMA cross; if >30% of such events, hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC\u2011USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC\u2011USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-11T23:35Z",
+        "id": "1b301f4059eb8e",
+        "topic": "BTC-USD hourly trend reversal after sustained 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour consecutive uptrend that ends with BTC\u2011USD closing above its 200\u2011hour SMA is followed by a reversal (next hour close below SMA) more often than random chance.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "For each hour where BTC\u2011USD closes above the 200\u2011hour SMA after a 10\u2011hour uptrend, check if the following hour closes below the SMA. Count successes vs total and compare to 50% chance.",
+        "source_search": {
+          "query": "BTC\u2011USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC\u2011USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-12T11:03Z",
+        "id": "1c0b234f21f1c6",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour sustained uptrend that crosses the 200\u2011hour SMA is followed by a reversal (downward move) within the next 5 hours more often than chance.",
+        "candidate": {
+          "family": "trend",
+          "lookback": 10,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 12,
+            "end": 494,
+            "returns_pct": -1.175,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -24.994,
+            "excess_vs_buy_hold_pct": 23.819,
+            "drawdown_pct": -1.175,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "retrospective_validation": {
+            "start": 494,
+            "end": 706,
+            "returns_pct": -0.657,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -13.26,
+            "excess_vs_buy_hold_pct": 12.603,
+            "drawdown_pct": -0.657,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "cost_stress": {
+            "start": 494,
+            "end": 706,
+            "returns_pct": -1.154,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -13.694,
+            "excess_vs_buy_hold_pct": 12.539,
+            "drawdown_pct": -1.154,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "sample_first": "2026-11-13T00:00:00Z",
+          "sample_last": "2026-12-12T09:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD",
+        "validation_issue": null,
+        "falsification_test": "Count instances where a 10\u2011hour uptrend crosses the 200\u2011hour SMA and the next 5 hours contain a price drop of at least 0.05 of the 10\u2011hour uptrend magnitude. If the proportion of such reversals is not significantly higher than 50% (e.g., p<0.05), reject the hypothesis.",
+        "source_search": {
+          "query": "BTC\u2011USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-12T18:55Z",
+        "id": "fe57b643f413c7",
+        "topic": "BTC-USD hourly trend continuation after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "If BTC-USD closes above its 200\u2011hour SMA after a 10\u2011hour consecutive uptrend, the next hour\u2019s close will be higher than the current close (momentum).",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Count the number of 10\u2011hour uptrend events where the 11th close is above the 200\u2011hour SMA and the 12th close is higher than the 11th. If the proportion of continuations is \u22640.5, reject the hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly close data 200\u2011hour SMA 10\u2011hour uptrend",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close 200\u2011hour SMA 10\u2011hour uptrend continuation",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-13T02:53Z",
+        "id": "718e6fbcb21980",
+        "topic": "BTC-USD hourly trend continuation after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "When BTC\u2011USD has a 10\u2011hour uptrend that crosses above its 200\u2011hour SMA, the price is more likely to continue rising for at least the next 5 hours rather than reverse immediately.",
+        "candidate": {
+          "family": "trend",
+          "lookback": 10,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 12,
+            "end": 488,
+            "returns_pct": -1.175,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -24.762,
+            "excess_vs_buy_hold_pct": 23.587,
+            "drawdown_pct": -1.175,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "retrospective_validation": {
+            "start": 488,
+            "end": 698,
+            "returns_pct": -0.657,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -5.541,
+            "excess_vs_buy_hold_pct": 4.884,
+            "drawdown_pct": -0.657,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "cost_stress": {
+            "start": 488,
+            "end": 698,
+            "returns_pct": -1.154,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -6.014,
+            "excess_vs_buy_hold_pct": 4.86,
+            "drawdown_pct": -1.154,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "sample_first": "2026-11-14T00:00:00Z",
+          "sample_last": "2026-12-13T01:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD_INVALID_MODEL_DECISION",
+        "validation_issue": "INVALID_PAPER_DECISION",
+        "falsification_test": "If any 10\u2011hour uptrend crossing the 200\u2011hour SMA is followed by a price decline in the next hour, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close 200\u2011hour SMA 10\u2011hour uptrend continuation",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close 200\u2011hour SMA 10\u2011hour uptrend continuation",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-13T17:36Z",
+        "id": "5ddaa106cb9529",
+        "topic": "BTC-USD hourly trend reversal after 5\u2011hour uptrend crossing 50\u2011hour SMA",
+        "hypothesis": "When BTC\u2011USD closes above its 50\u2011hour SMA for five consecutive hours, the next 10\u2011hour period will contain a reversal that brings the close below the 50\u2011hour SMA within 10 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Identify all 5\u2011hour uptrends where the 50\u2011hour SMA is crossed; if within the next 10 hours the close falls below the SMA, count as reversal. If reversal rate < 30% over a 2\u2011year sample, hypothesis falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close 200\u2011hour SMA 10\u2011hour uptrend continuation",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close 50\u2011hour SMA 5\u2011hour uptrend reversal",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-13T23:54Z",
+        "id": "c4300d55f7797f",
+        "topic": "BTC-USD hourly trend reversal after 5\u2011hour uptrend crossing 50\u2011hour SMA",
+        "hypothesis": "After a 5\u2011hour consecutive uptrend that ends with the closing price above the 50\u2011hour SMA, BTC\u2011USD is more likely to reverse and close below the 50\u2011hour SMA within the next 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Identify all 5\u2011hour uptrend episodes where the final close is above the 50\u2011hour SMA. Count how many of those episodes end with a close below the 50\u2011hour SMA within the next 5 hours. If the reversal rate is not significantly higher than 50\u202f% (e.g., 95\u202f% confidence interval includes 0.5), reject the h",
+        "source_search": {
+          "query": "BTC-USD hourly close 50\u2011hour SMA 5\u2011hour uptrend reversal",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close 50\u2011hour SMA 5\u2011hour uptrend reversal",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-14T08:40Z",
+        "id": "1594d24fd5cc9c",
+        "topic": "BTC-USD hourly trend reversal after 5\u2011hour uptrend crossing 50\u2011hour SMA",
+        "hypothesis": "When BTC\u2011USD closes above its 50\u2011hour SMA for five consecutive hours, the next hour\u2019s close will fall below the 50\u2011hour SMA, indicating a trend reversal.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "For each 5\u2011hour uptrend that ends with a close above the 50\u2011hour SMA, check if the following hour\u2019s close is below the 50\u2011hour SMA. Count the proportion of such reversals. If the proportion is below 5%, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close 50\u2011hour SMA 5\u2011hour uptrend reversal",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close 50\u2011hour SMA 5\u2011hour uptrend reversal",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-14T20:00Z",
+        "id": "746542c41631ee",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "After BTC-USD has an uninterrupted 10\u2011hour uptrend that crosses above its 200\u2011hour SMA, the next hourly close will fall below the 200\u2011hour SMA, indicating a trend reversal.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If any 10\u2011hour uptrend crossing the 200\u2011hour SMA is followed by a next\u2011hour close above the SMA, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close 50\u2011hour SMA 5\u2011hour uptrend reversal",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close 200\u2011hour SMA 10\u2011hour uptrend reversal",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-15T11:31Z",
+        "id": "a6eaad18be8d96",
+        "topic": "BTC-USD hourly trend reversal after 5\u2011hour uptrend crossing 50\u2011hour SMA",
+        "hypothesis": "A 5\u2011hour sustained uptrend that crosses above the 50\u2011hour SMA is followed by a trend reversal within the next 5 hours.",
+        "candidate": {
+          "family": "trend",
+          "lookback": 5,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 7,
+            "end": 494,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -28.899,
+            "excess_vs_buy_hold_pct": 28.899,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "retrospective_validation": {
+            "start": 494,
+            "end": 707,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -2.85,
+            "excess_vs_buy_hold_pct": 2.85,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "cost_stress": {
+            "start": 494,
+            "end": 707,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -3.336,
+            "excess_vs_buy_hold_pct": 3.336,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "sample_first": "2026-11-16T00:00:00Z",
+          "sample_last": "2026-12-15T10:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD",
+        "validation_issue": null,
+        "falsification_test": "If a 5\u2011hour uptrend crosses the 50\u2011hour SMA and the price does not reverse within the next 5 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close 200\u2011hour SMA 10\u2011hour uptrend reversal",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close 50\u2011hour SMA 5\u2011hour uptrend reversal",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-16T01:09Z",
+        "id": "bee06e0ce07379",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour sustained uptrend that crosses the 200\u2011hour SMA is followed by a trend reversal within the next 4 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "If a 10\u2011hour uptrend crosses the 200\u2011hour SMA and the price does not reverse (i.e., continues to rise) within the next 4 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close 50\u2011hour SMA 5\u2011hour uptrend reversal",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly 200\u2011hour SMA 10\u2011hour uptrend reversal pattern",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-16T14:50Z",
+        "id": "cbce58671e0bd1",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour sustained uptrend that crosses above the 200\u2011hour SMA is followed by a trend reversal within the next 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If a 10\u2011hour uptrend crosses the 200\u2011hour SMA and no reversal (price falls below the SMA) occurs within the next 5 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly 200\u2011hour SMA 10\u2011hour uptrend reversal pattern",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly 10\u2011hour uptrend crossing 200\u2011hour SMA reversal frequency",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-16T21:43Z",
+        "id": "15e136a5462e92",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "A 10\u2011hour sustained uptrend that crosses the 200\u2011hour SMA is followed by a trend reversal within the next 2 hours.",
+        "candidate": {
+          "family": "trend",
+          "lookback": 10,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 12,
+            "end": 501,
+            "returns_pct": -1.798,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -27.121,
+            "excess_vs_buy_hold_pct": 25.323,
+            "drawdown_pct": -1.798,
+            "entries": 2,
+            "closed_exits": 2
+          },
+          "retrospective_validation": {
+            "start": 501,
+            "end": 717,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -8.666,
+            "excess_vs_buy_hold_pct": 8.666,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "cost_stress": {
+            "start": 501,
+            "end": 717,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -9.123,
+            "excess_vs_buy_hold_pct": 9.123,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "sample_first": "2026-11-17T00:00:00Z",
+          "sample_last": "2026-12-16T20:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD_INVALID_MODEL_DECISION",
+        "validation_issue": "INVALID_PAPER_DECISION",
+        "falsification_test": "If a 10\u2011hour uptrend crossing the 200\u2011hour SMA does not reverse within 2 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly 10\u2011hour uptrend crossing 200\u2011hour SMA reversal frequency",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly 10\u2011hour uptrend crossing 200 SMA reversal frequency",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-17T05:58Z",
+        "id": "644e5353d68263",
+        "topic": "BTC-USD hourly trend reversal after 20\u2011hour uptrend crossing 50\u2011hour SMA",
+        "hypothesis": "When BTC\u2011USD closes 20 consecutive hours above its 50\u2011hour SMA, the price will reverse and close below the SMA within the next 5 hours, with a 60% success rate and >1.2 profit factor",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Identify all 20\u2011hour uptrend periods where BTC\u2011USD closes above the 50\u2011hour SMA. If less than 60% of these periods reverse within the next 5 hours, reject the hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly 10\u2011hour uptrend crossing 200 SMA reversal frequency",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly 20\u2011hour uptrend crossing 50\u2011hour SMA reversal frequency",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-17T10:29Z",
+        "id": "971a80a6276fae",
+        "topic": "BTC-USD hourly trend reversal after 20\u2011hour uptrend crossing 50\u2011hour SMA",
+        "hypothesis": "A 20\u2011hour sustained uptrend that crosses above the 50\u2011hour SMA is followed by a trend reversal (price falls below the 50\u2011hour SMA) within the next 10 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If a 20\u2011hour uptrend crosses above the 50\u2011hour SMA and the price does not close below the 50\u2011hour SMA within the next 10 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly 20\u2011hour uptrend crossing 50\u2011hour SMA reversal frequency",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly 20\u2011hour uptrend crossing 50\u2011hour SMA reversal frequency",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-17T16:32Z",
+        "id": "d02b5eb51a1349",
+        "topic": "BTC-USD hourly trend reversal after 10\u2011hour uptrend crossing 200\u2011hour SMA",
+        "hypothesis": "After a 10\u2011hour sustained uptrend that crosses above the 200\u2011hour SMA, BTC\u2011USD will reverse within the next 10 hours and close below the 200\u2011hour SMA",
+        "candidate": {
+          "family": "trend",
+          "lookback": 10,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 12,
+            "end": 498,
+            "returns_pct": -1.798,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -26.952,
+            "excess_vs_buy_hold_pct": 25.154,
+            "drawdown_pct": -1.798,
+            "entries": 2,
+            "closed_exits": 2
+          },
+          "retrospective_validation": {
+            "start": 498,
+            "end": 712,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -5.052,
+            "excess_vs_buy_hold_pct": 5.052,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "cost_stress": {
+            "start": 498,
+            "end": 712,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -5.527,
+            "excess_vs_buy_hold_pct": 5.527,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "sample_first": "2026-11-18T00:00:00Z",
+          "sample_last": "2026-12-17T15:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD_INVALID_MODEL_DECISION",
+        "validation_issue": "INVALID_PAPER_DECISION",
+        "falsification_test": "If a 10\u2011hour uptrend crosses above the 200\u2011hour SMA and the price reverses within the next 10 hours to close below the SMA, the hypothesis is falsified",
+        "source_search": {
+          "query": "BTC-USD hourly 20\u2011hour uptrend crossing 50\u2011hour SMA reversal frequency",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly 10\u2011hour uptrend crossing 200\u2011hour SMA reversal frequency",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-17T19:06Z",
+        "id": "8888deb9529f43",
+        "topic": "BTC-USD hourly trend reversal after 5\u2011hour uptrend crossing 100\u2011hour SMA",
+        "hypothesis": "After a 5\u2011hour sustained uptrend that crosses above the 100\u2011hour SMA, BTC\u2011USD will reverse direction and close below the SMA within the next 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If a 5\u2011hour uptrend crosses above the 100\u2011hour SMA and the price reverses within the next 5 hours to close below the SMA, the hypothesis is supported; otherwise it is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly 10\u2011hour uptrend crossing 200\u2011hour SMA reversal frequency",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly 5\u2011hour uptrend crossing 100\u2011hour SMA reversal frequency",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-17T23:44Z",
+        "id": "30d72e92c397cc",
+        "topic": "BTC-USD hourly trend reversal after 5\u2011hour uptrend crossing 100\u2011hour SMA",
+        "hypothesis": "A 5\u2011hour sustained uptrend that crosses above the 100\u2011hour SMA is followed by a reversal (price falls below the SMA) within the next 10 hours more often than chance.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "If the 5\u2011hour uptrend crossing the 100\u2011hour SMA is not followed by a reversal within 10 hours in 90% of occurrences, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly 5\u2011hour uptrend crossing 100\u2011hour SMA reversal frequency",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly 5\u2011hour uptrend crossing 100\u2011hour SMA reversal frequency",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-18T05:31Z",
+        "id": "13e61c7e322365",
+        "topic": "BTC-USD hourly trend reversal after 5\u2011hour uptrend crossing 100\u2011hour SMA",
+        "hypothesis": "When BTC-USD has a sustained 5\u2011hour uptrend and its price crosses above the 100\u2011hour SMA, the next 10\u2011hour period will contain a trend reversal (price falls below the 100\u2011hour SMA) with probability >50% and average return >0.05 per hour.",
+        "candidate": {
+          "family": "trend",
+          "lookback": 5,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 7,
+            "end": 490,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -24.755,
+            "excess_vs_buy_hold_pct": 24.755,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "retrospective_validation": {
+            "start": 490,
+            "end": 701,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -8.657,
+            "excess_vs_buy_hold_pct": 8.657,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "cost_stress": {
+            "start": 490,
+            "end": 701,
+            "returns_pct": 0.0,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -9.114,
+            "excess_vs_buy_hold_pct": 9.114,
+            "drawdown_pct": 0.0,
+            "entries": 0,
+            "closed_exits": 0
+          },
+          "sample_first": "2026-11-19T00:00:00Z",
+          "sample_last": "2026-12-18T04:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD",
+        "validation_issue": null,
+        "falsification_test": "If, over the past 2000 hourly bars, fewer than 50% of 5\u2011hour uptrend crossings of the 100\u2011hour SMA are followed by a reversal within the next 10 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly 5\u2011hour uptrend crossing 100\u2011hour SMA reversal frequency",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly 5\u2011hour uptrend crossing 100\u2011hour SMA reversal frequency",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      }
+    ]
+  },
+  "paper_observations": [
+    {
+      "timestamp": "2026-12-03T16:38:47.115647+00:00",
+      "generation": "S09c",
+      "equity": 100.0,
+      "ledger_events": 0,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-04T09:45:31.053783+00:00",
+      "generation": "S09c",
+      "equity": 100.0,
+      "ledger_events": 0,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-04T19:08:30.831769+00:00",
+      "generation": "S09c",
+      "equity": 100.0,
+      "ledger_events": 0,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-05T02:31:20.782336+00:00",
+      "generation": "S09c",
+      "equity": 100.0,
+      "ledger_events": 0,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-05T13:25:32.919721+00:00",
+      "generation": "S09c",
+      "equity": 100.0,
+      "ledger_events": 0,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-05T21:57:32.303309+00:00",
+      "generation": "S09c",
+      "equity": 100.0,
+      "ledger_events": 0,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-06T03:20:02.596028+00:00",
+      "generation": "S09c",
+      "equity": 99.9208,
+      "ledger_events": 1,
+      "action": "BUY SOL-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-06T13:33:34.545615+00:00",
+      "generation": "S09c",
+      "equity": 101.4693,
+      "ledger_events": 2,
+      "action": "BUY BTC-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-06T21:56:22.879613+00:00",
+      "generation": "S09c",
+      "equity": 102.1237,
+      "ledger_events": 3,
+      "action": "BUY ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-07T01:17:00.585465+00:00",
+      "generation": "S09c",
+      "equity": 100.6032,
+      "ledger_events": 3,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-07T03:34:59.161828+00:00",
+      "generation": "S09c",
+      "equity": 102.1741,
+      "ledger_events": 3,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-07T15:26:54.839767+00:00",
+      "generation": "S09c",
+      "equity": 101.0532,
+      "ledger_events": 4,
+      "action": "SELL BTC-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-08T05:05:08.262737+00:00",
+      "generation": "S09c",
+      "equity": 100.1421,
+      "ledger_events": 5,
+      "action": "SELL ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-08T18:31:13.073937+00:00",
+      "generation": "S09c",
+      "equity": 100.4036,
+      "ledger_events": 5,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-09T04:51:24.468694+00:00",
+      "generation": "S09c",
+      "equity": 99.9817,
+      "ledger_events": 6,
+      "action": "SELL SOL-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-09T21:04:40.290421+00:00",
+      "generation": "S09c",
+      "equity": 99.9025,
+      "ledger_events": 7,
+      "action": "BUY BTC-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-10T10:27:26.050146+00:00",
+      "generation": "S09c",
+      "equity": 98.0984,
+      "ledger_events": 8,
+      "action": "SELL BTC-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-11T05:57:48.731903+00:00",
+      "generation": "S09c",
+      "equity": 98.0984,
+      "ledger_events": 8,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-11T23:34:37.672251+00:00",
+      "generation": "S09c",
+      "equity": 98.0984,
+      "ledger_events": 8,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-12T14:53:27.127841+00:00",
+      "generation": "S09c",
+      "equity": 98.0984,
+      "ledger_events": 8,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-13T06:29:24.084563+00:00",
+      "generation": "S09c",
+      "equity": 98.0208,
+      "ledger_events": 9,
+      "action": "BUY ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-13T23:52:06.479714+00:00",
+      "generation": "S09c",
+      "equity": 97.5948,
+      "ledger_events": 10,
+      "action": "SELL ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-14T08:39:41.807983+00:00",
+      "generation": "S09c",
+      "equity": 97.5948,
+      "ledger_events": 10,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-14T14:09:20.197405+00:00",
+      "generation": "S09c",
+      "equity": 97.5948,
+      "ledger_events": 10,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-15T11:30:50.682431+00:00",
+      "generation": "S09c",
+      "equity": 97.5948,
+      "ledger_events": 10,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-16T06:02:10.514919+00:00",
+      "generation": "S09c",
+      "equity": 97.5175,
+      "ledger_events": 11,
+      "action": "BUY ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-16T17:18:45.540366+00:00",
+      "generation": "S09c",
+      "equity": 94.7744,
+      "ledger_events": 12,
+      "action": "SELL ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-17T00:09:05.630051+00:00",
+      "generation": "S09c",
+      "equity": 94.7744,
+      "ledger_events": 12,
+      "action": "HOLD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-17T05:58:32.493888+00:00",
+      "generation": "S09c",
+      "equity": 94.6994,
+      "ledger_events": 13,
+      "action": "BUY BTC-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-17T13:10:56.403120+00:00",
+      "generation": "S09c",
+      "equity": 95.1385,
+      "ledger_events": 14,
+      "action": "BUY ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-17T19:05:29.997237+00:00",
+      "generation": "S09c",
+      "equity": 96.3528,
+      "ledger_events": 15,
+      "action": "BUY SOL-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-17T23:42:37.822744+00:00",
+      "generation": "S09c",
+      "equity": 95.5266,
+      "ledger_events": 16,
+      "action": "SELL BTC-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    },
+    {
+      "timestamp": "2026-12-18T05:29:02.109605+00:00",
+      "generation": "S09c",
+      "equity": 94.3056,
+      "ledger_events": 17,
+      "action": "SELL ETH-USD",
+      "missing_quotes": false,
+      "council": "REVIEW_REQUIRED"
+    }
+  ],
+  "deterministic_council": {
+    "rules": {
+      "status": "REVIEW_REQUIRED",
+      "vote_count": 2,
+      "judges": [
+        {
+          "judge": "J01",
+          "passes": true,
+          "findings": []
+        },
+        {
+          "judge": "J02",
+          "passes": null,
+          "findings": [
+            "unverified observation: YAHOO:SOL-USD:2026-12-06T02:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-06T12:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-06T20:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-07T14:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-08T04:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-09T03:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-09T19:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-10T09:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-13T05:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-13T22:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-16T04:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-16T16:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-17T04:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-17T12:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-17T18:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-17T22:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-18T04:00:00Z"
+          ]
+        },
+        {
+          "judge": "J03",
+          "passes": true,
+          "findings": []
+        }
+      ],
+      "disagreement_training": [
+        {
+          "judge": "J01",
+          "lesson": [
+            "unverified observation: YAHOO:SOL-USD:2026-12-06T02:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-06T12:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-06T20:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-07T14:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-08T04:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-09T03:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-09T19:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-10T09:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-13T05:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-13T22:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-16T04:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-16T16:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-17T04:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-17T12:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-17T18:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-17T22:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-18T04:00:00Z"
+          ]
+        },
+        {
+          "judge": "J02",
+          "lesson": []
+        },
+        {
+          "judge": "J02",
+          "lesson": []
+        },
+        {
+          "judge": "J03",
+          "lesson": [
+            "unverified observation: YAHOO:SOL-USD:2026-12-06T02:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-06T12:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-06T20:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-07T14:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-08T04:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-09T03:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-09T19:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-10T09:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-13T05:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-13T22:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-16T04:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-16T16:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-17T04:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-17T12:00:00Z",
+            "unverified observation: YAHOO:SOL-USD:2026-12-17T18:00:00Z",
+            "unverified observation: YAHOO:BTC-USD:2026-12-17T22:00:00Z",
+            "unverified observation: YAHOO:ETH-USD:2026-12-18T04:00:00Z"
+          ]
+        }
+      ],
+      "note": "Deterministic reviewer roles, NOT 3 separate LLMs. Ledger hash chain is not an externally signed provenance guarantee."
+    },
+    "ai": {
+      "status": "REVIEW_REQUIRED",
+      "vote_count": 2,
+      "judges": [
+        {
+          "judge": "J01",
+          "passes": true,
+          "findings": []
+        },
+        {
+          "judge": "J02",
+          "passes": null,
+          "findings": [
+            "no trade observations yet"
+          ]
+        },
+        {
+          "judge": "J03",
+          "passes": true,
+          "findings": []
+        }
+      ],
+      "disagreement_training": [
+        {
+          "judge": "J01",
+          "lesson": [
+            "no trade observations yet"
+          ]
+        },
+        {
+          "judge": "J02",
+          "lesson": []
+        },
+        {
+          "judge": "J02",
+          "lesson": []
+        },
+        {
+          "judge": "J03",
+          "lesson": [
+            "no trade observations yet"
+          ]
+        }
+      ],
+      "note": "Deterministic reviewer roles, NOT 3 separate LLMs. Ledger hash chain is not an externally signed provenance guarantee."
+    }
+  },
+  "gemini_advisory": {
+    "status": "PAPER_EVIDENCE_REVIEW",
+    "date": "2026-12-14",
+    "judges": {
+      "J01": {
+        "verdict": "NEEDS_MORE_EVIDENCE",
+        "finding": "Provider unavailable: TimeoutError"
+      },
+      "J02": {
+        "verdict": "NEEDS_MORE_EVIDENCE",
+        "finding": "Provider unavailable: TimeoutError"
+      },
+      "J03": {
+        "verdict": "NEEDS_MORE_EVIDENCE",
+        "finding": "Provider unavailable: TimeoutError"
+      }
+    },
+    "provider_requests": 0,
+    "source_counts": {
+      "groq": 12,
+      "local_llama": 10
+    },
+    "disagreement_note": "Disagreeing judges request supporting evidence; a majority is NOT ground truth.",
+    "note": "Historical hourly bars and virtual orders are unverified proxy data, not broker fills.",
+    "paper_promotions": 0,
+    "live_trading_authorized": false
+  },
+  "ollama_source_branch": "arena-local-research",
+  "sha256_content": "79efd0c46dad24614cff32f667ce4aaf60959e580255adb32e5b03278e313ce1"
+}

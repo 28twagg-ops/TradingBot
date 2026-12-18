@@ -135,9 +135,9 @@
       "history": []
     },
     "S09": {
-      "index": 2,
-      "active": "S09c",
-      "started_at": "2026-12-02T13:59:30.466478+00:00",
+      "index": 3,
+      "active": "S09d",
+      "started_at": "2026-12-18T05:31:50.833853+00:00",
       "history": [
         {
           "generation": "S09a",
@@ -153,6 +153,14 @@
           "sha256": "36e757ee0acbb7209db6f30f33a5ec4991f605a67a1e06ff1a18ad1900757c6a",
           "equity": 94.0928,
           "closed_at": "2026-12-02T13:59:30.466478+00:00",
+          "decision": "ROTATE_EARLY_SEVERE_PAPER_LOSS"
+        },
+        {
+          "generation": "S09c",
+          "archive": "generations/S09c.json",
+          "sha256": "79efd0c46dad24614cff32f667ce4aaf60959e580255adb32e5b03278e313ce1",
+          "equity": 94.3056,
+          "closed_at": "2026-12-18T05:31:50.833853+00:00",
           "decision": "ROTATE_EARLY_SEVERE_PAPER_LOSS"
         }
       ]
