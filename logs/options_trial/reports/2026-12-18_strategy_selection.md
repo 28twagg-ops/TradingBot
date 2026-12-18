@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-18
 
-_Generated 2026-12-18T09:57:17.161865_
+_Generated 2026-12-18T10:03:12.578140_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-18T09:57:17.161865_
 
 ## Attribution health
 
-- Total exits: **4291**
+- Total exits: **4292**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **9.9%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -111,7 +111,7 @@ _Generated 2026-12-18T09:57:17.161865_
 | S353 (GapDown_3DTE) | 3d | drop | 45 | 42.2 | -46.15 | -82.61 | -69.70 | +264.21 | 140 | 0 | 0 | $+125.00 | 22.2% | non-positive median return |
 | S359 (RubberBand_0DTE) | 0d | drop | 69 | 34.8 | -47.06 | -71.43 | -54.35 | +120.00 | 137 | 0 | 0 | $-66.00 | 15.9% | non-positive median return |
 | S207 (GapDown_AtSupport) | 3d ATM gap-support | drop | 37 | 5.4 | -47.06 | -63.64 | -55.71 | -6.06 | 144 | 0 | 0 | $-822.00 | 43.2% | manually paused — excluded from new entries & reflected P&L |
-| S365 (RubberBand_14DTE) | 14d | drop | 49 | 42.9 | -47.54 | -65.19 | -53.49 | +68.45 | 140 | 3 | 2 | $-172.00 | 30.6% | non-positive median return |
+| S365 (RubberBand_14DTE) | 14d | drop | 50 | 44.0 | -47.21 | -65.13 | -53.38 | +67.88 | 140 | 3 | 3 | $-152.00 | 30.0% | non-positive median return |
 | S407 (RubberBand_ITM2) | 3d | drop | 38 | 28.9 | -47.73 | -83.88 | -61.54 | +266.42 | 140 | 0 | 0 | $+33.00 | 26.3% | manually paused — excluded from new entries & reflected P&L |
 | S164 (GapDown ATM 1-DTE — P2B arm) | 1d ATM | drop | 67 | 40.3 | -48.08 | -82.22 | -51.19 | +147.67 | 150 | 1 | 1 | $+260.00 | 17.9% | non-positive median return |
 | S163 (A1 GapDown ATM call EOD) | 7d ATM | drop | 60 | 40.0 | -49.02 | -74.86 | -60.00 | +83.08 | 150 | 2 | 2 | $+664.00 | 30.0% | non-positive median return |
@@ -277,7 +277,7 @@ _Pipeline evaluation as of 2026-12-18. Auto-kill thresholds: median<-25% at n>=1
 | S362 | RubberBand_3DTE | 81 | +23.68% | 57% | INSUFFICIENT | 140 |
 | S363 | RubberBand_5DTE | 41 | -65.38% | 39% | INSUFFICIENT | 137 |
 | S364 | RubberBand_7DTE | 81 | -44.23% | 43% | INSUFFICIENT | 140 |
-| S365 | RubberBand_14DTE | 49 | -47.54% | 43% | INSUFFICIENT | 140 |
+| S365 | RubberBand_14DTE | 50 | -47.21% | 44% | INSUFFICIENT | 140 |
 | S366 | RubberBand_21DTE | 21 | -49.12% | 43% | INSUFFICIENT | 136 |
 | S367 | RubberBand_30DTE | 3 | -48.89% | 0% | WATCH | 136 |
 | S368 | BBSqueeze_0DTE | 0 | — | — | NEW | 0 |

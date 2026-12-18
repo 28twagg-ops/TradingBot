@@ -2,26 +2,6 @@
   "version": 5,
   "lots": [
     {
-      "lot_id": "f6447a2880b3",
-      "bucket_id": 19,
-      "profile_name": "lab0019_s365_w2_1005_1045_r1",
-      "strategy_id": "S365",
-      "occ_symbol": "TTD261231C00015000",
-      "underlying": "TTD",
-      "qty": 1,
-      "entry_cost": 35.0,
-      "entry_price": 0.35,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-16T15:12:58.676663+00:00",
-      "entry_order_id": "d9ba2b2f-6a08-4b6a-871b-d9c02f90fe49"
-    },
-    {
       "lot_id": "f6854559aff3",
       "bucket_id": 91,
       "profile_name": "s406_only",
@@ -82,7 +62,6 @@
   ],
   "pending_exits": [],
   "bucket_open_premium": {
-    "b19": 35.0,
     "b91": 18.0,
     "b90": 49.0
   },
@@ -529,7 +508,8 @@
     "fe65de16-fb53-425c-8146-81ddb8b1d26e",
     "b4b690da-a43f-4ef0-88a1-85879ef2603b",
     "8aa64e96-2eca-4540-97e7-0db15c8d73d4",
-    "959363ec-6525-4b23-b09f-b01e9d50d583"
+    "959363ec-6525-4b23-b09f-b01e9d50d583",
+    "50661233-0fd7-4ec3-946c-e144d8f99bc5"
   ],
   "submitted_today": 3,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
