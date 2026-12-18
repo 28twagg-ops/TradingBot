@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-18T16:57Z | S05c | BTC-USD hourly opening range breakout persistenc | 39460d4683cd2a | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-18T16:57Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 9331bdd35b029a | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-18T16:56Z | S04a | gap_down_quality | 51b16ed39fae2b | HOLD |
+| 2026-12-18T16:55Z | S01a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-18T16:55Z | S08a | Volatility Compression Edge in BTC-USD | b4494d7b4cc16f | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-18T13:52Z | S07c | Hourly trend persistence in BTC-USD | 52b6862380e7b1 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-18T13:51Z | S02c | BTC-USD hourly mean reversion after extreme nega | 6f225d1499044b | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-18T13:51Z | S10c | ETH-USD hourly mean reversion after 10% breakout | 45094dcbd72faf | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-17T23:45Z | S04a | gap_down_quality | 9afa2992963053 | HOLD |
 | 2026-12-17T23:44Z | S09c | BTC-USD hourly trend reversal after 5‑hour uptre | 30d72e92c397cc | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-17T23:44Z | S07c | Hourly trend persistence in BTC-USD | 3b63bc1f592cbd | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-17T23:43Z | S02c | BTC-USD hourly mean reversion after extreme nega | a1cbbf6715c4ba | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-17T23:42Z | S08a | Mean reversion of negative hourly returns in BTC | 5fc051a3a2fa3b | HOLD |
-| 2026-12-17T21:14Z | S10c | ETH-USD hourly mean reversion after 10% breakout | 45094dcbd72faf | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-17T21:13Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-17T21:12Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | c6280d7401dbd9 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
