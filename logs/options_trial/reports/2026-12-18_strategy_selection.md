@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-18
 
-_Generated 2026-12-18T10:27:52.056660_
+_Generated 2026-12-18T10:32:50.116333_
 
 ## Summary
 
@@ -89,7 +89,7 @@ _Generated 2026-12-18T10:27:52.056660_
 | S395 (GapDown_ITM3) | 3d | watch | 1 | 0.0 | -68.75 | -68.75 | -68.75 | -68.75 | 65 | 0 | 0 | $-44.00 | 100.0% | insufficient sample (<8 exits) |
 | S401 (Any_Gap_Down_Small) | 3d | drop | 135 | 49.6 | +0.00 | -84.10 | -51.33 | +230.91 | 140 | 0 | 0 | $+928.00 | 23.7% | non-positive median return |
 | S412 (RubberBand_OTM3) | 3d | drop | 69 | 43.5 | -3.57 | -57.79 | -50.00 | +125.26 | 140 | 0 | 0 | $+156.00 | 17.4% | non-positive median return |
-| S397 (GapDown_ITM1) | 3d | drop | 74 | 50.0 | -4.61 | -65.34 | -53.63 | +112.91 | 140 | 2 | 2 | $+719.00 | 13.5% | non-positive median return |
+| S397 (GapDown_ITM1) | 3d | drop | 74 | 50.0 | -4.61 | -65.34 | -53.63 | +112.91 | 140 | 3 | 2 | $+719.00 | 13.5% | non-positive median return |
 | S408 (RubberBand_ITM1) | 3d | drop | 67 | 43.3 | -6.25 | -81.48 | -59.63 | +573.13 | 137 | 0 | 0 | $+1,137.00 | 17.9% | manually paused — excluded from new entries & reflected P&L |
 | S210 (MA_Cross_8_21) | 3d ATM MA cross 8/21 | drop | 124 | 44.4 | -8.51 | -70.50 | -52.33 | +82.78 | 144 | 0 | 0 | $-13.00 | 15.3% | non-positive median return |
 | S398 (GapDown_ATM) | 3d | drop | 65 | 47.7 | -18.42 | -68.25 | -55.56 | +168.45 | 140 | 0 | 0 | $+765.00 | 24.6% | non-positive median return |

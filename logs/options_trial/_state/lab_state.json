@@ -200,6 +200,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-18T15:13:27.671350+00:00",
       "entry_order_id": "ab9ee1e1-369a-4f4c-9f13-bb583effd84c"
+    },
+    {
+      "lot_id": "b736b9d93555",
+      "bucket_id": 49,
+      "profile_name": "lab0049_s397_w2_1005_1045_r1",
+      "strategy_id": "S397",
+      "occ_symbol": "HOOD261224C00077000",
+      "underlying": "HOOD",
+      "qty": 1,
+      "entry_cost": 68.0,
+      "entry_price": 0.68,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-18T15:32:47.737430+00:00",
+      "entry_order_id": "62508d4f-6f4a-4bf7-834b-fe225e7613b8"
     }
   ],
   "pending_orders": [
@@ -218,22 +238,6 @@
       "buy_offset": -0.01,
       "take_profit": 0.5,
       "stop_loss": -0.4
-    },
-    {
-      "order_id": "62508d4f-6f4a-4bf7-834b-fe225e7613b8",
-      "bucket_id": 49,
-      "strategy_id": "S397",
-      "occ_symbol": "HOOD261224C00077000",
-      "underlying": "HOOD",
-      "qty": 1,
-      "limit": 0.68,
-      "profile_name": "lab0049_s397_w2_1005_1045_r1",
-      "submitted": "2026-12-18",
-      "detail": "gap -2.1%",
-      "spread_frac": 0.13953488372093018,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
     },
     {
       "order_id": "2812a88a-086b-48c2-bbde-4a0711db3274",
@@ -274,7 +278,8 @@
     "b51": 30.0,
     "b16": 4.0,
     "b15": 53.0,
-    "b14": 33.0
+    "b14": 33.0,
+    "b49": 68.0
   },
   "session_date": "2026-12-18",
   "entries_locked": [
@@ -741,7 +746,8 @@
     "f81bc7e5-7622-47c1-adf2-cede3b06805a",
     "ab9ee1e1-369a-4f4c-9f13-bb583effd84c",
     "e100c3c2-d54a-4186-88d4-3880b2627cf5",
-    "b6b6debc-ac76-447f-a881-8ddc534c72ca"
+    "b6b6debc-ac76-447f-a881-8ddc534c72ca",
+    "62508d4f-6f4a-4bf7-834b-fe225e7613b8"
   ],
   "submitted_today": 14,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
