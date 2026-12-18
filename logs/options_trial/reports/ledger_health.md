@@ -1,6 +1,6 @@
 # Ledger health — 2026-12-18
 
-_Generated 2026-12-18T12:52:55.991169_
+_Generated 2026-12-18T12:57:54.741936_
 
 Stuck threshold: **>5** days (EXIT_DAYS_MAX=3 + buffer=2).
 
