@@ -1,6 +1,6 @@
 # Options signal frequency
 
-_Generated 2026-12-18T09:27:13.424642_
+_Generated 2026-12-18T09:43:59.285584_
 
 Headline counts are **unique (strategy, underlying, date)** from `ENTRY` lines in `logs/options_trial/runs/*.log`.
 Raw log-line counts (multi-bucket duplicates) are shown below for debug.
