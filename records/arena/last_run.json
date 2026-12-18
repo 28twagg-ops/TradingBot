@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T05:29:02.109605+00:00",
+  "timestamp": "2026-12-18T12:50:05.889388+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -21,11 +21,11 @@
       "missing_quotes": []
     },
     "S03": {
-      "action": "HOLD",
+      "action": "BUY SOL-USD",
       "generation_index": 2,
-      "cash": 101.58504487,
-      "equity": 101.585,
-      "ledger_events": 2,
+      "cash": 61.90191878,
+      "equity": 101.5058,
+      "ledger_events": 3,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -39,7 +39,7 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "SELL ETH-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 85.70129599,
       "equity": 100.1464,
@@ -57,11 +57,11 @@
       "missing_quotes": []
     },
     "S07": {
-      "action": "SELL ETH-USD",
+      "action": "SELL SOL-USD",
       "generation_index": 2,
-      "cash": 71.16271053,
-      "equity": 96.3792,
-      "ledger_events": 18,
+      "cash": 86.64119527,
+      "equity": 96.2892,
+      "ledger_events": 19,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -75,11 +75,11 @@
       "missing_quotes": []
     },
     "S09": {
-      "action": "SELL ETH-USD",
-      "generation_index": 2,
-      "cash": 81.2085794,
-      "equity": 94.3056,
-      "ledger_events": 17,
+      "action": "HOLD",
+      "generation_index": 3,
+      "cash": 100.0,
+      "equity": 100.0,
+      "ledger_events": 0,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },

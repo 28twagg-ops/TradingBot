@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-18T12:52Z | S05c | BTC-USD hourly opening range breakout persistenc | 45d3b6a4099a62 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-18T12:52Z | S09d | BTC-USD 50‑hour SMA reversal after 5‑hour downtr | 3c2c46d9018122 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-18T12:51Z | S04a | gap_down_quality | 3597bc3c527aa8 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-18T12:50Z | S01a | BTC-USD hourly VWAP reversion with volatility fi | 1426375334419c | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-18T12:50Z | S08a | Volatility Compression Edge in BTC-USD | ad0b1477fdab96 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-18T10:03Z | S07c | Hourly trend persistence in BTC-USD | d35db4ce6de6b0 | HOLD |
 | 2026-12-18T10:03Z | S02c | BTC-USD hourly trend persistence after large pos | b14aabfa6c2b60 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-18T10:02Z | S10c | ETH-USD hourly mean reversion after 10% breakout | 45094dcbd72faf | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-17T19:08Z | S01a | BTC-USD hourly VWAP reversion mechanism | a17b37080e54a0 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-17T19:07Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-17T19:06Z | S09c | BTC-USD hourly trend reversal after 5‑hour uptre | 8888deb9529f43 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-17T19:06Z | S07c | Hourly trend persistence in BTC-USD | b74375e64a9716 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-17T19:05Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-17T17:22Z | S02c | BTC-USD hourly mean reversion after extreme nega | c0b813ded14bf1 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-17T17:22Z | S10c | ETH-USD hourly mean reversion after 7% breakout  | b994caf9b3149e | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-17T17:21Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

@@ -4,19 +4,19 @@
 Stocks/crypto indicative Yahoo hourly prices; NO options executed.
 All 10 workers start at $100; no real money or new AI charges.
 
-Updated: 2026-12-18T05:29:02.109605+00:00
+Updated: 2026-12-18T12:50:05.889388+00:00
 
 | Worker | Virtual action | Equity | Cash | Council |
 |---|---|---:|---:|---|
 | S01a | HOLD | 97.39 | 97.38850193 | REVIEW_REQUIRED |
 | S02c | HOLD | 100.28 | 100.28438413 | REVIEW_REQUIRED |
-| S03c | HOLD | 101.58 | 101.58504487 | REVIEW_REQUIRED |
+| S03c | BUY SOL-USD | 101.51 | 61.90191878 | REVIEW_REQUIRED |
 | S04a | HOLD | 104.76 | 104.75611432 | REVIEW_REQUIRED |
-| S05c | SELL ETH-USD | 100.15 | 85.70129599 | REVIEW_REQUIRED |
+| S05c | HOLD | 100.15 | 85.70129599 | REVIEW_REQUIRED |
 | S06c | HOLD | 100.28 | 100.28438413 | REVIEW_REQUIRED |
-| S07c | SELL ETH-USD | 96.38 | 71.16271053 | REVIEW_REQUIRED |
+| S07c | SELL SOL-USD | 96.29 | 86.64119527 | REVIEW_REQUIRED |
 | S08a | HOLD | 100.0 | 100.0 | REVIEW_REQUIRED |
-| S09c | SELL ETH-USD | 94.31 | 81.2085794 | REVIEW_REQUIRED |
+| S09d | HOLD | 100.0 | 100.0 | REVIEW_REQUIRED |
 | S10c | HOLD | 100.28 | 100.28438413 | REVIEW_REQUIRED |
 
 **Review status:** Missing independently executable market quotes means

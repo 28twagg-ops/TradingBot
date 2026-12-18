@@ -6,16 +6,16 @@ prices are INDICATIVE, not executable. No live trading.
 
 | Active | Latest indicative equity | Marks | Archived versions |
 |---|---:|---:|---|
-| S01a | $97.39 | 132 | — |
-| S02c | $100.28 | 33 | S02a, S02b |
-| S03c | $101.58 | 7 | S03a, S03b |
-| S04a | $104.76 | 132 | — |
-| S05c | $100.15 | 6 | S05a, S05b |
-| S06c | $100.28 | 33 | S06a, S06b |
-| S07c | $96.38 | 33 | S07a, S07b |
-| S08a | $100.00 | 132 | — |
-| S09d | New trial | 0 | S09a, S09b, S09c |
-| S10c | $100.28 | 33 | S10a, S10b |
+| S01a | $97.39 | 133 | — |
+| S02c | $100.28 | 34 | S02a, S02b |
+| S03c | $101.51 | 8 | S03a, S03b |
+| S04a | $104.76 | 133 | — |
+| S05c | $100.15 | 7 | S05a, S05b |
+| S06c | $100.28 | 34 | S06a, S06b |
+| S07c | $96.29 | 34 | S07a, S07b |
+| S08a | $100.00 | 133 | — |
+| S09d | $100.00 | 1 | S09a, S09b, S09c |
+| S10c | $100.28 | 34 | S10a, S10b |
 
 ## All generations, ranked by indicative cumulative return
 
@@ -23,23 +23,24 @@ Ranks compare different market windows and are NOT forward proof.
 
 | Generation | Equity | Return vs $100 | Status | Last mark / archive |
 |---|---:|---:|---|---|
-| S04a | $104.76 | +4.76% | ACTIVE | 2026-12-18T05:29:02 |
-| S03c | $101.58 | +1.58% | ACTIVE | 2026-12-18T05:29:02 |
-| S02c | $100.28 | +0.28% | ACTIVE | 2026-12-18T05:29:02 |
-| S06c | $100.28 | +0.28% | ACTIVE | 2026-12-18T05:29:02 |
-| S10c | $100.28 | +0.28% | ACTIVE | 2026-12-18T05:29:02 |
-| S05c | $100.15 | +0.15% | ACTIVE | 2026-12-18T05:29:02 |
-| S08a | $100.00 | +0.00% | ACTIVE | 2026-12-18T05:29:02 |
+| S04a | $104.76 | +4.76% | ACTIVE | 2026-12-18T12:50:05 |
+| S03c | $101.51 | +1.51% | ACTIVE | 2026-12-18T12:50:05 |
+| S02c | $100.28 | +0.28% | ACTIVE | 2026-12-18T12:50:05 |
+| S06c | $100.28 | +0.28% | ACTIVE | 2026-12-18T12:50:05 |
+| S10c | $100.28 | +0.28% | ACTIVE | 2026-12-18T12:50:05 |
+| S05c | $100.15 | +0.15% | ACTIVE | 2026-12-18T12:50:05 |
+| S08a | $100.00 | +0.00% | ACTIVE | 2026-12-18T12:50:05 |
+| S09d | $100.00 | +0.00% | ACTIVE | 2026-12-18T12:50:05 |
 | S06a | $98.47 | -1.53% | ARCHIVED | 2026-11-02T13:54:30 |
 | S10a | $98.28 | -1.72% | ARCHIVED | 2026-11-02T13:54:30 |
 | S07a | $98.22 | -1.78% | ARCHIVED | 2026-11-02T13:54:30 |
 | S10b | $98.10 | -1.90% | ARCHIVED | 2026-12-02T13:59:30 |
 | S02b | $97.61 | -2.39% | ARCHIVED | 2026-12-02T13:59:30 |
 | S06b | $97.61 | -2.39% | ARCHIVED | 2026-12-02T13:59:30 |
-| S01a | $97.39 | -2.61% | ACTIVE | 2026-12-18T05:29:02 |
+| S01a | $97.39 | -2.61% | ACTIVE | 2026-12-18T12:50:05 |
 | S02a | $97.30 | -2.70% | ARCHIVED | 2026-11-02T13:54:30 |
 | S09a | $97.20 | -2.80% | ARCHIVED | 2026-11-02T13:54:30 |
-| S07c | $96.38 | -3.62% | ACTIVE | 2026-12-18T05:29:02 |
+| S07c | $96.29 | -3.71% | ACTIVE | 2026-12-18T12:50:05 |
 | S05b | $94.77 | -5.23% | ARCHIVED | 2026-12-16T17:21:35 |
 | S09c | $94.31 | -5.69% | ARCHIVED | 2026-12-18T05:31:50 |
 | S09b | $94.09 | -5.91% | ARCHIVED | 2026-12-02T13:59:30 |
@@ -60,7 +61,7 @@ Ranks compare different market windows and are NOT forward proof.
 | S06c | DEFER_MINIMUM_28_DAYS | — |
 | S07c | DEFER_MINIMUM_28_DAYS | — |
 | S08a | RETAIN_NO_PROVEN_EDGE | — |
-| S09c | ROTATE_EARLY_SEVERE_PAPER_LOSS | S09d |
+| S09d | DEFER_MINIMUM_28_DAYS | — |
 | S10c | DEFER_MINIMUM_28_DAYS | — |
 
 Archived books and evidence: records/arena/generations/
