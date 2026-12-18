@@ -1,0 +1,2 @@
+ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,cost,return_pct,pnl_usd,reason,buy_offset,sell_offset,take_profit,stop_loss,spread_frac,detail,order_id
+2026-12-18 15:08:15.959625+00:00,entry,54,lab0054_s411_w2_1005_1045_r1,S411,e5e6f6ed4223,SMCI,SMCI261224C00026000,1,0.64,0.59,59.0,,,,-0.01,,0.75,-0.75,0.11382113821138222,RB gap -1.8% reclaim,85361d96-acc0-428a-bc25-d623328db018

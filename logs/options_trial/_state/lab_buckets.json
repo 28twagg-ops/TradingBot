@@ -74,8 +74,8 @@
   {
     "bucket_id": 12,
     "profile": "lab0012_s350_w2_1005_1045_r1",
-    "open_premium": 0.0,
-    "open_lots": 0
+    "open_premium": 15.0,
+    "open_lots": 1
   },
   {
     "bucket_id": 13,
@@ -98,8 +98,8 @@
   {
     "bucket_id": 16,
     "profile": "lab0016_s359_w2_1005_1045_r1",
-    "open_premium": 0.0,
-    "open_lots": 0
+    "open_premium": 4.0,
+    "open_lots": 1
   },
   {
     "bucket_id": 17,
@@ -110,8 +110,8 @@
   {
     "bucket_id": 18,
     "profile": "lab0018_s362_w2_1005_1045_r1",
-    "open_premium": 0.0,
-    "open_lots": 0
+    "open_premium": 54.0,
+    "open_lots": 1
   },
   {
     "bucket_id": 19,
@@ -308,8 +308,8 @@
   {
     "bucket_id": 51,
     "profile": "lab0051_s406_w2_1005_1045_r1",
-    "open_premium": 0.0,
-    "open_lots": 0
+    "open_premium": 30.0,
+    "open_lots": 1
   },
   {
     "bucket_id": 52,
@@ -326,8 +326,8 @@
   {
     "bucket_id": 54,
     "profile": "lab0054_s411_w2_1005_1045_r1",
-    "open_premium": 0.0,
-    "open_lots": 0
+    "open_premium": 59.0,
+    "open_lots": 1
   },
   {
     "bucket_id": 55,
@@ -374,8 +374,8 @@
   {
     "bucket_id": 62,
     "profile": "lab0062_s165_w2_1005_1045_r1",
-    "open_premium": 0.0,
-    "open_lots": 0
+    "open_premium": 49.0,
+    "open_lots": 1
   },
   {
     "bucket_id": 63,
