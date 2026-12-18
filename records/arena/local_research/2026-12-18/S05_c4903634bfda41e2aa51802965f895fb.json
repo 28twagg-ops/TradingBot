@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "c4903634bfda41e2aa51802965f895fb",
+  "worker": "S05",
+  "cycle": "2026-12-18T10:52Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S05",
+    "cycle": "2026-12-18T10:52Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly opening range breakout persistence with 5-hour lookback and 5% threshold",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "5088b4bf61aea4",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "BTC USD — Bitcoin Price and Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/BTCUSD/",
+        "snippet": "Bitcoin is the world’s most traded cryptocurrency, and represents the largest piece of the crypto market pie. It was the first digital coin and as such, remains the most famous and widely-adopted cryptocurrency in the world. It's the origin",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Bitcoin price today, BTC to USD live price, marketcap and chart ...",
+        "url": "https://coinmarketcap.com/currencies/bitcoin/",
+        "snippet": "Bitcoin is a peer-to-peer online currency, meaning that all transactions happen directly between equal, independent network participants, without the need for any intermediary to permit or facilitate them.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Bitcoin USD (BTC-USD) Interactive Price Chart - Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD/chart/",
+        "snippet": "Interactive Chart for Bitcoin USD (BTC-USD), analyze all the data with a huge range of indicators.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Availability of BTC-USD hourly open, high, low, close, and volume for 100 consecutive hours with 5-hour lookback, including timest",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 119.849,
+      "load_seconds": 0.013,
+      "eval_count": 385,
+      "prompt_eval_count": 1712,
+      "tokens_per_second": 5.746,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 1.1,
+        "free_ram_gb": 10.75,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-18T10:52Z",
+    "id": "5088b4bf61aea4",
+    "topic": "BTC-USD hourly opening range breakout persistence with 5-hour lookback and 5% threshold",
+    "hypothesis": "A BTC-USD hourly opening range breakout, confirmed by a 5-hour lookback and a 5% threshold, is a statistically significant and independently measurable event that precedes a genuine new price regime.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For a 100-consecutive-hour BTC-USD dataset with hourly open, high, low, close, and volume, evaluate whether a 5-hour lookback opening range breakout exceeding a 5% threshold is followed by a price regime shift (defined as >5% price movement in the next 24 hours) in at least 80% of cases, when all co",
+    "source_search": {
+      "query": "BTC-USD historical data availability for 100 consecutive hours with hourly open, high, low, close and volume for 5-hour lookback",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "BTC USD — Bitcoin Price and Chart — TradingView",
+        "url": "https://www.tradingview.com/symbols/BTCUSD/",
+        "snippet": "Bitcoin is the world’s most traded cryptocurrency, and represents the largest piece of the crypto market pie. It was the first digital coin and as such, remains the most famous and widely-adopted cryptocurrency in the world. It's the origin",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Bitcoin price today, BTC to USD live price, marketcap and chart ...",
+        "url": "https://coinmarketcap.com/currencies/bitcoin/",
+        "snippet": "Bitcoin is a peer-to-peer online currency, meaning that all transactions happen directly between equal, independent network participants, without the need for any intermediary to permit or facilitate them.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Bitcoin USD (BTC-USD) Interactive Price Chart - Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD/chart/",
+        "snippet": "Interactive Chart for Bitcoin USD (BTC-USD), analyze all the data with a huge range of indicators.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Availability of BTC-USD hourly open, high, low, close, and volume for 100 consecutive hours with 5-hour lookback, including timest",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "100 consecutive hours of BTC-USD hourly data",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
