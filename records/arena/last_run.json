@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T19:00:00.118884+00:00",
+  "timestamp": "2026-12-18T23:46:24.156066+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -12,16 +12,16 @@
       "missing_quotes": []
     },
     "S02": {
-      "action": "BUY SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 60.6012718,
-      "equity": 100.2052,
+      "equity": 100.4954,
       "ledger_events": 9,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S03": {
-      "action": "SELL SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 102.90031168,
       "equity": 102.9003,
@@ -39,29 +39,29 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "BUY QQQ",
+      "action": "BUY BTC-USD",
       "generation_index": 2,
-      "cash": 51.72649584,
-      "equity": 100.2561,
-      "ledger_events": 6,
+      "cash": 31.21542758,
+      "equity": 100.3356,
+      "ledger_events": 7,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S06": {
-      "action": "BUY SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 60.6012718,
-      "equity": 100.2052,
+      "equity": 100.4954,
       "ledger_events": 9,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S07": {
-      "action": "BUY QQQ",
+      "action": "BUY BTC-USD",
       "generation_index": 2,
-      "cash": 52.2936404,
-      "equity": 96.3508,
-      "ledger_events": 20,
+      "cash": 31.55365397,
+      "equity": 96.4238,
+      "ledger_events": 21,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -75,19 +75,19 @@
       "missing_quotes": []
     },
     "S09": {
-      "action": "BUY BTC-USD",
+      "action": "BUY ETH-USD",
       "generation_index": 3,
-      "cash": 60.33502723,
-      "equity": 99.9208,
-      "ledger_events": 1,
+      "cash": 36.39236931,
+      "equity": 99.9481,
+      "ledger_events": 2,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S10": {
-      "action": "BUY SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 60.6012718,
-      "equity": 100.2052,
+      "equity": 100.4954,
       "ledger_events": 9,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
