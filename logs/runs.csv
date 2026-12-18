@@ -16054,3 +16054,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-18 23:17:00,ext_exits,correction,220.04,120.09,0,0,0,3,ABBV|ADP|ALLE,both
 2026-12-18 23:22:03,ext_exits,correction,220.04,120.09,0,0,0,3,ABBV|ADP|ALLE,both
 2026-12-18 23:27:16,ext_exits,correction,220.04,120.09,0,0,0,3,ABBV|ADP|ALLE,both
+2026-12-18 23:31:56,ext_exits,correction,220.01,120.09,0,0,0,3,ABBV|ADP|ALLE,both
