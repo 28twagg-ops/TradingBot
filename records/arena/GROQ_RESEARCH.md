@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-19T17:12Z | S04a | gap_down_quality | af8fdce9f34521 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-19T17:12Z | S01a | BTC-USD hourly trend persistence | 883989006be8a2 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-19T17:11Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-19T17:10Z | S07c | Hourly trend persistence in BTC-USD | 32e08482031db4 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-19T17:09Z | S02c | BTC-USD hourly mean reversion after extreme nega | fa45e555f39b22 | HOLD |
 | 2026-12-19T16:04Z | S10c | ETH-USD hourly mean reversion after 3% breakout | 8fd843f1bdd9a9 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-19T16:04Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-19T16:03Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | f41c8ec6a5bb47 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-19T05:18Z | S08a | Mean reversion of hourly realized volatility und | 38f969e3c18222 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-19T05:17Z | S07c | Hourly trend persistence in BTC-USD | b74375e64a9716 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-19T05:17Z | S02c | BTC-USD hourly mean reversion after extreme nega | 56cdf8e270b50d | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T02:09Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T02:08Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 24240105368c97 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-19T02:08Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 76f8a02eca1116 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T02:07Z | S05c | BTC-USD hourly momentum persistence | 336114fcfd8db8 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-19T02:06Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | 35a789fa27ea56 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
