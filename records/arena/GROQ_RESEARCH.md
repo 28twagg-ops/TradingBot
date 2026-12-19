@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-19T05:19Z | S04a | gap_down_rebound | 97d9a0c322acfa | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-19T05:19Z | S01a | BTC-USD hourly trend persistence | c934fc1d875bd7 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-19T05:18Z | S08a | Mean reversion of hourly realized volatility und | 38f969e3c18222 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-19T05:17Z | S07c | Hourly trend persistence in BTC-USD | b74375e64a9716 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-19T05:17Z | S02c | BTC-USD hourly mean reversion after extreme nega | 56cdf8e270b50d | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-19T02:09Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-19T02:08Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 24240105368c97 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-19T02:08Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 76f8a02eca1116 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-18T16:56Z | S04a | gap_down_quality | 51b16ed39fae2b | HOLD |
 | 2026-12-18T16:55Z | S01a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-18T16:55Z | S08a | Volatility Compression Edge in BTC-USD | b4494d7b4cc16f | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-18T13:52Z | S07c | Hourly trend persistence in BTC-USD | 52b6862380e7b1 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-18T13:51Z | S02c | BTC-USD hourly mean reversion after extreme nega | 6f225d1499044b | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-18T13:51Z | S10c | ETH-USD hourly mean reversion after 10% breakout | 45094dcbd72faf | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-18T13:50Z | S06c | BTC-USD hourly momentum reversal | cc0261649fc44c | HOLD |
-| 2026-12-18T13:49Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | b68db66e5b4b64 | HOLD |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

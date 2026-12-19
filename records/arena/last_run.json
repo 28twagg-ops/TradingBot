@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T23:46:24.156066+00:00",
+  "timestamp": "2026-12-19T05:17:03.681294+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -15,7 +15,7 @@
       "action": "HOLD",
       "generation_index": 2,
       "cash": 60.6012718,
-      "equity": 100.4954,
+      "equity": 101.8291,
       "ledger_events": 9,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
@@ -39,11 +39,11 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "BUY BTC-USD",
+      "action": "BUY ETH-USD",
       "generation_index": 2,
-      "cash": 31.21542758,
-      "equity": 100.3356,
-      "ledger_events": 7,
+      "cash": 18.82877203,
+      "equity": 100.8373,
+      "ledger_events": 8,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -51,17 +51,17 @@
       "action": "HOLD",
       "generation_index": 2,
       "cash": 60.6012718,
-      "equity": 100.4954,
+      "equity": 101.8291,
       "ledger_events": 9,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S07": {
-      "action": "BUY BTC-USD",
+      "action": "BUY ETH-USD",
       "generation_index": 2,
-      "cash": 31.55365397,
-      "equity": 96.4238,
-      "ledger_events": 21,
+      "cash": 19.0330044,
+      "equity": 96.9312,
+      "ledger_events": 22,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -75,11 +75,11 @@
       "missing_quotes": []
     },
     "S09": {
-      "action": "BUY ETH-USD",
+      "action": "BUY SOL-USD",
       "generation_index": 3,
-      "cash": 36.39236931,
-      "equity": 99.9481,
-      "ledger_events": 2,
+      "cash": 21.95076167,
+      "equity": 101.5025,
+      "ledger_events": 3,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -87,7 +87,7 @@
       "action": "HOLD",
       "generation_index": 2,
       "cash": 60.6012718,
-      "equity": 100.4954,
+      "equity": 101.8291,
       "ledger_events": 9,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
