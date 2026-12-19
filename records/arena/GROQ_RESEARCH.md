@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-19T14:10Z | S04a | gap_down_quality | 59f927dd66ff31 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-19T14:09Z | S01a | BTC-USD hourly trend persistence | 27a0d47bb54d5a | HOLD |
+| 2026-12-19T14:08Z | S08a | Mean reversion of hourly realized volatility in  | a3e1e8f437fe5b | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-19T14:07Z | S07c | Hourly trend persistence in BTC-USD | 50b441895470cc | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-19T14:07Z | S02c | BTC-USD hourly trend persistence after large pos | 94d41dde5ea4e5 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-19T12:14Z | S10c | ETH-USD hourly mean reversion after modest break | e3d6a9a42f49ea | HOLD |
 | 2026-12-19T12:13Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-19T12:12Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 133ce3d2a7067f | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-18T23:47Z | S04a | gap_down_quality | 6012a11a774d3c | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-18T23:47Z | S08a | Mean reversion of hourly realized volatility in  | e95d80609d031e | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-18T23:46Z | S07c | BTC-USD hourly trend persistence under low volat | 0aa3f6899bff9d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-18T22:48Z | S02c | BTC-USD hourly mean reversion after extreme nega | 73301bb04c90d9 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-18T22:47Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-18T22:47Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 6190274175d3d5 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-18T22:46Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 217b32a9959ec8 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-18T22:45Z | S01a | BTC-USD hourly VWAP reversion mechanism | 56cad26febacd1 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
