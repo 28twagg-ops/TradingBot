@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T05:17:03.681294+00:00",
+  "timestamp": "2026-12-19T12:11:18.214944+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
@@ -15,7 +15,7 @@
       "action": "HOLD",
       "generation_index": 2,
       "cash": 60.6012718,
-      "equity": 101.8291,
+      "equity": 102.3889,
       "ledger_events": 9,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
@@ -39,11 +39,11 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "BUY ETH-USD",
+      "action": "BUY SOL-USD",
       "generation_index": 2,
-      "cash": 18.82877203,
-      "equity": 100.8373,
-      "ledger_events": 8,
+      "cash": 11.35693952,
+      "equity": 101.0274,
+      "ledger_events": 9,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -51,17 +51,17 @@
       "action": "HOLD",
       "generation_index": 2,
       "cash": 60.6012718,
-      "equity": 101.8291,
+      "equity": 102.3889,
       "ledger_events": 9,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S07": {
-      "action": "BUY ETH-USD",
+      "action": "BUY SOL-USD",
       "generation_index": 2,
-      "cash": 19.0330044,
-      "equity": 96.9312,
-      "ledger_events": 22,
+      "cash": 11.48016181,
+      "equity": 97.1234,
+      "ledger_events": 23,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -75,10 +75,10 @@
       "missing_quotes": []
     },
     "S09": {
-      "action": "BUY SOL-USD",
+      "action": "HOLD",
       "generation_index": 3,
       "cash": 21.95076167,
-      "equity": 101.5025,
+      "equity": 102.0978,
       "ledger_events": 3,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
@@ -87,7 +87,7 @@
       "action": "HOLD",
       "generation_index": 2,
       "cash": 60.6012718,
-      "equity": 101.8291,
+      "equity": 102.3889,
       "ledger_events": 9,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []

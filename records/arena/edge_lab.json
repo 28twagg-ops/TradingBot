@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19T05:19:51.772796+00:00",
+  "updated": "2026-12-19T12:14:06.327744+00:00",
   "basis": "INDICATIVE_PROXY_ONLY",
   "generations": {
     "active_marked": 10,
-    "active_pnl": 9.80319999999999,
+    "active_pnl": 12.460200000000029,
     "all_marked": 25,
-    "all_pnl": -58.58050000000003,
+    "all_pnl": -55.92349999999999,
     "generation_marks": {
       "S01a": 97.3885,
       "S02a": 97.301,
@@ -24,14 +24,14 @@
       "S10b": 98.103,
       "S03b": 92.5653,
       "S05b": 94.7706,
-      "S02c": 101.8291,
-      "S06c": 101.8291,
-      "S07c": 96.9312,
+      "S02c": 102.3889,
+      "S06c": 102.3889,
+      "S07c": 97.1234,
       "S09c": 94.3056,
-      "S10c": 101.8291,
+      "S10c": 102.3889,
       "S03c": 102.9003,
-      "S05c": 100.8373,
-      "S09d": 101.5025
+      "S05c": 101.0274,
+      "S09d": 102.0978
     }
   },
   "active_book_realized_fifo": {
@@ -349,12 +349,12 @@
     },
     "BTC-USD/ETH-USD": {
       "status": "REJECT_OR_INSUFFICIENT",
-      "bars": 701,
+      "bars": 708,
       "training": {
         "return_pct": -1.1038627786980442,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": -9.051755014078154,
-        "excess_vs_long_pct": 7.94789223538011,
+        "equal_weight_long_benchmark_pct": -8.977247669788497,
+        "excess_vs_long_pct": 7.873384891090453,
         "closed_round_trips": 10,
         "wins": 2,
         "drawdown_pct": -2.51943735369321,
@@ -374,45 +374,45 @@
         ]
       },
       "retrospective_validation": {
-        "return_pct": -1.0928670634920508,
+        "return_pct": -1.043937095570655,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": 0.43553455263185015,
-        "excess_vs_long_pct": -1.528401616123901,
+        "equal_weight_long_benchmark_pct": 1.1092676060111586,
+        "excess_vs_long_pct": -2.1532047015818137,
         "closed_round_trips": 6,
         "wins": 2,
-        "drawdown_pct": -1.5548719748065265,
-        "fees": 1.494801400923908,
-        "borrow": 0.022632276524771046,
+        "drawdown_pct": -1.5670640833472027,
+        "fees": 1.495559933226899,
+        "borrow": 0.024321219704890793,
         "trade_pnl": [
           -0.048595508757955486,
           -0.09377339532521489,
           0.28679410915745507,
           0.28650280730970223,
           -0.6099201850590958,
-          -0.9138748908169418
+          -0.8649449228955461
         ]
       },
       "cost_stress": {
-        "return_pct": -2.5644296337141697,
+        "return_pct": -2.5168525754355215,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": 0.18304165975774822,
-        "excess_vs_long_pct": -2.747471293471918,
+        "equal_weight_long_benchmark_pct": 0.8534018370650216,
+        "excess_vs_long_pct": -3.370254412500543,
         "closed_round_trips": 6,
         "wins": 2,
-        "drawdown_pct": -2.5644296337141714,
-        "fees": 2.9710484567726088,
-        "borrow": 0.022497045219125433,
+        "drawdown_pct": -2.516852575435524,
+        "fees": 2.9725468026334854,
+        "borrow": 0.024165148880108876,
         "trade_pnl": [
           -0.29780119921466053,
           -0.3402425430380589,
           0.03916440196873339,
           0.04152767348026032,
           -0.8533111904206407,
-          -1.1537667764898032
+          -1.106189718211155
         ]
       },
       "first_bar": "2026-11-20T00:00:00+00:00",
-      "last_bar": "2026-12-19T04:00:00+00:00"
+      "last_bar": "2026-12-19T11:00:00+00:00"
     }
   },
   "pair_forward": {
@@ -426,14 +426,14 @@
     },
     "BTC-USD/ETH-USD": {
       "status": "FORWARD_INDICATIVE_ONLY",
-      "equity": 97.52639478253757,
-      "benchmark_equity": 92.44453214690684,
+      "equity": 97.57366471897623,
+      "benchmark_equity": 92.68987823119376,
       "round_trips": 2,
       "started": "2026-12-02T12:00:00+00:00",
-      "last": "2026-12-19T04:00:00+00:00",
+      "last": "2026-12-19T11:00:00+00:00",
       "side": 1,
       "fees": 0.60016229239202,
-      "borrow": 0.024958811998743828
+      "borrow": 0.026606669556811832
     }
   },
   "live_eligible": false
