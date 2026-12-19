@@ -9935,6 +9935,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-19T02:08Z",
+        "id": "76f8a02eca1116",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "When ETH\u2011USD hourly price deviates from its 24\u2011hour moving average by >5%, it reverts to the average within the next 24 hours.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "For each hour in a hold\u2011out period, compute the 24\u2011hour moving average. If |price\u2011MA|/MA>0.05, check if price moves toward MA within the next 24 hours. Count reversion events and compare to chance level (e.g., 50%).",
+        "source_search": {
+          "query": "ETH hourly mean reversion 24h lag statistical test",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH hourly mean reversion 24h lag out\u2011of\u2011sample test",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -17311,6 +17349,81 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-19T02:07Z",
+        "id": "336114fcfd8db8",
+        "topic": "BTC-USD hourly momentum persistence",
+        "hypothesis": "A BTC\u2011USD hourly price that has risen more than 5% over the previous 10 hours will produce a positive return in the following hour.",
+        "candidate": {
+          "family": "momentum",
+          "lookback": 10,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 12,
+            "end": 488,
+            "returns_pct": -3.854,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -21.976,
+            "excess_vs_buy_hold_pct": 18.122,
+            "drawdown_pct": -3.854,
+            "entries": 6,
+            "closed_exits": 6
+          },
+          "retrospective_validation": {
+            "start": 488,
+            "end": 698,
+            "returns_pct": -0.087,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -2.119,
+            "excess_vs_buy_hold_pct": 2.032,
+            "drawdown_pct": -0.335,
+            "entries": 2,
+            "closed_exits": 2
+          },
+          "cost_stress": {
+            "start": 488,
+            "end": 698,
+            "returns_pct": -1.085,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -2.609,
+            "excess_vs_buy_hold_pct": 1.524,
+            "drawdown_pct": -1.085,
+            "entries": 2,
+            "closed_exits": 2
+          },
+          "sample_first": "2026-11-20T00:00:00Z",
+          "sample_last": "2026-12-19T01:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD_INVALID_MODEL_DECISION",
+        "validation_issue": "INVALID_PAPER_DECISION",
+        "falsification_test": "For 100 consecutive hours of BTC\u2011USD hourly close data, compute the 10\u2011hour momentum. Count how many times momentum >5% and the next hour\u2019s return is positive. If the proportion of positive next\u2011hour returns is not statistically significantly above 50%, reject the hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly high low data 2024 2025",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly high low data 2024 2025",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -18729,6 +18842,46 @@
         "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
         "validation_issue": null,
         "falsification_test": "If BTC\u2011USD relative strength to SPY exceeds \u00b10.05 over a 20\u2011hour lookback and fails to revert to the mean within the next 10 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close data SPY hourly close data",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data SPY hourly close data",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close",
+          "cross_asset"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-19T02:08Z",
+        "id": "24240105368c97",
+        "topic": "BTC-USD relative strength to SPY hourly mean\u2011reversion",
+        "hypothesis": "When BTC\u2011USD relative strength to SPY exceeds \u00b10.05 over a 20\u2011hour lookback, BTC\u2011USD will revert toward the mean within the next 10 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close",
+            "cross_asset"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "If BTC\u2011USD relative strength >0.05 over 20 hours and BTC\u2011USD does not revert to its mean within the next 10 hours, the hypothesis is falsified.",
         "source_search": {
           "query": "BTC-USD hourly close data SPY hourly close data",
           "attempted": [
@@ -27660,6 +27813,44 @@
         "rule_expressible_as_candidate": true,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-19T02:06Z",
+        "id": "35a789fa27ea56",
+        "topic": "BTC-USD hourly trend reversal after 5\u2011hour downtrend crossing 200\u2011hour SMA",
+        "hypothesis": "BTC-USD will reverse after a 5\u2011hour downtrend that crosses a 200\u2011hour SMA, and this reversal is confirmed by a close above the 200\u2011hour SMA within the next 5 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If a 5\u2011hour downtrend crosses the 200\u2011hour SMA and the price closes above the 200\u2011hour SMA within the next 5 hours, the hypothesis is supported; otherwise it is falsified.",
+        "source_search": {
+          "query": "BTC-USD 5\u2011hour downtrend crossing 200\u2011hour SMA reversal frequency",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD 5\u2011hour downtrend crossing 200\u2011hour SMA reversal frequency",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -29928,6 +30119,44 @@
         "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
         "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
         "falsification_test": "For each hour where price > 1.05\u00d724\u2011hour SMA, check if price crosses back within 24 hours. If >10% of such events fail, falsify.",
+        "source_search": {
+          "query": "ETH hourly mean reversion after 5% breakout backtest data",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH hourly mean reversion after 5% breakout backtest data",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-19T02:09Z",
+        "id": "3af47ff0db3b48",
+        "topic": "ETH-USD hourly mean reversion after 5% breakout",
+        "hypothesis": "After a 5% breakout above the 24\u2011hour SMA, ETH\u2011USD hourly prices will revert to the 24\u2011hour SMA within the next 24 hours.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Identify each hour where price exceeds 1.05\u00d724\u2011hour SMA. For each such event, check if the price returns to within \u00b11% of the SMA within the next 24 hours. If \u226510% of events fail to revert, falsify hypothesis.",
         "source_search": {
           "query": "ETH hourly mean reversion after 5% breakout backtest data",
           "attempted": [

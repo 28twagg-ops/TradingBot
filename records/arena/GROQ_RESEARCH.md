@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-19T02:09Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-19T02:08Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 24240105368c97 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-19T02:08Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 76f8a02eca1116 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-19T02:07Z | S05c | BTC-USD hourly momentum persistence | 336114fcfd8db8 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-19T02:06Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | 35a789fa27ea56 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-18T23:49Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | be7f3bea1eee6f | HOLD |
 | 2026-12-18T23:48Z | S01a | BTC-USD hourly trend persistence | 874b9689dc362b | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-18T23:47Z | S04a | gap_down_quality | 6012a11a774d3c | HOLD_INVALID_MODEL_DECISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-18T13:51Z | S10c | ETH-USD hourly mean reversion after 10% breakout | 45094dcbd72faf | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-18T13:50Z | S06c | BTC-USD hourly momentum reversal | cc0261649fc44c | HOLD |
 | 2026-12-18T13:49Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | b68db66e5b4b64 | HOLD |
-| 2026-12-18T12:52Z | S05c | BTC-USD hourly opening range breakout persistenc | 45d3b6a4099a62 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-18T12:52Z | S09d | BTC-USD 50‑hour SMA reversal after 5‑hour downtr | 3c2c46d9018122 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-18T12:51Z | S04a | gap_down_quality | 3597bc3c527aa8 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-18T12:50Z | S01a | BTC-USD hourly VWAP reversion with volatility fi | 1426375334419c | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-18T12:50Z | S08a | Volatility Compression Edge in BTC-USD | ad0b1477fdab96 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
