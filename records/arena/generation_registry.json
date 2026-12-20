@@ -2,10 +2,19 @@
   "schema": 1,
   "workers": {
     "S01": {
-      "index": 0,
-      "active": "S01a",
-      "started_at": "2026-11-01T18:23:26.157589+00:00",
-      "history": []
+      "index": 1,
+      "active": "S01b",
+      "started_at": "2026-12-20T22:33:22.903842+00:00",
+      "history": [
+        {
+          "generation": "S01a",
+          "archive": "generations/S01a.json",
+          "sha256": "c48c0d0aad4dc3f4166b12f6cd9953d6d490cd47dc3bfa1519ea5fb868d04b06",
+          "equity": 96.1032,
+          "closed_at": "2026-12-20T22:33:22.903842+00:00",
+          "decision": "ROTATE_PERSISTENT_PAPER_LOSS"
+        }
+      ]
     },
     "S02": {
       "index": 2,
