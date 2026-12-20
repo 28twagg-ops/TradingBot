@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-20T22:23Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 48a0f302929ee5 | HOLD |
+| 2026-12-20T22:22Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | d8a3a2d8d84f3a | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-20T22:22Z | S05c | BTC-USD hourly opening range breakout persistenc | 7ce18e33df71a0 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-20T22:21Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-20T22:20Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-20T20:12Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | 6c66ffdcc5ee24 | HOLD |
 | 2026-12-20T20:11Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-20T20:11Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-20T09:45Z | S02c | BTC-USD hourly trend persistence after large pos | 20d4be6cdba0d4 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-20T09:44Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-20T09:43Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | fc3dc63ba23000 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-20T08:17Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 217b32a9959ec8 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-20T08:17Z | S05c | BTC-USD hourly opening range breakout persistenc | a7f558b22c616d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-20T08:16Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | f3d05430ad0426 | HOLD |
-| 2026-12-20T08:15Z | S08a | Volatility compression in BTC‑USD hourly returns | c492e67ba1b5fc | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-20T08:15Z | S04a | gap_down_quality | b1b921f60c6f2f | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
