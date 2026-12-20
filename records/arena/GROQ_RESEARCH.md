@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-20T08:17Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 217b32a9959ec8 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-20T08:17Z | S05c | BTC-USD hourly opening range breakout persistenc | a7f558b22c616d | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-20T08:16Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | f3d05430ad0426 | HOLD |
+| 2026-12-20T08:15Z | S08a | Volatility compression in BTC‑USD hourly returns | c492e67ba1b5fc | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-20T08:15Z | S04a | gap_down_quality | b1b921f60c6f2f | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-20T06:18Z | S01a | BTC-USD hourly reversion to 5‑hour SMA | a695ae1423547d | HOLD |
 | 2026-12-20T06:17Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-20T06:17Z | S07c | Hourly trend persistence in BTC-USD | f4c8b23eaff1e9 | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-19T17:10Z | S07c | Hourly trend persistence in BTC-USD | 32e08482031db4 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-19T17:09Z | S02c | BTC-USD hourly mean reversion after extreme nega | fa45e555f39b22 | HOLD |
 | 2026-12-19T16:04Z | S10c | ETH-USD hourly mean reversion after 3% breakout | 8fd843f1bdd9a9 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T16:04Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-19T16:03Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | f41c8ec6a5bb47 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T16:02Z | S05c | BTC-USD hourly opening range breakout persistenc | 531a47ae8fab26 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-19T16:02Z | S09d | BTC-USD hourly momentum after 5‑hour uptrend cro | c1b53265926e71 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T14:10Z | S04a | gap_down_quality | 59f927dd66ff31 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
