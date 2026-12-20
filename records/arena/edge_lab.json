@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19T21:26:58.720102+00:00",
+  "updated": "2026-12-20T01:03:49.691553+00:00",
   "basis": "INDICATIVE_PROXY_ONLY",
   "generations": {
     "active_marked": 10,
-    "active_pnl": 10.421099999999981,
+    "active_pnl": 10.700499999999991,
     "all_marked": 25,
-    "all_pnl": -57.96260000000004,
+    "all_pnl": -57.68320000000003,
     "generation_marks": {
       "S01a": 97.3885,
       "S02a": 97.301,
@@ -26,12 +26,12 @@
       "S05b": 94.7706,
       "S02c": 102.0984,
       "S06c": 102.0984,
-      "S07c": 96.8641,
+      "S07c": 96.9002,
       "S09c": 94.3056,
       "S10c": 102.0984,
       "S03c": 102.9003,
-      "S05c": 100.7709,
-      "S09d": 101.446
+      "S05c": 100.8067,
+      "S09d": 101.6535
     }
   },
   "active_book_realized_fifo": {
@@ -382,17 +382,17 @@
     },
     "BTC-USD/ETH-USD": {
       "status": "REJECT_OR_INSUFFICIENT",
-      "bars": 717,
+      "bars": 694,
       "training": {
-        "return_pct": -1.3413268354084096,
+        "return_pct": -1.4664136478784116,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": -9.211257645815081,
-        "excess_vs_long_pct": 7.869930810406672,
+        "equal_weight_long_benchmark_pct": -11.864114661755409,
+        "excess_vs_long_pct": 10.397701013876997,
         "closed_round_trips": 11,
         "wins": 2,
         "drawdown_pct": -2.51943735369321,
-        "fees": 2.7154703758250305,
-        "borrow": 0.03901986799681082,
+        "fees": 2.71414461625779,
+        "borrow": 0.040805265740191096,
         "trade_pnl": [
           -0.11599014057333079,
           -0.02395680610391082,
@@ -404,47 +404,47 @@
           -0.19794717336507972,
           0.546030433423752,
           0.046465430786867046,
-          -0.2374640567103654
+          -0.3625508691803674
         ]
       },
       "retrospective_validation": {
-        "return_pct": -0.8866935060126337,
+        "return_pct": -0.9203391042584315,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": 1.4767331788117843,
-        "excess_vs_long_pct": -2.363426684824418,
+        "equal_weight_long_benchmark_pct": 1.8287691830201993,
+        "excess_vs_long_pct": -2.7491082872786308,
         "closed_round_trips": 5,
         "wins": 2,
         "drawdown_pct": -1.567064083347225,
-        "fees": 1.2460496473381866,
-        "borrow": 0.01906717774618485,
+        "fees": 1.2467053298452169,
+        "borrow": 0.019305836524946024,
         "trade_pnl": [
           -0.09381898713931491,
           0.2869335459739091,
           0.28664210249777966,
           -0.610216722980141,
-          -0.7562334443648666
+          -0.7898790426106643
         ]
       },
       "cost_stress": {
-        "return_pct": -2.1167230417888305,
+        "return_pct": -2.150685764349248,
         "cash_benchmark_pct": 0.0,
-        "equal_weight_long_benchmark_pct": 1.2190277853562463,
-        "excess_vs_long_pct": -3.335750827145077,
+        "equal_weight_long_benchmark_pct": 1.5693014093324251,
+        "excess_vs_long_pct": -3.719987173681673,
         "closed_round_trips": 5,
         "wins": 2,
         "drawdown_pct": -2.1611345354605627,
-        "fees": 2.4797222847797222,
-        "borrow": 0.01893157493735443,
+        "fees": 2.4810207064470915,
+        "borrow": 0.019167878122302077,
         "trade_pnl": [
           -0.3412588158841885,
           0.039281382396580966,
           0.041651712780421235,
           -0.855859951620161,
-          -1.0005373694614832
+          -1.0345000920219007
         ]
       },
-      "first_bar": "2026-11-20T00:00:00+00:00",
-      "last_bar": "2026-12-19T20:00:00+00:00"
+      "first_bar": "2026-11-21T00:00:00+00:00",
+      "last_bar": "2026-12-19T21:00:00+00:00"
     }
   },
   "pair_forward": {
@@ -457,15 +457,8 @@
       "equity": null
     },
     "BTC-USD/ETH-USD": {
-      "status": "FORWARD_INDICATIVE_ONLY",
-      "equity": 97.68143751872535,
-      "benchmark_equity": 92.38549491082424,
-      "round_trips": 2,
-      "started": "2026-12-02T12:00:00+00:00",
-      "last": "2026-12-19T20:00:00+00:00",
-      "side": 1,
-      "fees": 0.60016229239202,
-      "borrow": 0.028734740553223184
+      "status": "STALE_OR_INCOMPLETE_DATA",
+      "equity": null
     }
   },
   "live_eligible": false

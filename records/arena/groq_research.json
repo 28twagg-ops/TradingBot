@@ -1,30 +1,5 @@
 [
   {
-    "worker": "S07",
-    "cycle": "2026-11-23T20:20Z",
-    "generation_index": 1,
-    "status": "RESEARCH_IDEA_NEEDS_DATA",
-    "source": "Groq free tier",
-    "experimental": true,
-    "live_trading": false,
-    "ai_requests": 1,
-    "validation_issue": null,
-    "topic": "Hourly trend persistence in BTC-USD across volatility regimes",
-    "strategy": null,
-    "test": {
-      "status": "PENDING_PROPER_HISTORICAL_DATA",
-      "needed": [
-        "hourly_close"
-      ],
-      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
-    },
-    "action": "RESEARCH_ONLY_NEEDS_DATA",
-    "experiment_id": "a3a81b2dd3d7d5",
-    "sources_found": 4,
-    "source_leads": [],
-    "next_search_query": "BTC\u2011USD hourly volatility regime definition 20\u2011hour standard deviation"
-  },
-  {
     "worker": "S02",
     "cycle": "2026-11-23T20:20Z",
     "generation_index": 1,
@@ -22864,5 +22839,30 @@
     "sources_found": 4,
     "source_leads": [],
     "next_search_query": "ETH hourly mean reversion 48h lag statistical significance"
+  },
+  {
+    "worker": "S06",
+    "cycle": "2026-12-20T01:03Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Groq free tier",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD relative strength to SPY hourly mean\u2011reversion",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "0074f753c60958",
+    "sources_found": 4,
+    "source_leads": [],
+    "next_search_query": "BTC-USD hourly close data SPY hourly close data"
   }
 ]

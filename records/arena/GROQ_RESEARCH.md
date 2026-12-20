@@ -6,6 +6,7 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-20T01:03Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-20T00:56Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | c2a74ebd9a711a | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-20T00:56Z | S05c | BTC-USD hourly opening range breakout persistenc | c2a60e2dd0fc87 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-20T00:55Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 3b315e75652fc3 | HOLD |
@@ -40,7 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-19T14:07Z | S07c | Hourly trend persistence in BTC-USD | 50b441895470cc | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-19T14:07Z | S02c | BTC-USD hourly trend persistence after large pos | 94d41dde5ea4e5 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-19T12:14Z | S10c | ETH-USD hourly mean reversion after modest break | e3d6a9a42f49ea | HOLD |
-| 2026-12-19T12:13Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
