@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-20T14:36:15.648586+00:00",
+  "timestamp": "2026-12-20T20:09:42.829937+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
-      "action": "BUY SOL-USD",
+      "action": "HOLD",
       "generation_index": 0,
       "cash": 58.7417001,
-      "equity": 97.3114,
+      "equity": 96.6818,
       "ledger_events": 11,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S02": {
-      "action": "BUY SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 62.41528505,
-      "equity": 102.0192,
+      "equity": 101.3727,
       "ledger_events": 11,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
@@ -39,28 +39,28 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "BUY SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 31.41399293,
-      "equity": 100.6903,
+      "equity": 100.3536,
       "ledger_events": 13,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S06": {
-      "action": "BUY SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 62.41528505,
-      "equity": 102.0192,
+      "equity": 101.3727,
       "ledger_events": 11,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S07": {
-      "action": "BUY SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 31.75845591,
-      "equity": 96.7826,
+      "equity": 96.4422,
       "ledger_events": 27,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
@@ -78,16 +78,16 @@
       "action": "HOLD",
       "generation_index": 3,
       "cash": 86.96226858,
-      "equity": 101.7616,
+      "equity": 101.52,
       "ledger_events": 5,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S10": {
-      "action": "BUY SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 62.41528505,
-      "equity": 102.0192,
+      "equity": 101.3727,
       "ledger_events": 11,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []

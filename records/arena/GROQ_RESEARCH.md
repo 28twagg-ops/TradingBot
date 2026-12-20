@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-20T20:12Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | 6c66ffdcc5ee24 | HOLD |
+| 2026-12-20T20:11Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-20T20:11Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-20T20:10Z | S01a | BTC-USD hourly trend persistence | 8668581556992b | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-20T20:09Z | S08a | BTC-USD hourly volatility compression | 86fdc6d554f528 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-20T18:22Z | S07c | Hourly trend persistence in BTC-USD | e55bf392e12456 | HOLD |
 | 2026-12-20T18:22Z | S02c | BTC-USD hourly mean reversion after extreme nega | f67807d6d62e3e | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-20T18:21Z | S10c | ETH-USD hourly mean reversion after modest break | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-20T08:16Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | f3d05430ad0426 | HOLD |
 | 2026-12-20T08:15Z | S08a | Volatility compression in BTC‑USD hourly returns | c492e67ba1b5fc | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-20T08:15Z | S04a | gap_down_quality | b1b921f60c6f2f | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-20T06:18Z | S01a | BTC-USD hourly reversion to 5‑hour SMA | a695ae1423547d | HOLD |
-| 2026-12-20T06:17Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-20T06:17Z | S07c | Hourly trend persistence in BTC-USD | f4c8b23eaff1e9 | HOLD |
-| 2026-12-20T06:16Z | S02c | BTC-USD hourly trend persistence after large pos | af049e83956227 | HOLD |
-| 2026-12-20T06:15Z | S10c | ETH-USD hourly mean reversion after 10% breakout | 4e38bc7fff2d85 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
