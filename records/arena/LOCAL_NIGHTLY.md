@@ -1,21 +1,21 @@
 # Overnight local Ollama research — paper-only
 
-Updated: 2026-12-19T19:54:50.237434+00:00
+Updated: 2026-12-20T17:53:34.441390+00:00
 
 **Separate local Llama research; not rule-based balances or validated profits.**
 No model-generated orders; no live trading.
 
 | Bot | Research attempts | Supported proxy ideas | Errors |
 |---|---:|---:|---:|
-| S01 | 302 | 0 | 3 |
-| S02 | 301 | 0 | 4 |
-| S03 | 296 | 0 | 3 |
-| S04 | 295 | 0 | 4 |
-| S05 | 293 | 0 | 2 |
-| S06 | 291 | 0 | 3 |
-| S07 | 291 | 0 | 0 |
-| S08 | 290 | 0 | 3 |
-| S09 | 290 | 4 | 0 |
-| S10 | 288 | 0 | 2 |
+| S01 | 313 | 0 | 3 |
+| S02 | 312 | 0 | 4 |
+| S03 | 307 | 0 | 3 |
+| S04 | 306 | 0 | 4 |
+| S05 | 304 | 0 | 2 |
+| S06 | 302 | 0 | 3 |
+| S07 | 302 | 0 | 0 |
+| S08 | 301 | 0 | 3 |
+| S09 | 301 | 4 | 0 |
+| S10 | 299 | 0 | 2 |
 
-Total accepted immutable local events: 2937
+Total accepted immutable local events: 3047
