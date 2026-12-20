@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-20T06:18Z | S01a | BTC-USD hourly reversion to 5‑hour SMA | a695ae1423547d | HOLD |
+| 2026-12-20T06:17Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-20T06:17Z | S07c | Hourly trend persistence in BTC-USD | f4c8b23eaff1e9 | HOLD |
+| 2026-12-20T06:16Z | S02c | BTC-USD hourly trend persistence after large pos | af049e83956227 | HOLD |
+| 2026-12-20T06:15Z | S10c | ETH-USD hourly mean reversion after 10% breakout | 4e38bc7fff2d85 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-20T01:03Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-20T00:56Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | c2a74ebd9a711a | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-20T00:56Z | S05c | BTC-USD hourly opening range breakout persistenc | c2a60e2dd0fc87 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-19T16:02Z | S05c | BTC-USD hourly opening range breakout persistenc | 531a47ae8fab26 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-19T16:02Z | S09d | BTC-USD hourly momentum after 5‑hour uptrend cro | c1b53265926e71 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-19T14:10Z | S04a | gap_down_quality | 59f927dd66ff31 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T14:09Z | S01a | BTC-USD hourly trend persistence | 27a0d47bb54d5a | HOLD |
-| 2026-12-19T14:08Z | S08a | Mean reversion of hourly realized volatility in  | a3e1e8f437fe5b | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-19T14:07Z | S07c | Hourly trend persistence in BTC-USD | 50b441895470cc | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T14:07Z | S02c | BTC-USD hourly trend persistence after large pos | 94d41dde5ea4e5 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T12:14Z | S10c | ETH-USD hourly mean reversion after modest break | e3d6a9a42f49ea | HOLD |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
