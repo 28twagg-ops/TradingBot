@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-20T14:39Z | S01a | BTC-USD hourly reversion to 30‑hour SMA | 7204886232fb96 | HOLD |
+| 2026-12-20T14:38Z | S07c | Hourly trend persistence in BTC-USD | 1b419c96311690 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-20T14:37Z | S02c | BTC-USD hourly trend persistence after large pos | f5f3908e4f2c2f | HOLD |
+| 2026-12-20T14:37Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-20T14:36Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | e6f943929ad0e3 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-20T13:19Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 71f18087d18d23 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-20T13:18Z | S05c | BTC-USD hourly opening range breakout persistenc | 98ba3537ecbce3 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-20T13:18Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | 29bba9428f46cf | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-19T22:06Z | S05c | BTC-USD hourly opening range breakout persistenc | 009ac0f5f183f5 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-19T22:05Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 2381b32e8ece3b | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-19T21:26Z | S04a | gap_down_quality | 68b50b6ae86d05 | HOLD |
-| 2026-12-19T21:26Z | S01a | BTC-USD hourly trend persistence | 40108f9aebb984 | HOLD |
-| 2026-12-19T21:25Z | S07c | Hourly trend persistence in BTC-USD | 8021d5f2ba8fc9 | HOLD |
-| 2026-12-19T21:24Z | S02c | BTC-USD hourly mean reversion after extreme nega | 514ebb43c11e80 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-19T21:24Z | S10c | ETH-USD hourly mean reversion after 3% breakout | 80fe6a611baaca | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-19T18:26Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | adbdc09d9047a4 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
