@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-20T09:46Z | S01a | BTC-USD hourly trend persistence | 5dfc4e92c795ef | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-20T09:45Z | S07c | Hourly trend persistence in BTC-USD | 984cc3becfc2ba | HOLD |
+| 2026-12-20T09:45Z | S02c | BTC-USD hourly trend persistence after large pos | 20d4be6cdba0d4 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-20T09:44Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-20T09:43Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | fc3dc63ba23000 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-20T08:17Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 217b32a9959ec8 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-20T08:17Z | S05c | BTC-USD hourly opening range breakout persistenc | a7f558b22c616d | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-20T08:16Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | f3d05430ad0426 | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-19T18:24Z | S08a | Mean reversion of hourly realized volatility und | b4a8e93425e74c | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-19T18:23Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 1683a3eaa0899c | HOLD |
 | 2026-12-19T17:12Z | S04a | gap_down_quality | af8fdce9f34521 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T17:12Z | S01a | BTC-USD hourly trend persistence | 883989006be8a2 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T17:11Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-19T17:10Z | S07c | Hourly trend persistence in BTC-USD | 32e08482031db4 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-19T17:09Z | S02c | BTC-USD hourly mean reversion after extreme nega | fa45e555f39b22 | HOLD |
-| 2026-12-19T16:04Z | S10c | ETH-USD hourly mean reversion after 3% breakout | 8fd843f1bdd9a9 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
