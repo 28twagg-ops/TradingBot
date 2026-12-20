@@ -1,59 +1,66 @@
 [
   {
     "generation": "S04a",
-    "equity": 104.7561,
-    "return_pct": 4.7561,
+    "equity": 104.6769,
+    "return_pct": 4.6769,
     "status": "ACTIVE",
-    "updated_at": "2026-12-20T22:29:12.462894+00:00"
+    "updated_at": "2026-12-20T23:37:43.883077+00:00"
   },
   {
     "generation": "S03c",
-    "equity": 102.9003,
-    "return_pct": 2.9003,
+    "equity": 102.8212,
+    "return_pct": 2.8212,
     "status": "ACTIVE",
-    "updated_at": "2026-12-20T22:29:12.462894+00:00"
+    "updated_at": "2026-12-20T23:37:43.883077+00:00"
   },
   {
     "generation": "S09d",
     "equity": 101.298,
     "return_pct": 1.298,
     "status": "ACTIVE",
-    "updated_at": "2026-12-20T22:29:12.462894+00:00"
+    "updated_at": "2026-12-20T23:37:43.883077+00:00"
   },
   {
     "generation": "S02c",
     "equity": 100.7786,
     "return_pct": 0.7786,
     "status": "ACTIVE",
-    "updated_at": "2026-12-20T22:29:12.462894+00:00"
+    "updated_at": "2026-12-20T23:37:43.883077+00:00"
   },
   {
     "generation": "S06c",
     "equity": 100.7786,
     "return_pct": 0.7786,
     "status": "ACTIVE",
-    "updated_at": "2026-12-20T22:29:12.462894+00:00"
+    "updated_at": "2026-12-20T23:37:43.883077+00:00"
   },
   {
     "generation": "S10c",
     "equity": 100.7786,
     "return_pct": 0.7786,
     "status": "ACTIVE",
-    "updated_at": "2026-12-20T22:29:12.462894+00:00"
+    "updated_at": "2026-12-20T23:37:43.883077+00:00"
   },
   {
     "generation": "S05c",
     "equity": 100.0442,
     "return_pct": 0.0442,
     "status": "ACTIVE",
-    "updated_at": "2026-12-20T22:29:12.462894+00:00"
+    "updated_at": "2026-12-20T23:37:43.883077+00:00"
+  },
+  {
+    "generation": "S01b",
+    "equity": 100.0,
+    "return_pct": 0.0,
+    "status": "ACTIVE",
+    "updated_at": "2026-12-20T23:37:43.883077+00:00"
   },
   {
     "generation": "S08a",
     "equity": 100.0,
     "return_pct": 0.0,
     "status": "ACTIVE",
-    "updated_at": "2026-12-20T22:29:12.462894+00:00"
+    "updated_at": "2026-12-20T23:37:43.883077+00:00"
   },
   {
     "generation": "S06a",
@@ -116,7 +123,7 @@
     "equity": 96.1294,
     "return_pct": -3.8706,
     "status": "ACTIVE",
-    "updated_at": "2026-12-20T22:29:12.462894+00:00"
+    "updated_at": "2026-12-20T23:37:43.883077+00:00"
   },
   {
     "generation": "S01a",

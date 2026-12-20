@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-20T22:29:12.462894+00:00",
+  "timestamp": "2026-12-20T23:37:43.883077+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
-      "action": "SELL SOL-USD",
-      "generation_index": 0,
-      "cash": 96.10319954,
-      "equity": 96.1032,
-      "ledger_events": 12,
+      "action": "HOLD",
+      "generation_index": 1,
+      "cash": 100.0,
+      "equity": 100.0,
+      "ledger_events": 0,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S02": {
-      "action": "SELL SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 100.77863993,
       "equity": 100.7786,
@@ -21,25 +21,25 @@
       "missing_quotes": []
     },
     "S03": {
-      "action": "HOLD",
+      "action": "BUY BTC-USD",
       "generation_index": 2,
-      "cash": 102.90031168,
-      "equity": 102.9003,
-      "ledger_events": 4,
+      "cash": 63.25878846,
+      "equity": 102.8212,
+      "ledger_events": 5,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S04": {
-      "action": "HOLD",
+      "action": "BUY SOL-USD",
       "generation_index": 0,
-      "cash": 104.75611432,
-      "equity": 104.7561,
-      "ledger_events": 36,
+      "cash": 65.07295949,
+      "equity": 104.6769,
+      "ledger_events": 37,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S05": {
-      "action": "SELL SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 51.3941936,
       "equity": 100.0442,
@@ -48,7 +48,7 @@
       "missing_quotes": []
     },
     "S06": {
-      "action": "SELL SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 100.77863993,
       "equity": 100.7786,
@@ -57,7 +57,7 @@
       "missing_quotes": []
     },
     "S07": {
-      "action": "SELL SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 51.95780319,
       "equity": 96.1294,
@@ -75,7 +75,7 @@
       "missing_quotes": []
     },
     "S09": {
-      "action": "SELL SOL-USD",
+      "action": "HOLD",
       "generation_index": 3,
       "cash": 101.29800515,
       "equity": 101.298,
@@ -84,7 +84,7 @@
       "missing_quotes": []
     },
     "S10": {
-      "action": "SELL SOL-USD",
+      "action": "HOLD",
       "generation_index": 2,
       "cash": 100.77863993,
       "equity": 100.7786,
