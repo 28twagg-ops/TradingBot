@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-21
 
-_Generated 2026-12-21T13:17:16.809952_
+_Generated 2026-12-21T13:22:09.264093_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-21T13:17:16.809952_
 
 ## Attribution health
 
-- Total exits: **4303**
+- Total exits: **4304**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **9.8%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -102,7 +102,7 @@ _Generated 2026-12-21T13:17:16.809952_
 | S165 (GapDown long call 3 DTE) | 3d ATM | drop | 260 | 32.3 | -35.29 | -63.27 | -53.38 | +94.32 | 168 | 1 | 2 | $-1,245.78 | 25.4% | non-positive median return |
 | S406 (RubberBand_ITM3) | 3d | drop | 232 | 45.7 | -36.14 | -58.59 | -47.70 | +143.23 | 143 | 3 | 2 | $+2,827.00 | 11.6% | non-positive median return |
 | S355 (GapDown_7DTE) | 7d | drop | 71 | 45.1 | -37.50 | -77.08 | -63.70 | +138.64 | 143 | 0 | 0 | $+367.00 | 38.0% | manually paused — excluded from new entries & reflected P&L |
-| S404 (GapDown_OTM2) | 3d | drop | 145 | 42.8 | -39.39 | -60.54 | -50.00 | +89.67 | 143 | 2 | 2 | $+422.00 | 9.7% | non-positive median return |
+| S404 (GapDown_OTM2) | 3d | drop | 146 | 42.5 | -39.39 | -59.93 | -50.00 | +89.21 | 143 | 2 | 3 | $+417.00 | 9.6% | non-positive median return |
 | S430 (DayTrader_ORB) | 3d | drop | 27 | 22.2 | -39.39 | -44.65 | -40.78 | +53.49 | 66 | 0 | 0 | $-241.00 | 18.5% | non-positive median return |
 | S405 (GapDown_OTM3) | 3d | drop | 56 | 33.9 | -42.86 | -83.93 | -65.20 | +103.47 | 143 | 0 | 0 | $-118.00 | 26.8% | manually paused — excluded from new entries & reflected P&L |
 | S211 (MA_Cross_21_50) | 3d ATM MA cross 21/50 | drop | 56 | 23.2 | -43.65 | -86.66 | -54.73 | +95.51 | 147 | 0 | 0 | $-401.00 | 26.8% | manually paused — excluded from new entries & reflected P&L |
@@ -316,7 +316,7 @@ _Pipeline evaluation as of 2026-12-21. Auto-kill thresholds: median<-25% at n>=1
 | S401 | Any_Gap_Down_Small | 135 | +0.00% | 50% | INSUFFICIENT | 143 |
 | S402 | Any_High_Volume | 0 | — | — | NEW | 0 |
 | S403 | Any_MA50_Touch | 91 | +49.12% | 57% | INSUFFICIENT | 143 |
-| S404 | GapDown_OTM2 | 145 | -39.39% | 43% | INSUFFICIENT | 143 |
+| S404 | GapDown_OTM2 | 146 | -39.39% | 42% | INSUFFICIENT | 143 |
 | S405 | GapDown_OTM3 | 56 | -42.86% | 34% | INSUFFICIENT | 143 |
 | S406 | RubberBand_ITM3 | 232 | -36.14% | 46% | INSUFFICIENT | 143 |
 | S407 | RubberBand_ITM2 | 38 | -47.73% | 29% | INSUFFICIENT | 143 |
