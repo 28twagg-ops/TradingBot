@@ -1,0 +1,23 @@
+14:48:05  INFO      Mode: morning_scan
+14:48:06  INFO        [positions] 3/3 (3 valid)
+14:48:06  INFO        SELL LIMIT ABBV  qty=0.11613472  limit=$283.52  id=98b55631-ad15-43af-8454-9154583bce5c
+14:48:26  INFO        SELL LIMIT filled ABBV (confirmed by position check)
+14:48:26  INFO        TX logged: SELL ABBV  P&L 0.19%
+14:48:26  INFO        SELL LIMIT ADP  qty=0.107570582  limit=$308.31  id=e0a3a527-74f7-4c9a-ad88-8f21594d0afc
+14:48:46  INFO        SELL LIMIT filled ADP (confirmed by position check)
+14:48:46  INFO        TX logged: SELL ADP  P&L 1.14%
+14:48:46  INFO        SELL LIMIT ALLE  qty=0.183739964  limit=$181.08  id=e59202b4-de3a-4f78-89ea-a16627aab655
+14:49:06  INFO        SELL LIMIT filled ALLE (confirmed by position check)
+14:49:06  INFO        TX logged: SELL ALLE  P&L 1.33%
+14:49:06  INFO        Universe cache hit: 903 tickers (tickers_2026-12-21.json)
+14:49:07  INFO        [universe] 40/903 (40 valid)
+14:49:08  INFO        [universe] 80/903 (80 valid)
+14:49:09  INFO        [universe] 120/903 (120 valid)
+14:49:10  INFO        [universe] 160/903 (160 valid)
+14:49:11  INFO        [universe] 200/903 (199 valid)
+14:49:21  INFO        [universe] 240/903 (238 valid)
+14:49:31  INFO        [universe] 280/903 (278 valid)
+14:49:44  INFO        [universe] 320/903 (318 valid)
+14:49:57  INFO        [universe] 360/903 (358 valid)
+14:50:07  INFO        [universe] 400/903 (398 valid)
+14:50:20  INFO        [universe] 440/903 (438 valid)
