@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-21T20:29Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 761bd621d8d140 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-21T20:28Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 79303f25668f7c | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-21T20:27Z | S05c | BTC-USD hourly opening range breakout persistenc | 10bf81201bebd6 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-21T20:27Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | dff25df3a0e827 | HOLD |
+| 2026-12-21T20:26Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | b46a6dcf7b9bc1 | HOLD |
 | 2026-12-21T18:57Z | S04a | gap_down_quality | 52ab23ae89d787 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-21T18:57Z | S08a | Volatility size prediction | c0c5308468f2e1 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-21T18:56Z | S07c | Hourly trend persistence in BTC-USD | 32e08482031db4 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-21T02:02Z | S05c | BTC-USD hourly opening range breakout persistenc | 3f7b2ce69a1ca0 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-21T02:01Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | 04ae973ab16cac | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-21T02:00Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | 4b01cc2a73b22c | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-20T23:40Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 4ddb0862903582 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-20T23:39Z | S05c | BTC-USD hourly opening range breakout persistenc | 3ecdba5456314d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-20T23:39Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | a5946ef7cdcb1f | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-20T23:38Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-20T23:37Z | S08a | Mean reversion of hourly realized volatility und | 3230075cf3d7d7 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
