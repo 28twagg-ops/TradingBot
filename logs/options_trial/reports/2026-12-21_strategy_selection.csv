@@ -3,7 +3,7 @@ S409,RubberBand_ATM,3d,watch,insufficient sample (<8 exits),3,3,3,0,74.44,79.17,
 S410,RubberBand_OTM1,3d,watch,building sample (8-19 exits),36,14,10,4,33.18,59.3,-68.47,-23.48,96.04,292.0,10,137,0,0,5,64.3
 S396,GapDown_ITM2,3d,watch,fat left tail (p10 < -45%),44,21,11,10,11.9,52.38,-57.14,-51.39,93.06,137.0,16,137,0,0,2,76.2
 S166,GapDown strong call,3d ATM strong,watch,fat left tail (p10 < -45%),73,30,16,14,42.07,52.19,-70.7,-50.59,137.71,836.0,19,153,0,0,17,20.0
-S357,GapDown_21DTE,21d,watch,fat left tail (p10 < -45%),70,41,25,16,16.21,52.08,-61.54,-50.0,73.68,401.0,24,143,1,0,9,36.6
+S357,GapDown_21DTE,21d,watch,fat left tail (p10 < -45%),70,42,25,17,13.54,49.57,-73.18,-50.7,73.68,350.0,25,143,1,1,9,35.7
 S403,Any_MA50_Touch,3d,watch,fat left tail (p10 < -45%),176,91,52,39,34.26,49.12,-66.1,-51.22,142.59,1237.0,39,143,0,0,30,13.2
 S362,RubberBand_3DTE,3d,watch,fat left tail (p10 < -45%),162,81,46,35,88.67,23.68,-68.06,-51.61,300.0,1237.0,35,143,1,0,27,16.0
 S218,BB_Lower_Touch,3d ATM BB lower touch,watch,fat left tail (p10 < -45%),225,109,55,54,36.11,22.22,-71.43,-50.0,146.0,1086.0,25,147,0,0,19,27.5
@@ -78,7 +78,7 @@ S350,GapDown_0DTE,0d,drop,non-positive median return,140,74,34,40,32.51,-28.26,-
 S361,RubberBand_2DTE,2d,drop,non-positive median return,194,90,37,53,52.01,-30.43,-68.77,-53.47,187.33,-76.0,42,143,0,0,30,16.7
 S173,MomReversal long call,MomRev,drop,non-positive median return,1625,415,154,261,15.19,-31.51,-77.18,-62.95,101.9,62.64,8,168,0,0,12,27.5
 S165,GapDown long call 3 DTE,3d ATM,drop,non-positive median return,1475,260,84,176,2.46,-35.29,-63.27,-53.38,94.32,-1245.78,16,168,1,2,19,25.4
-S406,RubberBand_ITM3,3d,drop,non-positive median return,335,230,105,125,61.99,-36.14,-58.8,-47.72,144.23,2816.0,69,143,3,0,45,11.7
+S406,RubberBand_ITM3,3d,drop,non-positive median return,335,231,105,126,61.56,-36.67,-58.62,-47.71,143.59,2809.0,70,143,3,1,45,11.7
 S355,GapDown_7DTE,7d,drop,manually paused — excluded from new entries & reflected P&L,133,71,32,39,13.44,-37.5,-77.08,-63.7,138.64,367.0,17,143,0,0,9,38.0
 S411,RubberBand_OTM2,3d,drop,non-positive median return,170,66,31,35,-8.18,-38.16,-59.11,-52.28,60.61,-278.0,28,140,1,0,18,15.2
 S404,GapDown_OTM2,3d,drop,non-positive median return,253,145,62,83,2.61,-39.39,-60.54,-50.0,89.67,422.0,58,143,1,2,33,9.7
