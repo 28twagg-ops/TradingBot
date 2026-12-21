@@ -16172,3 +16172,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-21 23:02:15,ext_exits,correction,219.55,120.87,0,0,0,3,ABBV|ABT|ALL,both
 2026-12-21 23:07:07,ext_exits,correction,219.55,120.87,0,0,0,3,ABBV|ABT|ALL,both
 2026-12-21 23:12:25,ext_exits,correction,219.55,120.87,0,0,0,3,ABBV|ABT|ALL,both
+2026-12-21 23:17:19,ext_exits,correction,219.55,120.87,0,0,0,3,ABBV|ABT|ALL,both
