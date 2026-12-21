@@ -7,12 +7,12 @@ Splits ledger exits into **CLEAN** (natural TP/SL/EOD, healthy runtime) vs **TAI
 
 | Slice | n | Win% | Med% | Avg% | Realized $ |
 |---|---:|---:|---:|---:|---:|
-| ALL | 4301 | 37.8 | -41.2 | +17.2 | $+3,953 |
-| CLEAN (perfect running) | 2042 | 47.8 | -33.3 | +32.1 | $+20,758 |
+| ALL | 4302 | 37.8 | -41.2 | +17.2 | $+3,983 |
+| CLEAN (perfect running) | 2043 | 47.9 | -33.3 | +32.1 | $+20,788 |
 | TAINTED (errors/outages) | 2259 | 28.8 | -44.4 | +3.7 | $-16,805 |
-| CLEAN since 2026-08-03 | 1726 | 45.9 | -40.0 | +31.3 | $+8,458 |
-| KEEP-only (CLEAN keepers) | 973 | 58.3 | +50.0 | +45.9 | $+13,618 |
-| KEEP-only since 2026-08-03 | 788 | 56.9 | +52.1 | +49.6 | $+10,109 |
+| CLEAN since 2026-08-03 | 1727 | 45.9 | -40.0 | +31.3 | $+8,488 |
+| KEEP-only (CLEAN keepers) | 974 | 58.3 | +50.0 | +45.9 | $+13,648 |
+| KEEP-only since 2026-08-03 | 789 | 56.9 | +52.1 | +49.6 | $+10,139 |
 
 ## Known outage / degraded days
 
@@ -121,7 +121,7 @@ Splits ledger exits into **CLEAN** (natural TP/SL/EOD, healthy runtime) vs **TAI
 | 2026-12-16 | OK | 14 | 0 | 7 | -50.0 |
 | 2026-12-17 | OK | 5 | 0 | 80 | +77.8 |
 | 2026-12-18 | OK | 6 | 0 | 50 | +3.6 |
-| 2026-12-21 | OK | 4 | 0 | 50 | +10.6 |
+| 2026-12-21 | OK | 5 | 0 | 60 | +55.6 |
 
 ## CLEAN strategy kill list (n>=10, med<=-20%)
 
@@ -170,7 +170,7 @@ Splits ledger exits into **CLEAN** (natural TP/SL/EOD, healthy runtime) vs **TAI
 | S350 | 38 | 57.9 | +51.7 | +51.0 | $+471 |
 | S173 | 105 | 61.9 | +51.6 | +43.1 | $+2,562 |
 | S167 | 33 | 51.5 | +51.6 | +60.6 | $+385 |
-| S362 | 46 | 56.5 | +50.6 | +127.4 | $+761 |
+| S362 | 47 | 57.4 | +51.2 | +125.9 | $+791 |
 | S359 | 38 | 55.3 | +50.6 | +69.1 | $+291 |
 | S406 | 128 | 54.7 | +50.0 | +50.3 | $+1,342 |
 | S403 | 61 | 57.4 | +50.0 | +17.3 | $+654 |
