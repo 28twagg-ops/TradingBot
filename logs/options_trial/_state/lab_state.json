@@ -100,19 +100,76 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-18T15:32:47.737430+00:00",
       "entry_order_id": "62508d4f-6f4a-4bf7-834b-fe225e7613b8"
+    },
+    {
+      "lot_id": "aa34962f3029",
+      "bucket_id": 0,
+      "profile_name": "orphan_reconcile",
+      "strategy_id": "ORPHAN",
+      "occ_symbol": "MARA261224C00005000",
+      "underlying": "MARA",
+      "qty": 1,
+      "entry_cost": 12.0,
+      "entry_price": 0.12,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.4,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-21T15:07:57.110403+00:00",
+      "entry_order_id": "orphan:MARA261224C00005000"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "order_id": "eeff9eed-e18c-4556-9174-e13c7ed2295d",
+      "bucket_id": 48,
+      "strategy_id": "S396",
+      "occ_symbol": "MARA261224C00004500",
+      "underlying": "MARA",
+      "qty": 1,
+      "limit": 0.31,
+      "profile_name": "lab0048_s396_w2_1005_1045_r1",
+      "submitted": "2026-12-21",
+      "detail": "gap -2.4%",
+      "spread_frac": 0.06451612903225812,
+      "buy_offset": -0.01,
+      "take_profit": 0.75,
+      "stop_loss": -0.75
+    },
+    {
+      "order_id": "f2eb167e-2555-4153-b760-88c32edfe69b",
+      "bucket_id": 50,
+      "strategy_id": "S404",
+      "occ_symbol": "MARA261224C00005000",
+      "underlying": "MARA",
+      "qty": 1,
+      "limit": 0.14,
+      "profile_name": "lab0050_s404_w2_1005_1045_r1",
+      "submitted": "2026-12-21",
+      "detail": "gap -2.4%",
+      "spread_frac": 0.06896551724137917,
+      "buy_offset": -0.01,
+      "take_profit": 0.75,
+      "stop_loss": -0.75
+    }
+  ],
   "pending_exits": [],
   "bucket_open_premium": {
     "b90": 49.0,
     "b18": 54.0,
     "b54": 59.0,
     "b51": 30.0,
-    "b49": 68.0
+    "b49": 68.0,
+    "b0": 12.0
   },
   "session_date": "2026-12-21",
-  "entries_locked": [],
+  "entries_locked": [
+    "48|S396|2026-12-21",
+    "50|S404|2026-12-21"
+  ],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
     "88cf1282-3a64-47a6-b8b5-33de66007a4b",
@@ -570,7 +627,7 @@
     "9ceb26b4-fc8d-4b79-a913-52371949914f",
     "7c842ca8-4e91-4c85-bd5d-223619707ebb"
   ],
-  "submitted_today": 0,
+  "submitted_today": 2,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-21"
 }
