@@ -63,7 +63,18 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "e54c8036-962e-4dd6-aad4-d1aa587ed95a",
+      "lot_id": "90444c73182b",
+      "bucket_id": 90,
+      "strategy_id": "S406",
+      "occ_symbol": "SMCI261224C00026500",
+      "qty": 1,
+      "reason": "take_profit (+53.1%)",
+      "submitted": "2026-12-21T13:12:36"
+    }
+  ],
   "bucket_open_premium": {
     "b90": 49.0,
     "b50": 12.0,
