@@ -103,7 +103,28 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "2d669ae7-0738-4044-8f05-1e07acb47592",
+      "lot_id": "b736b9d93555",
+      "bucket_id": 49,
+      "strategy_id": "S397",
+      "occ_symbol": "HOOD261224C00077000",
+      "qty": 1,
+      "reason": "take_profit (+72.1%)",
+      "submitted": "2026-12-21T11:02:09"
+    },
+    {
+      "order_id": "3ff38b3e-a2db-4878-b846-3c206d62c185",
+      "lot_id": "3070b114c5a3",
+      "bucket_id": 18,
+      "strategy_id": "S362",
+      "occ_symbol": "HOOD261224C00078000",
+      "qty": 1,
+      "reason": "take_profit (+53.7%)",
+      "submitted": "2026-12-21T11:02:10"
+    }
+  ],
   "bucket_open_premium": {
     "b90": 49.0,
     "b18": 54.0,
