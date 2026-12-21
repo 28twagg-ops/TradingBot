@@ -1,6 +1,6 @@
 # Ledger health — 2026-12-21
 
-_Generated 2026-12-21T10:08:06.420935_
+_Generated 2026-12-21T10:12:55.958815_
 
 Stuck threshold: **>5** days (EXIT_DAYS_MAX=3 + buffer=2).
 
@@ -13,7 +13,7 @@ State file: OK
 | Current stuck (state)       |     0 | OK |
 | Orphaned lots (post-stable) |  1927 | WARN |
 | Missing exit records (post) |  1927 | WARN |
-| State/ledger mismatches     |     1 | WARN |
+| State/ledger mismatches     |     0 | OK |
 | Total open lots             |     6 | INFO |
 | Total closed lots           |  3409 | INFO |
 | Pre-cutoff audit debt       |     0 | INFO |
@@ -26,7 +26,3 @@ Notes:
 - **Transition debt** = 2026-07-06..2026-07-21 lot_id churn after attribution fix (INFO, not WARN).
 
 _Orphaned ledger detail omitted (1927 rows) — see note above on historical lot_id churn._
-
-## State/ledger mismatches
-
-- `aa34962f3029`

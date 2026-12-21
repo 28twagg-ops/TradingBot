@@ -81,7 +81,7 @@ S165,GapDown long call 3 DTE,3d ATM,drop,non-positive median return,1475,260,84,
 S406,RubberBand_ITM3,3d,drop,non-positive median return,335,231,105,126,61.56,-36.67,-58.62,-47.71,143.59,2809.0,70,143,3,1,45,11.7
 S355,GapDown_7DTE,7d,drop,manually paused — excluded from new entries & reflected P&L,133,71,32,39,13.44,-37.5,-77.08,-63.7,138.64,367.0,17,143,0,0,9,38.0
 S411,RubberBand_OTM2,3d,drop,non-positive median return,170,66,31,35,-8.18,-38.16,-59.11,-52.28,60.61,-278.0,28,140,1,0,18,15.2
-S404,GapDown_OTM2,3d,drop,non-positive median return,253,145,62,83,2.61,-39.39,-60.54,-50.0,89.67,422.0,58,143,1,2,33,9.7
+S404,GapDown_OTM2,3d,drop,non-positive median return,254,145,62,83,2.61,-39.39,-60.54,-50.0,89.67,422.0,58,143,2,2,33,9.7
 S430,DayTrader_ORB,3d,drop,non-positive median return,27,27,6,21,-19.07,-39.39,-44.65,-40.78,53.49,-241.0,26,66,0,0,16,18.5
 S405,GapDown_OTM3,3d,drop,manually paused — excluded from new entries & reflected P&L,115,56,19,37,-8.5,-42.86,-83.93,-65.2,103.47,-118.0,8,143,0,0,8,26.8
 S211,MA_Cross_21_50,3d ATM MA cross 21/50,drop,manually paused — excluded from new entries & reflected P&L,154,56,13,43,35.53,-43.65,-86.66,-54.73,95.51,-401.0,14,147,0,0,17,26.8
