@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-21T11:13Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-21T11:12Z | S08a | BTC-USD hourly breakout on recent high | 6496dd9a2b2c6e | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-21T11:11Z | S07c | Hourly trend persistence in BTC-USD | 5d35b59adb7ec3 | HOLD |
+| 2026-12-21T11:11Z | S02c | BTC-USD hourly trend persistence after large pos | 9eef5971eb10c1 | HOLD |
+| 2026-12-21T11:10Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 608954edeafb07 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-21T08:53Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-21T08:53Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | b68db66e5b4b64 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-21T08:52Z | S05c | BTC-USD hourly opening range breakout persistenc | b1a93500433d98 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-20T22:22Z | S05c | BTC-USD hourly opening range breakout persistenc | 7ce18e33df71a0 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-20T22:21Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-20T22:20Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-20T20:12Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | 6c66ffdcc5ee24 | HOLD |
-| 2026-12-20T20:11Z | S06c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-20T20:11Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-20T20:10Z | S01a | BTC-USD hourly trend persistence | 8668581556992b | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-20T20:09Z | S08a | BTC-USD hourly volatility compression | 86fdc6d554f528 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
