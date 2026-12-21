@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "3302e8cd932b4ecda3d21171c40d2dfb",
+  "worker": "S01",
+  "cycle": "2026-12-21T08:02Z",
+  "generation_index": 1,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S01",
+    "cycle": "2026-12-21T08:02Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly reversion to 30-hour SMA under transaction cost thresholds",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "57f21c162996a2",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "REALISTIC | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/realistic",
+        "snippet": "Let's be realistic (about this) - I just can't afford to pay that much money. It isn't realistic to expect people to work for so little money.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "REALISTIC Definition & Meaning | Dictionary.com",
+        "url": "https://www.dictionary.com/browse/realistic",
+        "snippet": "REALISTIC definition: interested in, concerned with, or based on what is real or practical. See examples of realistic used in a sentence.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "REALISTIC | definition in the Cambridge English Dictionary",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/realistic",
+        "snippet": "Let's be realistic (about this) - I just can't afford to pay that much money. It isn't realistic to expect people to work for so little money.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "realistic fee simulations for BTC-USD hourly close prices using 30-hour SMA reversion criteria",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 86.477,
+      "load_seconds": 2.19,
+      "eval_count": 294,
+      "prompt_eval_count": 1617,
+      "tokens_per_second": 6.931,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 15.3,
+        "free_ram_gb": 15.41,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-21T08:02Z",
+    "id": "57f21c162996a2",
+    "topic": "BTC-USD hourly reversion to 30-hour SMA under transaction cost thresholds",
+    "hypothesis": "BTC-USD hourly prices revert to their 30-hour simple moving average when transaction costs are below 0.05% per trade.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For BTC-USD hourly close prices, if the price reverts to the 30-hour simple moving average within 1 hour of deviation, and this reversion occurs consistently under transaction costs below 0.05% per trade, then the hypothesis is supported. If, in a backtest using only 1-hour close prices and realisti",
+    "source_search": {
+      "query": "realistic fee simulations for BTC-USD hourly close prices using 30-hour SMA reversion criteria",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "REALISTIC | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/realistic",
+        "snippet": "Let's be realistic (about this) - I just can't afford to pay that much money. It isn't realistic to expect people to work for so little money.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "REALISTIC Definition & Meaning | Dictionary.com",
+        "url": "https://www.dictionary.com/browse/realistic",
+        "snippet": "REALISTIC definition: interested in, concerned with, or based on what is real or practical. See examples of realistic used in a sentence.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "REALISTIC | definition in the Cambridge English Dictionary",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/realistic",
+        "snippet": "Let's be realistic (about this) - I just can't afford to pay that much money. It isn't realistic to expect people to work for so little money.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "realistic fee simulations for BTC-USD hourly close prices using 30-hour SMA reversion criteria",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "daily_bars",
+      "volume"
+    ],
+    "hypothesis_timeframe": "hourly",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
