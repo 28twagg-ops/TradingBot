@@ -1,12 +1,38 @@
 {
   "S01": {
-    "events": [],
-    "cash": 100.0,
-    "positions": {},
+    "events": [
+      {
+        "worker": "S01",
+        "seq": 1,
+        "timestamp": "2026-12-22T15:57:26.613708Z",
+        "asset_class": "us_equity",
+        "symbol": "AAPL",
+        "side": "BUY",
+        "qty": 0.115024,
+        "price": 344.30999755859375,
+        "fee": 0.03960391315917969,
+        "multiplier": 1,
+        "source_id": "YAHOO:AAPL:2026-12-22T14:30:00Z",
+        "balance_after": 60.35648293,
+        "positions_after": {
+          "us_equity:AAPL": 0.115024
+        },
+        "previous_hash": "GENESIS",
+        "hash": "03906e1477eea5538e688af43d96b5c9b23d55fe66cbfcb227dca07f033b66e3"
+      }
+    ],
+    "cash": 60.35648293,
+    "positions": {
+      "us_equity:AAPL": 0.115024
+    },
     "seen": {
-      "BTC-USD": "2026-12-22T05:00:00Z",
-      "ETH-USD": "2026-12-22T05:00:00Z",
-      "SOL-USD": "2026-12-22T05:00:00Z"
+      "BTC-USD": "2026-12-22T14:00:00Z",
+      "ETH-USD": "2026-12-22T14:00:00Z",
+      "SOL-USD": "2026-12-22T14:00:00Z",
+      "SPY": "2026-12-22T14:30:00Z",
+      "QQQ": "2026-12-22T14:30:00Z",
+      "AAPL": "2026-12-22T14:30:00Z",
+      "MSFT": "2026-12-22T14:30:00Z"
     },
     "generation_index": 1
   },
@@ -254,22 +280,45 @@
         },
         "previous_hash": "03838d437d1d9faf4889017ee8c862e932cb359e9eab595798f00a36596290e5",
         "hash": "56ab657146a4d7735b9f3fdbd7bbd83e680609035b96e4ca66c0a81a2c0ea902"
+      },
+      {
+        "worker": "S02",
+        "seq": 13,
+        "timestamp": "2026-12-22T15:57:26.613708Z",
+        "asset_class": "us_equity",
+        "symbol": "AAPL",
+        "side": "BUY",
+        "qty": 0.115024,
+        "price": 344.30999755859375,
+        "fee": 0.03960391315917969,
+        "multiplier": 1,
+        "source_id": "YAHOO:AAPL:2026-12-22T14:30:00Z",
+        "balance_after": 61.13512286,
+        "positions_after": {
+          "crypto:ETH/USD": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:SOL/USD": 0.0,
+          "us_equity:AAPL": 0.115024
+        },
+        "previous_hash": "56ab657146a4d7735b9f3fdbd7bbd83e680609035b96e4ca66c0a81a2c0ea902",
+        "hash": "241dbafb24fbc7be26e07829ea6be48b30e31a6f119f6321a602524b6db26527"
       }
     ],
-    "cash": 100.77863993,
+    "cash": 61.13512286,
     "positions": {
       "crypto:ETH/USD": 0.0,
       "crypto:BTC/USD": 0.0,
-      "crypto:SOL/USD": 0.0
+      "crypto:SOL/USD": 0.0,
+      "us_equity:AAPL": 0.115024
     },
     "seen": {
-      "SPY": "2026-12-18T17:30:00Z",
-      "QQQ": "2026-12-18T17:30:00Z",
-      "AAPL": "2026-12-18T17:30:00Z",
-      "MSFT": "2026-12-18T17:30:00Z",
-      "BTC-USD": "2026-12-22T05:00:00Z",
-      "ETH-USD": "2026-12-22T05:00:00Z",
-      "SOL-USD": "2026-12-22T05:00:00Z"
+      "SPY": "2026-12-22T14:30:00Z",
+      "QQQ": "2026-12-22T14:30:00Z",
+      "AAPL": "2026-12-22T14:30:00Z",
+      "MSFT": "2026-12-22T14:30:00Z",
+      "BTC-USD": "2026-12-22T14:00:00Z",
+      "ETH-USD": "2026-12-22T14:00:00Z",
+      "SOL-USD": "2026-12-22T14:00:00Z"
     },
     "generation_index": 2
   },
@@ -417,23 +466,45 @@
         },
         "previous_hash": "978d929d15c2a7254b3d096a9685ef975a5e15190f37348889d0dcbaac98e0a9",
         "hash": "5693923324d3e40ac6c39c333084be3da927ac6f63adca443acc96dd90baa941"
+      },
+      {
+        "worker": "S03",
+        "seq": 8,
+        "timestamp": "2026-12-22T15:57:26.613708Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "SELL",
+        "qty": 0.000861,
+        "price": 45438.25,
+        "fee": 0.07824466649999999,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-22T14:00:00Z",
+        "balance_after": 62.05881739,
+        "positions_after": {
+          "us_equity:SPY": 0.0,
+          "crypto:SOL/USD": 0.262123,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.016597
+        },
+        "previous_hash": "5693923324d3e40ac6c39c333084be3da927ac6f63adca443acc96dd90baa941",
+        "hash": "466747386ef5422c8c449ec7b667441f28b24a60026e03d5d6949e9f0a90d2e2"
       }
     ],
-    "cash": 23.01472881,
+    "cash": 62.05881739,
     "positions": {
       "us_equity:SPY": 0.0,
       "crypto:SOL/USD": 0.262123,
-      "crypto:BTC/USD": 0.000861,
+      "crypto:BTC/USD": 0.0,
       "crypto:ETH/USD": 0.016597
     },
     "seen": {
-      "SPY": "2026-12-18T17:30:00Z",
-      "QQQ": "2026-12-18T17:30:00Z",
-      "AAPL": "2026-12-18T17:30:00Z",
-      "MSFT": "2026-12-18T17:30:00Z",
-      "BTC-USD": "2026-12-22T05:00:00Z",
-      "ETH-USD": "2026-12-22T05:00:00Z",
-      "SOL-USD": "2026-12-22T05:00:00Z"
+      "SPY": "2026-12-22T14:30:00Z",
+      "QQQ": "2026-12-22T14:30:00Z",
+      "AAPL": "2026-12-22T14:30:00Z",
+      "MSFT": "2026-12-22T14:30:00Z",
+      "BTC-USD": "2026-12-22T14:00:00Z",
+      "ETH-USD": "2026-12-22T14:00:00Z",
+      "SOL-USD": "2026-12-22T14:00:00Z"
     },
     "generation_index": 2
   },
@@ -1298,25 +1369,49 @@
         },
         "previous_hash": "5754fa784f6283dd746f6ad169f8b17dec5b0cf5c15e1ff298268046079956fc",
         "hash": "3e4a7dd4861292a453a502d76bf47b4c00cb715a2634dc53c1cfd6607c9b3656"
+      },
+      {
+        "worker": "S04",
+        "seq": 39,
+        "timestamp": "2026-12-22T15:57:26.613708Z",
+        "asset_class": "crypto",
+        "symbol": "SOL/USD",
+        "side": "SELL",
+        "qty": 0.675144,
+        "price": 57.599998474121094,
+        "fee": 0.07777658673962402,
+        "multiplier": 1,
+        "source_id": "YAHOO:SOL-USD:2026-12-22T14:00:00Z",
+        "balance_after": 78.06049711,
+        "positions_after": {
+          "crypto:BTC/USD": 0.0,
+          "crypto:SOL/USD": 0.0,
+          "us_equity:SPY": 0.0,
+          "us_equity:AAPL": 0.0,
+          "crypto:ETH/USD": 0.01744,
+          "us_equity:MSFT": 0.0
+        },
+        "previous_hash": "3e4a7dd4861292a453a502d76bf47b4c00cb715a2634dc53c1cfd6607c9b3656",
+        "hash": "0012875a6c7f8f530b7ee44d56ef578b746048e7bdda418f4ac27f01fe4ca49e"
       }
     ],
-    "cash": 39.24998033,
+    "cash": 78.06049711,
     "positions": {
       "crypto:BTC/USD": 0.0,
-      "crypto:SOL/USD": 0.675144,
+      "crypto:SOL/USD": 0.0,
       "us_equity:SPY": 0.0,
       "us_equity:AAPL": 0.0,
       "crypto:ETH/USD": 0.01744,
       "us_equity:MSFT": 0.0
     },
     "seen": {
-      "BTC-USD": "2026-12-22T05:00:00Z",
-      "ETH-USD": "2026-12-22T05:00:00Z",
-      "SOL-USD": "2026-12-22T05:00:00Z",
-      "SPY": "2026-12-18T17:30:00Z",
-      "QQQ": "2026-12-18T17:30:00Z",
-      "AAPL": "2026-12-18T17:30:00Z",
-      "MSFT": "2026-12-18T17:30:00Z"
+      "BTC-USD": "2026-12-22T14:00:00Z",
+      "ETH-USD": "2026-12-22T14:00:00Z",
+      "SOL-USD": "2026-12-22T14:00:00Z",
+      "SPY": "2026-12-22T14:30:00Z",
+      "QQQ": "2026-12-22T14:30:00Z",
+      "AAPL": "2026-12-22T14:30:00Z",
+      "MSFT": "2026-12-22T14:30:00Z"
     }
   },
   "S05": {
@@ -1626,24 +1721,47 @@
         },
         "previous_hash": "a1917e00e6f099d44314026431fbf0db084c46930c36d77a6f03b637bbadbcd0",
         "hash": "a51b7d2ba80fd5119c754b53b73e6c16e032e5637d18f94e7d884e7eeb5ea729"
+      },
+      {
+        "worker": "S05",
+        "seq": 15,
+        "timestamp": "2026-12-22T15:57:26.613708Z",
+        "asset_class": "us_equity",
+        "symbol": "SPY",
+        "side": "SELL",
+        "qty": 0.020088,
+        "price": 728.594970703125,
+        "fee": 0.014636015771484375,
+        "multiplier": 1,
+        "source_id": "YAHOO:SPY:2026-12-22T14:30:00Z",
+        "balance_after": 66.01557335,
+        "positions_after": {
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0,
+          "us_equity:SPY": 0.0,
+          "us_equity:QQQ": 0.050221,
+          "crypto:SOL/USD": 0.0
+        },
+        "previous_hash": "a51b7d2ba80fd5119c754b53b73e6c16e032e5637d18f94e7d884e7eeb5ea729",
+        "hash": "ab8eff365e03f40cdb3b79e9c86a3b490f51111c525016887937b8b512d05696"
       }
     ],
-    "cash": 51.3941936,
+    "cash": 66.01557335,
     "positions": {
       "crypto:BTC/USD": 0.0,
       "crypto:ETH/USD": 0.0,
-      "us_equity:SPY": 0.020088,
+      "us_equity:SPY": 0.0,
       "us_equity:QQQ": 0.050221,
       "crypto:SOL/USD": 0.0
     },
     "seen": {
-      "BTC-USD": "2026-12-22T05:00:00Z",
-      "ETH-USD": "2026-12-22T05:00:00Z",
-      "SOL-USD": "2026-12-22T05:00:00Z",
-      "SPY": "2026-12-18T17:30:00Z",
-      "QQQ": "2026-12-18T17:30:00Z",
-      "AAPL": "2026-12-18T17:30:00Z",
-      "MSFT": "2026-12-18T17:30:00Z"
+      "BTC-USD": "2026-12-22T14:00:00Z",
+      "ETH-USD": "2026-12-22T14:00:00Z",
+      "SOL-USD": "2026-12-22T14:00:00Z",
+      "SPY": "2026-12-22T14:30:00Z",
+      "QQQ": "2026-12-22T14:30:00Z",
+      "AAPL": "2026-12-22T14:30:00Z",
+      "MSFT": "2026-12-22T14:30:00Z"
     },
     "generation_index": 2
   },
@@ -1891,22 +2009,45 @@
         },
         "previous_hash": "5ab0036a5f15a1ebb0197f592f8b0c5f02c12e0778dfac253a1f0179d6cfdf80",
         "hash": "ae361334cda5ec25b327eaca08b01c34bd405c1047d15f2dab0040f83f519436"
+      },
+      {
+        "worker": "S06",
+        "seq": 13,
+        "timestamp": "2026-12-22T15:57:26.613708Z",
+        "asset_class": "us_equity",
+        "symbol": "AAPL",
+        "side": "BUY",
+        "qty": 0.115024,
+        "price": 344.30999755859375,
+        "fee": 0.03960391315917969,
+        "multiplier": 1,
+        "source_id": "YAHOO:AAPL:2026-12-22T14:30:00Z",
+        "balance_after": 61.13512286,
+        "positions_after": {
+          "crypto:ETH/USD": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:SOL/USD": 0.0,
+          "us_equity:AAPL": 0.115024
+        },
+        "previous_hash": "ae361334cda5ec25b327eaca08b01c34bd405c1047d15f2dab0040f83f519436",
+        "hash": "dac349509d79396a752a4e2121f190f3edd4925447ea7be7a2e4a2792b850c44"
       }
     ],
-    "cash": 100.77863993,
+    "cash": 61.13512286,
     "positions": {
       "crypto:ETH/USD": 0.0,
       "crypto:BTC/USD": 0.0,
-      "crypto:SOL/USD": 0.0
+      "crypto:SOL/USD": 0.0,
+      "us_equity:AAPL": 0.115024
     },
     "seen": {
-      "SPY": "2026-12-18T17:30:00Z",
-      "QQQ": "2026-12-18T17:30:00Z",
-      "AAPL": "2026-12-18T17:30:00Z",
-      "MSFT": "2026-12-18T17:30:00Z",
-      "BTC-USD": "2026-12-22T05:00:00Z",
-      "ETH-USD": "2026-12-22T05:00:00Z",
-      "SOL-USD": "2026-12-22T05:00:00Z"
+      "SPY": "2026-12-22T14:30:00Z",
+      "QQQ": "2026-12-22T14:30:00Z",
+      "AAPL": "2026-12-22T14:30:00Z",
+      "MSFT": "2026-12-22T14:30:00Z",
+      "BTC-USD": "2026-12-22T14:00:00Z",
+      "ETH-USD": "2026-12-22T14:00:00Z",
+      "SOL-USD": "2026-12-22T14:00:00Z"
     },
     "generation_index": 2
   },
@@ -2541,25 +2682,49 @@
         },
         "previous_hash": "ae423519f429338cf6f3d00e18389e44192ab58e4be57c0956d1a612e3022a97",
         "hash": "6766d8ca133082d6cbdb817516a0ed5c5504b7dd466c66ad22939a5ca8e5ee16"
+      },
+      {
+        "worker": "S07",
+        "seq": 29,
+        "timestamp": "2026-12-22T15:57:26.613708Z",
+        "asset_class": "us_equity",
+        "symbol": "SPY",
+        "side": "SELL",
+        "qty": 0.013417,
+        "price": 728.594970703125,
+        "fee": 0.01,
+        "multiplier": 1,
+        "source_id": "YAHOO:SPY:2026-12-22T14:30:00Z",
+        "balance_after": 61.72336191,
+        "positions_after": {
+          "crypto:SOL/USD": 0.0,
+          "crypto:BTC/USD": 0.0,
+          "crypto:ETH/USD": 0.0,
+          "us_equity:AAPL": 0.0,
+          "us_equity:SPY": 0.0,
+          "us_equity:QQQ": 0.050772
+        },
+        "previous_hash": "6766d8ca133082d6cbdb817516a0ed5c5504b7dd466c66ad22939a5ca8e5ee16",
+        "hash": "c0feaffee472b38960764e5ad30e3108c597cd79bbe3ea5eed84a2f070219981"
       }
     ],
-    "cash": 51.95780319,
+    "cash": 61.72336191,
     "positions": {
       "crypto:SOL/USD": 0.0,
       "crypto:BTC/USD": 0.0,
       "crypto:ETH/USD": 0.0,
       "us_equity:AAPL": 0.0,
-      "us_equity:SPY": 0.013417,
+      "us_equity:SPY": 0.0,
       "us_equity:QQQ": 0.050772
     },
     "seen": {
-      "SPY": "2026-12-18T17:30:00Z",
-      "QQQ": "2026-12-18T17:30:00Z",
-      "AAPL": "2026-12-18T17:30:00Z",
-      "MSFT": "2026-12-18T17:30:00Z",
-      "BTC-USD": "2026-12-22T05:00:00Z",
-      "ETH-USD": "2026-12-22T05:00:00Z",
-      "SOL-USD": "2026-12-22T05:00:00Z"
+      "SPY": "2026-12-22T14:30:00Z",
+      "QQQ": "2026-12-22T14:30:00Z",
+      "AAPL": "2026-12-22T14:30:00Z",
+      "MSFT": "2026-12-22T14:30:00Z",
+      "BTC-USD": "2026-12-22T14:00:00Z",
+      "ETH-USD": "2026-12-22T14:00:00Z",
+      "SOL-USD": "2026-12-22T14:00:00Z"
     },
     "generation_index": 2
   },
@@ -2568,13 +2733,13 @@
     "cash": 100.0,
     "positions": {},
     "seen": {
-      "BTC-USD": "2026-12-22T05:00:00Z",
-      "ETH-USD": "2026-12-22T05:00:00Z",
-      "SOL-USD": "2026-12-22T05:00:00Z",
-      "SPY": "2026-12-18T17:30:00Z",
-      "QQQ": "2026-12-18T17:30:00Z",
-      "AAPL": "2026-12-18T17:30:00Z",
-      "MSFT": "2026-12-18T17:30:00Z"
+      "BTC-USD": "2026-12-22T14:00:00Z",
+      "ETH-USD": "2026-12-22T14:00:00Z",
+      "SOL-USD": "2026-12-22T14:00:00Z",
+      "SPY": "2026-12-22T14:30:00Z",
+      "QQQ": "2026-12-22T14:30:00Z",
+      "AAPL": "2026-12-22T14:30:00Z",
+      "MSFT": "2026-12-22T14:30:00Z"
     }
   },
   "S09": {
@@ -2701,18 +2866,39 @@
         },
         "previous_hash": "f4b64ed14424746c97af82980c829d40ae8c9870ad02557dd99547103b586692",
         "hash": "3e09b97cc98e5470c5f9139f85af9bd3c23844a1112a8be99a75e876962e8e99"
+      },
+      {
+        "worker": "S09",
+        "seq": 7,
+        "timestamp": "2026-12-22T15:57:26.613708Z",
+        "asset_class": "crypto",
+        "symbol": "BTC/USD",
+        "side": "BUY",
+        "qty": 0.000871,
+        "price": 45438.25,
+        "fee": 0.0791534315,
+        "multiplier": 1,
+        "source_id": "YAHOO:BTC-USD:2026-12-22T14:00:00Z",
+        "balance_after": 61.64213597,
+        "positions_after": {
+          "crypto:BTC/USD": 0.000871,
+          "crypto:ETH/USD": 0.0,
+          "crypto:SOL/USD": 0.0
+        },
+        "previous_hash": "3e09b97cc98e5470c5f9139f85af9bd3c23844a1112a8be99a75e876962e8e99",
+        "hash": "1b8767e6bcb5065c646ce089fdf65eb94666b65cef936be5d079d22fc5b64fbe"
       }
     ],
-    "cash": 101.29800515,
+    "cash": 61.64213597,
     "positions": {
-      "crypto:BTC/USD": 0.0,
+      "crypto:BTC/USD": 0.000871,
       "crypto:ETH/USD": 0.0,
       "crypto:SOL/USD": 0.0
     },
     "seen": {
-      "BTC-USD": "2026-12-22T05:00:00Z",
-      "ETH-USD": "2026-12-22T05:00:00Z",
-      "SOL-USD": "2026-12-22T05:00:00Z"
+      "BTC-USD": "2026-12-22T14:00:00Z",
+      "ETH-USD": "2026-12-22T14:00:00Z",
+      "SOL-USD": "2026-12-22T14:00:00Z"
     },
     "generation_index": 3
   },
@@ -2969,9 +3155,9 @@
       "crypto:SOL/USD": 0.0
     },
     "seen": {
-      "BTC-USD": "2026-12-22T05:00:00Z",
-      "ETH-USD": "2026-12-22T05:00:00Z",
-      "SOL-USD": "2026-12-22T05:00:00Z"
+      "BTC-USD": "2026-12-22T14:00:00Z",
+      "ETH-USD": "2026-12-22T14:00:00Z",
+      "SOL-USD": "2026-12-22T14:00:00Z"
     },
     "generation_index": 2
   }
