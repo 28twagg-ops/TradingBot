@@ -42,26 +42,6 @@
       "entry_order_id": "8ecd5824-2814-4bcc-8437-8d2714053b6e"
     },
     {
-      "lot_id": "9251e9937637",
-      "bucket_id": 12,
-      "profile_name": "lab0012_s350_w2_1005_1045_r1",
-      "strategy_id": "S350",
-      "occ_symbol": "AMD261223C00500000",
-      "underlying": "AMD",
-      "qty": 1,
-      "entry_cost": 38.0,
-      "entry_price": 0.38,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-22T15:08:13.381531+00:00",
-      "entry_order_id": "bcf9c4e1-baf0-43b5-afbc-d9378320485f"
-    },
-    {
       "lot_id": "3f6541da01df",
       "bucket_id": 11,
       "profile_name": "lab0011_s403_w2_1005_1045_r1",
@@ -224,7 +204,6 @@
   "bucket_open_premium": {
     "b13": 37.0,
     "b64": 47.0,
-    "b12": 38.0,
     "b11": 51.0,
     "b66": 49.0,
     "b50": 61.0,
@@ -724,7 +703,8 @@
     "84f8d772-9387-407e-9dcf-6899893f8c7b",
     "635cc437-4845-4e65-bc46-6897e193850f",
     "396830e5-c057-48b2-b67d-f85d060053e7",
-    "71c1fbea-9a38-4ea9-9a0d-ca866c18b844"
+    "71c1fbea-9a38-4ea9-9a0d-ca866c18b844",
+    "ac21b3f1-3794-4a54-9bd7-a6feaa0fb648"
   ],
   "submitted_today": 12,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
