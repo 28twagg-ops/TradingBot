@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-22T08:53Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 589a3c7c2788f0 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-22T08:52Z | S05c | BTC-USD hourly opening range breakout persistenc | 928b3f838cf18a | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-22T08:52Z | S09d |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-22T08:51Z | S01b | BTC-USD hourly trend persistence | 5ee789ce99d2d1 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-22T08:50Z | S07c | Hourly trend persistence in BTC-USD | c932e29aa15c70 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-22T06:52Z | S04a | gap_down_quality | a5630658ad5ae4 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T06:51Z | S08a | Hourly mean‑reversion of BTC‑USD price around it | 58c501e08b509a | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T06:51Z | S07c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-21T15:29Z | S05c | BTC-USD hourly opening range breakout persistenc | 39460d4683cd2a | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-21T15:28Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | d36f4b7ec6492e | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-21T15:28Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | 6cf7fccfe6d9ee | HOLD |
-| 2026-12-21T11:13Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-21T11:12Z | S08a | BTC-USD hourly breakout on recent high | 6496dd9a2b2c6e | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-21T11:11Z | S07c | Hourly trend persistence in BTC-USD | 5d35b59adb7ec3 | HOLD |
-| 2026-12-21T11:11Z | S02c | BTC-USD hourly trend persistence after large pos | 9eef5971eb10c1 | HOLD |
-| 2026-12-21T11:10Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 608954edeafb07 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
