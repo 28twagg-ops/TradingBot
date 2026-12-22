@@ -27,11 +27,8 @@
   "bucket_open_premium": {
     "b48": 31.0
   },
-  "session_date": "2026-12-21",
-  "entries_locked": [
-    "48|S396|2026-12-21",
-    "50|S404|2026-12-21"
-  ],
+  "session_date": "2026-12-22",
+  "entries_locked": [],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
     "88cf1282-3a64-47a6-b8b5-33de66007a4b",
@@ -497,7 +494,7 @@
     "a4cf659c-3154-43b9-b18c-bae67f0b486f",
     "e54c8036-962e-4dd6-aad4-d1aa587ed95a"
   ],
-  "submitted_today": 2,
+  "submitted_today": 0,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
 }
