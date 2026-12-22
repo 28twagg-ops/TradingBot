@@ -17,22 +17,6 @@
       "buy_offset": -0.01,
       "take_profit": 0.5,
       "stop_loss": -0.4
-    },
-    {
-      "order_id": "f6014bc6-e381-4cdb-9983-4b046be50086",
-      "bucket_id": 90,
-      "strategy_id": "S406",
-      "occ_symbol": "CAT261224C00600000",
-      "underlying": "CAT",
-      "qty": 1,
-      "limit": 0.37,
-      "profile_name": "live_1to1",
-      "submitted": "2026-12-22",
-      "detail": "RB gap -2.3% reclaim",
-      "spread_frac": 0.17142857142857143,
-      "buy_offset": -0.01,
-      "take_profit": 0.5,
-      "stop_loss": -0.4
     }
   ],
   "pending_exits": [],
@@ -506,7 +490,9 @@
     "2d669ae7-0738-4044-8f05-1e07acb47592",
     "a4cf659c-3154-43b9-b18c-bae67f0b486f",
     "e54c8036-962e-4dd6-aad4-d1aa587ed95a",
-    "24399b34-a2a8-4849-8257-8077d2dd074b"
+    "24399b34-a2a8-4849-8257-8077d2dd074b",
+    "f6014bc6-e381-4cdb-9983-4b046be50086",
+    "85b44b48-01cc-4edb-9282-a2f92e598466"
   ],
   "submitted_today": 2,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",

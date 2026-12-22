@@ -1,0 +1,59 @@
+14:57:03  INFO      Mode: morning_scan
+14:57:03  INFO      Morning scan already completed today (2026-12-22T14:49:06.471447Z) — exits-only pass
+14:57:04  INFO        Daily log -> logs/daily/2026-12-22.md
+14:57:04  INFO        Daily log reconciled -> logs/daily/2026-12-22.md (3 ledger rows)
+14:57:04  INFO        place_all_stops: checking 3 positions...
+14:57:04  INFO        STOP skipped CL: fractional (0.3450 shares) — software exit will handle it
+14:57:04  INFO        STOP skipped COST: fractional (0.0317 shares) — software exit will handle it
+14:57:04  INFO        STOP skipped EMR: fractional (0.2054 shares) — software exit will handle it
+14:57:04  INFO        [positions] 3/3 (3 valid)
+14:57:04  INFO        Daily log -> logs/daily/2026-12-22.md
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                      MORNING_SCAN|
+|  Time                                                         14:57 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $220.74|
++========================================================================+
+
++========================================================================+
+|                           STOCKS EXIT CHECK                            |
++========================================================================+
+|  Exit logic                   stop-0.5% / 3d max  (midline at EOD only)|
++------------------------------------------------------------------------+
+|  EMR  P&L -0.3%  $-0.10                                            HOLD|
+|  CL  P&L -0.0%  $-0.01                                             HOLD|
+|  COST  P&L +0.0%  $+0.00                                           HOLD|
++========================================================================+
+
++========================================================================+
+|                            EXIT RUN SUMMARY                            |
++========================================================================+
+|  Mode                                                             exits|
+|  Candidates                                                           3|
+|  Deferred/Skipped                                      already logged 0|
+|  Data skips                                             no price data 0|
+|  Se~  0 attempted  |  0 filled  |  0 partial  |  0 pending  |  0 failed|
+|  Holds                                                                3|
+|  Logged exits                                                         0|
++========================================================================+
+
++========================================================================+
+|            OPTIONS SLEEVE  (managed by options_live_micro)             |
++========================================================================+
+|                                                                        |
+|  No open option positions.                                             |
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                      STOP-LOSS BREACHES THIS RUN                       |
++========================================================================+
+|  None                                                                  |
++========================================================================+
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
