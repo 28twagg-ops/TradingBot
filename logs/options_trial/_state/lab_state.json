@@ -198,6 +198,22 @@
       "buy_offset": -0.01,
       "take_profit": 0.5,
       "stop_loss": -0.4
+    },
+    {
+      "order_id": "379ff7c3-41a1-4186-8770-00bceee9edb4",
+      "bucket_id": 14,
+      "strategy_id": "S356",
+      "occ_symbol": "SMCI270108C00028000",
+      "underlying": "SMCI",
+      "qty": 1,
+      "limit": 0.55,
+      "profile_name": "lab0014_s356_w2_1005_1045_r1",
+      "submitted": "2026-12-22",
+      "detail": "gap -3.6%",
+      "spread_frac": 0.11320754716981142,
+      "buy_offset": -0.01,
+      "take_profit": 0.75,
+      "stop_loss": -0.75
     }
   ],
   "pending_exits": [],
@@ -225,7 +241,8 @@
     "12|S350|2026-12-22",
     "50|S404|2026-12-22",
     "64|S166|2026-12-22",
-    "13|S352|2026-12-22"
+    "13|S352|2026-12-22",
+    "14|S356|2026-12-22"
   ],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
@@ -706,7 +723,7 @@
     "71c1fbea-9a38-4ea9-9a0d-ca866c18b844",
     "ac21b3f1-3794-4a54-9bd7-a6feaa0fb648"
   ],
-  "submitted_today": 12,
+  "submitted_today": 13,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-22"
 }
