@@ -62,46 +62,6 @@
       "entry_order_id": "635cc437-4845-4e65-bc46-6897e193850f"
     },
     {
-      "lot_id": "54a500822129",
-      "bucket_id": 62,
-      "profile_name": "lab0062_s165_w2_1005_1045_r1",
-      "strategy_id": "S165",
-      "occ_symbol": "NVDA261224C00142000",
-      "underlying": "NVDA",
-      "qty": 1,
-      "entry_cost": 42.0,
-      "entry_price": 0.42,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-22T15:12:44.809166+00:00",
-      "entry_order_id": "396830e5-c057-48b2-b67d-f85d060053e7"
-    },
-    {
-      "lot_id": "cb09e789f913",
-      "bucket_id": 63,
-      "profile_name": "lab0063_s167_w2_1005_1045_r1",
-      "strategy_id": "S167",
-      "occ_symbol": "AMD261224C00510000",
-      "underlying": "AMD",
-      "qty": 1,
-      "entry_cost": 40.0,
-      "entry_price": 0.4,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-22T15:13:29.955751+00:00",
-      "entry_order_id": "71c1fbea-9a38-4ea9-9a0d-ca866c18b844"
-    },
-    {
       "lot_id": "84bb90ef47a8",
       "bucket_id": 90,
       "profile_name": "live_1to1",
@@ -123,24 +83,11 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "45ca5b76-3adf-4fb1-bf30-34add3dbb5f8",
-      "lot_id": "cb09e789f913",
-      "bucket_id": 63,
-      "strategy_id": "S167",
-      "occ_symbol": "AMD261224C00510000",
-      "qty": 1,
-      "reason": "take_profit (+50.0%)",
-      "submitted": "2026-12-22T14:02:34"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
     "b64": 47.0,
     "b11": 51.0,
     "b65": 43.0,
-    "b62": 42.0,
-    "b63": 40.0,
     "b90": 62.0
   },
   "session_date": "2026-12-22",
@@ -644,7 +591,9 @@
     "47923c68-1ad4-406d-9991-dec0e5b6846c",
     "285340e1-ba24-4d64-b8c9-d113c5e0b209",
     "35562304-6046-4b38-8875-3c7e8deb53e3",
-    "a7db9418-8fd2-40cf-b586-30fe49ac84bf"
+    "a7db9418-8fd2-40cf-b586-30fe49ac84bf",
+    "a0add5a0-3244-4701-ad0b-b81b1ca55036",
+    "45ca5b76-3adf-4fb1-bf30-34add3dbb5f8"
   ],
   "submitted_today": 14,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",

@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-22
 
-_Generated 2026-12-22T15:52:46.558178_
+_Generated 2026-12-22T15:57:20.580139_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-22T15:52:46.558178_
 
 ## Attribution health
 
-- Total exits: **4313**
+- Total exits: **4315**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **9.8%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -99,7 +99,7 @@ _Generated 2026-12-22T15:52:46.558178_
 | S411 (RubberBand_OTM2) | 3d | drop | 67 | 47.8 | -28.57 | -58.93 | -52.24 | +61.29 | 141 | 1 | 1 | $-242.00 | 14.9% | non-positive median return |
 | S361 (RubberBand_2DTE) | 2d | drop | 90 | 41.1 | -30.43 | -68.77 | -53.47 | +187.33 | 144 | 0 | 0 | $-76.00 | 16.7% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 169 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
-| S165 (GapDown long call 3 DTE) | 3d ATM | drop | 260 | 32.3 | -35.29 | -63.27 | -53.38 | +94.32 | 169 | 2 | 1 | $-1,245.78 | 25.4% | non-positive median return |
+| S165 (GapDown long call 3 DTE) | 3d ATM | drop | 261 | 32.2 | -35.29 | -63.24 | -53.33 | +94.12 | 169 | 2 | 2 | $-1,266.78 | 25.3% | non-positive median return |
 | S406 (RubberBand_ITM3) | 3d | drop | 235 | 45.5 | -36.67 | -59.73 | -47.71 | +142.15 | 144 | 5 | 5 | $+2,815.00 | 11.5% | non-positive median return |
 | S355 (GapDown_7DTE) | 7d | drop | 71 | 45.1 | -37.50 | -77.08 | -63.70 | +138.64 | 144 | 0 | 0 | $+367.00 | 38.0% | manually paused — excluded from new entries & reflected P&L |
 | S404 (GapDown_OTM2) | 3d | drop | 147 | 42.9 | -39.39 | -59.32 | -50.00 | +88.75 | 144 | 3 | 2 | $+448.00 | 10.2% | non-positive median return |
@@ -117,9 +117,9 @@ _Generated 2026-12-22T15:52:46.558178_
 | S163 (A1 GapDown ATM call EOD) | 7d ATM | drop | 60 | 40.0 | -49.02 | -74.86 | -60.00 | +83.08 | 154 | 0 | 0 | $+664.00 | 30.0% | non-positive median return |
 | S366 (RubberBand_21DTE) | 21d | drop | 21 | 42.9 | -49.12 | -56.92 | -53.45 | +94.34 | 140 | 0 | 0 | $-63.00 | 42.9% | manually paused — excluded from new entries & reflected P&L |
 | S217 (RSI_25_Bounce) | 3d ATM RSI<25 bounce | drop | 75 | 33.3 | -49.18 | -79.00 | -60.00 | +99.05 | 148 | 0 | 0 | $+158.00 | 40.0% | manually paused — excluded from new entries & reflected P&L |
+| S167 (GapDown long call 3 DTE 1-OTM — P2C) | 3d 1-OTM | drop | 50 | 36.0 | -49.53 | -72.40 | -57.23 | +145.27 | 154 | 1 | 1 | $+61.00 | 16.0% | non-positive median return |
 | S351 (GapDown_1DTE) | 1d | drop | 75 | 37.3 | -50.00 | -75.68 | -62.03 | +264.88 | 144 | 0 | 0 | $+414.00 | 17.3% | manually paused — excluded from new entries & reflected P&L |
 | S168 (GapDown ATM 5-DTE — P2B arm) | 5d ATM | drop | 57 | 35.1 | -50.00 | -75.00 | -54.84 | +169.84 | 154 | 1 | 0 | $-56.00 | 28.1% | non-positive median return |
-| S167 (GapDown long call 3 DTE 1-OTM — P2C) | 3d 1-OTM | drop | 49 | 34.7 | -50.00 | -72.59 | -57.78 | +148.42 | 154 | 1 | 0 | $+37.00 | 16.3% | non-positive median return |
 | S399 (GapDown_OTM1) | 3d | drop | 80 | 38.8 | -50.72 | -83.55 | -66.67 | +141.00 | 144 | 0 | 0 | $-170.00 | 20.0% | non-positive median return |
 | S354 (GapDown_5DTE) | 5d | drop | 66 | 36.4 | -51.96 | -84.87 | -75.26 | +135.12 | 144 | 0 | 0 | $+23.00 | 30.3% | manually paused — excluded from new entries & reflected P&L |
 | S216 (RSI_Oversold_Cross) | 3d ATM RSI x30 | drop | 70 | 20.0 | -51.97 | -82.35 | -70.00 | +66.98 | 148 | 0 | 0 | $-1,020.00 | 22.9% | manually paused — excluded from new entries & reflected P&L |
@@ -135,23 +135,23 @@ Experiment arms grouped for side-by-side decisions. INSUFFICIENT if any arm has 
 
 ### GapDown DTE comparison
 
-- Status: **OK** | Best median: **S165** (-35.29%) | Best p10: **S165** (-63.27%)
+- Status: **OK** | Best median: **S165** (-35.29%) | Best p10: **S165** (-63.24%)
 
 | strategy | DTE profile | exits | med% | p10% | p25% | entries 5d | exits 5d |
 |---|---|---:|---:|---:|---:|---:|---:|
 | S163 | 7d ATM | 60 | -49.02 | -74.86 | -60.00 | 0 | 0 |
 | S164 | 1d ATM | 69 | -48.08 | -80.00 | -51.16 | 2 | 2 |
-| S165 | 3d ATM | 260 | -35.29 | -63.27 | -53.38 | 2 | 1 |
+| S165 | 3d ATM | 261 | -35.29 | -63.24 | -53.33 | 2 | 2 |
 | S168 | 5d ATM | 57 | -50.00 | -75.00 | -54.84 | 1 | 0 |
 
 ### GapDown Strike comparison
 
-- Status: **OK** | Best median: **S165** (-35.29%) | Best p10: **S165** (-63.27%)
+- Status: **OK** | Best median: **S165** (-35.29%) | Best p10: **S165** (-63.24%)
 
 | strategy | DTE profile | exits | med% | p10% | p25% | entries 5d | exits 5d |
 |---|---|---:|---:|---:|---:|---:|---:|
-| S165 | 3d ATM | 260 | -35.29 | -63.27 | -53.38 | 2 | 1 |
-| S167 | 3d 1-OTM | 49 | -50.00 | -72.59 | -57.78 | 1 | 0 |
+| S165 | 3d ATM | 261 | -35.29 | -63.24 | -53.33 | 2 | 2 |
+| S167 | 3d 1-OTM | 50 | -49.53 | -72.40 | -57.23 | 1 | 1 |
 
 ### New Pattern Strategies — GapDown signal independent
 
@@ -229,9 +229,9 @@ _Pipeline evaluation as of 2026-12-22. Auto-kill thresholds: median<-25% at n>=1
 |----------|--------|---|---------|-----|--------|------|
 | S163 | A1 GapDown ATM call EO | 60 | -49.02% | 40% | INSUFFICIENT | 154 |
 | S164 | GapDown ATM 1-DTE — P2 | 69 | -48.08% | 41% | INSUFFICIENT | 154 |
-| S165 | GapDown long call 3 DT | 260 | -35.29% | 32% | INSUFFICIENT | 169 |
+| S165 | GapDown long call 3 DT | 261 | -35.29% | 32% | INSUFFICIENT | 169 |
 | S166 | GapDown strong call | 30 | +52.19% | 53% | INSUFFICIENT | 154 |
-| S167 | GapDown long call 3 DT | 49 | -50.00% | 35% | INSUFFICIENT | 154 |
+| S167 | GapDown long call 3 DT | 50 | -49.53% | 36% | INSUFFICIENT | 154 |
 | S168 | GapDown ATM 5-DTE — P2 | 57 | -50.00% | 35% | INSUFFICIENT | 154 |
 | S169 | BB Squeeze Breakout ca | 0 | — | — | NEW | 0 |
 | S170 | Golden Pocket call 3 D | 0 | — | — | NEW | 0 |
