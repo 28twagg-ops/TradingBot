@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "89f878ff2e294fe59ffb7938a7da955b",
+  "worker": "S07",
+  "cycle": "2026-12-22T10:58Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S07",
+    "cycle": "2026-12-22T10:58Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "Hourly trend persistence in BTC-USD",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "6f4ddd41aab062",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "NBA Scores, 2026-27 Season - ESPN",
+        "url": "https://www.espn.com/nba/scoreboard/_/name/gs/golden-state-warriors",
+        "snippet": "Live scores for every 2026-27 NBA season game on ESPN. Includes box scores, video highlights, play breakdowns and updated odds.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Golden State Warriors News, Scores and Stats 2026-27",
+        "url": "https://www.cbssports.com/nba/teams/GS/golden-state-warriors/",
+        "snippet": "CBS Sports has the latest Golden State Warriors news and information, including team scores, stats, highlights and more for the 2026 NBA season.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Golden State Warriors: Livescore, Games and Schedule - 365Scores",
+        "url": "https://www.365scores.com/en-us/basketball/team/golden-state-warriors-1322",
+        "snippet": "On 365Scores' Golden State Warriors page you can find more squad details, as well as the most updated information including live scores, results, fixtures, stats, and trends.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Publicly available regime shift labels for BTC-USD from 2020-01-01 to 2026-12-03, derived from volatility breakpoints or price str",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 125.233,
+      "load_seconds": 0.027,
+      "eval_count": 368,
+      "prompt_eval_count": 1772,
+      "tokens_per_second": 5.561,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 14.3,
+        "free_ram_gb": 11.38,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-22T10:58Z",
+    "id": "6f4ddd41aab062",
+    "topic": "Hourly trend persistence in BTC-USD",
+    "hypothesis": "A 20-hour trend in BTC-USD hourly closes persists across genuinely later regimes (as defined by volatility or price breakpoints) for at least 60% of the time, even when accounting for realistic slippage, fees, and latency.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each 20-hour trend segment in BTC-USD hourly closes from 2020-01-01 to 2026-12-03, evaluate whether the trend persists in the next 20-hour period, defined by a volatility breakpoint (e.g., 20% standard deviation shift) or price regime shift (e.g., crossing $40k or $60k), and whether the persiste",
+    "source_search": {
+      "query": "Publicly available regime shift labels for BTC-USD from 2020-01-01 to 2026-12-03, derived from volatility breakpoints or price str",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "NBA Scores, 2026-27 Season - ESPN",
+        "url": "https://www.espn.com/nba/scoreboard/_/name/gs/golden-state-warriors",
+        "snippet": "Live scores for every 2026-27 NBA season game on ESPN. Includes box scores, video highlights, play breakdowns and updated odds.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Golden State Warriors News, Scores and Stats 2026-27",
+        "url": "https://www.cbssports.com/nba/teams/GS/golden-state-warriors/",
+        "snippet": "CBS Sports has the latest Golden State Warriors news and information, including team scores, stats, highlights and more for the 2026 NBA season.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Golden State Warriors: Livescore, Games and Schedule - 365Scores",
+        "url": "https://www.365scores.com/en-us/basketball/team/golden-state-warriors-1322",
+        "snippet": "On 365Scores' Golden State Warriors page you can find more squad details, as well as the most updated information including live scores, results, fixtures, stats, and trends.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Publicly available regime shift labels for BTC-USD from 2020-01-01 to 2026-12-03, derived from volatility breakpoints or price str",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "volume"
+    ],
+    "hypothesis_timeframe": "2020-01-01 to 2026-12-03",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
