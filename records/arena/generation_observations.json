@@ -12898,5 +12898,91 @@
       }
     },
     "basis": "INDICATIVE_YAHOO_HOURLY_NOT_EXECUTABLE"
+  },
+  {
+    "timestamp": "2026-12-22T21:32:42.267766+00:00",
+    "workers": {
+      "S01": {
+        "generation": "S01b",
+        "equity": 99.6124,
+        "ledger_events": 2,
+        "action": "BUY BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S02": {
+        "generation": "S02c",
+        "equity": 100.3904,
+        "ledger_events": 14,
+        "action": "BUY BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S03": {
+        "generation": "S03c",
+        "equity": 102.9844,
+        "ledger_events": 9,
+        "action": "SELL ETH-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S04": {
+        "generation": "S04a",
+        "equity": 104.5882,
+        "ledger_events": 40,
+        "action": "SELL ETH-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S05": {
+        "generation": "S05c",
+        "equity": 99.4868,
+        "ledger_events": 16,
+        "action": "BUY BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S06": {
+        "generation": "S06c",
+        "equity": 100.3904,
+        "ledger_events": 14,
+        "action": "BUY BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S07": {
+        "generation": "S07c",
+        "equity": 95.5659,
+        "ledger_events": 30,
+        "action": "BUY BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S08": {
+        "generation": "S08a",
+        "equity": 100.0,
+        "ledger_events": 0,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S09": {
+        "generation": "S09d",
+        "equity": 102.539,
+        "ledger_events": 8,
+        "action": "BUY SOL-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S10": {
+        "generation": "S10c",
+        "equity": 100.6995,
+        "ledger_events": 13,
+        "action": "BUY BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      }
+    },
+    "basis": "INDICATIVE_YAHOO_HOURLY_NOT_EXECUTABLE"
   }
 ]

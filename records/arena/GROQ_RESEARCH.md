@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-22T21:35Z | S04a | gap_down_quality | 1f4d49f374d9c9 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-22T21:34Z | S08a | Hourly price mean‑reversion of BTC‑USD to 20‑hou | 1fb7ee0728d22e | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-22T21:34Z | S02c | BTC-USD hourly trend persistence after large pos | 6bbf43213b8705 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-22T21:33Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | fb31f9aa29f75a | HOLD |
+| 2026-12-22T21:32Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 4ca0376e5f8ed0 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-22T18:17Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | a385482f6d2a56 | HOLD |
 | 2026-12-22T18:16Z | S05c | BTC-USD hourly opening range breakout persistenc | 9c7e4d5c5307a2 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-22T18:16Z | S01b | BTC-USD hourly trend persistence under transacti | 02359a041a1c71 | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-22T06:51Z | S07c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-22T06:50Z | S02c | BTC-USD hourly mean reversion after extreme nega | b42ca593644969 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T06:49Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 4a2a4cca728158 | HOLD |
-| 2026-12-22T01:25Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 4ca0376e5f8ed0 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-22T01:24Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 2fd0bdd4027d3c | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-22T01:24Z | S05c | BTC-USD hourly opening range breakout persistenc | 7562bcd7a4be9d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-22T01:23Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | b4bc2c46d9047c | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-22T01:22Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | bf534b451145b0 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
