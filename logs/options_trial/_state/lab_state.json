@@ -200,6 +200,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-22T16:12:15.629104+00:00",
       "entry_order_id": "233790a8-3014-41d7-8c2c-5e3ec1553aea"
+    },
+    {
+      "lot_id": "ab8db3ec96aa",
+      "bucket_id": 91,
+      "profile_name": "s406_only",
+      "strategy_id": "S406",
+      "occ_symbol": "CAT261224C00600000",
+      "underlying": "CAT",
+      "qty": 1,
+      "entry_cost": 37.0,
+      "entry_price": 0.37,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.4,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-22T16:32:52.149532+00:00",
+      "entry_order_id": "38760186-1725-4fea-b3e9-21d6659f3411"
     }
   ],
   "pending_orders": [
@@ -231,7 +251,8 @@
     "b65": 43.0,
     "b62": 42.0,
     "b63": 40.0,
-    "b90": 62.0
+    "b90": 62.0,
+    "b91": 37.0
   },
   "session_date": "2026-12-22",
   "entries_locked": [
@@ -247,7 +268,8 @@
     "50|S404|2026-12-22",
     "64|S166|2026-12-22",
     "13|S352|2026-12-22",
-    "14|S356|2026-12-22"
+    "14|S356|2026-12-22",
+    "91|S406|2026-12-22"
   ],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
@@ -727,9 +749,10 @@
     "396830e5-c057-48b2-b67d-f85d060053e7",
     "71c1fbea-9a38-4ea9-9a0d-ca866c18b844",
     "ac21b3f1-3794-4a54-9bd7-a6feaa0fb648",
-    "233790a8-3014-41d7-8c2c-5e3ec1553aea"
+    "233790a8-3014-41d7-8c2c-5e3ec1553aea",
+    "38760186-1725-4fea-b3e9-21d6659f3411"
   ],
-  "submitted_today": 13,
+  "submitted_today": 14,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-22"
 }
