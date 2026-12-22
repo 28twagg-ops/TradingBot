@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-22T21:58Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 2050eae0b983f8 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-22T21:58Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-22T21:57Z | S01b | BTC-USD hourly trend persistence under transacti | e5b6eb53312fcc | HOLD |
+| 2026-12-22T21:56Z | S07c | Hourly trend persistence in BTC-USD | 9e3365db8e7f44 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-22T21:56Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | d2bb36b9d2fb43 | HOLD |
 | 2026-12-22T21:35Z | S04a | gap_down_quality | 1f4d49f374d9c9 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T21:34Z | S08a | Hourly price mean‑reversion of BTC‑USD to 20‑hou | 1fb7ee0728d22e | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T21:34Z | S02c | BTC-USD hourly trend persistence after large pos | 6bbf43213b8705 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-22T08:52Z | S09d |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-22T08:51Z | S01b | BTC-USD hourly trend persistence | 5ee789ce99d2d1 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-22T08:50Z | S07c | Hourly trend persistence in BTC-USD | c932e29aa15c70 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-22T06:52Z | S04a | gap_down_quality | a5630658ad5ae4 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-22T06:51Z | S08a | Hourly mean‑reversion of BTC‑USD price around it | 58c501e08b509a | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-22T06:51Z | S07c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-22T06:50Z | S02c | BTC-USD hourly mean reversion after extreme nega | b42ca593644969 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-22T06:49Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 4a2a4cca728158 | HOLD |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
