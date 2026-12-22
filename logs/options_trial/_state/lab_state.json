@@ -143,7 +143,18 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "order_id": "45ca5b76-3adf-4fb1-bf30-34add3dbb5f8",
+      "lot_id": "cb09e789f913",
+      "bucket_id": 63,
+      "strategy_id": "S167",
+      "occ_symbol": "AMD261224C00510000",
+      "qty": 1,
+      "reason": "take_profit (+50.0%)",
+      "submitted": "2026-12-22T14:02:34"
+    }
+  ],
   "bucket_open_premium": {
     "b64": 47.0,
     "b11": 51.0,
