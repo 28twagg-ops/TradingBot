@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-22T06:52Z | S04a | gap_down_quality | a5630658ad5ae4 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-22T06:51Z | S08a | Hourly mean‑reversion of BTC‑USD price around it | 58c501e08b509a | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-22T06:51Z | S07c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-22T06:50Z | S02c | BTC-USD hourly mean reversion after extreme nega | b42ca593644969 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-22T06:49Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 4a2a4cca728158 | HOLD |
 | 2026-12-22T01:25Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 4ca0376e5f8ed0 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-22T01:24Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 2fd0bdd4027d3c | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T01:24Z | S05c | BTC-USD hourly opening range breakout persistenc | 7562bcd7a4be9d | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-21T11:11Z | S07c | Hourly trend persistence in BTC-USD | 5d35b59adb7ec3 | HOLD |
 | 2026-12-21T11:11Z | S02c | BTC-USD hourly trend persistence after large pos | 9eef5971eb10c1 | HOLD |
 | 2026-12-21T11:10Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 608954edeafb07 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-21T08:53Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-21T08:53Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | b68db66e5b4b64 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-21T08:52Z | S05c | BTC-USD hourly opening range breakout persistenc | b1a93500433d98 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-21T08:51Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | fc85fad8c92df3 | HOLD |
-| 2026-12-21T08:51Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | f4ce9c5ec26d70 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
