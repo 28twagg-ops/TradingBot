@@ -1,0 +1,164 @@
+14:47:32  INFO      Mode: morning_scan
+14:47:33  INFO        SELL LIMIT ALL  qty=0.127370791  limit=$260.58  id=af891954-2fe3-4909-a06a-1cc9dde129e3
+14:48:04  INFO        SELL LIMIT filled ALL (confirmed by position check)
+14:48:04  INFO        TX logged: SELL ALL  P&L 0.97%
+14:48:04  INFO        SELL LIMIT ABBV  qty=0.11444225  limit=$291.20  id=13da264f-3f2a-4a2c-8823-6486b633eaf3
+14:48:34  INFO        SELL LIMIT filled ABBV (confirmed by position check)
+14:48:35  INFO        TX logged: SELL ABBV  P&L 1.27%
+14:48:35  INFO        SELL LIMIT ABT  qty=0.311518522  limit=$107.30  id=43a3fdb6-8d30-44c0-82a8-748d9c40e9a6
+14:49:05  INFO        SELL LIMIT filled ABT (confirmed by position check)
+14:49:05  INFO        TX logged: SELL ABT  P&L 1.54%
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                      MORNING_SCAN|
+|  Time                                                         14:47 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $220.88|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-22|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $220.88|
+|  Cash                                                           $120.87|
+|  Reserve                                          $11.04  (always kept)|
+|  Stock~  $100.01 / $165.66  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $65.65  (new stock buys)|
+|  Trade size             $33.13  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (3 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  ABBV     Pullback50      $33.34     $287.66  $291.30  +1.3%   $+0.42  |
+|  ABT      Pullback50      $33.44     $105.70  $107.33  +1.5%   $+0.51  |
+|  ALL      Pullback50      $33.24     $258.46  $260.95  +1.0%   $+0.32  |
+|                                                                        |
+|  Total invested                                                 $100.01|
+|  Total open P&L                                                  $+1.24|
+|  Buys today: 0  |  entry cap: 0  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           morning|
+|  File                                      logs/plans/morning_plan.json|
+|  Use cached plan                                    yes (fresh (11.9m))|
+|  Cached exits                                                         3|
+|  Cached signals                                                      31|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  ALL  P&L +1.0%  $+0.32                           EXIT: midline (+1.4%)|
+|  ABBV  P&L +1.3%  $+0.42                          EXIT: midline (+2.1%)|
+|  ABT  P&L +1.5%  $+0.51                           EXIT: midline (+1.6%)|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 3 | filled 3 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 0|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                                                cached prep plan|
+|  Universe scanned in prep                                           900|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  31                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  CL       Pullback50      eq     $95.64   35.1   -2.11   50MA bounce (-|
+|  COST     Pullback50      eq     $1048.~  37.2   -2.14   50MA bounce (-|
+|  EMR      Pullback50      eq     $161.90  42.0   -2.30   50MA bounce (-|
+|  ESS      Pullback50      eq     $273.99  52.6   -1.73   50MA bounce (+|
+|  FTV      Pullback50      eq     $64.64   35.6   -1.73   50MA bounce (+|
+|  GEHC     Pullback50      eq     $78.75   35.3   -1.87   50MA bounce (+|
+|  GPN      Pullback50      eq     $89.04   29.5   -2.16   50MA bounce (-|
+|  INCY     Pullback50      eq     $117.45  51.7   -1.81   50MA bounce (-|
+|  LLY      Pullback50      eq     $1344.~  34.2   -2.59   50MA bounce (-|
+|  MTD      Pullback50      eq     $1679.~  47.3   -1.71   50MA bounce (-|
+|  MCO      Pullback50      eq     $483.58  47.8   -2.33   50MA bounce (-|
+|  PAYX     Pullback50      eq     $113.57  44.8   -1.43   50MA bounce (+|
+|  PGR      Pullback50      eq     $228.09  47.6   -2.02   50MA bounce (-|
+|  PTC      Pullback50      eq     $196.78  48.9   -1.36   50MA bounce (+|
+|  PSA      Pullback50      eq     $323.36  35.7   -2.18   50MA bounce (-|
+|  RSG      Pullback50      eq     $245.05  41.6   -2.17   50MA bounce (+|
+|  ROP      Pullback50      eq     $457.00  29.9   -1.34   50MA bounce (+|
+|  SPG      Pullback50      eq     $221.08  33.2   -1.99   50MA bounce (-|
+|  SO       Pullback50      eq     $92.79   29.9   -2.39   50MA bounce (-|
+|  VRTX     Pullback50      eq     $529.96  44.6   -1.87   50MA bounce (-|
+|  XEL      Pullback50      eq     $78.67   35.2   -2.69   50MA bounce (-|
+|  CUZ      Pullback50      eq     $29.38   46.5   -2.58   50MA bounce (+|
+|  DBX      Pullback50      eq     $35.85   42.4   -2.23   50MA bounce (-|14:49:06  INFO        Daily log -> logs/daily/2026-12-22.md
+14:49:06  INFO        Dashboard written → logs/dashboard.md
+
+|  DOCU     Pullback50      eq     $80.18   48.7   -1.47   50MA bounce (+|
+|  DT       Pullback50      eq     $51.47   57.1   -2.32   50MA bounce (-|
+|  JLL      Pullback50      eq     $348.52  41.7   -2.52   50MA bounce (-|
+|  KBR      Pullback50      eq     $36.64   54.6   -0.61   50MA bounce (+|
+|  MSM      Pullback50      eq     $118.42  50.5   -2.62   50MA bounce (+|
+|  OGE      Pullback50      eq     $50.03   30.6   -2.40   50MA bounce (-|
+|  SYNA     Pullback50      eq     $117.39  57.4   -2.17   50MA bounce (+|
+|  TOST     Pullback50      eq     $33.48   41.8   -2.37   50MA bounce (+|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|  Skipped                                  no entry slots (max_trades=0)|
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             31|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  0 unconfirmed|
+|  Exits                                                                3|
+|  Open pos                                                             0|
+|  Equity                                                         $220.84|
+|  Cash                                                           $220.84|
++========================================================================+
