@@ -1,34 +1,30 @@
 {
   "version": 5,
-  "lots": [
+  "lots": [],
+  "pending_orders": [
     {
-      "lot_id": "da4f542ad2e1",
-      "bucket_id": 48,
-      "profile_name": "lab0048_s396_w2_1005_1045_r1",
-      "strategy_id": "S396",
-      "occ_symbol": "MARA261224C00004500",
-      "underlying": "MARA",
+      "order_id": "233790a8-3014-41d7-8c2c-5e3ec1553aea",
+      "bucket_id": 90,
+      "strategy_id": "S404",
+      "occ_symbol": "NVDA261224C00140000",
+      "underlying": "NVDA",
       "qty": 1,
-      "entry_cost": 31.0,
-      "entry_price": 0.31,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
+      "limit": 0.62,
+      "profile_name": "live_1to1",
+      "submitted": "2026-12-22",
+      "detail": "gap -4.6%",
+      "spread_frac": 0.03225806451612906,
+      "buy_offset": -0.01,
       "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-21T15:32:37.224869+00:00",
-      "entry_order_id": "eeff9eed-e18c-4556-9174-e13c7ed2295d"
+      "stop_loss": -0.4
     }
   ],
-  "pending_orders": [],
   "pending_exits": [],
-  "bucket_open_premium": {
-    "b48": 31.0
-  },
+  "bucket_open_premium": {},
   "session_date": "2026-12-22",
-  "entries_locked": [],
+  "entries_locked": [
+    "90|S404|2026-12-22"
+  ],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
     "88cf1282-3a64-47a6-b8b5-33de66007a4b",
@@ -492,9 +488,10 @@
     "3ff38b3e-a2db-4878-b846-3c206d62c185",
     "2d669ae7-0738-4044-8f05-1e07acb47592",
     "a4cf659c-3154-43b9-b18c-bae67f0b486f",
-    "e54c8036-962e-4dd6-aad4-d1aa587ed95a"
+    "e54c8036-962e-4dd6-aad4-d1aa587ed95a",
+    "24399b34-a2a8-4849-8257-8077d2dd074b"
   ],
-  "submitted_today": 0,
+  "submitted_today": 1,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-22"
 }
