@@ -222,24 +222,7 @@
       "entry_order_id": "38760186-1725-4fea-b3e9-21d6659f3411"
     }
   ],
-  "pending_orders": [
-    {
-      "order_id": "379ff7c3-41a1-4186-8770-00bceee9edb4",
-      "bucket_id": 14,
-      "strategy_id": "S356",
-      "occ_symbol": "SMCI270108C00028000",
-      "underlying": "SMCI",
-      "qty": 1,
-      "limit": 0.55,
-      "profile_name": "lab0014_s356_w2_1005_1045_r1",
-      "submitted": "2026-12-22",
-      "detail": "gap -3.6%",
-      "spread_frac": 0.11320754716981142,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
-    }
-  ],
+  "pending_orders": [],
   "pending_exits": [],
   "bucket_open_premium": {
     "b13": 37.0,
