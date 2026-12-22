@@ -1,3 +1,4 @@
 ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,cost,return_pct,pnl_usd,reason,buy_offset,sell_offset,take_profit,stop_loss,spread_frac,detail,order_id
 2026-12-16 15:12:56.433239+00:00,entry,13,lab0013_s352_w2_1005_1045_r1,S352,c6ae3c3d0356,PFE,PFE261218C00026000,1,0.2,0.19,19.0,,,,-0.01,,0.5,-0.5,0.15384615384615383,gap -2.1%,7eb46e52-379f-452c-bbe1-80d94672f62b
 2026-12-16 20:16:02.168749+00:00,exit,13,lab0013_s352_w2_1005_1045_r1,S352,c6ae3c3d0356,PFE,PFE261218C00026000,1,,0.1,19.0,-47.37,-9.0,broker_fill_backfill,,-0.01,0.5,-0.5,,,3e865931-0103-4231-95f6-8e94ea61f4c0
+2026-12-22 15:07:59.325528+00:00,entry,13,lab0013_s352_w2_1005_1045_r1,S352,e636dbea10bd,SMCI,SMCI261224C00026000,1,0.42,0.37,37.0,,,,-0.01,,0.75,-0.75,0.09756097560975605,gap -3.6%,7531e2f1-8462-4cc6-baba-e9b207986772
