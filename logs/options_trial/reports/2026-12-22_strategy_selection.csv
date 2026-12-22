@@ -6,7 +6,6 @@ S357,GapDown_21DTE,21d,watch,fat left tail (p10 < -45%),70,42,25,17,13.54,49.57,
 S403,Any_MA50_Touch,3d,watch,fat left tail (p10 < -45%),177,91,52,39,34.26,49.12,-66.1,-51.22,142.59,1237.0,39,144,1,0,30,13.2
 S362,RubberBand_3DTE,3d,watch,fat left tail (p10 < -45%),162,82,47,35,88.27,24.56,-67.64,-51.42,298.33,1267.0,36,144,1,1,28,15.9
 S218,BB_Lower_Touch,3d ATM BB lower touch,watch,fat left tail (p10 < -45%),225,109,55,54,36.11,22.22,-71.43,-50.0,146.0,1086.0,25,148,0,0,19,27.5
-S397,GapDown_ITM1,3d,watch,fat left tail (p10 < -45%),197,75,38,37,13.13,19.15,-65.28,-53.3,112.3,772.0,41,144,2,1,23,13.3
 S396,GapDown_ITM2,3d,watch,fat left tail (p10 < -45%),45,22,11,11,9.01,1.19,-56.69,-51.55,92.5,121.0,17,138,1,1,2,77.3
 S169,BB Squeeze Breakout call 3 DTE,3d ATM BB squeeze,watch,insufficient sample (<8 exits),0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0,,0,0,0,0.0
 S170,Golden Pocket call 3 DTE,3d ATM golden pocket,watch,insufficient sample (<8 exits),0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0,,0,0,0,0.0
@@ -69,6 +68,7 @@ S209,GapDown_Recovery,3d ATM gap-recovery,watch,insufficient sample (<8 exits),3
 S395,GapDown_ITM3,3d,watch,insufficient sample (<8 exits),1,1,0,1,-68.75,-68.75,-68.75,-68.75,-68.75,-44.0,1,69,0,0,1,100.0
 S401,Any_Gap_Down_Small,3d,drop,non-positive median return,284,135,67,68,57.31,0.0,-84.1,-51.33,230.91,928.0,22,144,0,0,25,23.7
 S412,RubberBand_OTM3,3d,drop,non-positive median return,168,69,30,39,38.22,-3.57,-57.79,-50.0,125.26,156.0,22,144,0,0,21,17.4
+S397,GapDown_ITM1,3d,drop,non-positive median return,197,76,38,38,12.28,-4.61,-65.22,-52.97,111.69,742.0,42,144,2,2,23,13.2
 S408,RubberBand_ITM1,3d,drop,manually paused — excluded from new entries & reflected P&L,167,67,29,38,112.6,-6.25,-81.48,-59.63,573.13,1137.0,18,141,0,0,16,17.9
 S210,MA_Cross_8_21,3d ATM MA cross 8/21,drop,non-positive median return,247,124,55,69,4.44,-8.51,-70.5,-52.33,82.78,-13.0,37,148,0,0,30,15.3
 S398,GapDown_ATM,3d,drop,non-positive median return,158,65,31,34,31.49,-18.42,-68.25,-55.56,168.45,765.0,17,144,0,0,16,24.6
