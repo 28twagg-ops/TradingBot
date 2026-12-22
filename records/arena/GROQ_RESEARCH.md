@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-22T18:17Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | a385482f6d2a56 | HOLD |
+| 2026-12-22T18:16Z | S05c | BTC-USD hourly opening range breakout persistenc | 9c7e4d5c5307a2 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-22T18:16Z | S01b | BTC-USD hourly trend persistence under transacti | 02359a041a1c71 | HOLD |
+| 2026-12-22T18:15Z | S07c | Hourly trend persistence in BTC-USD | 32e08482031db4 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-22T18:14Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 8550b07e1060bc | HOLD |
 | 2026-12-22T16:46Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T16:45Z | S08a | Mean‑reversion of realized volatility under vola | 249facb51e2b2f | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-22T16:44Z | S02c | BTC-USD hourly mean reversion after extreme nega | 56cdf8e270b50d | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-22T01:24Z | S05c | BTC-USD hourly opening range breakout persistenc | 7562bcd7a4be9d | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-22T01:23Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | b4bc2c46d9047c | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T01:22Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | bf534b451145b0 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-21T23:09Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-21T23:08Z | S08a | Hourly mean‑reversion of BTC‑USD price around it | 7970a9c692ddb6 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-21T23:08Z | S07c | Hourly trend persistence in BTC-USD | d35db4ce6de6b0 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-21T23:07Z | S02c | BTC-USD hourly trend persistence after crossing  | 2bf6d74a82b5e6 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-21T23:06Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 3762fa9d9a5865 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
