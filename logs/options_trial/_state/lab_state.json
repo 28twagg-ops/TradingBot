@@ -153,6 +153,16 @@
       "qty": 1,
       "reason": "take_profit (+50.0%)",
       "submitted": "2026-12-22T14:02:34"
+    },
+    {
+      "order_id": "a7db9418-8fd2-40cf-b586-30fe49ac84bf",
+      "lot_id": "70b250af7725",
+      "bucket_id": 50,
+      "strategy_id": "S404",
+      "occ_symbol": "AMD261224C00505000",
+      "qty": 1,
+      "reason": "take_profit (+50.8%)",
+      "submitted": "2026-12-22T14:07:00"
     }
   ],
   "bucket_open_premium": {
