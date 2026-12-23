@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-23T18:15Z | S01b | BTC-USD hourly reversion to 30‑hour SMA under lo | 7075a280b06301 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-23T18:14Z | S07c | Hourly trend persistence in BTC-USD | 2a705a3f617ac9 | HOLD |
+| 2026-12-23T18:13Z | S05c | BTC-USD hourly opening range breakout persistenc | cee915fedd9cb4 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-23T18:12Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-23T18:12Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-23T17:17Z | S07c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-23T17:17Z | S02c | BTC-USD hourly mean reversion after extreme nega | 38c536bd04ffe8 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-23T17:16Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-23T02:16Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | a2392bf5c61171 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-22T21:58Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 2050eae0b983f8 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T21:58Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-22T21:57Z | S01b | BTC-USD hourly trend persistence under transacti | e5b6eb53312fcc | HOLD |
-| 2026-12-22T21:56Z | S07c | Hourly trend persistence in BTC-USD | 9e3365db8e7f44 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-22T21:56Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | d2bb36b9d2fb43 | HOLD |
-| 2026-12-22T21:35Z | S04a | gap_down_quality | 1f4d49f374d9c9 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-22T21:34Z | S08a | Hourly price mean‑reversion of BTC‑USD to 20‑hou | 1fb7ee0728d22e | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
