@@ -22,14 +22,32 @@
       "entry_order_id": "11a72920-ae70-4c02-9e9c-dab30259a6f3"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "order_id": "f8fad81b-e704-491b-b4cb-2715d5e41f7b",
+      "bucket_id": 91,
+      "strategy_id": "S406",
+      "occ_symbol": "ARM261224C00192500",
+      "underlying": "ARM",
+      "qty": 1,
+      "limit": 0.49,
+      "profile_name": "s406_only",
+      "submitted": "2026-12-23",
+      "detail": "RB gap -1.6% reclaim",
+      "spread_frac": 0.22222222222222215,
+      "buy_offset": -0.01,
+      "take_profit": 0.5,
+      "stop_loss": -0.4
+    }
+  ],
   "pending_exits": [],
   "bucket_open_premium": {
     "b90": 23.0
   },
   "session_date": "2026-12-23",
   "entries_locked": [
-    "90|S406|2026-12-23"
+    "90|S406|2026-12-23",
+    "91|S406|2026-12-23"
   ],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
@@ -524,7 +542,7 @@
     "ff63c8dc-ea59-4c63-8cb1-582f4fa7e45f",
     "11a72920-ae70-4c02-9e9c-dab30259a6f3"
   ],
-  "submitted_today": 1,
+  "submitted_today": 2,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-23"
 }
