@@ -1,11 +1,36 @@
 {
   "version": 5,
-  "lots": [],
+  "lots": [
+    {
+      "lot_id": "390872734824",
+      "bucket_id": 90,
+      "profile_name": "live_1to1",
+      "strategy_id": "S406",
+      "occ_symbol": "ARM261224C00195000",
+      "underlying": "ARM",
+      "qty": 1,
+      "entry_cost": 23.0,
+      "entry_price": 0.23,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.4,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-23T15:23:13.894325+00:00",
+      "entry_order_id": "11a72920-ae70-4c02-9e9c-dab30259a6f3"
+    }
+  ],
   "pending_orders": [],
   "pending_exits": [],
-  "bucket_open_premium": {},
+  "bucket_open_premium": {
+    "b90": 23.0
+  },
   "session_date": "2026-12-23",
-  "entries_locked": [],
+  "entries_locked": [
+    "90|S406|2026-12-23"
+  ],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
     "88cf1282-3a64-47a6-b8b5-33de66007a4b",
@@ -496,9 +521,10 @@
     "8532ceb3-c054-441d-95eb-dfa6dcac5a60",
     "fcfd35de-2638-4ff6-910d-80b0c769b4e1",
     "c5fda695-b6b3-4135-b624-13d27a6bd29a",
-    "ff63c8dc-ea59-4c63-8cb1-582f4fa7e45f"
+    "ff63c8dc-ea59-4c63-8cb1-582f4fa7e45f",
+    "11a72920-ae70-4c02-9e9c-dab30259a6f3"
   ],
-  "submitted_today": 0,
+  "submitted_today": 1,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-23"
 }
