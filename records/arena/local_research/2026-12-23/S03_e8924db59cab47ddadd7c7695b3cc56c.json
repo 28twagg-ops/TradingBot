@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "e8924db59cab47ddadd7c7695b3cc56c",
+  "worker": "S03",
+  "cycle": "2026-12-23T10:50Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S03",
+    "cycle": "2026-12-23T10:50Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "minute_bars",
+        "volume",
+        "order_book"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "b061f3e1592fb9",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Payroll & Workers' Comp for Small Businesses | Hourly",
+        "url": "https://www.hourly.io/",
+        "snippet": "Hourly connects payroll, time tracking, HR, and workers' comp into one platform for small businesses nationwide. Pay only for what you need. Book a demo today!",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Payroll App: Run payroll in seconds with the Hourly Mobile Payroll App",
+        "url": "https://www.hourly.io/payroll",
+        "snippet": "Hourly brings together time tracking and payroll, making payday simpler and quicker than ever. One click and everybody gets paid, employees and contractors.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Hourly App",
+        "url": "https://app.hourly.io/login",
+        "snippet": "Hourly App We'll email you a magic link to complete your login",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Hourly Paycheck Calculator - Calculate Hourly Pay | ADP",
+        "url": "https://www.adp.com/resources/tools/calculators/hourly-paycheck-calculator.aspx",
+        "snippet": "Multiply the hourly wage by the number of hours worked per week. Then, multiply that number by the total number of weeks in a year (52). For example, if an employee makes $25 per hour and works 40 hours per week, the annual salary is 25 x 4",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "hourly close data for ETH-USD from 2023-01-01 to 2024-12-31 with no regime labels, no missing values, no interpolation, and no mis",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 149.893,
+      "load_seconds": 0.029,
+      "eval_count": 446,
+      "prompt_eval_count": 1772,
+      "tokens_per_second": 5.224,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 10.3,
+        "free_ram_gb": 11.29,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-23T10:50Z",
+    "id": "b061f3e1592fb9",
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "hypothesis": "ETH-USD hourly prices exhibit mean reversion at a 24-hour lag: when the price deviates from its 24-hour moving average by more than 5%, it will revert to the moving average within the next 24 hours.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "minute_bars",
+        "volume",
+        "order_book"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For a 24-hour lag mean reversion hypothesis, compute the 24-hour moving average of ETH-USD hourly closes from 2023-01-01 to 2024-12-31. For each hour, if the price deviates from the moving average by more than 5%, record whether it reverts to the moving average within the next 24 hours. Then, apply ",
+    "source_search": {
+      "query": "hourly close data for ETH-USD from 2023-01-01 to 2024-12-31 with no regime labels, no missing values, no interpolation, and no mis",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Payroll & Workers' Comp for Small Businesses | Hourly",
+        "url": "https://www.hourly.io/",
+        "snippet": "Hourly connects payroll, time tracking, HR, and workers' comp into one platform for small businesses nationwide. Pay only for what you need. Book a demo today!",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Payroll App: Run payroll in seconds with the Hourly Mobile Payroll App",
+        "url": "https://www.hourly.io/payroll",
+        "snippet": "Hourly brings together time tracking and payroll, making payday simpler and quicker than ever. One click and everybody gets paid, employees and contractors.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Hourly App",
+        "url": "https://app.hourly.io/login",
+        "snippet": "Hourly App We'll email you a magic link to complete your login",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Hourly Paycheck Calculator - Calculate Hourly Pay | ADP",
+        "url": "https://www.adp.com/resources/tools/calculators/hourly-paycheck-calculator.aspx",
+        "snippet": "Multiply the hourly wage by the number of hours worked per week. Then, multiply that number by the total number of weeks in a year (52). For example, if an employee makes $25 per hour and works 40 hours per week, the annual salary is 25 x 4",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "hourly close data for ETH-USD from 2023-01-01 to 2024-12-31 with no regime labels, no missing values, no interpolation, and no mis",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "minute_bars",
+      "volume",
+      "order_book"
+    ],
+    "hypothesis_timeframe": "2023-01-01 to 2024-12-31",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
