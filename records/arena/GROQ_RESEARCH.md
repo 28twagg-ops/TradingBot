@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-23T02:19Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-23T02:19Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 24dac21cb34577 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-23T02:18Z | S05c | BTC-USD hourly trend persistence | 4292e567d9ef8b | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-23T02:17Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | f43b77166199a9 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-23T02:16Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | a2392bf5c61171 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-22T21:58Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 2050eae0b983f8 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T21:58Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-22T21:57Z | S01b | BTC-USD hourly trend persistence under transacti | e5b6eb53312fcc | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-22T10:46Z | S02c | BTC-USD hourly mean reversion after extreme nega | 8944c2912ad012 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T10:45Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | fba2841caaef55 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-22T10:44Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 98d845d17544e8 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-22T08:53Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 589a3c7c2788f0 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-22T08:52Z | S05c | BTC-USD hourly opening range breakout persistenc | 928b3f838cf18a | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-22T08:52Z | S09d |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-22T08:51Z | S01b | BTC-USD hourly trend persistence | 5ee789ce99d2d1 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-22T08:50Z | S07c | Hourly trend persistence in BTC-USD | c932e29aa15c70 | HOLD_INVALID_MODEL_DECISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
