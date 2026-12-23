@@ -1,0 +1,201 @@
+20:57:01  INFO      Mode: scan
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:57 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $220.90|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-23|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $220.90|
+|  Cash                                                           $121.27|
+|  Reserve                                          $11.05  (always kept)|
+|  Stocks~  $99.63 / $165.68  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $66.05  (new stock buys)|
+|  Trade size             $33.13  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (2 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  COST     Pullback50      $33.16     $1044.~  $1045.~  +0.1%   $+0.04  |
+|  ED       Pullback50      $66.47     $115.93  $116.49  +0.5%   $+0.32  |
+|                                                                        |
+|  Total invested                                                  $99.63|
+|  Total open P&L                                                  $+0.36|
+|  Buys today: 0  |  entry cap: 1  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                    yes (fresh (21.3m))|
+|  Cached exits                                                         0|
+|  Cached signals                                                      28|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  COST  P&L +0.1%  $+0.04                                           HOLD|
+|  ED  P&L +0.5%  $+0.32                                             HOLD|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 0 | filled 0 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 2|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                                                cached prep plan|
+|  Universe scanned in prep                                           900|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  28                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  AME      Pullback50      eq     $239.99  47.1   -1.72   50MA bounce (+|
+|  BXP      Pullback50      eq     $63.10   49.2   -2.06   50MA bounce (+|
+|  D        Pullback50      eq     $66.71   35.6   -1.97   50MA bounce (+|
+|  ECL      Pullback50      eq     $304.24  39.5   -1.75   50MA bounce (+|
+|  GRMN     Pullback50      eq     $281.25  37.4   -0.78   50MA bounce (-|
+|  ITW      Pullback50      eq     $278.68  41.9   -1.80   50MA bounce (-|
+|  JCI      Pullback50      eq     $142.57  42.6   -1.81   50MA bounce (+|
+|  KIM      Pullback50      eq     $24.80   36.0   -1.09   50MA bounce (+|
+|  NSC      Pullback50      eq     $329.96  42.1   -1.33   50MA bounce (+|
+|  PSA      Pullback50      eq     $325.17  37.0   -1.70   50MA bounce (+|
+|  RMD      Pullback50      eq     $241.03  59.0   -1.27   50MA bounce (+|
+|  SPG      Pullback50      eq     $222.45  36.4   -1.64   50MA bounce (-|
+|  SO       Pullback50      eq     $93.33   32.3   -2.05   50MA bounce (+|
+|  SBUX     Pullback50      eq     $105.42  40.0   -1.89   50MA bounce (+|
+|  GWW      Pullback50      eq     $1420.~  42.1   -0.45   50MA bounce (+|
+|  WAB      Pullback50      eq     $288.55  35.9   -2.13   50MA bounce (+|
+|  XEL      Pullback50      eq     $79.23   36.2   -2.29   50MA bounce (+|
+|  ALV      Pullback50      eq     $119.47  49.2   -1.18   50MA bounce (+|
+|  CCK      Pullback50      eq     $120.98  44.0   -2.15   50MA bounce (+|
+|  DBX      Pullback50      eq     $35.88   43.6   -1.92   50MA bounce (-|
+|  ENTG     Pullback50      eq     $145.56  37.2   -1.07   50MA bounce (+|
+|  GPK      Pullback50      eq     $10.27   33.2   -1.54   50MA bounce (-|
+|  OGE      Pullback50      eq     $50.24   30.9   -1.79   50MA bounce (+|
+|  PAG      Pullback50      eq     $213.91  55.0   -1.68   50MA bounce (+|
+|  R        Pullback50      eq     $274.70  24.7   -2.34   50MA bounce (-|20:57:02  INFO        BUY  AME  $33.13  [Pullback50]  id=b0ee2280-0a30-4205-aeda-65aa5a08d1f8
+20:57:15  INFO        place_all_stops: checking 3 positions...
+20:57:15  INFO        STOP skipped AME: fractional (0.1376 shares) — software exit will handle it
+20:57:15  INFO        STOP skipped COST: fractional (0.0317 shares) — software exit will handle it
+20:57:15  INFO        STOP skipped ED: fractional (0.5706 shares) — software exit will handle it
+20:57:15  INFO        place_eod_stops: updating 3 stops to current price...
+20:57:15  INFO        EOD stop skip AME: 0.1376 shares (fractional) — ext_exits will cover
+20:57:15  INFO        EOD stop skip COST: 0.0317 shares (fractional) — ext_exits will cover
+20:57:15  INFO        EOD stop skip ED: 0.5706 shares (fractional) — ext_exits will cover
+20:57:15  INFO        Daily log -> logs/daily/2026-12-23.md
+20:57:15  INFO        Dashboard written → logs/dashboard.md
+
+|  REXR     Pullback50      eq     $36.98   54.0   -1.47   50MA bounce (+|
+|  RYAN     Pullback50      eq     $46.31   33.2   -1.85   50MA bounce (+|
+|  WTS      Pullback50      eq     $354.11  34.5   -1.85   50MA bounce (-|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|    ENTER [eq] AME  Pullback50                                    $33.13|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    SKIP [eq] BXP  Pullback50                                      cap 3|
+|    SKIP [eq] D  Pullback50                                        cap 3|
+|    SKIP [eq] ECL  Pullback50                                      cap 3|
+|    SKIP [eq] GRMN  Pullback50                                     cap 3|
+|    SKIP [eq] ITW  Pullback50                                      cap 3|
+|    SKIP [eq] JCI  Pullback50                                      cap 3|
+|    SKIP [eq] KIM  Pullback50                                      cap 3|
+|    SKIP [eq] NSC  Pullback50                                      cap 3|
+|    SKIP [eq] PSA  Pullback50                                      cap 3|
+|    SKIP [eq] RMD  Pullback50                                      cap 3|
+|    SKIP [eq] SPG  Pullback50                                      cap 3|
+|    SKIP [eq] SO  Pullback50                                       cap 3|
+|    SKIP [eq] SBUX  Pullback50                                     cap 3|
+|    SKIP [eq] GWW  Pullback50                                      cap 3|
+|    SKIP [eq] WAB  Pullback50                                      cap 3|
+|    SKIP [eq] XEL  Pullback50                                      cap 3|
+|    SKIP [eq] ALV  Pullback50                                      cap 3|
+|    SKIP [eq] CCK  Pullback50                                      cap 3|
+|    SKIP [eq] DBX  Pullback50                                      cap 3|
+|    SKIP [eq] ENTG  Pullback50                                     cap 3|
+|    SKIP [eq] GPK  Pullback50                                      cap 3|
+|    SKIP [eq] OGE  Pullback50                                      cap 3|
+|    SKIP [eq] PAG  Pullback50                                      cap 3|
+|    SKIP [eq] R  Pullback50                                        cap 3|
+|    SKIP [eq] REXR  Pullback50                                     cap 3|
+|    SKIP [eq] RYAN  Pullback50                                     cap 3|
+|    SKIP [eq] WTS  Pullback50                                      cap 3|
+
++========================================================================+
+|                         BUY FILL CONFIRMATION                          |
++========================================================================+
+|  Pending submits                                                      1|
++------------------------------------------------------------------------+
+|  AME                                                  still unconfirmed|
++========================================================================+
++========================================================================+
+
++========================================================================+
+|                           GTC STOP PLACEMENT                           |
++========================================================================+
+|  Waiting 5s for 1 buy submit(s) to settle...                           |
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             28|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  1 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             3|
+|  Equity                                                         $220.92|
+|  Cash                                                            $88.15|
++========================================================================+
