@@ -16428,3 +16428,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-23 23:36:56,ext_exits,correction,221.1,88.15,0,0,0,3,AME|COST|ED,both
 2026-12-23 23:42:07,ext_exits,correction,221.1,88.15,0,0,0,3,AME|COST|ED,both
 2026-12-23 23:47:05,ext_exits,correction,221.1,88.15,0,0,0,3,AME|COST|ED,both
+2026-12-23 23:52:06,ext_exits,correction,221.1,88.15,0,0,0,3,AME|COST|ED,both
