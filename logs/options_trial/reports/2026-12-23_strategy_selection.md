@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-23
 
-_Generated 2026-12-23T10:52:33.210940_
+_Generated 2026-12-23T10:57:35.105150_
 
 ## Summary
 
@@ -100,7 +100,7 @@ _Generated 2026-12-23T10:52:33.210940_
 | S361 (RubberBand_2DTE) | 2d | drop | 90 | 41.1 | -30.43 | -68.77 | -53.47 | +187.33 | 145 | 0 | 0 | $-76.00 | 16.7% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 170 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
 | S165 (GapDown long call 3 DTE) | 3d ATM | drop | 261 | 32.2 | -35.29 | -63.24 | -53.33 | +94.12 | 170 | 1 | 1 | $-1,266.78 | 25.3% | non-positive median return |
-| S406 (RubberBand_ITM3) | 3d | drop | 235 | 45.5 | -36.67 | -59.73 | -47.71 | +142.15 | 145 | 3 | 5 | $+2,815.00 | 11.5% | non-positive median return |
+| S406 (RubberBand_ITM3) | 3d | drop | 235 | 45.5 | -36.67 | -59.73 | -47.71 | +142.15 | 145 | 4 | 5 | $+2,815.00 | 11.5% | non-positive median return |
 | S355 (GapDown_7DTE) | 7d | drop | 71 | 45.1 | -37.50 | -77.08 | -63.70 | +138.64 | 145 | 0 | 0 | $+367.00 | 38.0% | manually paused — excluded from new entries & reflected P&L |
 | S404 (GapDown_OTM2) | 3d | drop | 148 | 42.6 | -39.39 | -60.66 | -50.00 | +88.28 | 145 | 3 | 3 | $+411.00 | 10.1% | non-positive median return |
 | S430 (DayTrader_ORB) | 3d | drop | 27 | 22.2 | -39.39 | -44.65 | -40.78 | +53.49 | 68 | 0 | 0 | $-241.00 | 18.5% | non-positive median return |
