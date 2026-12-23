@@ -98,3 +98,4 @@ run_stamp,run_number,run_id,live_exit,live_options_exit,options_exit,live_durati
 20261223T210204Z,19411,51436885511,0,0,0,2,1,14,workflow_dispatch
 20261223T210728Z,19412,51437844956,0,0,0,2,2,11,workflow_dispatch
 20261223T211216Z,19413,51438804473,0,0,0,2,1,14,workflow_dispatch
+20261223T211709Z,19414,51439752785,0,0,0,1,1,10,workflow_dispatch
