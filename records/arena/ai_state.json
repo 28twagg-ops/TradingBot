@@ -4108,6 +4108,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-23T17:17Z",
+        "id": "38c536bd04ffe8",
+        "topic": "BTC-USD hourly mean reversion after extreme negative return",
+        "hypothesis": "Hourly BTC-USD returns below -5% are followed by a positive cumulative return over the next 10 hours more than 50% of the time.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "For each hour where BTC-USD return < -5%, compute the 10\u2011hour cumulative return. Count the proportion of cases where this cumulative return > 0. If proportion < 0.5, hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly return distribution extreme negative events",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly return distribution extreme negative events",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -5789,6 +5827,73 @@
           "matches": 4
         },
         "source_leads": [],
+        "next_search_query": "ETH hourly mean reversion 24h lag statistical significance",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-23T17:15Z",
+        "id": "40a9c10ac33f93",
+        "topic": "ETH-USD hourly mean reversion at 24\u2011hour lag",
+        "hypothesis": "Hourly ETH-USD prices revert toward the 24\u2011hour moving average when the deviation exceeds 5%: a reversion rule with 24\u2011hour lookback and 0.05 threshold.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "In a holdout period (2024\u201101\u201101 to 2024\u201112\u201131), compute the 24\u2011hour moving average for each hour. Count instances where |price\u2011MA|/MA>0.05 and check if the price moves toward MA within the next 24 hours. If fewer than 50% of such instances show reversion, falsify the hypothesis.",
+        "source_search": {
+          "query": "ETH hourly mean reversion 24h lag statistical significance",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [
+          {
+            "platform": "web",
+            "title": "Ethereum price today, ETH to USD live price, marketcap and chart ...",
+            "url": "https://coinmarketcap.com/currencies/ethereum/",
+            "snippet": "Ethereum is a decentralized open-source blockchain system that features its own cryptocurrency, Ether. ETH works as a platform for numerous other cryptocurrencies, as well as for the execution of decentralized smart contracts. Ethereum was ",
+            "read_level": "public_search_result_only"
+          },
+          {
+            "platform": "web",
+            "title": "Ethereum ETH (ETH-USD) Live Price, News, Chart & Price History - Yahoo ...",
+            "url": "https://finance.yahoo.com/quote/ETH-USD/",
+            "snippet": "Find the live Ethereum USD (ETH-USD) price, history, news and other vital information to help with your cryptocurrency trading and investing.",
+            "read_level": "public_search_result_only"
+          },
+          {
+            "platform": "web",
+            "title": "ETHUSD \u2014 Ethereum Price Chart \u2014 TradingView",
+            "url": "https://www.tradingview.com/symbols/ETHUSD/",
+            "snippet": "Watch live Ethereum to Dollar charts, follow ETH USD prices in real-time, get historical data. Check the Ethereum market cap, top trading ideas and forecasts.",
+            "read_level": "public_search_result_only"
+          },
+          {
+            "platform": "web",
+            "title": "Ethereum \u4ef7\u683c\u4eca\u65e5\u884c\u60c5 | ETH \u7f8e\u5143\u5b9e\u65f6\u4ef7\u683c\u4e0e\u8d70\u52bf\u56fe | CoinGlass",
+            "url": "https://www.coinglass.com/zh/currencies/ETH",
+            "snippet": "\u4e00\u4e2a Ethereum \u4eca\u5929 $1,522.1\uff0c24 \u5c0f\u65f6 +3.73%\uff0c\u5e02\u503c 1,862 \u4ebf\u7f8e\u5143\uff0c\u5386\u53f2\u6700\u9ad8 $4,953.7\u3002 \u9644 ETH \u5b9e\u65f6\u8d70\u52bf\u56fe\u3001K \u7ebf\u548c\u4eba\u6c11\u5e01\u6362\u7b97\u3002",
+            "read_level": "public_search_result_only"
+          }
+        ],
         "next_search_query": "ETH hourly mean reversion 24h lag statistical significance",
         "preferred_sources": [
           "web"
@@ -17122,6 +17227,44 @@
         "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
         "validation_issue": null,
         "falsification_test": "If BTC\u2011USD relative strength to SPY exceeds \u00b10.05 over a 20\u2011hour lookback and fails to revert to the mean within the next 10 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD hourly close data SPY hourly close data",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close data SPY hourly close data",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-23T17:15Z",
+        "id": "efa4ae7f22fd98",
+        "topic": "BTC-USD relative strength to SPY hourly mean\u2011reversion",
+        "hypothesis": "BTC\u2011USD relative strength to SPY exceeding \u00b10.05 over a 20\u2011hour lookback will revert to the mean within the next 10 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "If BTC\u2011USD relative strength to SPY exceeds \u00b10.05 over a 20\u2011hour lookback and does not revert to the mean within the next 10 hours, the hypothesis is falsified.",
         "source_search": {
           "query": "BTC-USD hourly close data SPY hourly close data",
           "attempted": [
@@ -32505,6 +32648,44 @@
         ],
         "hypothesis_timeframe": "hourly",
         "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-23T17:16Z",
+        "id": "3af47ff0db3b48",
+        "topic": "ETH-USD hourly mean reversion after 5% breakout",
+        "hypothesis": "After a 5% breakout above the 24\u2011hour SMA, ETH\u2011USD hourly prices will revert to the 24\u2011hour SMA within the next 24 hours.",
+        "candidate": null,
+        "symbol": "ETH-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "For every hour where ETH\u2011USD closes \u22655% above its 24\u2011hour SMA, check if the price falls back within \u00b15% of the SMA within the next 24 hours. If any such event fails, the hypothesis is falsified.",
+        "source_search": {
+          "query": "ETH hourly mean reversion after 4% breakout 48\u2011hour SMA backtest data",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "ETH hourly mean reversion after 5% breakout 24\u2011hour SMA backtest data",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
       }
