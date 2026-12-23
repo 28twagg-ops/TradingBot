@@ -7,9 +7,9 @@ Splits ledger exits into **CLEAN** (natural TP/SL/EOD, healthy runtime) vs **TAI
 
 | Slice | n | Win% | Med% | Avg% | Realized $ |
 |---|---:|---:|---:|---:|---:|
-| ALL | 4315 | 37.9 | -41.2 | +17.1 | $+4,024 |
+| ALL | 4318 | 37.8 | -41.2 | +17.1 | $+3,937 |
 | CLEAN (perfect running) | 2051 | 48.0 | -32.6 | +32.1 | $+20,926 |
-| TAINTED (errors/outages) | 2264 | 28.7 | -44.5 | +3.6 | $-16,902 |
+| TAINTED (errors/outages) | 2267 | 28.7 | -44.6 | +3.5 | $-16,989 |
 | CLEAN since 2026-08-03 | 1735 | 46.1 | -40.0 | +31.3 | $+8,626 |
 | KEEP-only (CLEAN keepers) | 982 | 58.5 | +50.0 | +45.8 | $+13,786 |
 | KEEP-only since 2026-08-03 | 797 | 57.1 | +52.1 | +49.4 | $+10,277 |
@@ -123,6 +123,7 @@ Splits ledger exits into **CLEAN** (natural TP/SL/EOD, healthy runtime) vs **TAI
 | 2026-12-18 | OK | 6 | 0 | 50 | +3.6 |
 | 2026-12-21 | OK | 8 | 0 | 62 | +57.4 |
 | 2026-12-22 | OK | 10 | 0 | 40 | -45.3 |
+| 2026-12-23 | OK | 3 | 0 | 0 | -53.5 |
 
 ## CLEAN strategy kill list (n>=10, med<=-20%)
 
