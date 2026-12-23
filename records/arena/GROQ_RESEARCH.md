@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-23T10:54Z | S07c | Hourly trend persistence in BTC-USD | 03d0345aa8dbb7 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-23T10:53Z | S02c | BTC-USD hourly mean reversion after extreme nega | e6905dde121a03 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-23T10:52Z | S10c | ETH-USD hourly mean reversion after 4% breakout  | d79c6ee77725da | HOLD |
+| 2026-12-23T10:52Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-23T10:51Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 52379448f4fbab | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-23T09:57Z | S05c | BTC-USD hourly opening range breakout persistenc | 28bca4bd160718 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-23T09:57Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 4e6cb071d30154 | HOLD |
 | 2026-12-23T09:56Z | S01b | BTC-USD hourly trend persistence | f464f9a4844bb6 | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-22T18:14Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 8550b07e1060bc | HOLD |
 | 2026-12-22T16:46Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-22T16:45Z | S08a | Mean‑reversion of realized volatility under vola | 249facb51e2b2f | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-22T16:44Z | S02c | BTC-USD hourly mean reversion after extreme nega | 56cdf8e270b50d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-22T16:44Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 64e693fc237781 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-22T16:43Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-22T16:00Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 4e72eb88dd6ff2 | HOLD |
-| 2026-12-22T15:59Z | S05c | BTC-USD hourly opening range breakout persistenc | cee915fedd9cb4 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
