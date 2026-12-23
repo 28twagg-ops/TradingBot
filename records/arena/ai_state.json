@@ -696,6 +696,44 @@
         "rule_expressible_as_candidate": true,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-23T11:38Z",
+        "id": "b2f29ef977c224",
+        "topic": "BTC-USD hourly reversion to 30\u2011hour SMA under low transaction cost",
+        "hypothesis": "Hourly BTC\u2011USD prices revert to their 30\u2011hour SMA within 30 minutes when transaction costs are below 0.05% per trade.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "For each hour in the sample period, compute the 30\u2011hour SMA of BTC\u2011USD hourly closes. Then verify whether the price returns to within \u00b15% of that SMA within the next 30 minutes. If any hour fails, reject the hypothesis.",
+        "source_search": {
+          "query": "BTC hourly transaction cost data",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC hourly transaction cost data",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -13565,6 +13603,44 @@
         ],
         "hypothesis_timeframe": "hourly",
         "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-23T11:38Z",
+        "id": "b46e87308b14e9",
+        "topic": "gap_down_quality",
+        "hypothesis": "After a 2% hourly gap\u2011down in BTC\u2011USD, the price continues to decline for the next 3 hours (momentum).",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "Identify any 2% gap\u2011down event where BTC\u2011USD does not close lower for at least 3 consecutive hours; if such an event exists, reject the hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly gap\u2011down >2% events list",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly gap\u2011down >2% events list",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
       }
@@ -27428,6 +27504,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-23T11:37Z",
+        "id": "2989fcea91e669",
+        "topic": "BTC-USD hourly price momentum",
+        "hypothesis": "Hourly BTC-USD price increases by more than 0.05% over the past 5 hours predict a further upward move in the next hour.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "For each hour in an out\u2011of\u2011sample period, compute the 5\u2011hour cumulative return. If the return exceeds 0.05%, record the next hour\u2019s return. The strategy is falsified if the next\u2011hour return is negative in more than 50% of such cases.",
+        "source_search": {
+          "query": "methods to estimate hourly realized volatility from hourly close data",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly price momentum strategy backtest",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -29000,6 +29114,44 @@
         },
         "source_leads": [],
         "next_search_query": "BTC-USD 5\u2011hour uptrend 100\u2011hour SMA reversal frequency",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-23T11:39Z",
+        "id": "a535aa5a2d9b27",
+        "topic": "BTC-USD hourly momentum reversal after 5\u2011hour 5% rise",
+        "hypothesis": "A 5\u2011hour price increase of \u22655% in BTC\u2011USD is followed by a reversal (price drop \u22652%) within the next 3 hours.",
+        "candidate": {
+          "family": "momentum",
+          "lookback": 5,
+          "threshold": 0.05
+        },
+        "symbol": null,
+        "test": {
+          "status": "INSUFFICIENT_HOURLY_HISTORY"
+        },
+        "paper_action": "HOLD_INSUFFICIENT_HISTORY",
+        "validation_issue": null,
+        "falsification_test": "If a 5\u2011hour \u22655% rise occurs and no \u22652% drop happens within the next 3 hours, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD 5\u2011hour uptrend 100\u2011hour SMA reversal frequency",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC\u2011USD 5\u2011hour momentum reversal frequency",
         "preferred_sources": [
           "web"
         ],
