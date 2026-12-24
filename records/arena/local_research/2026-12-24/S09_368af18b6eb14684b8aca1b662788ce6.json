@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "368af18b6eb14684b8aca1b662788ce6",
+  "worker": "S09",
+  "cycle": "2026-12-24T11:14Z",
+  "generation_index": 3,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-24T11:14Z",
+    "generation_index": 3,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly trend reversal after 5-hour uptrend crossing 100-hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "a2fc3b2830ee19",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Solitaire Draw 3 Challenge (2026/11/21)",
+        "url": "https://solitaireforum.com/2026/11/21/solitaire-draw-3-challenge-2026-11-21/",
+        "snippet": "MobilityWare Solitaire, Spider Solitaire, TriPeaks, Free Cell, Crown, and Addiction Daily Challenge Solution Hints and Feature Reviews : We are a community that enjoy playing the MobilityWare Solitaire Apps and try to make it to the Leaderb",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "FreeCell Challenge (2026/11/29) – Premium MobilityWare Solitaire Forum",
+        "url": "https://premium.solitaireforum.com/2026/11/29/freecell-challenge-2026-11-29/",
+        "snippet": "Advertisement free MobilityWare Solitaire, Spider Solitaire, TriPeaks, Free Cell, Crown, and Addiction Daily Challenge Solution Hints and Feature Reviews : We are a community that enjoy playing the MobilityWare Solitaire Apps and try to mak",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "MobilityWare Solitaire Forum – Daily Challenge Solution Hints, Tips and ...",
+        "url": "https://solitaireforum.com/",
+        "snippet": "MobilityWare Solitaire, Spider Solitaire, TriPeaks, Free Cell, Crown, and Addiction Daily Challenge Solution Hints and Feature Reviews : We are a community that enjoy playing the MobilityWare Solitaire Apps and try to make it to the Leaderb",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped posts in public social media and crypto forums (e.g., Reddit, Twitter, Telegram) that mention BTC-USD price action, wi",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 125.455,
+      "load_seconds": 0.024,
+      "eval_count": 328,
+      "prompt_eval_count": 1885,
+      "tokens_per_second": 5.636,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 15.5,
+        "free_ram_gb": 10.44,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-24T11:14Z",
+    "id": "a2fc3b2830ee19",
+    "topic": "BTC-USD hourly trend reversal after 5-hour uptrend crossing 100-hour SMA",
+    "hypothesis": "A shift in community attention on BTC-USD price action, as detected from timestamped posts in public social media and crypto forums, precedes a price reversal following a 5-hour uptrend crossing above the 100-hour SMA.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For a 5-hour uptrend crossing above the 100-hour SMA in BTC-USD, if community attention shifts within 1 hour of the crossover, and the price reverses within the next 3 hours, the hypothesis is supported. If no such shift occurs and the price continues upward, the hypothesis is falsified.",
+    "source_search": {
+      "query": "timestamped shifts in community attention on BTC-USD price action, using public social media and crypto forums (e.g., Reddit, Twit",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Solitaire Draw 3 Challenge (2026/11/21)",
+        "url": "https://solitaireforum.com/2026/11/21/solitaire-draw-3-challenge-2026-11-21/",
+        "snippet": "MobilityWare Solitaire, Spider Solitaire, TriPeaks, Free Cell, Crown, and Addiction Daily Challenge Solution Hints and Feature Reviews : We are a community that enjoy playing the MobilityWare Solitaire Apps and try to make it to the Leaderb",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "FreeCell Challenge (2026/11/29) – Premium MobilityWare Solitaire Forum",
+        "url": "https://premium.solitaireforum.com/2026/11/29/freecell-challenge-2026-11-29/",
+        "snippet": "Advertisement free MobilityWare Solitaire, Spider Solitaire, TriPeaks, Free Cell, Crown, and Addiction Daily Challenge Solution Hints and Feature Reviews : We are a community that enjoy playing the MobilityWare Solitaire Apps and try to mak",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "MobilityWare Solitaire Forum – Daily Challenge Solution Hints, Tips and ...",
+        "url": "https://solitaireforum.com/",
+        "snippet": "MobilityWare Solitaire, Spider Solitaire, TriPeaks, Free Cell, Crown, and Addiction Daily Challenge Solution Hints and Feature Reviews : We are a community that enjoy playing the MobilityWare Solitaire Apps and try to make it to the Leaderb",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped posts in public social media and crypto forums (e.g., Reddit, Twitter, Telegram) that mention BTC-USD price action, wi",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal",
+      "cross_asset"
+    ],
+    "hypothesis_timeframe": "1-hour window after crossover, 3-hour reversal window",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
