@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-24T03:16Z | S02c | BTC-USD hourly trend persistence after large pos | 650db728f27826 | HOLD |
+| 2026-12-24T03:16Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | 5bffc927e5ddf6 | HOLD |
+| 2026-12-24T03:15Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-24T03:14Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | ef6742083946b0 | HOLD |
+| 2026-12-24T03:14Z | S05c | BTC-USD hourly trend persistence | de6f74ed1aaf09 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-24T00:27Z | S09d | BTC-USD hourly momentum reversal after 5‑hour 5% | fb008dd0bc8189 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-24T00:26Z | S01b | BTC-USD hourly trend persistence | 2d4c42bfb67353 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-23T22:56Z | S07c | Hourly trend persistence in BTC-USD | a172758e94ca96 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-23T10:54Z | S07c | Hourly trend persistence in BTC-USD | 03d0345aa8dbb7 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-23T10:53Z | S02c | BTC-USD hourly mean reversion after extreme nega | e6905dde121a03 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-23T10:52Z | S10c | ETH-USD hourly mean reversion after 4% breakout  | d79c6ee77725da | HOLD |
-| 2026-12-23T10:52Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-23T10:51Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 52379448f4fbab | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-23T09:57Z | S05c | BTC-USD hourly opening range breakout persistenc | 28bca4bd160718 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-23T09:57Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 4e6cb071d30154 | HOLD |
-| 2026-12-23T09:56Z | S01b | BTC-USD hourly trend persistence | f464f9a4844bb6 | HOLD |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
