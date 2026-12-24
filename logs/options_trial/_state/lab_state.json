@@ -1,11 +1,30 @@
 {
   "version": 5,
   "lots": [],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "order_id": "7b9dd56c-3505-4278-b029-bbbce6f08346",
+      "bucket_id": 11,
+      "strategy_id": "S403",
+      "occ_symbol": "SMCI261231C00029000",
+      "underlying": "SMCI",
+      "qty": 1,
+      "limit": 0.49,
+      "profile_name": "lab0011_s403_w2_1005_1045_r1",
+      "submitted": "2026-12-24",
+      "detail": "touch MA50 green",
+      "spread_frac": 0.04081632653061228,
+      "buy_offset": -0.01,
+      "take_profit": 0.75,
+      "stop_loss": -0.75
+    }
+  ],
   "pending_exits": [],
   "bucket_open_premium": {},
   "session_date": "2026-12-24",
-  "entries_locked": [],
+  "entries_locked": [
+    "11|S403|2026-12-24"
+  ],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
     "88cf1282-3a64-47a6-b8b5-33de66007a4b",
@@ -502,7 +521,7 @@
     "ec592746-d09b-4e3a-9555-54b7ceecd8a6",
     "be90edd3-a0bc-41e3-bdd3-7da069841b0f"
   ],
-  "submitted_today": 0,
+  "submitted_today": 1,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-24"
 }
