@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-24T17:24Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 2fd3c8b6f675e3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-24T17:23Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 1afdf8ab2c481f | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-24T17:22Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 79303f25668f7c | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-24T17:22Z | S05c | BTC-USD hourly opening range breakout persistenc | 528afab672ba52 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-24T17:21Z | S08a | Hourly price momentum in BTC-USD | a9fbe2d00261d5 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-24T11:30Z | S09d | BTC-USD hourly trend reversal after 10‑hour uptr | 033e84cc188523 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-24T11:29Z | S01b | BTC-USD hourly reversion to 30‑hour SMA under re | 642df3462112df | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-24T11:28Z | S04a | gap_down_quality | 9533d6469ae4da | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-23T19:06Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | dbadbb62a091ee | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-23T19:06Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 4fd975d376e730 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-23T19:05Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 08f12958c76886 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-23T19:04Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 8f58f9eea88879 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-23T19:04Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-23T18:15Z | S01b | BTC-USD hourly reversion to 30‑hour SMA under lo | 7075a280b06301 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-23T18:14Z | S07c | Hourly trend persistence in BTC-USD | 2a705a3f617ac9 | HOLD |
-| 2026-12-23T18:13Z | S05c | BTC-USD hourly opening range breakout persistenc | cee915fedd9cb4 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
