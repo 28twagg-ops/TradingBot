@@ -16448,3 +16448,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-24 14:17:08,summary,correction,221.06,88.15,0,0,0,3,AME|COST|ED,both
 2026-12-24 14:22:24,summary,correction,221.06,88.15,0,0,0,3,AME|COST|ED,both
 2026-12-24 14:26:59,summary,correction,221.06,88.15,0,0,0,3,AME|COST|ED,both
+2026-12-24 14:48:14,scan_morning,bull,221.18,121.32,26,0,1,2,COST|ED,both
