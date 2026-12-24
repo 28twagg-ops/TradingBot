@@ -6,6 +6,8 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-24T00:27Z | S09d | BTC-USD hourly momentum reversal after 5‑hour 5% | fb008dd0bc8189 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-24T00:26Z | S01b | BTC-USD hourly trend persistence | 2d4c42bfb67353 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-23T22:56Z | S07c | Hourly trend persistence in BTC-USD | a172758e94ca96 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-23T22:55Z | S05c | BTC-USD hourly opening range breakout persistenc | 5a6bb8dee3e44c | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-23T22:55Z | S04a | gap_down_quality | 746d8c66fda5e7 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -39,8 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-23T09:57Z | S05c | BTC-USD hourly opening range breakout persistenc | 28bca4bd160718 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-23T09:57Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 4e6cb071d30154 | HOLD |
 | 2026-12-23T09:56Z | S01b | BTC-USD hourly trend persistence | f464f9a4844bb6 | HOLD |
-| 2026-12-23T09:55Z | S04a | gap_down_quality | a103b72f71c02d | HOLD |
-| 2026-12-23T09:55Z | S08a | Mean‑reversion of hourly realized volatility und | 88676ed1cf3a1a | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
