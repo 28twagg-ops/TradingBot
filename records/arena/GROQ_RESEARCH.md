@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-24T23:02Z | S01b | BTC-USD hourly trend persistence | 4e2e87d3cad7fd | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-24T23:01Z | S04a | gap_down_quality | e9aafaa028539d | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-24T23:01Z | S07c | Hourly trend persistence in BTC-USD | ebba2a75e60b37 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-24T23:00Z | S02c | BTC-USD hourly mean reversion after extreme nega | 6ae6dceef8aa04 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-24T22:59Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-24T18:45Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | d43615e9cadb2f | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-24T18:44Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 399abec30f3dc1 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-24T18:44Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | d8a3a2d8d84f3a | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-24T08:59Z | S04a | gap_down_quality | 68b50b6ae86d05 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-24T08:58Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-24T08:57Z | S07c | Hourly trend persistence in BTC-USD | 421b808ea1964e | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-24T03:16Z | S02c | BTC-USD hourly trend persistence after large pos | 650db728f27826 | HOLD |
-| 2026-12-24T03:16Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | 5bffc927e5ddf6 | HOLD |
-| 2026-12-24T03:15Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-24T03:14Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | ef6742083946b0 | HOLD |
-| 2026-12-24T03:14Z | S05c | BTC-USD hourly trend persistence | de6f74ed1aaf09 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
