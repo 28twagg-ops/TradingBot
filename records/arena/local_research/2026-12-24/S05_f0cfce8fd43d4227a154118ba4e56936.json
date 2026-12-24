@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "f0cfce8fd43d4227a154118ba4e56936",
+  "worker": "S05",
+  "cycle": "2026-12-24T07:07Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S05",
+    "cycle": "2026-12-24T07:07Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly opening range breakout persistence with 5-hour lookback and 5% threshold",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "0a9b5c8f90adf1",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "AVAILABILITY Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/availability",
+        "snippet": "The meaning of AVAILABILITY is the quality or state of being available. How to use availability in a sentence.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Availity: The Nation’s Leading Healthcare Intelligence Network",
+        "url": "https://www.availity.com/",
+        "snippet": "Availity is Healthcare’s leading network for payers, providers, and HIT vendors to securely exchange vital information, empowering smarter decisions and better results.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "AVAILABILITY | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/availability",
+        "snippet": "AVAILABILITY definition: 1. the fact that something can be bought, used, or reached, or how much it can be: 2. the fact of…. Learn more.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Availability of BTC-USD hourly open, high, low, close, and volume for 100 consecutive hours with 5-hour lookback, including timest",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 134.341,
+      "load_seconds": 0.015,
+      "eval_count": 447,
+      "prompt_eval_count": 1703,
+      "tokens_per_second": 5.878,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 4.9,
+        "free_ram_gb": 11.84,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-24T07:07Z",
+    "id": "0a9b5c8f90adf1",
+    "topic": "BTC-USD hourly opening range breakout persistence with 5-hour lookback and 5% threshold",
+    "hypothesis": "A BTC-USD hourly opening range breakout, confirmed by a 5-hour lookback and a 5% threshold, is an independently measurable event that precedes a genuine new price regime.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For a 100-hour BTC-USD hourly time series with open, high, low, close, and volume, compute the opening range breakout (ORB) at each hour using a 5-hour lookback and a 5% threshold. Then, for each ORB event, evaluate whether the subsequent 5-hour price regime differs from the prior regime (defined by",
+    "source_search": {
+      "query": "Availability of BTC-USD hourly open, high, low, close, and volume for 100 consecutive hours with 5-hour lookback, including timest",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "AVAILABILITY Definition & Meaning - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/availability",
+        "snippet": "The meaning of AVAILABILITY is the quality or state of being available. How to use availability in a sentence.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Availity: The Nation’s Leading Healthcare Intelligence Network",
+        "url": "https://www.availity.com/",
+        "snippet": "Availity is Healthcare’s leading network for payers, providers, and HIT vendors to securely exchange vital information, empowering smarter decisions and better results.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "AVAILABILITY | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/availability",
+        "snippet": "AVAILABILITY definition: 1. the fact that something can be bought, used, or reached, or how much it can be: 2. the fact of…. Learn more.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Availability of BTC-USD hourly open, high, low, close, and volume for 100 consecutive hours with 5-hour lookback, including timest",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "100 consecutive hours of BTC-USD hourly data with 5-hour lookback",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}

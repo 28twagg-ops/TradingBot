@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "0459b8377cc64a80a4407e151a44822c",
+  "worker": "S01",
+  "cycle": "2026-12-24T07:59Z",
+  "generation_index": 1,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S01",
+    "cycle": "2026-12-24T07:59Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly reversion to 30-hour SMA under transaction cost thresholds",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "volume",
+        "order_book"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "df65847e5643c9",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Retrieve - ABOUT Ensocare Retrieve",
+        "url": "https://retrieve.ensocare.com/",
+        "snippet": "Welcome to ABOUT Ensocare Retrieve! An online portal that allows you to retrieve referral information and documents. Gather your new patient referral information by entering the following information from the fax you received.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "RETRIEVE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/retrieve",
+        "snippet": "RETRIEVE definition: 1. to find and bring back something: 2. in tennis and similar sports, to successfully return a…. Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "RETRIEVE Synonyms: 18 Similar and Opposite Words - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/thesaurus/retrieve",
+        "snippet": "Synonyms for RETRIEVE: regain, recapture, recover, reclaim, retake, reacquire, get back, repossess; Antonyms of RETRIEVE: lose, misplace, mislay",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "retrieve historical BTC-USD hourly close prices from 2020 to 2026, with 30-hour SMA and 30-minute price movement data",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 127.014,
+      "load_seconds": 2.953,
+      "eval_count": 347,
+      "prompt_eval_count": 1706,
+      "tokens_per_second": 5.955,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 4.7,
+        "free_ram_gb": 15.74,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-24T07:59Z",
+    "id": "df65847e5643c9",
+    "topic": "BTC-USD hourly reversion to 30-hour SMA under transaction cost thresholds",
+    "hypothesis": "BTC-USD hourly prices revert to their 30-hour SMA within 30 minutes after close under realistic market frictions.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "volume",
+        "order_book"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour in 2020–2026, compute the 30-hour SMA of BTC-USD close prices, then check whether the price reverts to that SMA within 30 minutes after close, under realistic transaction costs (0.05% fee, 10ms latency, 0.1% slippage), using only 1-hour close data and no minute-level execution data. If",
+    "source_search": {
+      "query": "retrieve historical BTC-USD hourly close prices from 2020 to 2026, with 30-hour SMA and 30-minute price movement data",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Retrieve - ABOUT Ensocare Retrieve",
+        "url": "https://retrieve.ensocare.com/",
+        "snippet": "Welcome to ABOUT Ensocare Retrieve! An online portal that allows you to retrieve referral information and documents. Gather your new patient referral information by entering the following information from the fax you received.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "RETRIEVE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/retrieve",
+        "snippet": "RETRIEVE definition: 1. to find and bring back something: 2. in tennis and similar sports, to successfully return a…. Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "RETRIEVE Synonyms: 18 Similar and Opposite Words - Merriam-Webster",
+        "url": "https://www.merriam-webster.com/thesaurus/retrieve",
+        "snippet": "Synonyms for RETRIEVE: regain, recapture, recover, reclaim, retake, reacquire, get back, repossess; Antonyms of RETRIEVE: lose, misplace, mislay",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "retrieve historical BTC-USD hourly close prices from 2020 to 2026, with 30-hour SMA and 30-minute price movement data",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal",
+      "volume",
+      "order_book"
+    ],
+    "hypothesis_timeframe": "2020–2026",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
