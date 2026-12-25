@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-25T13:44Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-25T13:43Z | S07c | Hourly trend persistence in BTC-USD | e446133ea32f8b | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-25T13:43Z | S10c | ETH-USD hourly mean reversion after 1% breakout  | c02b29ac477cb2 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-25T13:42Z | S02c | BTC-USD hourly trend persistence after large pos | 14ab92c8ace3d5 | HOLD |
+| 2026-12-25T13:41Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-25T11:06Z | S03c | ETH-USD hourly mean reversion 24‑hour lag | 918b14dd1ea4d4 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-25T11:05Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-25T11:04Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 1305d2133a6552 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-24T18:44Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | d8a3a2d8d84f3a | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-24T18:43Z | S05c | BTC-USD hourly opening range breakout persistenc | cee915fedd9cb4 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-24T18:42Z | S08a | Mean‑reversion of hourly realized volatility und | d0334515fd7f1f | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-24T17:58Z | S09d | BTC-USD hourly trend reversal after 10‑hour uptr | 3c282781de3e31 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-24T17:57Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | 781cd75b11a0e9 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-24T17:56Z | S04a | gap_down_quality | 7bcc36d36bb525 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-24T17:55Z | S07c | Hourly trend persistence in BTC-USD | 42dcd9891c4083 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-24T17:55Z | S02c | BTC-USD hourly mean reversion after extreme nega | f7836852baf194 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
