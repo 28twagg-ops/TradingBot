@@ -1,0 +1,19 @@
+20:38:24  INFO      Mode: evening_prep
+/home/runner/work/TradingBot/TradingBot/rubber_band_bot.py:2928: DeprecationWarning: Order.order_type is deprecated. Use type instead.
+  "type": str(getattr(o, "order_type", "?")),
+20:38:25  INFO        [prep_positions] 2/2 (2 valid)
+20:38:25  INFO        Universe cache hit: 903 tickers (tickers_2026-12-25.json)
+20:38:26  INFO        [prep_universe] 40/901 (40 valid)
+20:38:27  INFO        [prep_universe] 80/901 (80 valid)
+20:38:28  INFO        [prep_universe] 120/901 (120 valid)
+20:38:29  INFO        [prep_universe] 160/901 (160 valid)
+20:38:29  INFO        [prep_universe] 200/901 (199 valid)
+20:38:40  INFO        [prep_universe] 240/901 (238 valid)
+20:38:50  INFO        [prep_universe] 280/901 (278 valid)
+20:39:03  INFO        [prep_universe] 320/901 (318 valid)
+20:39:16  INFO        [prep_universe] 360/901 (358 valid)
+20:39:26  INFO        [prep_universe] 400/901 (398 valid)
+20:39:39  INFO        [prep_universe] 440/901 (438 valid)
+20:39:52  INFO        [prep_universe] 480/901 (477 valid)
+20:40:02  INFO        [prep_universe] 520/901 (517 valid)
+20:40:15  INFO        [prep_universe] 560/901 (557 valid)
