@@ -17771,3 +17771,219 @@ Wrote /home/runner/work/TradingBot/TradingBot/logs/rubber_band_report.md
 ```
 
 ---
+
+## Run 20261225T204657Z
+
+- UTC timestamp: `20261225T204657Z`
+- GitHub run: [#19672](https://github.com/28twagg-ops/TradingBot/actions/runs/51845530442)
+- Run id: `51845530442`
+- Live bot: exit=`0`, duration=`41s`
+- Live options: exit=`0`, duration=`1s`
+- Paper options: exit=`0`, duration=`9s`
+- Full logs: `logs/action_runs/20261225T204657Z_live_bot.log`, `logs/action_runs/20261225T204657Z_live_options.log`, `logs/action_runs/20261225T204657Z_options_bot.log`
+
+
+### Options data quality (CLEAN vs TAINTED vs KEEP-only)
+
+| Slice | n | Win% | Med% | Avg% | $ |
+|---|---:|---:|---:|---:|---:|
+| CLEAN | 2053 | 47.9 | -32.8 | +32.0 | $+20,896 |
+| TAINTED | 2268 | 28.7 | -44.6 | +3.6 | $-16,946 |
+| KEEP-only | 984 | 58.3 | +50.0 | +45.6 | $+13,756 |
+| KEEP-only recent | 799 | 56.9 | +52.0 | +49.2 | $+10,247 |
+
+- KEEP strategies (21): S164, S166, S167, S168, S173, S174, S350, S352, S356, S357, S359, S361, S362, S365, S396, S397, S403, S404, S406, S410, S411
+- KILL strategies (27): ORPHAN, S202, S203, S207, S210, S211, S212, S216, S217, S218, S351, S353, S354, S355, S360, S363, S364, S366, S398, S399, S401, S405, S407, S408, S412, S430, S432
+- Note: KILL/KEEP are advisory - all strategies still trade for ~1 week observation.
+
+- Options structured summary (latest JSON):
+```json
+{"ts_et":"2026-12-25T15:47:41.050718-05:00","date":"2026-12-25","mode":"manage-only","header":"manage-only (past entry window)","elapsed_s":1.2,"phases_s":{"reconcile":0.2,"cancel":0.1,"manage":0.4,"protective_stops":0.06},"signals":0,"placed":0,"equity":980346.1,"open_positions":1,"pending_orders":0,"open_lots":1,"submitted_today":0,"filled_today":0,"unattributed_contracts":0,"top_signals":[],"github_run":"19672","github_run_id":"51845530442","status":"ok","data_quality":{"clean":{"n":2053,"win":47.93,"med":-32.81,"avg":31.99,"pnl":20895.83},"tainted":{"n":2268,"win":28.7,"med":-44.62,"avg":3.58,"pnl":-16946.28},"keep_only":{"n":984,"win":58.33,"med":50.0,"avg":45.6,"pnl":13756.45},"keep_only_recent":{"n":799,"win":56.95,"med":52.05,"avg":49.17,"pnl":10247.0},"keep_strategies":["S164","S166","S167","S168","S173","S174","S350","S352","S356","S357","S359","S361","S362","S365","S396","S397","S403","S404","S406","S410","S411"],"kill_strategies":["ORPHAN","S202","S203","S207","S210","S211","S212","S216","S217","S218","S351","S353","S354","S355","S360","S363","S364","S366","S398","S399","S401","S405","S407","S408","S412","S430","S432"]}}
+```
+
+### Live bot (tail)
+
+```text
+... (242 earlier lines - see full log file)
+|    ENTER [eq] ALLE  Pullback50                                   $33.31|
+|    ENTER [eq] AEE  Pullback50                                    $33.31|
+|    ENTER [eq] AAPL  Pullback50                                   $33.31|
+|    ENTER [eq] AIZ  Pullback50                                    $33.31|
+|    ENTER [eq] BALL  Pullback50                                   $33.31|
+|    ENTER [eq] BLK  Pullback50                                    $33.31|
+|    ENTER [eq] CHD  Pullback50                                    $33.31|
+|    ENTER [eq] CB  Pullback50                                     $33.31|
+|    ENTER [eq] CL  Pullback50                                     $33.31|
+|    ENTER [eq] DE  Pullback50                                     $33.31|
+|    ENTER [eq] DXCM  Pullback50                                   $33.31|
+|    ENTER [eq] D  Pullback50                                      $33.31|
+|    ENTER [eq] ES  Pullback50                                     $33.31|
+|    ENTER [eq] EVRG  Pullback50                                   $33.31|
+|    ENTER [eq] FAST  Pullback50                                   $33.31|
+|    ENTER [eq] FTV  Pullback50                                    $33.31|
+|    ENTER [eq] GEHC  Pullback50                                   $33.31|
+|    ENTER [eq] GPN  Pullback50                                    $33.31|
+|    ENTER [eq] IEX  Pullback50                                    $33.31|
+|    ENTER [eq] ITW  Pullback50                                    $33.31|
+|    ENTER [eq] IVZ  Pullback50                                    $33.31|
+|    ENTER [eq] KHC  Pullback50                                    $33.31|
+|    ENTER [eq] KIM  Pullback50                                    $33.31|
+|    ENTER [eq] LLY  Pullback50                                    $33.31|
+|    ENTER [eq] LIN  Pullback50                                    $33.31|
+|    ENTER [eq] LOW  Pullback50                                    $33.31|
+|    ENTER [eq] MTD  Pullback50                                    $33.31|
+|    ENTER [eq] MCO  Pullback50                                    $33.31|
+|    ENTER [eq] NDSN  Pullback50                                   $33.31|
+|    ENTER [eq] PYPL  Pullback50                                   $33.31|
+|    ENTER [eq] PAYX  Pullback50                                   $33.31|
+|    ENTER [eq] PGR  Pullback50                                    $33.31|
+|    ENTER [eq] PTC  Pullback50                                    $33.31|
+|    ENTER [eq] PSA  Pullback50                                    $33.31|
+|    ENTER [eq] SPG  Pullback50                                    $33.31|
+|    ENTER [eq] SHW  Pullback50                                    $33.31|
+|    ENTER [eq] LUV  Pullback50                                    $33.31|
+|    ENTER [eq] SJM  Pullback50                                    $33.31|
+|    ENTER [eq] TYL  Pullback50                                    $33.31|
+|    ENTER [eq] VLO  Pullback50                                    $33.31|
+|    ENTER [eq] WRB  Pullback50                                    $33.31|
+|    ENTER [eq] WMT  Pullback50                                    $33.31|
+|    ENTER [eq] AMG  Pullback50                                    $33.31|
+|    ENTER [eq] ATR  Pullback50                                    $33.31|
+|    ENTER [eq] BRKR  Pullback50                                   $33.31|
+|    ENTER [eq] CART  Pullback50                                   $33.31|
+|    ENTER [eq] CHH  Pullback50                                    $33.31|
+|    ENTER [eq] DOCU  Pullback50                                   $33.31|
+|    ENTER [eq] ESNT  Pullback50                                   $33.31|
+|    ENTER [eq] EXEL  Pullback50                                   $33.31|
+|    ENTER [eq] FHI  Pullback50                                    $33.31|
+|    ENTER [eq] GATX  Pullback50                                   $33.31|
+|    ENTER [eq] KBR  Pullback50                                    $33.31|
+|    ENTER [eq] LECO  Pullback50                                   $33.31|
+|    ENTER [eq] OPCH  Pullback50                                   $33.31|
+|    ENTER [eq] SYNA  Pullback50                                   $33.31|
+|    ENTER [eq] TXNM  Pullback50                                   $33.31|
+|    ENTER [eq] WEX  Pullback50                                    $33.31|
+|    ENTER [eq] WTS  Pullback50                                    $33.31|
+|    ENTER [eq] GNRC  VWAP_Reclaim                                 $33.31|
+|    ENTER [eq] MP  VWAP_Reclaim                                   $33.31|
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+20:47:38  INFO        Daily log -> logs/daily/2026-12-25.md
+20:47:38  INFO        Dashboard written → logs/dashboard.md
+
+|  Regime                                                            BULL|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             62|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  0 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             2|
+|  Equity                                                         $222.06|
+|  Cash                                                           $121.32|
++========================================================================+
+```
+
+### Live options micro (tail)
+
+```text
+=== options_live_micro LIVE 2026-12-25T15:47:39.086376-05:00 share=25% ===
+2026-12-25 15:47:39,086 INFO === options_live_micro LIVE 2026-12-25T15:47:39.086376-05:00 share=25% ===
+Live account equity $222.06 cash $121.32 #225458845 options_level=3
+2026-12-25 15:47:39,197 INFO Live account equity $222.06 cash $121.32 #225458845 options_level=3
+Live micro: manage/exits only
+2026-12-25 15:47:39,282 INFO Live micro: manage/exits only
+Live micro done. open_options=0 lots=0
+2026-12-25 15:47:39,311 INFO Live micro done. open_options=0 lots=0
+```
+
+### Paper options bot (tail)
+
+```text
+... (256 earlier lines - see full log file)
+| 2026-09-24 |   10 |   12 |   12 |    0 |   11 |   10 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    55 |
+| 2026-09-25 |   12 |   14 |   12 |    0 |   12 |   12 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    62 |
+| 2026-09-28 |    2 |    4 |    2 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    14 |
+| 2026-10-02 |    0 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     2 |
+| 2026-10-07 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-10-08 |    2 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-10-09 |    2 |    1 |    0 |    0 |    1 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     6 |
+| 2026-10-13 |    2 |    2 |    0 |    2 |    2 |    1 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     9 |
+| 2026-10-14 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-10-15 |    2 |    2 |    0 |    2 |    0 |    1 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     7 |
+| 2026-10-16 |    2 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-10-20 |    1 |    2 |    0 |    0 |    0 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     5 |
+| 2026-10-21 |    2 |    3 |    0 |    2 |    3 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    12 |
+| 2026-10-22 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-10-23 |    0 |    2 |    0 |    0 |    0 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     4 |
+| 2026-10-26 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     4 |
+| 2026-10-27 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     4 |
+| 2026-10-28 |    0 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     2 |
+| 2026-10-29 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-10-30 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-11-02 |    2 |    0 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     6 |
+| 2026-11-03 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-11-04 |    2 |    2 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-11-05 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-11-06 |    1 |    1 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-11-09 |    0 |    2 |    0 |    0 |    0 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     4 |
+| 2026-11-10 |    2 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-11-12 |    0 |    4 |    0 |    2 |    4 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    12 |
+| 2026-11-13 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-11-16 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-11-17 |    1 |    2 |    0 |    2 |    2 |    1 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-11-20 |    2 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-11-23 |    2 |    0 |    0 |    0 |    0 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     4 |
+| 2026-11-24 |    4 |    4 |    0 |    2 |    4 |    4 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    18 |
+| 2026-11-25 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-11-30 |    0 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     2 |
+| 2026-12-02 |    2 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-12-03 |    2 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-12-04 |    2 |    2 |    0 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-12-07 |    0 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     6 |
+| 2026-12-08 |    2 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-12-09 |    2 |    2 |    0 |    0 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     6 |
+| 2026-12-10 |    0 |    2 |    0 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     6 |
+| 2026-12-11 |    2 |    1 |    1 |    1 |    2 |    1 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-12-14 |    2 |    0 |    2 |    2 |    0 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     8 |
+| 2026-12-15 |    0 |    0 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     2 |
+| 2026-12-16 |    2 |    2 |    2 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+| 2026-12-18 |    0 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |     4 |
+| 2026-12-22 |    0 |    2 |    2 |    2 |    2 |    2 |    0 |    0 |    0 |    0 |    0 |    0 |    0 |    10 |
+
+## Notes
+
+- Pre-router-fix (before 2026-07-17 commit `56660c9e`): S163/S166 were starved — expect zeros until a post-fix entry-window gap-down day.
+- Controlled layout places one ENTRY per matching bucket×strategy; raw counts inflate, unique underlyings do not.
+
+
+Wrote /home/runner/work/TradingBot/TradingBot/logs/options_trial/reports/signal_frequency.md
+## Ledger health — 2026-12-25
+| Check                       | Count | Status |
+|-----------------------------|------:|--------|
+| Current stuck (state)       |     0 | OK |
+| Orphaned lots (post-stable) |  1927 | WARN | <<<
+| Missing exit records (post) |  1927 | WARN | <<<
+| State/ledger mismatches     |     0 | OK |
+| Total open lots             |     1 | INFO |
+| Total closed lots           |  3431 | INFO |
+| Pre-cutoff audit debt       |     0 | INFO |
+| Transition audit debt       |   744 | INFO |
+
+Wrote /home/runner/work/TradingBot/TradingBot/logs/options_trial/reports/ledger_health.md
+Wrote /home/runner/work/TradingBot/TradingBot/logs/options_trial/reports/2026-12-25_data_quality.md
+Wrote /home/runner/work/TradingBot/TradingBot/logs/options_trial/reports/2026-12-25_data_quality.csv
+Wrote /home/runner/work/TradingBot/TradingBot/logs/options_trial/reports/latest_data_quality.json
+Wrote /home/runner/work/TradingBot/TradingBot/logs/options_trial/reports/latest_data_quality_snippet.md
+CLEAN n=2053 med=-32.8% | TAINTED n=2268 med=-44.6% | KEEP-only n=984 med=+50.0% | KILL=27 KEEP=21
+Wrote /home/runner/work/TradingBot/TradingBot/logs/dashboard.html
+equity=222.06 router=CONFIRMED leaderboard_rows=108
+Wrote /home/runner/work/TradingBot/TradingBot/logs/rubber_band_report.md
+| 1 | MA_Squeeze | 5 | 80% | +0.57% | +0.50% | +0.01% | 140.00 | 0.0d | $+1.39 | WATCH |
+| 2 | unknown | 32 | 19% | -0.03% | -0.59% | -1.27% | 1.44 | 0.0d | $+0.29 | ACTIVE |
+```
+
+---
