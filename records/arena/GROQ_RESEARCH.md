@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-25T05:59Z | S06c | BTC-USD relative strength to SPY hourly mean rev | d79dc7e0548dd6 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-25T05:58Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | c46dd149500ebd | HOLD |
+| 2026-12-25T05:58Z | S05c | BTC-USD hourly opening range breakout persistenc | 8ce59babfd73f4 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-25T05:57Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 1305d2133a6552 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-25T05:56Z | S01b | BTC-USD hourly trend persistence | c347c42784c09c | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-24T23:29Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 3c6ad65b0c2ea1 | HOLD |
 | 2026-12-24T23:29Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-24T23:28Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | e61411d909e10c | HOLD_INVALID_MODEL_DECISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-24T11:28Z | S04a | gap_down_quality | 9533d6469ae4da | HOLD |
 | 2026-12-24T11:28Z | S07c | Hourly trend persistence in BTC-USD | 04ac4591d48747 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-24T11:27Z | S02c | BTC-USD hourly trend persistence after large pos | 7c1676d7625f57 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-24T10:57Z | S10c | ETH-USD hourly trend after 1% breakout above 24‑ | 8ea634fb94e9e3 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-24T10:56Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-24T10:55Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | f29504ff500412 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-24T10:55Z | S05c | BTC-USD hourly opening range breakout persistenc | 28b1fb9b77bde0 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-24T10:54Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
