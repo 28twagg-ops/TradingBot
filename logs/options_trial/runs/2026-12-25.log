@@ -4684,8 +4684,8 @@ Per-bucket exit stats (all time)
 Full detail: logs/options_trial/runs/2026-12-25.log
 elapsed=31.0s reconcile=0.2s cancel=0.07s manage=0.35s scan=29.74s entries=0.03s
 
-=== 09:53:41 ET — entry+manage (0 new) [elapsed=43.1s reconcile=0.45s cancel=0.15s manage=0.69s scan=40.91s entries=0.07s] ===
-=== options_morning_bot (PAPER) 2026-12-25T09:53:41.065089-05:00 ===
+=== 09:58:00 ET — entry+manage (0 new) [elapsed=29.6s reconcile=0.21s cancel=0.07s manage=0.36s scan=28.32s entries=0.04s] ===
+=== options_morning_bot (PAPER) 2026-12-25T09:58:00.454524-05:00 ===
 
 [Run context]
 Paper auth OK — equity $980346.10, account PA33P8KT02IL
@@ -5273,5 +5273,5 @@ Per-bucket exit stats (all time)
 |  SMCI261231C00029000           1    -32.7%   $    -16.00               |
 +========================================================================+
 Full detail: logs/options_trial/runs/2026-12-25.log
-elapsed=43.1s reconcile=0.45s cancel=0.15s manage=0.69s scan=40.91s entries=0.07s
+elapsed=29.6s reconcile=0.21s cancel=0.07s manage=0.36s scan=28.32s entries=0.04s
 

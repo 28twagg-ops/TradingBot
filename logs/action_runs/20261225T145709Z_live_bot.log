@@ -1,0 +1,67 @@
+14:57:10  INFO      Mode: morning_scan
+14:57:11  INFO      Morning scan already completed today (2026-12-25T14:48:05.409149Z) — exits-only pass
+14:57:11  INFO        place_all_stops: checking 2 positions...
+14:57:11  INFO        STOP skipped COST: fractional (0.0317 shares) — software exit will handle it
+14:57:11  INFO        STOP skipped ED: fractional (0.5706 shares) — software exit will handle it
+14:57:11  INFO        [positions] 2/2 (2 valid)
+/home/runner/work/TradingBot/TradingBot/rubber_band_bot.py:1754: DeprecationWarning: Order.order_type is deprecated. Use type instead.
+  f"type={getattr(o,'order_type','?')}  id={o.id}")
+14:57:11  INFO        SELL order cancelled COST  type=OrderType.MARKET  id=2bdd98a8-e768-497f-b65b-aae4244b1284
+14:57:11  INFO        SELL LIMIT COST  qty=0.031714842  limit=$1049.71  id=d57ae57e-9a27-4249-9600-6b44eeafa255
+14:57:31  INFO        SELL LIMIT not filled for COST, falling back to market
+14:57:31  INFO        SELL MARKET COST closed
+14:57:34  INFO        SELL order cancelled ED  type=OrderType.MARKET  id=57725caf-190b-4570-ac5e-7f6cafd95a5a
+14:57:34  INFO        SELL LIMIT ED  qty=0.570607942  limit=$117.85  id=cebbb15e-136c-4fe2-8cd0-3a43cc500a57
+14:57:55  INFO        SELL LIMIT not filled for ED, falling back to market
+14:57:55  INFO        SELL MARKET ED closed
+14:57:57  INFO        Daily log -> logs/daily/2026-12-25.md
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                      MORNING_SCAN|
+|  Time                                                         14:57 UTC|
+|  Regime                                                            BULL|
+|  Universe                                                          both|
+|  Equity                                                         $222.06|
++========================================================================+
+
++========================================================================+
+|                           STOCKS EXIT CHECK                            |
++========================================================================+
+|  Exit logic                   stop-0.5% / 3d max  (midline at EOD only)|
++------------------------------------------------------------------------+
+|  COST  P&L +0.7%  $+0.24                      EXIT: max_hold 3d (+0.7%)|
+|  COST         PARTIAL SELL (0.0317 sh remain) — will retry this session|
+|  ED  P&L +1.9%  $+1.23                        EXIT: max_hold 3d (+1.9%)|
+|  ED           PARTIAL SELL (0.5706 sh remain) — will retry this session|
++========================================================================+
+
++========================================================================+
+|                            EXIT RUN SUMMARY                            |
++========================================================================+
+|  Mode                                                             exits|
+|  Candidates                                                           2|
+|  Deferred/Skipped                                      already logged 0|
+|  Data skips                                             no price data 0|
+|  Se~  2 attempted  |  0 filled  |  2 partial  |  0 pending  |  0 failed|
+|  Holds                                                                0|
+|  Logged exits                                                         0|
++========================================================================+
+
++========================================================================+
+|            OPTIONS SLEEVE  (managed by options_live_micro)             |
++========================================================================+
+|                                                                        |
+|  No open option positions.                                             |
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                      STOP-LOSS BREACHES THIS RUN                       |
++========================================================================+
+|  None                                                                  |
++========================================================================+
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
