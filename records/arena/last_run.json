@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-25T06:04:22.304891+00:00",
+  "timestamp": "2026-12-25T13:51:45.252503+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
-      "action": "BUY BTC-USD",
+      "action": "BUY ETH-USD",
       "generation_index": 1,
-      "cash": 27.83485194,
-      "equity": 100.109,
-      "ledger_events": 9,
+      "cash": 16.79041629,
+      "equity": 100.4258,
+      "ledger_events": 10,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -15,7 +15,7 @@
       "action": "HOLD",
       "generation_index": 2,
       "cash": 36.45083986,
-      "equity": 100.5042,
+      "equity": 101.1979,
       "ledger_events": 18,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
@@ -39,11 +39,11 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "HOLD",
+      "action": "BUY BTC-USD",
       "generation_index": 2,
-      "cash": 50.3986618,
-      "equity": 100.3879,
-      "ledger_events": 22,
+      "cash": 30.41180527,
+      "equity": 100.348,
+      "ledger_events": 23,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -51,17 +51,17 @@
       "action": "HOLD",
       "generation_index": 2,
       "cash": 36.45083986,
-      "equity": 100.5042,
+      "equity": 101.1979,
       "ledger_events": 18,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S07": {
-      "action": "HOLD",
+      "action": "BUY BTC-USD",
       "generation_index": 2,
-      "cash": 47.12995513,
-      "equity": 96.4639,
-      "ledger_events": 36,
+      "cash": 28.45206151,
+      "equity": 96.4266,
+      "ledger_events": 37,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -75,11 +75,11 @@
       "missing_quotes": []
     },
     "S09": {
-      "action": "HOLD",
+      "action": "BUY ETH-USD",
       "generation_index": 3,
-      "cash": 53.08498044,
-      "equity": 103.9034,
-      "ledger_events": 12,
+      "cash": 32.02065131,
+      "equity": 104.7128,
+      "ledger_events": 13,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -87,7 +87,7 @@
       "action": "HOLD",
       "generation_index": 2,
       "cash": 60.37875807,
-      "equity": 100.2625,
+      "equity": 101.3976,
       "ledger_events": 17,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
