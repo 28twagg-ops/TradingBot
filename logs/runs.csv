@@ -16641,3 +16641,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-25 20:07:05,exits,bull,222.06,121.32,0,0,0,2,COST|ED,both
 2026-12-25 20:12:03,exits,bull,222.06,121.32,0,0,0,2,COST|ED,both
 2026-12-25 20:17:24,exits,bull,222.06,121.32,0,0,0,2,COST|ED,both
+2026-12-25 20:22:08,exits,bull,222.06,121.32,0,0,0,2,COST|ED,both
