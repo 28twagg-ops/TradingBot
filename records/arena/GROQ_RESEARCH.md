@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-25T11:06Z | S03c | ETH-USD hourly mean reversion 24‑hour lag | 918b14dd1ea4d4 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-25T11:05Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-25T11:04Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 1305d2133a6552 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-25T11:03Z | S01b | BTC-USD hourly trend persistence | 8fc6c2ca1363dd | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-25T11:03Z | S08a | Volatility predicts magnitude of hourly BTC-USD  | 88690db7015d8e | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-25T06:07Z | S04a | gap_down_quality | 825c0eb4108980 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-25T06:06Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-25T06:05Z | S07c | Hourly trend persistence in BTC-USD | 1a1d093100ff80 | HOLD_INVALID_MODEL_DECISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-24T17:56Z | S04a | gap_down_quality | 7bcc36d36bb525 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-24T17:55Z | S07c | Hourly trend persistence in BTC-USD | 42dcd9891c4083 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-24T17:55Z | S02c | BTC-USD hourly mean reversion after extreme nega | f7836852baf194 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-24T17:24Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 2fd3c8b6f675e3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-24T17:23Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 1afdf8ab2c481f | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-24T17:22Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 79303f25668f7c | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-24T17:22Z | S05c | BTC-USD hourly opening range breakout persistenc | 528afab672ba52 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-24T17:21Z | S08a | Hourly price momentum in BTC-USD | a9fbe2d00261d5 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
