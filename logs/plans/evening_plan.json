@@ -1,22 +1,22 @@
 {
   "mode_name": "evening",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "month": 12,
   "regime": "bull",
   "positions_count": 2,
   "positions_snapshot": [
     {
       "ticker": "COST",
-      "strategy": "Pullback50",
-      "dollar_amt": 33.347839,
+      "strategy": "unknown",
+      "dollar_amt": 33.357988,
       "entry_price": 1044.306,
-      "current_price": 1051.49,
-      "pnl_pct": 0.688,
-      "pnl_dollar": 0.227839
+      "current_price": 1051.81,
+      "pnl_pct": 0.719,
+      "pnl_dollar": 0.237988
     },
     {
       "ticker": "ED",
-      "strategy": "Pullback50",
+      "strategy": "unknown",
       "dollar_amt": 67.383092,
       "entry_price": 115.928986,
       "current_price": 118.09,
@@ -24,8 +24,23 @@
       "pnl_dollar": 1.233092
     }
   ],
-  "open_sell_orders": [],
-  "scan_universe_count": 900,
+  "open_sell_orders": [
+    {
+      "ticker": "ED",
+      "type": "OrderType.MARKET",
+      "qty": "0.570607942",
+      "limit": "None",
+      "stop": "None"
+    },
+    {
+      "ticker": "COST",
+      "type": "OrderType.MARKET",
+      "qty": "0.031714842",
+      "limit": "None",
+      "stop": "None"
+    }
+  ],
+  "scan_universe_count": 901,
   "exit_plan": [
     {
       "ticker": "ED",
@@ -111,23 +126,23 @@
       "regime": "bull"
     },
     {
-      "ticker": "CB",
-      "strategy": "Pullback50",
-      "close": 362.98,
-      "rsi": 34.6,
-      "vol_z": -1.96,
-      "trigger": "50MA bounce (-0.8%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
       "ticker": "CHD",
       "strategy": "Pullback50",
       "close": 110.75,
       "rsi": 27.8,
       "vol_z": -1.93,
       "trigger": "50MA bounce (+0.7%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "bull"
+    },
+    {
+      "ticker": "CB",
+      "strategy": "Pullback50",
+      "close": 362.98,
+      "rsi": 34.6,
+      "vol_z": -1.96,
+      "trigger": "50MA bounce (-0.8%)",
       "seasonal": false,
       "month": 12,
       "regime": "bull"
@@ -177,23 +192,23 @@
       "regime": "bull"
     },
     {
-      "ticker": "EVRG",
-      "strategy": "Pullback50",
-      "close": 84.62,
-      "rsi": 36.0,
-      "vol_z": -1.34,
-      "trigger": "50MA bounce (-0.9%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
       "ticker": "ES",
       "strategy": "Pullback50",
       "close": 70.31,
       "rsi": 37.9,
       "vol_z": -1.51,
       "trigger": "50MA bounce (+0.8%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "bull"
+    },
+    {
+      "ticker": "EVRG",
+      "strategy": "Pullback50",
+      "close": 84.62,
+      "rsi": 36.0,
+      "vol_z": -1.34,
+      "trigger": "50MA bounce (-0.9%)",
       "seasonal": false,
       "month": 12,
       "regime": "bull"
@@ -287,23 +302,23 @@
       "regime": "bull"
     },
     {
-      "ticker": "KIM",
-      "strategy": "Pullback50",
-      "close": 25.04,
-      "rsi": 42.9,
-      "vol_z": -1.18,
-      "trigger": "50MA bounce (+0.9%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
       "ticker": "KHC",
       "strategy": "Pullback50",
       "close": 24.57,
       "rsi": 39.3,
       "vol_z": -2.09,
       "trigger": "50MA bounce (-0.2%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "bull"
+    },
+    {
+      "ticker": "KIM",
+      "strategy": "Pullback50",
+      "close": 25.04,
+      "rsi": 42.9,
+      "vol_z": -1.18,
+      "trigger": "50MA bounce (+0.9%)",
       "seasonal": false,
       "month": 12,
       "regime": "bull"
@@ -375,23 +390,23 @@
       "regime": "bull"
     },
     {
-      "ticker": "PAYX",
-      "strategy": "Pullback50",
-      "close": 112.92,
-      "rsi": 42.0,
-      "vol_z": -1.1,
-      "trigger": "50MA bounce (-0.5%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
       "ticker": "PYPL",
       "strategy": "Pullback50",
       "close": 57.17,
       "rsi": 48.5,
       "vol_z": -1.44,
       "trigger": "50MA bounce (+0.1%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "bull"
+    },
+    {
+      "ticker": "PAYX",
+      "strategy": "Pullback50",
+      "close": 112.92,
+      "rsi": 42.0,
+      "vol_z": -1.1,
+      "trigger": "50MA bounce (-0.5%)",
       "seasonal": false,
       "month": 12,
       "regime": "bull"
@@ -430,23 +445,23 @@
       "regime": "bull"
     },
     {
-      "ticker": "SHW",
-      "strategy": "Pullback50",
-      "close": 346.83,
-      "rsi": 37.9,
-      "vol_z": -1.47,
-      "trigger": "50MA bounce (+0.2%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "bull"
-    },
-    {
       "ticker": "SPG",
       "strategy": "Pullback50",
       "close": 223.62,
       "rsi": 34.5,
       "vol_z": -1.61,
       "trigger": "50MA bounce (-0.0%)",
+      "seasonal": false,
+      "month": 12,
+      "regime": "bull"
+    },
+    {
+      "ticker": "SHW",
+      "strategy": "Pullback50",
+      "close": 346.83,
+      "rsi": 37.9,
+      "vol_z": -1.47,
+      "trigger": "50MA bounce (+0.2%)",
       "seasonal": false,
       "month": 12,
       "regime": "bull"
@@ -650,6 +665,17 @@
       "regime": "bull"
     },
     {
+      "ticker": "MP",
+      "strategy": "VWAP_Reclaim",
+      "close": 41.56,
+      "rsi": 54.3,
+      "vol_z": 1.02,
+      "trigger": "VWAP reclaim VZ=1.0",
+      "seasonal": false,
+      "month": 12,
+      "regime": "bull"
+    },
+    {
       "ticker": "OPCH",
       "strategy": "Pullback50",
       "close": 31.53,
@@ -705,5 +731,5 @@
       "regime": "bull"
     }
   ],
-  "saved_at_utc": "2026-12-24T20:35:42Z"
+  "saved_at_utc": "2026-12-25T20:35:45Z"
 }
