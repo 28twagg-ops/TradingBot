@@ -1,0 +1,69 @@
+00:02:20  INFO      Mode: ext_exits
+00:02:21  INFO        Daily log -> logs/daily/2026-12-25.md
+00:02:21  INFO        Daily log reconciled -> logs/daily/2026-12-25.md (0 ledger rows)
+00:02:21  INFO        SELL LIMIT [EXT HRS] COST  qty=0.031714842  limit=$1049.91  id=8653f6c8-789c-4e4c-b9f0-c70be77153f9
+00:02:26  INFO        SELL LIMIT[EXT] pending for COST — 9:35am will follow up
+/home/runner/work/TradingBot/TradingBot/rubber_band_bot.py:1754: DeprecationWarning: Order.order_type is deprecated. Use type instead.
+  f"type={getattr(o,'order_type','?')}  id={o.id}")
+00:02:26  INFO        SELL order cancelled ED  type=OrderType.MARKET  id=5d839f95-bf69-40ef-91e9-08abb3587dbd
+00:02:26  INFO        SELL LIMIT [EXT HRS] ED  qty=0.570607942  limit=$117.91  id=91b8d24a-296c-4112-bb8a-fd0b0594e5bf
+00:02:31  INFO        SELL LIMIT[EXT] pending for ED — 9:35am will follow up
+00:02:32  INFO        Daily log -> logs/daily/2026-12-25.md
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                         EXT_EXITS|
+|  Time                                                         00:02 UTC|
+|  Regime                                                            BULL|
+|  Universe                                                          both|
+|  Equity                                                         $222.05|
++========================================================================+
+
++========================================================================+
+|                           STOCKS EXIT CHECK                            |
++========================================================================+
+|  Exit log~  stop-0.5% / 3d max  (midline skipped — close already final)|
++------------------------------------------------------------------------+
+|  COST  P&L +0.7%  $+0.23       EXIT [EXTENDED HRS]: max_hold 3d (+0.7%)|
+|  COST                             SELL pending (after-hours limit open)|
+|  ED  P&L +1.9%  $+1.23         EXIT [EXTENDED HRS]: max_hold 3d (+1.9%)|
+|  ED                               SELL pending (after-hours limit open)|
++========================================================================+
+
++========================================================================+
+|                          EXTENDED HOURS SELLS                          |
++========================================================================+
+|                                                                        |
+|  No extended-hours sells this run.                                     |
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                            EXIT RUN SUMMARY                            |
++========================================================================+
+|  Mode                                                         ext_exits|
+|  Candidates                                                           2|
+|  Deferred/Skipped                                      already logged 0|
+|  Data skips                                             no price data 0|
+|  Se~  2 attempted  |  0 filled  |  0 partial  |  2 pending  |  0 failed|
+|  Holds                                                                0|
+|  Logged exits                                                         0|
++========================================================================+
+
++========================================================================+
+|            OPTIONS SLEEVE  (managed by options_live_micro)             |
++========================================================================+
+|                                                                        |
+|  No open option positions.                                             |
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                      STOP-LOSS BREACHES THIS RUN                       |
++========================================================================+
+|  None                                                                  |
++========================================================================+
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             2|
++========================================================================+
