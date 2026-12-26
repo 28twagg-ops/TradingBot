@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-26T10:37Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 8e526442ea445f | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-26T10:36Z | S02c | BTC-USD hourly trend persistence after large pos | c3a0c5992c399d | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-26T10:36Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-26T10:35Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | f65b1269962692 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-26T10:34Z | S05c | BTC-USD hourly opening range breakout persistenc | d0c18ecc205983 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-26T06:00Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 0dfbb5070cdb8c | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-26T05:59Z | S01b | BTC-USD hourly trend persistence | 00a93a0bfe8906 | HOLD |
 | 2026-12-26T05:58Z | S04a | gap_down_quality | 48deaa9b78099c | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-25T17:57Z | S02c | BTC-USD hourly mean reversion after extreme nega | 44dabec098d7d5 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-25T17:56Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-25T17:55Z | S05c | BTC-USD hourly opening range breakout persistenc | 110bc2126a3e83 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-25T13:54Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | a4cdd85bbe3b16 | HOLD |
-| 2026-12-25T13:53Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 1305d2133a6552 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-25T13:53Z | S01b | BTC-USD hourly trend persistence | 14a91c6b56240e | HOLD |
-| 2026-12-25T13:52Z | S08a | Mean‑reversion of hourly absolute returns in BTC | 464e585bd5e1c8 | HOLD |
-| 2026-12-25T13:51Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

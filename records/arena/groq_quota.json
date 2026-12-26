@@ -1,16 +1,22 @@
 {
   "last_provider": {
-    "remaining_daily_requests": 90,
+    "remaining_daily_requests": 95,
     "limit_daily_requests": 100,
-    "remaining_minute_tokens": 5202,
+    "remaining_minute_tokens": 5092,
     "limit_minute_tokens": 8000,
-    "reset_daily_seconds": 8640.0,
-    "reset_minute_seconds": 20.985
+    "reset_daily_seconds": 4320.0,
+    "reset_minute_seconds": 21.81
   },
-  "last_observed_at": "2026-12-26T06:00:03.112950+00:00",
+  "last_observed_at": "2026-12-26T10:37:35.110058+00:00",
   "local_daily_request_ceiling": 72,
-  "last_run_at": "2026-12-26T06:00:03.150077+00:00",
+  "last_run_at": "2026-12-26T10:37:35.152053+00:00",
   "last_batch_attempts": 5,
   "last_batch_successes": 5,
-  "pending_worker_priority": []
+  "pending_worker_priority": [
+    "S07",
+    "S08",
+    "S04",
+    "S01",
+    "S09"
+  ]
 }
