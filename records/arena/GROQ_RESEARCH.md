@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-26T18:07Z | S01b | BTC-USD hourly trend persistence | 63cb11dc4be805 | HOLD |
+| 2026-12-26T18:06Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-26T18:05Z | S04a | gap_down_quality | 9afa2992963053 | HOLD |
+| 2026-12-26T18:05Z | S08a | BTC-USD hourly volatility compression reversion | 1eed88883f288b | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-26T18:04Z | S07c | Hourly trend persistence in BTC-USD | 99804e3852ed3e | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-26T17:00Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | 957e00f7c599ab | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-26T17:00Z | S02c | BTC-USD hourly mean reversion after extreme nega | 56cdf8e270b50d | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-26T16:59Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-25T23:59Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-25T23:58Z | S08a | BTC-USD hourly volatility magnitude predicts nex | 8cc342c22bbbf6 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-25T23:58Z | S04a | gap_down_quality | fa83709a6976bd | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-25T19:59Z | S07c | Hourly trend persistence in BTC-USD | d360b0e28e76a8 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-25T19:59Z | S10c | ETH-USD hourly mean reversion after 4% breakout  | cdfcf623bea1e2 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-25T19:58Z | S02c | BTC-USD hourly mean reversion after extreme nega | 44d42479decf99 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-25T19:57Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-25T19:57Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | d29e158bdc03e4 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
