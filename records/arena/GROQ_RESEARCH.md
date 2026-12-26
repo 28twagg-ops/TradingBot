@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-26T06:00Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 0dfbb5070cdb8c | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-26T05:59Z | S01b | BTC-USD hourly trend persistence | 00a93a0bfe8906 | HOLD |
+| 2026-12-26T05:58Z | S04a | gap_down_quality | 48deaa9b78099c | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-26T05:57Z | S08a | Volatility Compression Reversion in BTC-USD | c40a522423d1e1 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-26T05:57Z | S07c | Hourly trend persistence in BTC-USD | 4a318789df2d50 | HOLD |
 | 2026-12-26T05:51Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 2abfc11154b4c8 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-26T05:51Z | S02c | BTC-USD hourly mean reversion after extreme nega | bc57572c7f4c8f | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-26T05:50Z | S06c | BTC-USD hourly mean‑reversion vs SPY | 91a7eb33e42373 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-25T13:53Z | S01b | BTC-USD hourly trend persistence | 14a91c6b56240e | HOLD |
 | 2026-12-25T13:52Z | S08a | Mean‑reversion of hourly absolute returns in BTC | 464e585bd5e1c8 | HOLD |
 | 2026-12-25T13:51Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-25T13:44Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-25T13:43Z | S07c | Hourly trend persistence in BTC-USD | e446133ea32f8b | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-25T13:43Z | S10c | ETH-USD hourly mean reversion after 1% breakout  | c02b29ac477cb2 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-25T13:42Z | S02c | BTC-USD hourly trend persistence after large pos | 14ab92c8ace3d5 | HOLD |
-| 2026-12-25T13:41Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
