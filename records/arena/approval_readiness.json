@@ -13,10 +13,10 @@
         "NO_VERIFIED_EXECUTABLE_QUOTES_AND_SLIPPAGE",
         "NO_UNTOUCHED_OUT_OF_SAMPLE_MULTIPLE_TEST_CORRECTION"
       ],
-      "forward_marks": 19,
+      "forward_marks": 20,
       "closed_paper_exits": 5,
       "distinct_mark_days": 7,
-      "latest_indicative_equity": 99.7507,
+      "latest_indicative_equity": 99.7145,
       "live_trading_enabled": false,
       "automatic_real_trading": false,
       "approval_requested": false,
@@ -32,7 +32,7 @@
         "NO_VERIFIED_EXECUTABLE_QUOTES_AND_SLIPPAGE",
         "NO_UNTOUCHED_OUT_OF_SAMPLE_MULTIPLE_TEST_CORRECTION"
       ],
-      "forward_marks": 64,
+      "forward_marks": 65,
       "closed_paper_exits": 9,
       "distinct_mark_days": 24,
       "latest_indicative_equity": 100.647,
@@ -52,10 +52,10 @@
         "NO_VERIFIED_EXECUTABLE_QUOTES_AND_SLIPPAGE",
         "NO_UNTOUCHED_OUT_OF_SAMPLE_MULTIPLE_TEST_CORRECTION"
       ],
-      "forward_marks": 38,
+      "forward_marks": 39,
       "closed_paper_exits": 5,
       "distinct_mark_days": 11,
-      "latest_indicative_equity": 102.6279,
+      "latest_indicative_equity": 102.747,
       "live_trading_enabled": false,
       "automatic_real_trading": false,
       "approval_requested": false,
@@ -69,7 +69,7 @@
         "NO_VERIFIED_EXECUTABLE_QUOTES_AND_SLIPPAGE",
         "NO_UNTOUCHED_OUT_OF_SAMPLE_MULTIPLE_TEST_CORRECTION"
       ],
-      "forward_marks": 163,
+      "forward_marks": 164,
       "closed_paper_exits": 20,
       "distinct_mark_days": 56,
       "latest_indicative_equity": 104.5882,
@@ -90,7 +90,7 @@
         "NO_VERIFIED_EXECUTABLE_QUOTES_AND_SLIPPAGE",
         "NO_UNTOUCHED_OUT_OF_SAMPLE_MULTIPLE_TEST_CORRECTION"
       ],
-      "forward_marks": 37,
+      "forward_marks": 38,
       "closed_paper_exits": 11,
       "distinct_mark_days": 10,
       "latest_indicative_equity": 99.9974,
@@ -109,7 +109,7 @@
         "NO_VERIFIED_EXECUTABLE_QUOTES_AND_SLIPPAGE",
         "NO_UNTOUCHED_OUT_OF_SAMPLE_MULTIPLE_TEST_CORRECTION"
       ],
-      "forward_marks": 64,
+      "forward_marks": 65,
       "closed_paper_exits": 9,
       "distinct_mark_days": 24,
       "latest_indicative_equity": 100.647,
@@ -129,7 +129,7 @@
         "NO_VERIFIED_EXECUTABLE_QUOTES_AND_SLIPPAGE",
         "NO_UNTOUCHED_OUT_OF_SAMPLE_MULTIPLE_TEST_CORRECTION"
       ],
-      "forward_marks": 64,
+      "forward_marks": 65,
       "closed_paper_exits": 18,
       "distinct_mark_days": 24,
       "latest_indicative_equity": 96.0989,
@@ -148,7 +148,7 @@
         "NO_VERIFIED_EXECUTABLE_QUOTES_AND_SLIPPAGE",
         "NO_UNTOUCHED_OUT_OF_SAMPLE_MULTIPLE_TEST_CORRECTION"
       ],
-      "forward_marks": 163,
+      "forward_marks": 164,
       "closed_paper_exits": 0,
       "distinct_mark_days": 56,
       "latest_indicative_equity": 100.0,
@@ -168,10 +168,10 @@
         "NO_VERIFIED_EXECUTABLE_QUOTES_AND_SLIPPAGE",
         "NO_UNTOUCHED_OUT_OF_SAMPLE_MULTIPLE_TEST_CORRECTION"
       ],
-      "forward_marks": 31,
+      "forward_marks": 32,
       "closed_paper_exits": 7,
       "distinct_mark_days": 9,
-      "latest_indicative_equity": 102.6219,
+      "latest_indicative_equity": 102.6954,
       "live_trading_enabled": false,
       "automatic_real_trading": false,
       "approval_requested": false,
@@ -187,7 +187,7 @@
         "NO_VERIFIED_EXECUTABLE_QUOTES_AND_SLIPPAGE",
         "NO_UNTOUCHED_OUT_OF_SAMPLE_MULTIPLE_TEST_CORRECTION"
       ],
-      "forward_marks": 64,
+      "forward_marks": 65,
       "closed_paper_exits": 9,
       "distinct_mark_days": 24,
       "latest_indicative_equity": 100.4962,
