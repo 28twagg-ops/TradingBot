@@ -1,9 +1,9 @@
 # Edge lab — evidence, not activity
 
-Updated: 2026-12-26T18:59:09.644569+00:00
+Updated: 2026-12-26T23:47:31.597826+00:00
 
-All generation marks (including retired): 26; summed virtual P&L: $-64.65
-Active marks: 10; virtual P&L: $7.63
+All generation marks (including retired): 26; summed virtual P&L: $-64.87
+Active marks: 10; virtual P&L: $7.41
 
 ## Current books: FIFO realized loss attribution
 
@@ -19,7 +19,7 @@ Active marks: 10; virtual P&L: $7.63
 | ai_state.json:S08 | +0.00 | 0.00 | 0 |
 | ai_state.json:S09 | +0.00 | 0.00 | 0 |
 | ai_state.json:S10 | +0.00 | 0.00 | 0 |
-| state.json:S01 | -0.27 | 0.37 | 5 |
+| state.json:S01 | -0.37 | 0.44 | 6 |
 | state.json:S02 | +0.61 | 1.11 | 9 |
 | state.json:S03 | +2.71 | 0.56 | 5 |
 | state.json:S04 | +4.59 | 2.25 | 20 |
@@ -27,7 +27,7 @@ Active marks: 10; virtual P&L: $7.63
 | state.json:S06 | +0.61 | 1.11 | 9 |
 | state.json:S07 | -4.17 | 1.48 | 18 |
 | state.json:S08 | +0.00 | 0.00 | 0 |
-| state.json:S09 | +2.65 | 0.72 | 7 |
+| state.json:S09 | +2.61 | 0.82 | 8 |
 | state.json:S10 | +0.50 | 1.27 | 9 |
 
 ## Fixed-pair historical proxies
@@ -39,7 +39,7 @@ Cash and exposure-matched long basket benchmarks; no optimization, no untouched 
 |---|---|---:|---:|---:|---:|
 | AAPL/MSFT | REJECT_OR_INSUFFICIENT | -0.32 | 1.6 | -0.58 | 1 |
 | SPY/QQQ | REJECT_OR_INSUFFICIENT | -0.7 | 2.6 | -0.95 | 1 |
-| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -1.69 | 3.01 | -2.93 | 5 |
+| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -1.18 | 4.1 | -2.42 | 5 |
 
 ## Separate prospective pair trials
 
@@ -49,6 +49,6 @@ Each starts with $100 at its first observed fresh close. Signals fill on a later
 |---|---|---:|---:|---:|
 | AAPL/MSFT | STALE_OR_INCOMPLETE_DATA | — | — | — |
 | SPY/QQQ | STALE_OR_INCOMPLETE_DATA | — | — | — |
-| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 96.12 | 93.8 | 5 |
+| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 96.12 | 93.71 | 5 |
 
 No live eligibility. The fixed prospective trials run for research independently of the historical screens; neither is proven profitable.
