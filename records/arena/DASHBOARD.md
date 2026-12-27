@@ -4,20 +4,20 @@
 Stocks/crypto indicative Yahoo hourly prices; NO options executed.
 All 10 workers start at $100; no real money or new AI charges.
 
-Updated: 2026-12-27T18:55:43.112428+00:00
+Updated: 2026-12-27T22:59:09.125557+00:00
 
 | Worker | Virtual action | Equity | Cash | Council |
 |---|---|---:|---:|---|
-| S01b | BUY ETH-USD | 99.73 | 16.60390578 | REVIEW_REQUIRED |
-| S02c | BUY ETH-USD | 100.6 | 36.77504372 | REVIEW_REQUIRED |
+| S01b | SELL BTC-USD | 99.34 | 34.53341977 | REVIEW_REQUIRED |
+| S02c | SELL ETH-USD | 100.19 | 60.51172171 | REVIEW_REQUIRED |
 | S03c | HOLD | 102.93 | 102.93169481 | REVIEW_REQUIRED |
 | S04a | HOLD | 104.59 | 104.58816275 | REVIEW_REQUIRED |
-| S05c | BUY BTC-USD | 100.1 | 18.20654155 | REVIEW_REQUIRED |
-| S06c | BUY ETH-USD | 100.6 | 36.77504372 | REVIEW_REQUIRED |
-| S07c | BUY BTC-USD | 96.2 | 17.05421015 | REVIEW_REQUIRED |
-| S08a | HOLD | 100.0 | 100.0 | REVIEW_REQUIRED |
-| S09d | BUY BTC-USD | 102.53 | 62.96740303 | REVIEW_REQUIRED |
-| S10c | BUY ETH-USD | 100.42 | 60.81360207 | REVIEW_REQUIRED |
+| S05c | SELL BTC-USD | 99.72 | 29.99445407 | REVIEW_REQUIRED |
+| S06c | SELL ETH-USD | 100.19 | 60.51172171 | REVIEW_REQUIRED |
+| S07c | SELL BTC-USD | 95.84 | 28.04965795 | REVIEW_REQUIRED |
+| S08b | HOLD | 100.0 | 100.0 | REVIEW_REQUIRED |
+| S09d | SELL BTC-USD | 102.05 | 102.04581889 | REVIEW_REQUIRED |
+| S10c | SELL ETH-USD | 99.75 | 99.74902836 | REVIEW_REQUIRED |
 
 **Review status:** Missing independently executable market quotes means
 the evidence council cannot certify a real-world trading edge.
