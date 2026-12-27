@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-27T10:44Z | S04a | gap_down_quality | deb0d16ebf458b | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-27T10:43Z | S02c | BTC-USD hourly trend persistence after large pos | 34b1b37375c41e | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-27T10:43Z | S07c | Hourly trend persistence in BTC-USD | ff58078b8d53d8 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-27T10:42Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 0be031c60d764c | HOLD |
+| 2026-12-27T10:41Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 3689d6396d1c04 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-27T08:50Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | a385482f6d2a56 | HOLD |
 | 2026-12-27T08:49Z | S05c | BTC-USD hourly opening range breakout persistenc | 073f04b7bd3362 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-27T08:49Z | S09d | BTC-USD hourly breakout after 5‑hour uptrend end | 54d9aa2af52a28 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-26T18:57Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | d8a3a2d8d84f3a | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-26T18:57Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 0dfbb5070cdb8c | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-26T18:56Z | S05c | BTC-USD hourly opening range breakout persistenc | 514f988f04a1c8 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-26T18:07Z | S01b | BTC-USD hourly trend persistence | 63cb11dc4be805 | HOLD |
-| 2026-12-26T18:06Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-26T18:05Z | S04a | gap_down_quality | 9afa2992963053 | HOLD |
-| 2026-12-26T18:05Z | S08a | BTC-USD hourly volatility compression reversion | 1eed88883f288b | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-26T18:04Z | S07c | Hourly trend persistence in BTC-USD | 99804e3852ed3e | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
