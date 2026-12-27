@@ -1,9 +1,9 @@
 # Edge lab — evidence, not activity
 
-Updated: 2026-12-26T23:47:31.597826+00:00
+Updated: 2026-12-27T05:54:14.493832+00:00
 
-All generation marks (including retired): 26; summed virtual P&L: $-64.87
-Active marks: 10; virtual P&L: $7.41
+All generation marks (including retired): 26; summed virtual P&L: $-64.91
+Active marks: 10; virtual P&L: $7.37
 
 ## Current books: FIFO realized loss attribution
 
@@ -39,7 +39,7 @@ Cash and exposure-matched long basket benchmarks; no optimization, no untouched 
 |---|---|---:|---:|---:|---:|
 | AAPL/MSFT | REJECT_OR_INSUFFICIENT | -0.32 | 1.6 | -0.58 | 1 |
 | SPY/QQQ | REJECT_OR_INSUFFICIENT | -0.7 | 2.6 | -0.95 | 1 |
-| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -1.18 | 4.1 | -2.42 | 5 |
+| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -1.02 | 4.75 | -2.02 | 4 |
 
 ## Separate prospective pair trials
 

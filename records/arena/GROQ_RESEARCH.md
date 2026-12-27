@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-27T05:54Z | S04a | gap_down_quality | e315f4d2afeb43 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-27T05:53Z | S08a |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-27T05:52Z | S02c | BTC-USD hourly trend persistence after large pos | 05aa8002a6dd7d | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-27T05:52Z | S07c | Hourly trend persistence in BTC-USD | 08e6117a5c4791 | HOLD |
+| 2026-12-27T05:51Z | S10c | ETH-USD hourly mean reversion after 4% breakout  | 8e05e833bc3e7b | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-27T01:32Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-27T01:31Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 24dac21cb34577 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-27T01:30Z | S05c | BTC-USD hourly opening range breakout persistenc | dda6e14f245c81 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-26T16:59Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-26T16:58Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | aa824444a506a5 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-26T16:58Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 429b836d38415c | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-26T13:00Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | d8d3b5e123285a | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-26T12:59Z | S05c | BTC-USD hourly opening range breakout persistenc | 3bae8d11452cd3 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-26T12:59Z | S04a | gap_down_quality | 297b0dafe86622 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-26T12:58Z | S08a | Volatility Compression Reversion in BTC-USD | 6b9742cfb185d5 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-26T12:57Z | S07c | Hourly trend persistence in BTC-USD | 35743007949a17 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
