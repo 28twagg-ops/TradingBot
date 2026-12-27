@@ -138,10 +138,19 @@
       ]
     },
     "S08": {
-      "index": 0,
-      "active": "S08a",
-      "started_at": "2026-11-01T18:23:26.157589+00:00",
-      "history": []
+      "index": 1,
+      "active": "S08b",
+      "started_at": "2026-12-27T18:58:35.518678+00:00",
+      "history": [
+        {
+          "generation": "S08a",
+          "archive": "generations/S08a.json",
+          "sha256": "986155bdf7e42dc780c2ea4a5ed13e81ca8be6dbac8308159fe955dc9bc12f71",
+          "equity": 100.0,
+          "closed_at": "2026-12-27T18:58:35.518678+00:00",
+          "decision": "ROTATE_NO_TRADING_ACTIVITY"
+        }
+      ]
     },
     "S09": {
       "index": 3,
