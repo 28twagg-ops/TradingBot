@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "4eeb9480dcba4b78b21ebc0d67184c60",
+  "worker": "S09",
+  "cycle": "2026-12-27T13:28Z",
+  "generation_index": 3,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-27T13:28Z",
+    "generation_index": 3,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly trend reversal after 5-hour uptrend crossing 100-hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "fundamentals"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "df696bcba584e2",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Klondike Solitaire - Play Online & 100% Free | Solitaired.com",
+        "url": "https://solitaired.com/klondike-solitaire",
+        "snippet": "Play the classic Klondike Solitaire for free with no download or registration required. We have Turn 1, Turn 3, and Double Klondike variations available.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "FreeCell - Play Online & 100% Free | Solitaired.com",
+        "url": "https://solitaired.com/freecell",
+        "snippet": "Play FreeCell for free with no download or registration required. Similar to Solitaire, this game lets you to move cards to free open cells as you arrange them.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Klondike Solitaire (Turn 3) - Play Online & 100% Free | Solitaired.com",
+        "url": "https://solitaired.com/klondike-turn-3",
+        "snippet": "Play Klondike Solitaire Turn 3 for free with no registration or download required. It is like classic Klondike, but you can only play every third stock pile card.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped posts in public social media and crypto forums (e.g., Reddit, Twitter, Telegram) that mention BTC-USD price action, 5-",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 89.745,
+      "load_seconds": 0.028,
+      "eval_count": 351,
+      "prompt_eval_count": 1782,
+      "tokens_per_second": 7.051,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 3.5,
+        "free_ram_gb": 6.35,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-27T13:28Z",
+    "id": "df696bcba584e2",
+    "topic": "BTC-USD hourly trend reversal after 5-hour uptrend crossing 100-hour SMA",
+    "hypothesis": "BTC-USD hourly price action exhibits a statistically significant reversal within 3 hours after a 5-hour uptrend crosses above the 100-hour SMA.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "fundamentals"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For a 5-hour uptrend crossing above the 100-hour SMA, observe whether BTC-USD price reverses within 3 hours with a statistically significant downward move (e.g., >2% drop) in at least 10% of such events, using only hourly close prices from 2023-01-01 to 2026-12-27, with no lookahead, and with no ext",
+    "source_search": {
+      "query": "timestamped posts in public social media and crypto forums (e.g., Reddit, Twitter, Telegram) that mention BTC-USD price action, 5-",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Klondike Solitaire - Play Online & 100% Free | Solitaired.com",
+        "url": "https://solitaired.com/klondike-solitaire",
+        "snippet": "Play the classic Klondike Solitaire for free with no download or registration required. We have Turn 1, Turn 3, and Double Klondike variations available.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "FreeCell - Play Online & 100% Free | Solitaired.com",
+        "url": "https://solitaired.com/freecell",
+        "snippet": "Play FreeCell for free with no download or registration required. Similar to Solitaire, this game lets you to move cards to free open cells as you arrange them.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Klondike Solitaire (Turn 3) - Play Online & 100% Free | Solitaired.com",
+        "url": "https://solitaired.com/klondike-turn-3",
+        "snippet": "Play Klondike Solitaire Turn 3 for free with no registration or download required. It is like classic Klondike, but you can only play every third stock pile card.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped posts in public social media and crypto forums (e.g., Reddit, Twitter, Telegram) that mention BTC-USD price action, 5-",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal",
+      "fundamentals"
+    ],
+    "hypothesis_timeframe": "hourly",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
