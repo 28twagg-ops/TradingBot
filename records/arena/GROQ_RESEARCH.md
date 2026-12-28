@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-28T08:07Z | S05c | BTC-USD hourly opening range breakout persistenc | 9a1af3bb848be3 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-28T08:06Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 41924e871ba1ef | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-28T08:05Z | S01b | BTC-USD hourly trend persistence | 9efa25c5d15ee8 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-28T08:05Z | S08b | BTC-USD hourly volatility compression reversion | e6a4080208fe74 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-28T08:04Z | S04a | gap_down_quality | 4b12039a398ab5 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-28T06:41Z | S02c | BTC-USD hourly trend persistence after large pos | a56008ef2daf72 | HOLD |
 | 2026-12-28T06:40Z | S07c | Hourly trend persistence in BTC-USD | 19e747f7529fac | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-28T06:39Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-27T17:32Z | S05c | BTC-USD hourly opening range breakout persistenc | 6922f364262aac | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-27T17:31Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 5e6dfcd2370b3d | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-27T17:30Z | S01b | BTC-USD hourly reversion to 30‑hour SMA under re | bb018200fda9b1 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-27T17:29Z | S08a | BTC-USD hourly volatility mean reversion | 519e912b7f33b3 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-27T16:11Z | S04a | gap_down_quality | 626283b8f16580 | HOLD |
-| 2026-12-27T16:10Z | S02c | BTC-USD hourly mean reversion after extreme nega | d5a593e10ffc22 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-27T16:09Z | S07c | Hourly trend persistence in BTC-USD | 68ef9876cddaf2 | HOLD |
-| 2026-12-27T16:08Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 66f6a36f1ac208 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

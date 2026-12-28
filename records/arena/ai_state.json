@@ -1754,6 +1754,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-28T08:05Z",
+        "id": "9efa25c5d15ee8",
+        "topic": "BTC-USD hourly trend persistence",
+        "hypothesis": "BTC-USD hourly prices continue a recent trend with probability exceeding random chance, measurable by a 5\u2011hour lookback and a 5% return threshold",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "For each hour, if the last 5 hourly returns are all positive, check if the next hour\u2019s return >0.05; compute win rate and compare to 50% benchmark",
+        "source_search": {
+          "query": "BTC hourly trend persistence backtest data",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC hourly trend persistence backtest data",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -17851,6 +17889,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-28T08:04Z",
+        "id": "4b12039a398ab5",
+        "topic": "gap_down_quality",
+        "hypothesis": "After a 2% hourly gap\u2011down in BTC\u2011USD, the price reverts within 6 hours to within 5% of the pre\u2011gap level with \u226590% probability.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "For each hourly gap\u2011down >2% in BTC\u2011USD, check if the price does not return within 5% of the pre\u2011gap level within the next 6 hours using only hourly close prices.",
+        "source_search": {
+          "query": "BTC-USD hourly gap\u2011down >2% events list with subsequent 6\u2011hour price direction",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly gap\u2011down >2% events list with subsequent 6\u2011hour price direction",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ],
     "ai_seen": {
@@ -19831,6 +19907,44 @@
         "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
         "validation_issue": null,
         "falsification_test": "Collect hourly open, high, low, close data for BTC\u2011USD and test whether a 5% breakout followed by a 5\u2011hour lookback of no prior breakouts yields statistically significant excess returns after accounting for fees and slippage.",
+        "source_search": {
+          "query": "BTC-USD hourly open high low close 2024 2025",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly open high low close 2024 2025",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-28T08:07Z",
+        "id": "9a1af3bb848be3",
+        "topic": "BTC-USD hourly opening range breakout persistence",
+        "hypothesis": "A BTC\u2011USD hourly opening\u2011range breakout that exceeds 5\u202f% of the prior 5\u2011hour range and is confirmed by a 5\u2011hour lookback of no prior breakouts is an independently measurable event that precedes a genuine new price regime.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "Check whether a 5\u2011% opening\u2011range breakout occurs and whether a 5\u2011hour lookback shows no prior breakouts; if not, reject hypothesis.",
         "source_search": {
           "query": "BTC-USD hourly open high low close 2024 2025",
           "attempted": [
@@ -27516,6 +27630,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2026-12-28T08:05Z",
+        "id": "e6a4080208fe74",
+        "topic": "BTC-USD hourly volatility compression reversion",
+        "hypothesis": "Hourly realized volatility of BTC-USD tends to revert to a mean after periods of compression, such that a breakout above a threshold predicts a subsequent reversion to the mean within the next 5\u201320 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "If realized volatility is computed and a 5\u201320 hour lookback shows no statistically significant mean reversion after compression events, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC hourly realized volatility calculation",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC hourly realized volatility calculation",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
       }
     ]
   },
@@ -29970,6 +30122,81 @@
         ],
         "hypothesis_timeframe": "hourly",
         "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-28T08:06Z",
+        "id": "41924e871ba1ef",
+        "topic": "BTC-USD hourly trend reversal after 5\u2011hour uptrend ends and price crosses below 100\u2011hour SMA",
+        "hypothesis": "If a 5\u2011hour uptrend ends and the price crosses below the 100\u2011hour SMA, the next hourly close will fall by more than 2% within the following hour.",
+        "candidate": {
+          "family": "trend",
+          "lookback": 5,
+          "threshold": 0.02
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 7,
+            "end": 492,
+            "returns_pct": -8.272,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -19.956,
+            "excess_vs_buy_hold_pct": 11.684,
+            "drawdown_pct": -11.208,
+            "entries": 15,
+            "closed_exits": 15
+          },
+          "retrospective_validation": {
+            "start": 492,
+            "end": 703,
+            "returns_pct": -4.453,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": 1.779,
+            "excess_vs_buy_hold_pct": -6.232,
+            "drawdown_pct": -5.615,
+            "entries": 2,
+            "closed_exits": 2
+          },
+          "cost_stress": {
+            "start": 492,
+            "end": 703,
+            "returns_pct": -5.408,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": 1.27,
+            "excess_vs_buy_hold_pct": -6.677,
+            "drawdown_pct": -6.323,
+            "entries": 2,
+            "closed_exits": 2
+          },
+          "sample_first": "2026-11-29T00:00:00Z",
+          "sample_last": "2026-12-28T06:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD_INVALID_MODEL_DECISION",
+        "validation_issue": "INVALID_PAPER_DECISION",
+        "falsification_test": "For every hour where a 5\u2011hour uptrend ends and the price is below the 100\u2011hour SMA, check if the next hourly close is not lower by at least 2%. If any such instance exists, the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC-USD 5\u2011hour uptrend ending below 100\u2011hour SMA reversal frequency",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD 5\u2011hour uptrend ending below 100\u2011hour SMA reversal frequency",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
       }
