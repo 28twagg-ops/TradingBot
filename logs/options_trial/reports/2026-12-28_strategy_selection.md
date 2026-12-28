@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-28
 
-_Generated 2026-12-28T10:33:16.111200_
+_Generated 2026-12-28T10:38:01.493328_
 
 ## Summary
 
@@ -106,7 +106,7 @@ _Generated 2026-12-28T10:33:16.111200_
 | S430 (DayTrader_ORB) | 3d | drop | 27 | 22.2 | -39.39 | -44.65 | -40.78 | +53.49 | 73 | 0 | 0 | $-241.00 | 18.5% | non-positive median return |
 | S405 (GapDown_OTM3) | 3d | drop | 56 | 33.9 | -42.86 | -83.93 | -65.20 | +103.47 | 150 | 0 | 0 | $-118.00 | 26.8% | manually paused — excluded from new entries & reflected P&L |
 | S211 (MA_Cross_21_50) | 3d ATM MA cross 21/50 | drop | 56 | 23.2 | -43.65 | -86.66 | -54.73 | +95.51 | 154 | 0 | 0 | $-401.00 | 26.8% | manually paused — excluded from new entries & reflected P&L |
-| S352 (GapDown_2DTE) | 2d | drop | 83 | 43.4 | -43.90 | -74.29 | -51.82 | +192.69 | 150 | 0 | 0 | $+170.00 | 14.5% | non-positive median return |
+| S352 (GapDown_2DTE) | 2d | drop | 83 | 43.4 | -43.90 | -74.29 | -51.82 | +192.69 | 150 | 1 | 0 | $+170.00 | 14.5% | non-positive median return |
 | S364 (RubberBand_7DTE) | 7d | drop | 81 | 43.2 | -44.23 | -85.29 | -57.45 | +81.36 | 150 | 0 | 0 | $-208.00 | 32.1% | non-positive median return |
 | S353 (GapDown_3DTE) | 3d | drop | 45 | 42.2 | -46.15 | -82.61 | -69.70 | +264.21 | 150 | 0 | 0 | $+125.00 | 22.2% | non-positive median return |
 | S207 (GapDown_AtSupport) | 3d ATM gap-support | drop | 37 | 5.4 | -47.06 | -63.64 | -55.71 | -6.06 | 154 | 0 | 0 | $-822.00 | 43.2% | manually paused — excluded from new entries & reflected P&L |
