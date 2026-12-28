@@ -1128,3 +1128,6 @@ timestamp,date,action,ticker,strategy,expected_price,order_price,actual_price,fi
 2026-12-23 20:52:42,2026-12-23,SELL,AME,Pullback50,240.5128,240.03,240.358,33.18,-0.0644,-0.0214,limit_fill_position_check_full,midline (+0.2%),correction
 2026-12-24 14:48:13,2026-12-24,SELL,AME,Pullback50,241.475,240.99,241.148,33.19,-0.1354,-0.0449,limit_fill_position_check_full,midline (+0.2%),bull
 2026-12-28 14:47:52,2026-12-28,SELL,LNT,Pullback50,71.65,71.62,71.6301,99.94,-0.0278,-0.0278,limit_fill_position_check_full,midline (-0.1%),correction
+2026-12-28 20:47:35,2026-12-28,SELL,AEE,Pullback50,109.56,109.54,109.548,33.19,-0.011,-0.0036,limit_fill_position_check_full,midline (-0.4%),bull
+2026-12-28 20:48:06,2026-12-28,SELL,AAPL,Pullback50,344.155,344.06,344.152,33.44,-0.0009,-0.0003,limit_fill_position_check_full,midline (+0.3%),bull
+2026-12-28 20:48:36,2026-12-28,SELL,MO,Pullback50,77.665,77.66,77.662,33.55,-0.0039,-0.0013,limit_fill_position_check_full,midline (+0.7%),bull

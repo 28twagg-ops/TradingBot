@@ -1,0 +1,175 @@
+20:47:05  INFO      Mode: scan
+20:47:05  INFO        SELL LIMIT AEE  qty=0.302942192  limit=$109.54  id=963d55c7-cb19-4258-8f93-d86a3507ba4b
+20:47:35  INFO        SELL LIMIT filled AEE (confirmed by position check)
+20:47:35  INFO        TX logged: SELL AEE  P&L -0.45%
+20:47:36  INFO        SELL LIMIT AAPL  qty=0.097175101  limit=$344.06  id=8a970916-2a29-4eab-be0d-68eee89750a5
+20:48:06  INFO        SELL LIMIT filled AAPL (confirmed by position check)
+20:48:06  INFO        TX logged: SELL AAPL  P&L 0.32%
+20:48:06  INFO        SELL LIMIT MO  qty=0.432033173  limit=$77.66  id=ee945cb9-9479-46f9-b466-376a6c465bfb
+20:48:36  INFO        SELL LIMIT filled MO (confirmed by position check)
+20:48:36  INFO        TX logged: SELL MO  P&L 0.6%
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:47 UTC|
+|  Regime                                                            BULL|
+|  Universe                                                          both|
+|  Equity                                                         $222.44|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-28|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                            BULL|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $222.44|
+|  Cash                                                           $122.26|
+|  Reserve                                          $11.12  (always kept)|
+|  Stock~  $100.18 / $166.83  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $66.65  (new stock buys)|
+|  Trade size             $33.37  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (3 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  AAPL     Pullback50      $33.45     $343.09  $344.18  +0.3%   $+0.11  |
+|  AEE      Pullback50      $33.19     $110.05  $109.56  -0.4%   $-0.15  |
+|  MO       Pullback50      $33.54     $77.17   $77.64   +0.6%   $+0.20  |
+|                                                                        |
+|  Total invested                                                 $100.18|
+|  Total open P&L                                                  $+0.16|
+|  Buys today: 0  |  entry cap: 0  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                    yes (fresh (11.3m))|
+|  Cached exits                                                         3|
+|  Cached signals                                                      42|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  AEE  P&L -0.4%  $-0.15                           EXIT: midline (-0.4%)|
+|  AAPL  P&L +0.3%  $+0.11                          EXIT: midline (+0.3%)|
+|  MO  P&L +0.6%  $+0.20                            EXIT: midline (+0.7%)|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 3 | filled 3 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 0|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: BULL                                           |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                                                cached prep plan|
+|  Universe scanned in prep                                           900|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  42                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  AMD      Pullback50      eq     $480.50  60.6   -1.96   50MA bounce (-|
+|  BALL     Pullback50      eq     $65.27   43.4   -1.28   50MA bounce (+|
+|  BLK      Pullback50      eq     $1139.~  51.7   -1.41   50MA bounce (-|
+|  CVX      Pullback50      eq     $212.98  51.1   -1.24   50MA bounce (-|
+|  CINF     Pullback50      eq     $181.49  38.3   -1.44   50MA bounce (-|
+|  KO       Pullback50      eq     $94.91   41.3   -1.73   50MA bounce (-|
+|  COP      Pullback50      eq     $137.43  52.5   -1.45   50MA bounce (-|
+|  CSX      Pullback50      eq     $49.88   39.2   -1.68   50MA bounce (-|
+|  DAL      Pullback50      eq     $83.54   56.4   -1.33   50MA bounce (+|
+|  EG       Pullback50      eq     $406.01  40.8   -1.51   50MA bounce (-|
+|  FAST     Pullback50      eq     $52.58   46.9   -1.77   50MA bounce (-|
+|  FERG     Pullback50      eq     $242.69  39.2   -1.17   50MA bounce (-|
+|  FTV      Pullback50      eq     $65.07   38.7   -1.35   50MA bounce (+|
+|  GILD     Pullback50      eq     $165.89  38.9   -1.42   50MA bounce (+|
+|  GPN      Pullback50      eq     $90.20   37.9   -1.80   50MA bounce (-|
+|  ITW      Pullback50      eq     $283.18  51.1   -1.96   50MA bounce (+|
+|  KHC      Pullback50      eq     $24.77   40.0   -1.97   50MA bounce (+|
+|  LIN      Pullback50      eq     $511.48  41.5   -1.44   50MA bounce (-|
+|  LOW      Pullback50      eq     $219.45  31.2   -1.82   50MA bounce (-|
+|  MTD      Pullback50      eq     $1688.~  47.1   -1.30   50MA bounce (-|
+|  MCO      Pullback50      eq     $487.20  44.4   -1.49   50MA bounce (-|
+|  ORLY     Pullback50      eq     $90.68   44.6   -1.58   50MA bounce (-|
+|  PAYX     Pullback50      eq     $114.19  46.1   -0.93   50MA bounce (+|20:48:36  INFO        Daily log -> logs/daily/2026-12-28.md
+20:48:36  INFO        Dashboard written → logs/dashboard.md
+
+|  PYPL     Pullback50      eq     $56.90   45.7   -1.51   50MA bounce (-|
+|  PSX      Pullback50      eq     $254.40  54.3   -1.25   50MA bounce (-|
+|  SHW      Pullback50      eq     $345.62  38.5   -1.51   50MA bounce (-|
+|  SPG      Pullback50      eq     $224.23  38.2   -1.63   50MA bounce (+|
+|  SJM      Pullback50      eq     $131.22  40.7   -1.22   50MA bounce (+|
+|  SYY      Pullback50      eq     $79.53   37.4   -0.98   50MA bounce (-|
+|  TGT      Pullback50      eq     $162.34  31.6   -0.94   50MA bounce (-|
+|  UNP      Pullback50      eq     $292.97  43.0   -2.00   50MA bounce (-|
+|  ZBRA     Pullback50      eq     $333.54  55.3   -1.38   50MA bounce (-|
+|  BRX      Pullback50      eq     $29.99   40.8   -2.18   50MA bounce (+|
+|  CHH      Pullback50      eq     $117.83  40.0   -1.73   50MA bounce (-|
+|  FBIN     Pullback50      eq     $45.98   39.9   -0.76   50MA bounce (-|
+|  GATX     Pullback50      eq     $181.42  31.9   -1.45   50MA bounce (-|
+|  LECO     Pullback50      eq     $265.23  53.5   -1.50   50MA bounce (-|
+|  PAYC     Pullback50      eq     $248.45  39.7   -0.74   50MA bounce (-|
+|  PK       Pullback50      eq     $16.27   36.8   -1.87   50MA bounce (-|
+|  R        Pullback50      eq     $278.32  33.0   -1.63   50MA bounce (+|
+|  RS       Pullback50      eq     $415.86  49.0   -1.43   50MA bounce (-|
+|  TXRH     Pullback50      eq     $184.30  40.6   -0.85   50MA bounce (+|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|  Skipped                                  no entry slots (max_trades=0)|
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                            BULL|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             42|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  0 unconfirmed|
+|  Exits                                                                3|
+|  Open pos                                                             0|
+|  Equity                                                         $222.44|
+|  Cash                                                           $222.44|
++========================================================================+
