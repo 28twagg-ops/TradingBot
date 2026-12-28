@@ -1,9 +1,9 @@
 # Edge lab — evidence, not activity
 
-Updated: 2026-12-27T23:02:18.027138+00:00
+Updated: 2026-12-28T00:01:55.971296+00:00
 
-All generation marks (including retired): 27; summed virtual P&L: $-67.68
-Active marks: 10; virtual P&L: $4.60
+All generation marks (including retired): 27; summed virtual P&L: $-67.85
+Active marks: 10; virtual P&L: $4.43
 
 ## Current books: FIFO realized loss attribution
 
@@ -19,13 +19,13 @@ Active marks: 10; virtual P&L: $4.60
 | ai_state.json:S08 | +0.00 | 0.00 | 0 |
 | ai_state.json:S09 | +0.00 | 0.00 | 0 |
 | ai_state.json:S10 | +0.00 | 0.00 | 0 |
-| state.json:S01 | -0.49 | 0.51 | 7 |
+| state.json:S01 | -0.69 | 0.55 | 8 |
 | state.json:S02 | +0.16 | 1.20 | 10 |
 | state.json:S03 | +2.93 | 0.72 | 6 |
 | state.json:S04 | +4.59 | 2.25 | 20 |
-| state.json:S05 | -0.43 | 0.93 | 12 |
+| state.json:S05 | -0.63 | 1.01 | 13 |
 | state.json:S06 | +0.16 | 1.20 | 10 |
-| state.json:S07 | -4.32 | 1.52 | 19 |
+| state.json:S07 | -4.51 | 1.59 | 20 |
 | state.json:S08 | +0.00 | 0.00 | 0 |
 | state.json:S09 | +2.05 | 0.97 | 9 |
 | state.json:S10 | -0.25 | 1.43 | 10 |
@@ -39,7 +39,7 @@ Cash and exposure-matched long basket benchmarks; no optimization, no untouched 
 |---|---|---:|---:|---:|---:|
 | AAPL/MSFT | REJECT_OR_INSUFFICIENT | -0.32 | 1.6 | -0.58 | 1 |
 | SPY/QQQ | REJECT_OR_INSUFFICIENT | -0.7 | 2.6 | -0.95 | 1 |
-| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -1.18 | 3.03 | -2.67 | 6 |
+| BTC-USD/ETH-USD | REJECT_OR_INSUFFICIENT | -0.97 | 1.51 | -2.21 | 5 |
 
 ## Separate prospective pair trials
 
@@ -49,6 +49,6 @@ Each starts with $100 at its first observed fresh close. Signals fill on a later
 |---|---|---:|---:|---:|
 | AAPL/MSFT | STALE_OR_INCOMPLETE_DATA | — | — | — |
 | SPY/QQQ | STALE_OR_INCOMPLETE_DATA | — | — | — |
-| BTC-USD/ETH-USD | FORWARD_INDICATIVE_ONLY | 96.12 | 94.03 | 5 |
+| BTC-USD/ETH-USD | STALE_OR_INCOMPLETE_DATA | — | — | — |
 
 No live eligibility. The fixed prospective trials run for research independently of the historical screens; neither is proven profitable.
