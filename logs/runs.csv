@@ -16712,3 +16712,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-28 15:32:26,exits,correction,222.3,122.26,0,0,0,3,AAPL|AEE|MO,both
 2026-12-28 15:37:06,exits,correction,222.34,122.26,0,0,0,3,AAPL|AEE|MO,both
 2026-12-28 15:42:39,exits,correction,222.38,122.26,0,0,0,3,AAPL|AEE|MO,both
+2026-12-28 15:47:40,exits,correction,222.38,122.26,0,0,0,3,AAPL|AEE|MO,both
