@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T06:38:27.092478+00:00",
+  "timestamp": "2026-12-28T19:06:40.227925+00:00",
   "market_source": "Yahoo completed 1h bars, INDICATIVE not executable fills",
   "results": {
     "S01": {
-      "action": "HOLD",
+      "action": "BUY MSFT",
       "generation_index": 1,
-      "cash": 45.25997433,
-      "equity": 99.3328,
-      "ledger_events": 18,
+      "cash": 27.31756988,
+      "equity": 99.1983,
+      "ledger_events": 19,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -15,17 +15,17 @@
       "action": "HOLD",
       "generation_index": 2,
       "cash": 60.51172171,
-      "equity": 100.1915,
+      "equity": 100.1202,
       "ledger_events": 21,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S03": {
-      "action": "BUY BTC-USD",
+      "action": "BUY ETH-USD",
       "generation_index": 2,
-      "cash": 63.29096018,
-      "equity": 102.8526,
-      "ledger_events": 13,
+      "cash": 38.17645505,
+      "equity": 102.844,
+      "ledger_events": 14,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -39,11 +39,11 @@
       "missing_quotes": []
     },
     "S05": {
-      "action": "HOLD",
+      "action": "SELL QQQ",
       "generation_index": 2,
-      "cash": 49.64554465,
-      "equity": 99.6348,
-      "ledger_events": 28,
+      "cash": 83.59360349,
+      "equity": 99.2806,
+      "ledger_events": 29,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
@@ -51,26 +51,26 @@
       "action": "HOLD",
       "generation_index": 2,
       "cash": 60.51172171,
-      "equity": 100.1915,
+      "equity": 100.1202,
       "ledger_events": 21,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S07": {
-      "action": "HOLD",
+      "action": "SELL QQQ",
       "generation_index": 2,
-      "cash": 46.42632988,
-      "equity": 95.7603,
-      "ledger_events": 42,
+      "cash": 80.74685004,
+      "equity": 95.406,
+      "ledger_events": 43,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },
     "S08": {
-      "action": "BUY BTC-USD",
+      "action": "BUY ETH-USD",
       "generation_index": 1,
-      "cash": 60.35926537,
-      "equity": 99.9209,
-      "ledger_events": 1,
+      "cash": 36.40806881,
+      "equity": 99.9147,
+      "ledger_events": 2,
       "council": "REVIEW_REQUIRED",
       "missing_quotes": []
     },

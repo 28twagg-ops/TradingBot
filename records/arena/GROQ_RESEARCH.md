@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-28T19:09Z | S02c | BTC-USD hourly trend persistence after large pos | 9b9d14cda78e0f | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-28T19:08Z | S07c | Hourly trend persistence in BTC-USD | 23b33913987d5d | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-28T19:08Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 0e2a556d062966 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-28T19:07Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 231703598e3a66 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-28T19:06Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 5cfbaadf33b21c | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-28T19:01Z | S05c | BTC-USD hourly opening range breakout persistenc | dabac509affed2 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-28T19:01Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 2d37f5e007ab22 | HOLD |
 | 2026-12-28T19:00Z | S01b | BTC-USD hourly trend persistence | 73b2071b28c19c | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-27T23:01Z | S02c | BTC-USD hourly mean reversion after extreme nega | fade2c40f861b4 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-27T23:00Z | S07c | Hourly trend persistence in BTC-USD | ede0ad5b1d95e3 | HOLD |
 | 2026-12-27T22:59Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-27T22:59Z | S06c | BTC-USD relative strength to SPY hourly mean rev | eca7d2d022b695 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-27T20:42Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 63d52841fd173b | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-27T20:41Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-27T20:40Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | eb0961e6b2a9fc | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-27T20:40Z | S01b | BTC-USD hourly reversion to 30‑hour SMA under re | b644bb460ef330 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
