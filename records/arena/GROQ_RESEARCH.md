@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-28T12:26Z | S02c | BTC-USD hourly trend persistence after large pos | 2567ad240e8e49 | HOLD |
+| 2026-12-28T12:25Z | S07c | Hourly trend persistence in BTC-USD | 48bfdd0f925a3f | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-28T12:24Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 3c6ad65b0c2ea1 | HOLD |
+| 2026-12-28T12:24Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-28T12:23Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 111cee008d30d5 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-28T08:07Z | S05c | BTC-USD hourly opening range breakout persistenc | 9a1af3bb848be3 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-28T08:06Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 41924e871ba1ef | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-28T08:05Z | S01b | BTC-USD hourly trend persistence | 9efa25c5d15ee8 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-27T18:57Z | S02c | BTC-USD hourly mean reversion after extreme nega | 56cdf8e270b50d | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-27T18:57Z | S07c | Hourly trend persistence in BTC-USD | 8e460d200c35ae | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-27T18:56Z | S10c | ETH-USD hourly mean reversion after 6% breakout  | a55fda49180f4e | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-27T18:55Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 8000f8edd333d9 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-27T17:32Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 1ed04049a03c40 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-27T17:32Z | S05c | BTC-USD hourly opening range breakout persistenc | 6922f364262aac | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-27T17:31Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 5e6dfcd2370b3d | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-27T17:30Z | S01b | BTC-USD hourly reversion to 30‑hour SMA under re | bb018200fda9b1 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
