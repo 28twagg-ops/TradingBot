@@ -3,7 +3,7 @@ S409,RubberBand_ATM,3d,watch,insufficient sample (<8 exits),3,3,3,0,74.44,79.17,
 S410,RubberBand_OTM1,3d,watch,building sample (8-19 exits),36,14,10,4,33.18,59.3,-68.47,-23.48,96.04,292.0,10,144,0,0,5,64.3
 S166,GapDown strong call,3d ATM strong,watch,fat left tail (p10 < -45%),74,31,17,14,43.67,52.27,-68.75,-50.39,135.14,879.0,20,160,0,0,17,22.6
 S357,GapDown_21DTE,21d,watch,fat left tail (p10 < -45%),70,42,25,17,13.54,49.57,-73.18,-50.7,73.68,350.0,25,150,0,0,9,35.7
-S403,Any_MA50_Touch,3d,watch,fat left tail (p10 < -45%),178,92,52,40,33.31,49.12,-65.96,-51.3,141.31,1210.0,40,150,1,0,31,13.0
+S403,Any_MA50_Touch,3d,watch,fat left tail (p10 < -45%),178,93,52,41,31.9,49.12,-66.56,-51.52,140.03,1162.0,41,150,1,1,32,12.9
 S362,RubberBand_3DTE,3d,watch,fat left tail (p10 < -45%),162,82,47,35,88.27,24.56,-67.64,-51.42,298.33,1267.0,36,150,0,0,28,15.9
 S218,BB_Lower_Touch,3d ATM BB lower touch,watch,fat left tail (p10 < -45%),225,109,55,54,36.11,22.22,-71.43,-50.0,146.0,1086.0,25,154,0,0,19,27.5
 S396,GapDown_ITM2,3d,watch,fat left tail (p10 < -45%),45,22,11,11,9.01,1.19,-56.69,-51.55,92.5,121.0,17,144,0,0,2,77.3
@@ -81,7 +81,7 @@ S173,MomReversal long call,MomRev,drop,non-positive median return,1625,415,154,2
 S165,GapDown long call 3 DTE,3d ATM,drop,non-positive median return,1476,261,84,177,2.26,-35.29,-63.24,-53.33,94.12,-1266.78,17,175,0,0,20,25.3
 S406,RubberBand_ITM3,3d,drop,non-positive median return,339,237,107,130,59.66,-37.04,-59.36,-47.69,141.44,2785.0,72,150,0,0,47,11.4
 S355,GapDown_7DTE,7d,drop,manually paused — excluded from new entries & reflected P&L,133,71,32,39,13.44,-37.5,-77.08,-63.7,138.64,367.0,17,150,0,0,9,38.0
-S404,GapDown_OTM2,3d,drop,non-positive median return,256,148,63,85,2.22,-39.39,-60.66,-50.0,88.28,411.0,61,150,0,0,33,10.1
+S404,GapDown_OTM2,3d,drop,non-positive median return,257,148,63,85,2.22,-39.39,-60.66,-50.0,88.28,411.0,61,150,1,0,33,10.1
 S430,DayTrader_ORB,3d,drop,non-positive median return,27,27,6,21,-19.07,-39.39,-44.65,-40.78,53.49,-241.0,26,73,0,0,16,18.5
 S405,GapDown_OTM3,3d,drop,manually paused — excluded from new entries & reflected P&L,115,56,19,37,-8.5,-42.86,-83.93,-65.2,103.47,-118.0,8,150,0,0,8,26.8
 S211,MA_Cross_21_50,3d ATM MA cross 21/50,drop,manually paused — excluded from new entries & reflected P&L,154,56,13,43,35.53,-43.65,-86.66,-54.73,95.51,-401.0,14,154,0,0,17,26.8

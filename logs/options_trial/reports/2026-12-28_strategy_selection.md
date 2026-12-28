@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-28
 
-_Generated 2026-12-28T09:27:09.618569_
+_Generated 2026-12-28T09:44:14.409024_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-28T09:27:09.618569_
 
 ## Attribution health
 
-- Total exits: **4321**
+- Total exits: **4322**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **9.8%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -24,7 +24,7 @@ _Generated 2026-12-28T09:27:09.618569_
 | S410 (RubberBand_OTM1) | 3d | watch | 14 | 71.4 | +59.30 | -68.47 | -23.48 | +96.04 | 144 | 0 | 0 | $+292.00 | 64.3% | building sample (8-19 exits) |
 | S166 (GapDown strong call) | 3d ATM strong | watch | 31 | 54.8 | +52.27 | -68.75 | -50.39 | +135.14 | 160 | 0 | 0 | $+879.00 | 22.6% | fat left tail (p10 < -45%) |
 | S357 (GapDown_21DTE) | 21d | watch | 42 | 59.5 | +49.57 | -73.18 | -50.70 | +73.68 | 150 | 0 | 0 | $+350.00 | 35.7% | fat left tail (p10 < -45%) |
-| S403 (Any_MA50_Touch) | 3d | watch | 92 | 56.5 | +49.12 | -65.96 | -51.30 | +141.31 | 150 | 1 | 0 | $+1,210.00 | 13.0% | fat left tail (p10 < -45%) |
+| S403 (Any_MA50_Touch) | 3d | watch | 93 | 55.9 | +49.12 | -66.56 | -51.52 | +140.03 | 150 | 1 | 1 | $+1,162.00 | 12.9% | fat left tail (p10 < -45%) |
 | S362 (RubberBand_3DTE) | 3d | watch | 82 | 57.3 | +24.56 | -67.64 | -51.42 | +298.33 | 150 | 0 | 0 | $+1,267.00 | 15.9% | fat left tail (p10 < -45%) |
 | S218 (BB_Lower_Touch) | 3d ATM BB lower touch | watch | 109 | 50.5 | +22.22 | -71.43 | -50.00 | +146.00 | 154 | 0 | 0 | $+1,086.00 | 27.5% | fat left tail (p10 < -45%) |
 | S396 (GapDown_ITM2) | 3d | watch | 22 | 50.0 | +1.19 | -56.69 | -51.55 | +92.50 | 144 | 0 | 0 | $+121.00 | 77.3% | fat left tail (p10 < -45%) |
@@ -102,7 +102,7 @@ _Generated 2026-12-28T09:27:09.618569_
 | S165 (GapDown long call 3 DTE) | 3d ATM | drop | 261 | 32.2 | -35.29 | -63.24 | -53.33 | +94.12 | 175 | 0 | 0 | $-1,266.78 | 25.3% | non-positive median return |
 | S406 (RubberBand_ITM3) | 3d | drop | 237 | 45.1 | -37.04 | -59.36 | -47.69 | +141.44 | 150 | 0 | 0 | $+2,785.00 | 11.4% | non-positive median return |
 | S355 (GapDown_7DTE) | 7d | drop | 71 | 45.1 | -37.50 | -77.08 | -63.70 | +138.64 | 150 | 0 | 0 | $+367.00 | 38.0% | manually paused — excluded from new entries & reflected P&L |
-| S404 (GapDown_OTM2) | 3d | drop | 148 | 42.6 | -39.39 | -60.66 | -50.00 | +88.28 | 150 | 0 | 0 | $+411.00 | 10.1% | non-positive median return |
+| S404 (GapDown_OTM2) | 3d | drop | 148 | 42.6 | -39.39 | -60.66 | -50.00 | +88.28 | 150 | 1 | 0 | $+411.00 | 10.1% | non-positive median return |
 | S430 (DayTrader_ORB) | 3d | drop | 27 | 22.2 | -39.39 | -44.65 | -40.78 | +53.49 | 73 | 0 | 0 | $-241.00 | 18.5% | non-positive median return |
 | S405 (GapDown_OTM3) | 3d | drop | 56 | 33.9 | -42.86 | -83.93 | -65.20 | +103.47 | 150 | 0 | 0 | $-118.00 | 26.8% | manually paused — excluded from new entries & reflected P&L |
 | S211 (MA_Cross_21_50) | 3d ATM MA cross 21/50 | drop | 56 | 23.2 | -43.65 | -86.66 | -54.73 | +95.51 | 154 | 0 | 0 | $-401.00 | 26.8% | manually paused — excluded from new entries & reflected P&L |
@@ -315,7 +315,7 @@ _Pipeline evaluation as of 2026-12-28. Auto-kill thresholds: median<-25% at n>=1
 | S400 | Any_Green_Close | 6 | -50.00% | 17% | WATCH | 150 |
 | S401 | Any_Gap_Down_Small | 135 | +0.00% | 50% | INSUFFICIENT | 150 |
 | S402 | Any_High_Volume | 0 | — | — | NEW | 0 |
-| S403 | Any_MA50_Touch | 92 | +49.12% | 57% | INSUFFICIENT | 150 |
+| S403 | Any_MA50_Touch | 93 | +49.12% | 56% | INSUFFICIENT | 150 |
 | S404 | GapDown_OTM2 | 148 | -39.39% | 43% | INSUFFICIENT | 150 |
 | S405 | GapDown_OTM3 | 56 | -42.86% | 34% | INSUFFICIENT | 150 |
 | S406 | RubberBand_ITM3 | 237 | -37.04% | 45% | INSUFFICIENT | 150 |
@@ -348,7 +348,7 @@ _Pipeline evaluation as of 2026-12-28. Auto-kill thresholds: median<-25% at n>=1
 |----------|---|---------|-----|----------------|
 | S166 | 31 | +52.27% | 55% | Tyler review |
 | S357 | 42 | +49.57% | 60% | Tyler review |
-| S403 | 92 | +49.12% | 57% | Tyler review |
+| S403 | 93 | +49.12% | 56% | Tyler review |
 | S362 | 82 | +24.56% | 57% | Tyler review |
 | S218 | 109 | +22.22% | 50% | Tyler review |
 

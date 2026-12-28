@@ -2,33 +2,53 @@
   "version": 5,
   "lots": [
     {
-      "lot_id": "91b80cd33ed6",
-      "bucket_id": 11,
-      "profile_name": "lab0011_s403_w2_1005_1045_r1",
-      "strategy_id": "S403",
-      "occ_symbol": "SMCI261231C00029000",
-      "underlying": "SMCI",
+      "lot_id": "e37caa50ae12",
+      "bucket_id": 90,
+      "profile_name": "live_1to1",
+      "strategy_id": "S404",
+      "occ_symbol": "NVDA261231C00146000",
+      "underlying": "NVDA",
       "qty": 1,
-      "entry_cost": 49.0,
-      "entry_price": 0.49,
+      "entry_cost": 62.0,
+      "entry_price": 0.62,
       "buy_limit_offset": -0.01,
       "sell_limit_offset": -0.01,
       "sell_at_mid": false,
       "take_profit": 0.5,
-      "stop_loss": -0.5,
+      "stop_loss": -0.4,
       "eod_only": false,
       "market_exit_eod": true,
-      "entry_date": "2026-12-24T15:17:17.304788+00:00",
-      "entry_order_id": "7b9dd56c-3505-4278-b029-bbbce6f08346"
+      "entry_date": "2026-12-28T14:44:12.494261+00:00",
+      "entry_order_id": "4da0d0c1-40f8-41bb-b246-1ececb5529ad"
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "order_id": "489b340c-34dc-4bab-8d88-1a9f2c1c3250",
+      "bucket_id": 90,
+      "strategy_id": "S406",
+      "occ_symbol": "ARM261231C00200000",
+      "underlying": "ARM",
+      "qty": 1,
+      "limit": 0.58,
+      "profile_name": "live_1to1",
+      "submitted": "2026-12-28",
+      "detail": "RB gap -2.5% reclaim",
+      "spread_frac": 0.10714285714285703,
+      "buy_offset": -0.01,
+      "take_profit": 0.5,
+      "stop_loss": -0.4
+    }
+  ],
   "pending_exits": [],
   "bucket_open_premium": {
-    "b11": 49.0
+    "b90": 62.0
   },
   "session_date": "2026-12-28",
-  "entries_locked": [],
+  "entries_locked": [
+    "90|S404|2026-12-28",
+    "90|S406|2026-12-28"
+  ],
   "processed_orders": [
     "d44dfc4a-bafb-413a-a614-f76d33ca0768",
     "88cf1282-3a64-47a6-b8b5-33de66007a4b",
@@ -524,9 +544,11 @@
     "f8fad81b-e704-491b-b4cb-2715d5e41f7b",
     "ec592746-d09b-4e3a-9555-54b7ceecd8a6",
     "be90edd3-a0bc-41e3-bdd3-7da069841b0f",
-    "7b9dd56c-3505-4278-b029-bbbce6f08346"
+    "7b9dd56c-3505-4278-b029-bbbce6f08346",
+    "2eb17e5f-52bc-4018-a7c7-181f0d2a65b2",
+    "4da0d0c1-40f8-41bb-b246-1ececb5529ad"
   ],
-  "submitted_today": 0,
+  "submitted_today": 2,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
   "updated": "2026-12-28"
 }
