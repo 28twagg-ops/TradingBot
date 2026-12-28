@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "82c39f79cbaa48c68d3aa531d9510cbd",
+  "worker": "S07",
+  "cycle": "2026-12-28T06:08Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S07",
+    "cycle": "2026-12-28T06:08Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "Hourly trend persistence in BTC-USD",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "6f4ddd41aab062",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "ARNOLD SCHWARZENEGGER COLORS OF HIS EYE",
+        "url": "https://economictimes.indiatimes.com/topic/arnold-schwarzenegger-colors-of-his-eye",
+        "snippet": "Prime Minister Narendra Modi inaugurated a 100-bed eye hospital in Varanasi during his visit to his constituency. During the visit, he is scheduled to address residents and announce initiatives for women, students, and rural livelihoods.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Arnold Schwarzenegger Eyes - Instagram",
+        "url": "https://www.instagram.com/popular/arnold-schwarzenegger-eyes/",
+        "snippet": "Arnold Schwarzenegger's eye color is most commonly described as brown. Sources note they are a rich, warm brown with flecks of gold or amber that appear brighter under studio lighting, giving a deep, velvety look ¹ ².",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Arnold Schwarzenegger Photos, News and Videos, Trivia and Quotes ...",
+        "url": "https://www.famousfix.com/topic/arnold-schwarzenegger",
+        "snippet": "He is 5' 10\" (178 cm) tall and weighs 250 lbs (113 kg) with a bodybuilder build. He has green eyes and light brown hair (color). His net worth is reported to be $400,000,000 US dollars. Arnold Schwarzenegger is 79 years old and his zodiac s",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Publicly available regime shift labels for BTC-USD from 2020-01-01 to 2026-12-03, derived from volatility breakpoints or price str",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 95.368,
+      "load_seconds": 0.03,
+      "eval_count": 382,
+      "prompt_eval_count": 1877,
+      "tokens_per_second": 7.951,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 5.6,
+        "free_ram_gb": 7.3,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-28T06:08Z",
+    "id": "6f4ddd41aab062",
+    "topic": "Hourly trend persistence in BTC-USD",
+    "hypothesis": "A 20-hour trend in BTC-USD hourly closes persists across genuinely later regimes (as defined by volatility or price breakpoints) for at least 60% of the time, even when accounting for realistic slippage, fees, and latency.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each 20-hour trend in BTC-USD hourly closes (2020-01-01 to 2026-12-03), evaluate whether it persists in the next 60 hours, defined by a regime shift (volatility breakpoint or price stratum), with a minimum 60% persistence rate across all such transitions. The test must use only publicly availabl",
+    "source_search": {
+      "query": "Publicly available regime shift labels for BTC-USD from 2020-01-01 to 2026-12-03, derived from volatility breakpoints or price str",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "ARNOLD SCHWARZENEGGER COLORS OF HIS EYE",
+        "url": "https://economictimes.indiatimes.com/topic/arnold-schwarzenegger-colors-of-his-eye",
+        "snippet": "Prime Minister Narendra Modi inaugurated a 100-bed eye hospital in Varanasi during his visit to his constituency. During the visit, he is scheduled to address residents and announce initiatives for women, students, and rural livelihoods.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Arnold Schwarzenegger Eyes - Instagram",
+        "url": "https://www.instagram.com/popular/arnold-schwarzenegger-eyes/",
+        "snippet": "Arnold Schwarzenegger's eye color is most commonly described as brown. Sources note they are a rich, warm brown with flecks of gold or amber that appear brighter under studio lighting, giving a deep, velvety look ¹ ².",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Arnold Schwarzenegger Photos, News and Videos, Trivia and Quotes ...",
+        "url": "https://www.famousfix.com/topic/arnold-schwarzenegger",
+        "snippet": "He is 5' 10\" (178 cm) tall and weighs 250 lbs (113 kg) with a bodybuilder build. He has green eyes and light brown hair (color). His net worth is reported to be $400,000,000 US dollars. Arnold Schwarzenegger is 79 years old and his zodiac s",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Publicly available regime shift labels for BTC-USD from 2020-01-01 to 2026-12-03, derived from volatility breakpoints or price str",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "volume"
+    ],
+    "hypothesis_timeframe": "2020-01-01 to 2026-12-03",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
