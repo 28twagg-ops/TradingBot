@@ -1,0 +1,224 @@
+14:47:21  INFO      Mode: morning_scan
+14:47:22  INFO        SELL LIMIT LNT  qty=1.395251394  limit=$71.62  id=7aa65a2e-0573-4219-b0e0-a48751b27b8f
+14:47:52  INFO        SELL LIMIT filled LNT (confirmed by position check)
+14:47:52  INFO        TX logged: SELL LNT  P&L 0.07%
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                      MORNING_SCAN|
+|  Time                                                         14:47 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $222.31|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-28|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $222.31|
+|  Cash                                                           $122.34|
+|  Reserve                                          $11.12  (always kept)|
+|  Stocks~  $99.97 / $166.73  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $66.76  (new stock buys)|
+|  Trade size             $33.35  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (1 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  LNT      Pullback50      $99.97     $71.60   $71.65   +0.1%   $+0.07  |
+|                                                                        |
+|  Total invested                                                  $99.97|
+|  Total open P&L                                                  $+0.07|
+|  Buys today: 0  |  entry cap: 2  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           morning|
+|  File                                      logs/plans/morning_plan.json|
+|  Use cached plan                                    yes (fresh (11.6m))|
+|  Cached exits                                                         1|
+|  Cached signals                                                      38|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  LNT  P&L +0.1%  $+0.07                           EXIT: midline (-0.1%)|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 1 | filled 1 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 0|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                                                cached prep plan|
+|  Universe scanned in prep                                           902|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  38                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  MO       Pullback50      eq     $76.73   39.8   -2.06   50MA bounce (+|
+|  AEE      Pullback50      eq     $110.08  39.7   -2.45   50MA bounce (-|
+|  AAPL     Pullback50      eq     $346.98  47.7   -1.44   50MA bounce (+|
+|  AIZ      Pullback50      eq     $307.17  38.7   -2.08   50MA bounce (+|
+|  CB       Pullback50      eq     $364.48  35.1   -2.22   50MA bounce (-|
+|  KO       Pullback50      eq     $94.61   39.2   -2.15   50MA bounce (-|
+|  CL       Pullback50      eq     $96.61   39.2   -2.05   50MA bounce (-|
+|  COST     Pullback50      eq     $1058.~  37.8   -1.95   50MA bounce (+|
+|  FAST     Pullback50      eq     $52.49   46.3   -2.07   50MA bounce (-|
+|  FTV      Pullback50      eq     $65.19   39.4   -1.58   50MA bounce (+|
+|  GILD     Pullback50      eq     $164.20  35.6   -1.82   50MA bounce (-|
+|  GPN      Pullback50      eq     $90.27   38.1   -2.15   50MA bounce (-|
+|  ITW      Pullback50      eq     $281.39  48.8   -2.35   50MA bounce (+|
+|  KIM      Pullback50      eq     $25.09   47.3   -1.67   50MA bounce (+|
+|  KHC      Pullback50      eq     $24.58   37.5   -2.58   50MA bounce (-|
+|  LLY      Pullback50      eq     $1350.~  25.8   -2.28   50MA bounce (-|
+|  LOW      Pullback50      eq     $219.00  30.7   -2.39   50MA bounce (-|
+|  MTD      Pullback50      eq     $1685.~  46.5   -1.57   50MA bounce (-|
+|  MCO      Pullback50      eq     $484.52  42.8   -2.30   50MA bounce (-|
+|  PYPL     Pullback50      eq     $56.91   45.8   -1.98   50MA bounce (-|
+|  PSA      Pullback50      eq     $327.98  36.4   -2.12   50MA bounce (+|
+|  SHW      Pullback50      eq     $346.24  38.9   -1.80   50MA bounce (+|
+|  SJM      Pullback50      eq     $130.04  37.2   -1.83   50MA bounce (-|
+|  LUV      Pullback50      eq     $43.54   43.3   -1.92   50MA bounce (-|
+|  TGT      Pullback50      eq     $162.76  32.3   -2.11   50MA bounce (+|
+|  UNP      Pullback50      eq     $291.46  41.0   -2.44   50MA bounce (-|
+|  VTRS     Pullback50      eq     $19.58   36.9   -1.85   50MA bounce (+|14:47:53  INFO        BUY  MO  $33.35  [Pullback50]  id=42e6e2d2-e6e6-48d0-9ec9-8ad0e287b019
+14:47:53  INFO        BUY  AEE  $33.35  [Pullback50]  id=1a437cb9-58e2-4407-a7af-4908abe3ba18
+14:47:53  INFO        BUY  AAPL  $33.35  [Pullback50]  id=d3822457-43e5-4ee7-b4f9-452fa9e3a79e
+14:48:23  INFO        place_all_stops: checking 3 positions...
+14:48:23  INFO        STOP skipped AAPL: fractional (0.0972 shares) — software exit will handle it
+14:48:23  INFO        STOP skipped AEE: fractional (0.3029 shares) — software exit will handle it
+14:48:23  INFO        STOP skipped MO: fractional (0.4320 shares) — software exit will handle it
+14:48:23  INFO        Daily log -> logs/daily/2026-12-28.md
+14:48:23  INFO        Dashboard written → logs/dashboard.md
+
+|  WRB      Pullback50      eq     $74.86   38.7   -1.71   50MA bounce (-|
+|  WMT      Pullback50      eq     $125.33  48.5   -1.73   50MA bounce (+|
+|  ALV      Pullback50      eq     $119.24  49.5   -1.95   50MA bounce (+|
+|  AMG      Pullback50      eq     $384.86  43.0   -2.24   50MA bounce (-|
+|  ATR      Pullback50      eq     $136.70  32.1   -2.02   50MA bounce (-|
+|  BRKR     Pullback50      eq     $58.59   45.9   -2.12   50MA bounce (-|
+|  CART     Pullback50      eq     $56.58   47.1   -1.94   50MA bounce (-|
+|  CHH      Pullback50      eq     $116.79  37.5   -2.26   50MA bounce (-|
+|  GATX     Pullback50      eq     $181.79  32.6   -1.80   50MA bounce (+|
+|  LECO     Pullback50      eq     $264.69  52.9   -1.91   50MA bounce (-|
+|  PAG      Pullback50      eq     $214.78  63.7   -1.97   50MA bounce (+|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|    ENTER [eq] MO  Pullback50                                     $33.35|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] AEE  Pullback50                                    $33.35|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    ENTER [eq] AAPL  Pullback50                                   $33.35|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    SKIP [eq] AIZ  Pullback50                                      cap 3|
+|    SKIP [eq] CB  Pullback50                                       cap 3|
+|    SKIP [eq] KO  Pullback50                                       cap 3|
+|    SKIP [eq] CL  Pullback50                                       cap 3|
+|    SKIP [eq] COST  Pullback50                                     cap 3|
+|    SKIP [eq] FAST  Pullback50                                     cap 3|
+|    SKIP [eq] FTV  Pullback50                                      cap 3|
+|    SKIP [eq] GILD  Pullback50                                     cap 3|
+|    SKIP [eq] GPN  Pullback50                                      cap 3|
+|    SKIP [eq] ITW  Pullback50                                      cap 3|
+|    SKIP [eq] KIM  Pullback50                                      cap 3|
+|    SKIP [eq] KHC  Pullback50                                      cap 3|
+|    SKIP [eq] LLY  Pullback50                                      cap 3|
+|    SKIP [eq] LOW  Pullback50                                      cap 3|
+|    SKIP [eq] MTD  Pullback50                                      cap 3|
+|    SKIP [eq] MCO  Pullback50                                      cap 3|
+|    SKIP [eq] PYPL  Pullback50                                     cap 3|
+|    SKIP [eq] PSA  Pullback50                                      cap 3|
+|    SKIP [eq] SHW  Pullback50                                      cap 3|
+|    SKIP [eq] SJM  Pullback50                                      cap 3|
+|    SKIP [eq] LUV  Pullback50                                      cap 3|
+|    SKIP [eq] TGT  Pullback50                                      cap 3|
+|    SKIP [eq] UNP  Pullback50                                      cap 3|
+|    SKIP [eq] VTRS  Pullback50                                     cap 3|
+|    SKIP [eq] WRB  Pullback50                                      cap 3|
+|    SKIP [eq] WMT  Pullback50                                      cap 3|
+|    SKIP [eq] ALV  Pullback50                                      cap 3|
+|    SKIP [eq] AMG  Pullback50                                      cap 3|
+|    SKIP [eq] ATR  Pullback50                                      cap 3|
+|    SKIP [eq] BRKR  Pullback50                                     cap 3|
+|    SKIP [eq] CART  Pullback50                                     cap 3|
+|    SKIP [eq] CHH  Pullback50                                      cap 3|
+|    SKIP [eq] GATX  Pullback50                                     cap 3|
+|    SKIP [eq] LECO  Pullback50                                     cap 3|
+|    SKIP [eq] PAG  Pullback50                                      cap 3|
+
++========================================================================+
+|                         BUY FILL CONFIRMATION                          |
++========================================================================+
+|  Pending submits                                                      3|
++------------------------------------------------------------------------+
+|  MO                                                   still unconfirmed|
+|  AEE                                                  still unconfirmed|
+|  AAPL                                                 still unconfirmed|
++========================================================================+
++========================================================================+
+
++========================================================================+
+|                           GTC STOP PLACEMENT                           |
++========================================================================+
+|  Waiting 5s for 3 buy submit(s) to settle...                           |
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             38|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  3 unconfirmed|
+|  Exits                                                                1|
+|  Open pos                                                             3|
+|  Equity                                                         $222.31|
+|  Cash                                                           $122.26|
++========================================================================+

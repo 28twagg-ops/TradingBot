@@ -1492,3 +1492,4 @@ timestamp,date,action,ticker,strategy,price,dollar_amount,pnl_pct,pnl_dollar,hol
 2026-12-22 20:52:38,2026-12-22,SELL,DAL,Pullback50,82.39,33.14,0.21,0.07,0,midline (+0.2%),correction,220.64
 2026-12-23 20:52:42,2026-12-23,SELL,AME,Pullback50,240.36,33.18,0.17,0.06,0,midline (+0.2%),correction,221.11
 2026-12-24 14:48:13,2026-12-24,SELL,AME,Pullback50,241.15,33.19,0.46,0.15,1,midline (+0.2%),bull,221.18
+2026-12-28 14:47:52,2026-12-28,SELL,LNT,Pullback50,71.63,99.94,0.07,0.07,0,midline (-0.1%),correction,222.28
