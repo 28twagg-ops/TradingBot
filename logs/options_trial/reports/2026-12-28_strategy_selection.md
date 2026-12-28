@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-28
 
-_Generated 2026-12-28T10:38:01.493328_
+_Generated 2026-12-28T10:43:32.829293_
 
 ## Summary
 
@@ -21,7 +21,7 @@ _Generated 2026-12-28T10:38:01.493328_
 | strategy | DTE | rec | exits | win% | med% | p10% | p25% | p90% | days live | ent 5d | exit 5d | realized $ | top share | rationale |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | S409 (RubberBand_ATM) | 3d | watch | 3 | 100.0 | +79.17 | +63.37 | +69.30 | +83.61 | 95 | 0 | 0 | $+159.00 | 66.7% | insufficient sample (<8 exits) |
-| S410 (RubberBand_OTM1) | 3d | watch | 14 | 71.4 | +59.30 | -68.47 | -23.48 | +96.04 | 144 | 0 | 0 | $+292.00 | 64.3% | building sample (8-19 exits) |
+| S410 (RubberBand_OTM1) | 3d | watch | 14 | 71.4 | +59.30 | -68.47 | -23.48 | +96.04 | 144 | 1 | 0 | $+292.00 | 64.3% | building sample (8-19 exits) |
 | S166 (GapDown strong call) | 3d ATM strong | watch | 31 | 54.8 | +52.27 | -68.75 | -50.39 | +135.14 | 160 | 1 | 0 | $+879.00 | 22.6% | fat left tail (p10 < -45%) |
 | S357 (GapDown_21DTE) | 21d | watch | 42 | 59.5 | +49.57 | -73.18 | -50.70 | +73.68 | 150 | 1 | 0 | $+350.00 | 35.7% | fat left tail (p10 < -45%) |
 | S403 (Any_MA50_Touch) | 3d | watch | 93 | 55.9 | +49.12 | -66.56 | -51.52 | +140.03 | 150 | 1 | 1 | $+1,162.00 | 12.9% | fat left tail (p10 < -45%) |

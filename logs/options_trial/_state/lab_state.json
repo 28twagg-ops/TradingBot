@@ -180,6 +180,26 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-28T15:37:09.961759+00:00",
       "entry_order_id": "1626e77f-8263-42f6-a335-744dd3c8379a"
+    },
+    {
+      "lot_id": "fd5bcbfefefb",
+      "bucket_id": 53,
+      "profile_name": "lab0053_s410_w2_1005_1045_r1",
+      "strategy_id": "S410",
+      "occ_symbol": "MARA261231C00004500",
+      "underlying": "MARA",
+      "qty": 1,
+      "entry_cost": 40.0,
+      "entry_price": 0.4,
+      "buy_limit_offset": -0.01,
+      "sell_limit_offset": -0.01,
+      "sell_at_mid": false,
+      "take_profit": 0.5,
+      "stop_loss": -0.5,
+      "eod_only": false,
+      "market_exit_eod": true,
+      "entry_date": "2026-12-28T15:42:44.332204+00:00",
+      "entry_order_id": "44e7b624-99d7-4da0-986d-cc6f77517a60"
     }
   ],
   "pending_orders": [
@@ -232,22 +252,6 @@
       "stop_loss": -0.75
     },
     {
-      "order_id": "44e7b624-99d7-4da0-986d-cc6f77517a60",
-      "bucket_id": 53,
-      "strategy_id": "S410",
-      "occ_symbol": "MARA261231C00004500",
-      "underlying": "MARA",
-      "qty": 1,
-      "limit": 0.4,
-      "profile_name": "lab0053_s410_w2_1005_1045_r1",
-      "submitted": "2026-12-28",
-      "detail": "RB gap -3.3% reclaim",
-      "spread_frac": 0.12987012987012983,
-      "buy_offset": -0.01,
-      "take_profit": 0.75,
-      "stop_loss": -0.75
-    },
-    {
       "order_id": "d11266b2-4f7a-47a5-9dea-6125c9370e2c",
       "bucket_id": 12,
       "strategy_id": "S350",
@@ -289,7 +293,8 @@
     "b50": 60.0,
     "b62": 54.0,
     "b66": 20.0,
-    "b13": 45.0
+    "b13": 45.0,
+    "b53": 40.0
   },
   "session_date": "2026-12-28",
   "entries_locked": [
@@ -713,7 +718,8 @@
     "1bee18d9-a44f-4598-905a-069ce145ccb4",
     "b6cba9cc-aa13-4fc8-b9a6-e74f4197e9e9",
     "16f73a69-0f99-4bfa-a629-2ff94820ffbe",
-    "1626e77f-8263-42f6-a335-744dd3c8379a"
+    "1626e77f-8263-42f6-a335-744dd3c8379a",
+    "44e7b624-99d7-4da0-986d-cc6f77517a60"
   ],
   "submitted_today": 15,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
