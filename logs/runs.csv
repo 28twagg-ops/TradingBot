@@ -16773,3 +16773,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-28 20:52:48,scan_evening,bull,222.44,122.36,42,0,0,3,AMD|BALL|BLK,both
 2026-12-28 20:58:29,scan_evening,bull,222.81,222.81,42,0,3,0,,both
 2026-12-28 21:02:37,ext_exits,bull,222.81,222.81,0,0,0,0,,both
+2026-12-28 21:07:07,ext_exits,bull,222.81,222.81,0,0,0,0,,both
