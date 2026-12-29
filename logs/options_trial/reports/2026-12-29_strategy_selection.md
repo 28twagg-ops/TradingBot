@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-29
 
-_Generated 2026-12-29T11:08:06.805538_
+_Generated 2026-12-29T11:12:30.033302_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-29T11:08:06.805538_
 
 ## Attribution health
 
-- Total exits: **4330**
+- Total exits: **4331**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **9.8%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -24,7 +24,7 @@ _Generated 2026-12-29T11:08:06.805538_
 | S410 (RubberBand_OTM1) | 3d | watch | 14 | 71.4 | +59.30 | -68.47 | -23.48 | +96.04 | 145 | 1 | 0 | $+292.00 | 64.3% | building sample (8-19 exits) |
 | S166 (GapDown strong call) | 3d ATM strong | watch | 31 | 54.8 | +52.27 | -68.75 | -50.39 | +135.14 | 161 | 1 | 0 | $+879.00 | 22.6% | fat left tail (p10 < -45%) |
 | S357 (GapDown_21DTE) | 21d | watch | 42 | 59.5 | +49.57 | -73.18 | -50.70 | +73.68 | 151 | 1 | 0 | $+350.00 | 35.7% | fat left tail (p10 < -45%) |
-| S403 (Any_MA50_Touch) | 3d | watch | 93 | 55.9 | +49.12 | -66.56 | -51.52 | +140.03 | 151 | 1 | 1 | $+1,162.00 | 12.9% | fat left tail (p10 < -45%) |
+| S403 (Any_MA50_Touch) | 3d | watch | 94 | 55.3 | +49.07 | -66.50 | -51.45 | +138.75 | 151 | 1 | 2 | $+1,142.00 | 12.8% | fat left tail (p10 < -45%) |
 | S362 (RubberBand_3DTE) | 3d | watch | 82 | 57.3 | +24.56 | -67.64 | -51.42 | +298.33 | 151 | 0 | 0 | $+1,267.00 | 15.9% | fat left tail (p10 < -45%) |
 | S218 (BB_Lower_Touch) | 3d ATM BB lower touch | watch | 109 | 50.5 | +22.22 | -71.43 | -50.00 | +146.00 | 155 | 0 | 0 | $+1,086.00 | 27.5% | fat left tail (p10 < -45%) |
 | S396 (GapDown_ITM2) | 3d | watch | 22 | 50.0 | +1.19 | -56.69 | -51.55 | +92.50 | 145 | 0 | 0 | $+121.00 | 77.3% | fat left tail (p10 < -45%) |
@@ -315,7 +315,7 @@ _Pipeline evaluation as of 2026-12-29. Auto-kill thresholds: median<-25% at n>=1
 | S400 | Any_Green_Close | 6 | -50.00% | 17% | WATCH | 151 |
 | S401 | Any_Gap_Down_Small | 135 | +0.00% | 50% | INSUFFICIENT | 151 |
 | S402 | Any_High_Volume | 0 | — | — | NEW | 0 |
-| S403 | Any_MA50_Touch | 93 | +49.12% | 56% | INSUFFICIENT | 151 |
+| S403 | Any_MA50_Touch | 94 | +49.07% | 55% | INSUFFICIENT | 151 |
 | S404 | GapDown_OTM2 | 150 | -39.39% | 43% | INSUFFICIENT | 151 |
 | S405 | GapDown_OTM3 | 56 | -42.86% | 34% | INSUFFICIENT | 151 |
 | S406 | RubberBand_ITM3 | 238 | -37.27% | 45% | INSUFFICIENT | 151 |
@@ -348,7 +348,7 @@ _Pipeline evaluation as of 2026-12-29. Auto-kill thresholds: median<-25% at n>=1
 |----------|---|---------|-----|----------------|
 | S166 | 31 | +52.27% | 55% | Tyler review |
 | S357 | 42 | +49.57% | 60% | Tyler review |
-| S403 | 93 | +49.12% | 56% | Tyler review |
+| S403 | 94 | +49.07% | 55% | Tyler review |
 | S362 | 82 | +24.56% | 57% | Tyler review |
 | S218 | 109 | +22.22% | 50% | Tyler review |
 
