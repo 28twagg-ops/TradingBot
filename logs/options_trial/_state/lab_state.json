@@ -105,14 +105,14 @@
   "pending_orders": [],
   "pending_exits": [
     {
-      "order_id": "32240016-20f5-4403-87dd-73b83561ebb5",
+      "order_id": "db43ba1f-6867-4392-bbcd-eefca7cb2497",
       "lot_id": "63b1f192780f",
       "bucket_id": 63,
       "strategy_id": "S167",
       "occ_symbol": "MARA261231C00005000",
       "qty": 1,
-      "reason": "stop_loss (-50.0%)",
-      "submitted": "2026-12-29T11:22:14"
+      "reason": "stop_loss (-64.3%)",
+      "submitted": "2026-12-29T16:02:16"
     }
   ],
   "bucket_open_premium": {
