@@ -82,26 +82,6 @@
       "entry_order_id": "44e7b624-99d7-4da0-986d-cc6f77517a60"
     },
     {
-      "lot_id": "c0345dbb8659",
-      "bucket_id": 65,
-      "profile_name": "lab0065_s168_w2_1005_1045_r1",
-      "strategy_id": "S168",
-      "occ_symbol": "SMCI261231C00027500",
-      "underlying": "SMCI",
-      "qty": 1,
-      "entry_cost": 41.0,
-      "entry_price": 0.41,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-28T15:47:45.346074+00:00",
-      "entry_order_id": "dcd6a9d0-5706-4c72-bc72-6b6afcb5d797"
-    },
-    {
       "lot_id": "7616ae28ff3e",
       "bucket_id": 49,
       "profile_name": "lab0049_s397_w2_1005_1045_r1",
@@ -163,24 +143,12 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "efd50552-a748-49c0-846f-0b4b03ad7b9a",
-      "lot_id": "c0345dbb8659",
-      "bucket_id": 65,
-      "strategy_id": "S168",
-      "occ_symbol": "SMCI261231C00027500",
-      "qty": 1,
-      "reason": "stop_loss (-51.2%)",
-      "submitted": "2026-12-29T10:52:14"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
     "b15": 47.0,
     "b64": 55.00000000000001,
     "b63": 14.000000000000002,
     "b53": 40.0,
-    "b65": 41.0,
     "b49": 57.99999999999999,
     "b14": 33.0,
     "b11": 40.0
@@ -606,7 +574,8 @@
     "535fc44e-a13f-46b4-981b-e2b23b849bd8",
     "e9e395f3-03e7-456f-b79a-da6962533192",
     "16b47f81-37af-49b0-bfad-a181ab48e414",
-    "c3346e39-32be-4a04-a8eb-8a51698940d5"
+    "c3346e39-32be-4a04-a8eb-8a51698940d5",
+    "efd50552-a748-49c0-846f-0b4b03ad7b9a"
   ],
   "submitted_today": 1,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
