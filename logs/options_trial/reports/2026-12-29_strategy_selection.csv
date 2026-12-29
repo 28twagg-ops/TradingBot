@@ -68,13 +68,13 @@ S209,GapDown_Recovery,3d ATM gap-recovery,watch,insufficient sample (<8 exits),3
 S395,GapDown_ITM3,3d,watch,insufficient sample (<8 exits),1,1,0,1,-68.75,-68.75,-68.75,-68.75,-68.75,-44.0,1,76,0,0,1,100.0
 S401,Any_Gap_Down_Small,3d,drop,non-positive median return,284,135,67,68,57.31,0.0,-84.1,-51.33,230.91,928.0,22,151,0,0,25,23.7
 S412,RubberBand_OTM3,3d,drop,non-positive median return,168,69,30,39,38.22,-3.57,-57.79,-50.0,125.26,156.0,22,151,0,0,21,17.4
-S397,GapDown_ITM1,3d,drop,non-positive median return,198,76,38,38,12.28,-4.61,-65.22,-52.97,111.69,742.0,42,151,1,0,23,13.2
 S408,RubberBand_ITM1,3d,drop,manually paused — excluded from new entries & reflected P&L,167,67,29,38,112.6,-6.25,-81.48,-59.63,573.13,1137.0,18,148,0,0,16,17.9
 S210,MA_Cross_8_21,3d ATM MA cross 8/21,drop,non-positive median return,247,124,55,69,4.44,-8.51,-70.5,-52.33,82.78,-13.0,37,155,0,0,30,15.3
 S398,GapDown_ATM,3d,drop,non-positive median return,158,65,31,34,31.49,-18.42,-68.25,-55.56,168.45,765.0,17,151,0,0,16,24.6
 S174,RubberBand long call EOD,RubberBand (dropped),drop,non-positive median return,1075,119,43,76,-23.43,-25.0,-89.83,-71.19,36.67,-1658.19,3,176,0,0,6,50.4
 S356,GapDown_14DTE,14d,drop,non-positive median return,89,51,21,30,2.98,-25.0,-62.5,-51.25,58.62,255.0,30,151,1,0,13,39.2
 S350,GapDown_0DTE,0d,drop,non-positive median return,142,76,35,41,31.8,-28.26,-62.05,-51.35,151.82,679.0,42,151,1,1,21,22.4
+S397,GapDown_ITM1,3d,drop,non-positive median return,198,77,38,39,11.48,-28.36,-65.15,-52.63,111.07,713.0,43,151,1,1,23,13.0
 S411,RubberBand_OTM2,3d,drop,non-positive median return,170,67,32,35,-7.15,-28.57,-58.93,-52.24,61.29,-242.0,29,148,0,0,18,14.9
 S361,RubberBand_2DTE,2d,drop,non-positive median return,194,90,37,53,52.01,-30.43,-68.77,-53.47,187.33,-76.0,42,151,0,0,30,16.7
 S173,MomReversal long call,MomRev,drop,non-positive median return,1625,415,154,261,15.19,-31.51,-77.18,-62.95,101.9,62.64,8,176,0,0,12,27.5
