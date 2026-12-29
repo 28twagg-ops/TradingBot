@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-29T18:51Z | S04a | gap_down_quality | 4bd3b6999ee6d4 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-29T18:50Z | S02c | BTC-USD hourly mean reversion after extreme nega | d8c514cdd8add6 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-29T18:50Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | 1c1891f263a01e | HOLD |
+| 2026-12-29T18:49Z | S06c | BTC-USD relative strength to SPY hourly mean rev | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-29T18:48Z | S07d | Hourly trend persistence in BTC-USD | f3055e5c862597 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-29T12:42Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | e89088828d7409 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-29T12:41Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-29T12:40Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 01fd759fe51f85 | HOLD_INVALID_MODEL_DECISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-28T19:08Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 0e2a556d062966 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-28T19:07Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 231703598e3a66 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-28T19:06Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 5cfbaadf33b21c | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-28T19:01Z | S05c | BTC-USD hourly opening range breakout persistenc | dabac509affed2 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-28T19:01Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 2d37f5e007ab22 | HOLD |
-| 2026-12-28T19:00Z | S01b | BTC-USD hourly trend persistence | 73b2071b28c19c | HOLD |
-| 2026-12-28T18:59Z | S08b |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
-| 2026-12-28T18:59Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
