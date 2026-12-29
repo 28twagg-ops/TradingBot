@@ -283,3 +283,4 @@ ts,event,bucket_id,profile,strategy_id,lot_id,symbol,occ,qty,limit,fill_price,co
 2026-12-28 14:44:11.174871+00:00,entry,90,live_1to1,S404,e37caa50ae12,NVDA,NVDA261231C00146000,1,0.66,0.62,62.0,,,,-0.01,,0.5,-0.4,0.015037593984962419,gap -2.2%,4da0d0c1-40f8-41bb-b246-1ececb5529ad
 2026-12-28 15:05:26.103646+00:00,entry,90,live_1to1,S406,932cfcfd4eee,ARM,ARM261231C00200000,1,0.58,0.58,58.0,,,,-0.01,,0.5,-0.4,0.10714285714285703,RB gap -2.5% reclaim,489b340c-34dc-4bab-8d88-1a9f2c1c3250
 2026-12-28 19:47:34.316153+00:00,exit,90,live_1to1,S404,e37caa50ae12,NVDA,NVDA261231C00146000,1,,0.99,62.0,59.68,37.0,take_profit (+61.3%),,-0.01,0.5,-0.4,,,bac522ad-6336-4f7e-8600-44da6a89ca33
+2026-12-29 14:42:09.350045+00:00,exit,90,live_1to1,S406,932cfcfd4eee,ARM,ARM261231C00200000,1,,0.32,58.0,-44.83,-26.0,broker_fill_backfill,,-0.01,0.5,-0.4,,,535fc44e-a13f-46b4-981b-e2b23b849bd8

@@ -2,26 +2,6 @@
   "version": 5,
   "lots": [
     {
-      "lot_id": "932cfcfd4eee",
-      "bucket_id": 90,
-      "profile_name": "live_1to1",
-      "strategy_id": "S406",
-      "occ_symbol": "ARM261231C00200000",
-      "underlying": "ARM",
-      "qty": 1,
-      "entry_cost": 57.99999999999999,
-      "entry_price": 0.58,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.4,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-28T15:07:10.822845+00:00",
-      "entry_order_id": "489b340c-34dc-4bab-8d88-1a9f2c1c3250"
-    },
-    {
       "lot_id": "b630eb814031",
       "bucket_id": 15,
       "profile_name": "lab0015_s357_w2_1005_1045_r1",
@@ -80,26 +60,6 @@
       "market_exit_eod": true,
       "entry_date": "2026-12-28T15:07:52.804680+00:00",
       "entry_order_id": "c2b9926a-0cd4-4323-b9b5-8c8e1a1f854b"
-    },
-    {
-      "lot_id": "0d7b38a260fb",
-      "bucket_id": 50,
-      "profile_name": "lab0050_s404_w2_1005_1045_r1",
-      "strategy_id": "S404",
-      "occ_symbol": "COIN261231C00105000",
-      "underlying": "COIN",
-      "qty": 1,
-      "entry_cost": 60.0,
-      "entry_price": 0.6,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-28T15:07:52.807918+00:00",
-      "entry_order_id": "1bee18d9-a44f-4598-905a-069ce145ccb4"
     },
     {
       "lot_id": "fd5bcbfefefb",
@@ -205,11 +165,9 @@
   "pending_orders": [],
   "pending_exits": [],
   "bucket_open_premium": {
-    "b90": 57.99999999999999,
     "b15": 47.0,
     "b64": 55.00000000000001,
     "b63": 14.000000000000002,
-    "b50": 60.0,
     "b53": 40.0,
     "b65": 41.0,
     "b49": 57.99999999999999,
@@ -631,7 +589,9 @@
     "3093a1db-e5be-48c7-85ec-507adc221121",
     "bac522ad-6336-4f7e-8600-44da6a89ca33",
     "dc6db4e1-1d4f-4034-875f-1a4d27c70c54",
-    "9e5da822-530c-4208-808f-9ff312bdc172"
+    "9e5da822-530c-4208-808f-9ff312bdc172",
+    "535fc44e-a13f-46b4-981b-e2b23b849bd8",
+    "e9e395f3-03e7-456f-b79a-da6962533192"
   ],
   "submitted_today": 0,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",

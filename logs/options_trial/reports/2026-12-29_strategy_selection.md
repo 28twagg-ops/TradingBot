@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-29
 
-_Generated 2026-12-29T09:27:24.112518_
+_Generated 2026-12-29T10:03:58.297916_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-29T09:27:24.112518_
 
 ## Attribution health
 
-- Total exits: **4326**
+- Total exits: **4328**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **9.8%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -100,9 +100,9 @@ _Generated 2026-12-29T09:27:24.112518_
 | S361 (RubberBand_2DTE) | 2d | drop | 90 | 41.1 | -30.43 | -68.77 | -53.47 | +187.33 | 151 | 0 | 0 | $-76.00 | 16.7% | non-positive median return |
 | S173 (MomReversal long call) | MomRev | drop | 415 | 37.1 | -31.51 | -77.18 | -62.95 | +101.90 | 176 | 0 | 0 | $+62.64 | 27.5% | non-positive median return |
 | S165 (GapDown long call 3 DTE) | 3d ATM | drop | 262 | 32.4 | -35.29 | -63.24 | -53.26 | +94.06 | 176 | 1 | 1 | $-1,240.78 | 25.2% | non-positive median return |
-| S406 (RubberBand_ITM3) | 3d | drop | 237 | 45.1 | -37.04 | -59.36 | -47.69 | +141.44 | 151 | 1 | 0 | $+2,785.00 | 11.4% | non-positive median return |
+| S406 (RubberBand_ITM3) | 3d | drop | 238 | 45.0 | -37.27 | -59.17 | -47.61 | +141.08 | 151 | 1 | 1 | $+2,759.00 | 11.3% | non-positive median return |
 | S355 (GapDown_7DTE) | 7d | drop | 71 | 45.1 | -37.50 | -77.08 | -63.70 | +138.64 | 151 | 0 | 0 | $+367.00 | 38.0% | manually paused — excluded from new entries & reflected P&L |
-| S404 (GapDown_OTM2) | 3d | drop | 149 | 43.0 | -39.39 | -60.34 | -50.00 | +87.82 | 151 | 2 | 1 | $+448.00 | 10.1% | non-positive median return |
+| S404 (GapDown_OTM2) | 3d | drop | 150 | 42.7 | -39.39 | -60.01 | -50.00 | +87.35 | 151 | 2 | 2 | $+418.00 | 10.0% | non-positive median return |
 | S430 (DayTrader_ORB) | 3d | drop | 27 | 22.2 | -39.39 | -44.65 | -40.78 | +53.49 | 74 | 0 | 0 | $-241.00 | 18.5% | non-positive median return |
 | S352 (GapDown_2DTE) | 2d | drop | 84 | 44.0 | -41.07 | -73.93 | -51.80 | +191.82 | 151 | 1 | 1 | $+201.00 | 14.3% | non-positive median return |
 | S405 (GapDown_OTM3) | 3d | drop | 56 | 33.9 | -42.86 | -83.93 | -65.20 | +103.47 | 151 | 0 | 0 | $-118.00 | 26.8% | manually paused — excluded from new entries & reflected P&L |
@@ -316,9 +316,9 @@ _Pipeline evaluation as of 2026-12-29. Auto-kill thresholds: median<-25% at n>=1
 | S401 | Any_Gap_Down_Small | 135 | +0.00% | 50% | INSUFFICIENT | 151 |
 | S402 | Any_High_Volume | 0 | — | — | NEW | 0 |
 | S403 | Any_MA50_Touch | 93 | +49.12% | 56% | INSUFFICIENT | 151 |
-| S404 | GapDown_OTM2 | 149 | -39.39% | 43% | INSUFFICIENT | 151 |
+| S404 | GapDown_OTM2 | 150 | -39.39% | 43% | INSUFFICIENT | 151 |
 | S405 | GapDown_OTM3 | 56 | -42.86% | 34% | INSUFFICIENT | 151 |
-| S406 | RubberBand_ITM3 | 237 | -37.04% | 45% | INSUFFICIENT | 151 |
+| S406 | RubberBand_ITM3 | 238 | -37.27% | 45% | INSUFFICIENT | 151 |
 | S407 | RubberBand_ITM2 | 38 | -47.73% | 29% | INSUFFICIENT | 151 |
 | S408 | RubberBand_ITM1 | 67 | -6.25% | 43% | INSUFFICIENT | 148 |
 | S409 | RubberBand_ATM | 3 | +79.17% | 100% | WATCH | 96 |
