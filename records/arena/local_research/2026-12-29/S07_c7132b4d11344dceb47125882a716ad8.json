@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "c7132b4d11344dceb47125882a716ad8",
+  "worker": "S07",
+  "cycle": "2026-12-29T07:58Z",
+  "generation_index": 2,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S07",
+    "cycle": "2026-12-29T07:58Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "Hourly trend persistence in BTC-USD",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "6f4ddd41aab062",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "How To Create a TikTok Challenge | High Social TikTok",
+        "url": "https://www.highsocial.com/resources/how-to-create-tiktok-challenge/",
+        "snippet": "Here are some tips to help you create a TikTok challenge that will put the spotlight on your brand. TikTok emphasizes inspiring joy and creativity, so your TikTok challenge should not be focused on your brand; it should be all about your ta",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to do a 'TikTok Challenge': A complete guide",
+        "url": "https://tecnobits.com/en/how-to-make-a-tiktok-challenge-complete-guide/",
+        "snippet": "These challenges involve creating and sharing original videos based on a specific topic or trend. If you are interested in creating your own 'TikTok Challenge' and joining the TikTok community, this comprehensive guide will help you get sta",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to create a TikTok challenge for business | ProfileTree",
+        "url": "https://profiletree.com/tiktok-challenges-engagement/",
+        "snippet": "How do you create a TikTok challenge? You create a TikTok challenge by choosing one action people can copy quickly, pairing it with a cleared sound and a single hashtag, and posting your own versions first.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Publicly available volatility or price-based regime shift labels for BTC-USD from 2020-01-01 to 2026-12-03, derived from 20-hour m",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 96.836,
+      "load_seconds": 0.028,
+      "eval_count": 368,
+      "prompt_eval_count": 1797,
+      "tokens_per_second": 6.119,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 11.3,
+        "free_ram_gb": 2.82,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-29T07:58Z",
+    "id": "6f4ddd41aab062",
+    "topic": "Hourly trend persistence in BTC-USD",
+    "hypothesis": "A 20-hour trend in BTC-USD hourly closes persists across genuinely later regimes (as defined by volatility or price breakpoints) for at least 60% of the time, even when accounting for realistic slippage, fees, and latency.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each 20-hour trend in BTC-USD hourly closes from 2020-01-01 to 2026-12-03, evaluate whether it persists in the subsequent 20-hour period across a defined regime shift (e.g., volatility breakpoint or price threshold), using only publicly available regime labels derived from volatility or price br",
+    "source_search": {
+      "query": "Publicly available volatility or price-based regime shift labels for BTC-USD from 2020-01-01 to 2026-12-03, derived from 20-hour s",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "How To Create a TikTok Challenge | High Social TikTok",
+        "url": "https://www.highsocial.com/resources/how-to-create-tiktok-challenge/",
+        "snippet": "Here are some tips to help you create a TikTok challenge that will put the spotlight on your brand. TikTok emphasizes inspiring joy and creativity, so your TikTok challenge should not be focused on your brand; it should be all about your ta",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to do a 'TikTok Challenge': A complete guide",
+        "url": "https://tecnobits.com/en/how-to-make-a-tiktok-challenge-complete-guide/",
+        "snippet": "These challenges involve creating and sharing original videos based on a specific topic or trend. If you are interested in creating your own 'TikTok Challenge' and joining the TikTok community, this comprehensive guide will help you get sta",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "How to create a TikTok challenge for business | ProfileTree",
+        "url": "https://profiletree.com/tiktok-challenges-engagement/",
+        "snippet": "How do you create a TikTok challenge? You create a TikTok challenge by choosing one action people can copy quickly, pairing it with a cleared sound and a single hashtag, and posting your own versions first.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Publicly available volatility or price-based regime shift labels for BTC-USD from 2020-01-01 to 2026-12-03, derived from 20-hour m",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "volume"
+    ],
+    "hypothesis_timeframe": "2020-01-01 to 2026-12-03",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
