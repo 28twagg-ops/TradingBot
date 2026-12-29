@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-29T03:07Z | S04a | gap_down_quality | 14ef5fcbbbdfba | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-29T03:06Z | S02c | BTC-USD hourly mean reversion after extreme nega | 5a0f1d5ddc4f15 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-29T03:06Z | S07c | Hourly trend persistence in BTC-USD | 0b1cda79f7bdcb | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-29T03:05Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-29T03:04Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-29T02:26Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | f584b7f1dd3b67 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-29T02:25Z | S05c | BTC-USD hourly opening range breakout persistenc | d0ff22dba09bee | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-29T02:24Z | S09d | BTC-USD 5‑hour uptrend above 100‑hour SMA moment | 8d106ab6aebe4e | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-28T06:39Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-28T06:39Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-28T06:38Z | S05c | BTC-USD hourly opening range breakout persistenc | 1a32da4cb2b1cb | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-28T01:03Z | S08b | BTC-USD hourly volatility magnitude prediction | a2e7f45ef9130f | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-28T00:01Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | d8a3a2d8d84f3a | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-28T00:01Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 7a2f192fca46b2 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-28T00:00Z | S01b | BTC-USD hourly trend persistence | 482af3f7a12379 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-27T23:59Z | S05c | BTC-USD hourly opening range breakout persistenc | bccb17efc268f2 | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

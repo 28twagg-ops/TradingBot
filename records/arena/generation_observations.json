@@ -14790,5 +14790,91 @@
       }
     },
     "basis": "INDICATIVE_YAHOO_HOURLY_NOT_EXECUTABLE"
+  },
+  {
+    "timestamp": "2026-12-29T03:04:46.911963+00:00",
+    "workers": {
+      "S01": {
+        "generation": "S01b",
+        "equity": 99.056,
+        "ledger_events": 20,
+        "action": "BUY ETH-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S02": {
+        "generation": "S02c",
+        "equity": 100.0535,
+        "ledger_events": 21,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S03": {
+        "generation": "S03c",
+        "equity": 103.6838,
+        "ledger_events": 15,
+        "action": "SELL BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S04": {
+        "generation": "S04a",
+        "equity": 104.5882,
+        "ledger_events": 40,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S05": {
+        "generation": "S05c",
+        "equity": 99.2304,
+        "ledger_events": 30,
+        "action": "BUY ETH-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S06": {
+        "generation": "S06c",
+        "equity": 100.0535,
+        "ledger_events": 21,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S07": {
+        "generation": "S07c",
+        "equity": 95.3569,
+        "ledger_events": 44,
+        "action": "BUY ETH-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S08": {
+        "generation": "S08b",
+        "equity": 100.731,
+        "ledger_events": 3,
+        "action": "SELL BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S09": {
+        "generation": "S09d",
+        "equity": 101.9666,
+        "ledger_events": 19,
+        "action": "BUY ETH-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S10": {
+        "generation": "S10c",
+        "equity": 99.749,
+        "ledger_events": 20,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      }
+    },
+    "basis": "INDICATIVE_YAHOO_HOURLY_NOT_EXECUTABLE"
   }
 ]
