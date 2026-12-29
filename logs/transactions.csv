@@ -1499,3 +1499,4 @@ timestamp,date,action,ticker,strategy,price,dollar_amount,pnl_pct,pnl_dollar,hol
 2026-12-28 20:57:28,2026-12-28,SELL,BALL,Pullback50,65.2,33.37,0.07,0.02,0,midline (+0.1%),bull,222.85
 2026-12-28 20:57:58,2026-12-28,SELL,BLK,Pullback50,1140.73,33.42,0.17,0.06,0,midline (+0.2%),bull,222.82
 2026-12-28 20:58:28,2026-12-28,SELL,AMD,Pullback50,484.8,33.66,1.0,0.33,0,midline (+1.0%),bull,222.81
+2026-12-29 20:52:49,2026-12-29,SELL,AMD,Pullback50,475.46,33.29,-0.3,-0.1,0,midline (-0.3%),correction,222.72
