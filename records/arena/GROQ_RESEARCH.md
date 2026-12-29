@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-29T12:42Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | e89088828d7409 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-29T12:41Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-29T12:40Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 01fd759fe51f85 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-29T12:40Z | S01b | BTC-USD hourly trend persistence | 248ffd0d84352d | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-29T12:39Z | S08b | BTC-USD hourly volatility compression reversion | 331a0eea5c9b71 | HOLD |
 | 2026-12-29T11:39Z | S04a | gap_down_quality | 610d198e8aeea6 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-29T11:38Z | S02c | BTC-USD hourly mean reversion after extreme nega | 252e5301615cb4 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-29T11:38Z | S07c | Hourly trend persistence in BTC-USD | 188a1e3d8987cd | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-28T19:00Z | S01b | BTC-USD hourly trend persistence | 73b2071b28c19c | HOLD |
 | 2026-12-28T18:59Z | S08b |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-28T18:59Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-28T12:26Z | S02c | BTC-USD hourly trend persistence after large pos | 2567ad240e8e49 | HOLD |
-| 2026-12-28T12:25Z | S07c | Hourly trend persistence in BTC-USD | 48bfdd0f925a3f | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-28T12:24Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 3c6ad65b0c2ea1 | HOLD |
-| 2026-12-28T12:24Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-28T12:23Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 111cee008d30d5 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
