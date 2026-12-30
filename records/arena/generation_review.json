@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T12:00:55.733953+00:00",
+  "timestamp": "2026-12-30T19:39:48.156571+00:00",
   "rotations": 0,
   "monthly_minimum_days": 28,
   "no_live_trading": true,
@@ -7,71 +7,71 @@
     {
       "generation": "S01b",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 98.6866,
-      "observations": 33,
-      "closed_trades": 9
+      "equity": 97.6955,
+      "observations": 34,
+      "closed_trades": 10
     },
     {
       "generation": "S02c",
-      "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 100.0087,
-      "observations": 78,
-      "closed_trades": 10
+      "decision": "RETAIN_NO_PROVEN_EDGE",
+      "equity": 99.4061,
+      "observations": 79,
+      "closed_trades": 11
     },
     {
       "generation": "S03c",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 103.1094,
-      "observations": 52,
+      "equity": 103.0698,
+      "observations": 53,
       "closed_trades": 8
     },
     {
       "generation": "S04a",
       "decision": "RETAIN_NO_PROVEN_EDGE",
       "equity": 104.5882,
-      "observations": 177,
+      "observations": 178,
       "closed_trades": 20
     },
     {
       "generation": "S05c",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 98.5447,
-      "observations": 51,
-      "closed_trades": 15
+      "equity": 97.9876,
+      "observations": 52,
+      "closed_trades": 16
     },
     {
       "generation": "S06c",
-      "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 100.0087,
-      "observations": 78,
-      "closed_trades": 10
+      "decision": "RETAIN_NO_PROVEN_EDGE",
+      "equity": 99.4061,
+      "observations": 79,
+      "closed_trades": 11
     },
     {
       "generation": "S07d",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 99.9208,
-      "observations": 3,
-      "closed_trades": 0
+      "equity": 99.3124,
+      "observations": 4,
+      "closed_trades": 1
     },
     {
       "generation": "S08b",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 100.6192,
-      "observations": 9,
+      "equity": 100.5796,
+      "observations": 10,
       "closed_trades": 3
     },
     {
       "generation": "S09d",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 101.2068,
-      "observations": 45,
-      "closed_trades": 10
+      "equity": 100.5984,
+      "observations": 46,
+      "closed_trades": 11
     },
     {
       "generation": "S10c",
-      "decision": "DEFER_MINIMUM_28_DAYS",
+      "decision": "RETAIN_NO_PROVEN_EDGE",
       "equity": 99.749,
-      "observations": 78,
+      "observations": 79,
       "closed_trades": 10
     }
   ]

@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-30T19:39Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 720a84890d56c2 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-30T19:39Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | ca88cefd41abe2 | HOLD |
+| 2026-12-30T19:38Z | S05c | BTC-USD hourly opening range breakout persistenc | 073f04b7bd3362 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-30T19:37Z | S09d | BTC-USD hourly breakout after short uptrend | a2524e85d19054 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-30T19:37Z | S01b | BTC-USD hourly trend persistence | 636da5d34ca203 | HOLD |
 | 2026-12-30T18:44Z | S08b | BTC-USD hourly volatility compression reversion | d06df10819d9e1 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-30T18:43Z | S07d | BTC-USD hourly trend persistence around 2024-05- | 3a75845146620b | HOLD |
 | 2026-12-30T18:43Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-30T02:49Z | S05c | BTC-USD hourly opening range breakout persistenc | 93784732105d68 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-30T02:49Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | acfd0aaea2b935 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-30T02:48Z | S01b | BTC-USD hourly reversion to 30‑hour SMA after la | 20306cedd18721 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-30T00:36Z | S08b | BTC-USD hourly volatility mean reversion | dd20a2327a0d2f | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-30T00:35Z | S07d | Hourly trend persistence in BTC-USD | 5873ae6aef64e5 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-29T21:20Z | S04a | gap_down_quality | 9afa2992963053 | HOLD |
-| 2026-12-29T21:19Z | S02c | BTC-USD hourly mean reversion after extreme nega | 8eb96c99017a9d | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-29T21:19Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
