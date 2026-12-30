@@ -1135,3 +1135,4 @@ timestamp,date,action,ticker,strategy,expected_price,order_price,actual_price,fi
 2026-12-28 20:57:58,2026-12-28,SELL,BLK,Pullback50,1140.91,1138.63,1140.728,33.42,-0.016,-0.0053,limit_fill_position_check_full,midline (+0.2%),bull
 2026-12-28 20:58:28,2026-12-28,SELL,AMD,Pullback50,484.83,483.86,484.798,33.66,-0.0066,-0.0022,limit_fill_position_check_full,midline (+1.0%),bull
 2026-12-29 20:52:49,2026-12-29,SELL,AMD,Pullback50,475.67,475.32,475.462,33.29,-0.0437,-0.0146,limit_fill_position_check_full,midline (-0.3%),correction
+2026-12-30 14:48:04,2026-12-30,SELL,AIZ,Pullback50,307.19,306.58,306.586,33.49,-0.1966,-0.0658,limit_fill_position_check_full,midline (+0.1%),correction
