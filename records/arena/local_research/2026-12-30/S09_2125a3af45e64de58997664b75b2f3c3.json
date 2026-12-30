@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "2125a3af45e64de58997664b75b2f3c3",
+  "worker": "S09",
+  "cycle": "2026-12-30T11:50Z",
+  "generation_index": 3,
+  "model": "qwen3:8b",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-30T11:50Z",
+    "generation_index": 3,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "Does the alignment of public attention on BTC-USD price action, such as 5-hour uptrends crossing the",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "97fe6b5294f3a2",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+        "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
+        "snippet": "The next Full Moon will be the January Wolf Moon, which occurs at 7:17 a.m. EST on Friday, Jan. 22, 2027. It will also be a Super Moon.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "When Is the Next Full Moon? Full Moon Dates for 2027",
+        "url": "https://www.almanac.com/astronomy/moon/full",
+        "snippet": "When is the next Full Moon? Find its date and local time by ZIP or postal code, plus Full Moon dates and traditional Moon names for 2026.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Next Full Moon: Cold Moon, December 23 | Full Moon Calendar",
+        "url": "https://www.farmersalmanac.com/full-moon-dates-and-times",
+        "snippet": "Find the next full moon date, time, and traditional name for 2026. View our updated full moon calendar with monthly lunar dates and meanings.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Next full Moon 2026 and 2027 calendar dates",
+        "url": "https://www.skyatnightmagazine.com/advice/next-full-moon",
+        "snippet": "Our full Moon 2026/2027 calendar dates show when the next full Moon is visible, with dates, times and names for each throughout the year.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped social media posts mentioning BTC-USD price action, 5-hour uptrend, and 100-hour SMA crossing, with timestamps within ",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:8b",
+    "local_metrics": {
+      "elapsed_seconds": 149.687,
+      "load_seconds": 6.238,
+      "eval_count": 306,
+      "prompt_eval_count": 1786,
+      "tokens_per_second": 5.3,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 4.1,
+        "free_ram_gb": 9.27,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-30T11:50Z",
+    "id": "97fe6b5294f3a2",
+    "topic": "Does the alignment of public attention on BTC-USD price action, such as 5-hour uptrends crossing the",
+    "hypothesis": "Public attention on BTC-USD price action, such as 5-hour uptrends crossing the 100-hour SMA, is temporally associated with subsequent hourly price reversals.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "If no correlation exists between public attention on BTC-USD price action and subsequent hourly price reversals, the hypothesis is falsified.",
+    "source_search": {
+      "query": "timestamped social media posts mentioning BTC-USD price action, 5-hour uptrend, and 100-hour SMA crossing, with timestamps within",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+        "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
+        "snippet": "The next Full Moon will be the January Wolf Moon, which occurs at 7:17 a.m. EST on Friday, Jan. 22, 2027. It will also be a Super Moon.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "When Is the Next Full Moon? Full Moon Dates for 2027",
+        "url": "https://www.almanac.com/astronomy/moon/full",
+        "snippet": "When is the next Full Moon? Find its date and local time by ZIP or postal code, plus Full Moon dates and traditional Moon names for 2026.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Next Full Moon: Cold Moon, December 23 | Full Moon Calendar",
+        "url": "https://www.farmersalmanac.com/full-moon-dates-and-times",
+        "snippet": "Find the next full moon date, time, and traditional name for 2026. View our updated full moon calendar with monthly lunar dates and meanings.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Next full Moon 2026 and 2027 calendar dates",
+        "url": "https://www.skyatnightmagazine.com/advice/next-full-moon",
+        "snippet": "Our full Moon 2026/2027 calendar dates show when the next full Moon is visible, with dates, times and names for each throughout the year.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped social media posts mentioning BTC-USD price action, 5-hour uptrend, and 100-hour SMA crossing, with timestamps within ",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal",
+      "cross_asset"
+    ],
+    "hypothesis_timeframe": "1-hour",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
