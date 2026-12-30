@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-30T18:44Z | S08b | BTC-USD hourly volatility compression reversion | d06df10819d9e1 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-30T18:43Z | S07d | BTC-USD hourly trend persistence around 2024-05- | 3a75845146620b | HOLD |
+| 2026-12-30T18:43Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-30T18:42Z | S02c | BTC-USD hourly mean reversion after extreme nega | a1ebd055c43fe5 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-30T18:41Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 0c39168d6f7f3d | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-30T16:06Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 764430e6df2d30 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-30T16:05Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 3c16d080a64d70 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-30T16:04Z | S05c | BTC-USD hourly opening range breakout persistenc | fa90d642b836bb | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-29T21:20Z | S04a | gap_down_quality | 9afa2992963053 | HOLD |
 | 2026-12-29T21:19Z | S02c | BTC-USD hourly mean reversion after extreme nega | 8eb96c99017a9d | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-29T21:19Z | S10c | ETH-USD hourly mean reversion after 5% breakout | 3af47ff0db3b48 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-29T21:18Z | S06c | BTC-USD relative strength to SPY mean‑reversion | 4ca0376e5f8ed0 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-29T21:17Z | S07d | Hourly trend persistence in BTC-USD | a4ba0e25fc0eb2 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-29T19:07Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 73ed8d76777d03 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-29T19:07Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | 8e06f055b70ce2 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-29T19:06Z | S01b | BTC-USD hourly reversion after large moves | 8d77962d1bb96a | HOLD |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
