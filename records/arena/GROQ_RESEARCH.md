@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-30T02:51Z | S06c | BTC-USD relative strength to SPY mean reversion | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-30T02:50Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 07b1f19543c8a4 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-30T02:49Z | S05c | BTC-USD hourly opening range breakout persistenc | 93784732105d68 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-30T02:49Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | acfd0aaea2b935 | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-30T02:48Z | S01b | BTC-USD hourly reversion to 30‑hour SMA after la | 20306cedd18721 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-30T00:36Z | S08b | BTC-USD hourly volatility mean reversion | dd20a2327a0d2f | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-30T00:35Z | S07d | Hourly trend persistence in BTC-USD | 5873ae6aef64e5 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-29T21:20Z | S04a | gap_down_quality | 9afa2992963053 | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-29T10:57Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 3270017a0a1e67 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-29T10:56Z | S05c | BTC-USD hourly opening range breakout persistenc | 211ee819b4f581 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-29T10:55Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | 4feb04aa85c4a5 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-29T10:54Z | S01b | BTC-USD hourly trend persistence | f99519ee5d78b0 | HOLD |
-| 2026-12-29T10:54Z | S08b | BTC-USD hourly volatility compression reversion | 833d97e47354a3 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-29T03:07Z | S04a | gap_down_quality | 14ef5fcbbbdfba | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-29T03:06Z | S02c | BTC-USD hourly mean reversion after extreme nega | 5a0f1d5ddc4f15 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-29T03:06Z | S07c | Hourly trend persistence in BTC-USD | 0b1cda79f7bdcb | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
