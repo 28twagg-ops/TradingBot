@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-30T07:56Z | S08b | BTC-USD hourly volatility compression reversion | 88c17a1108c78b | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-30T07:55Z | S07d | Hourly trend persistence in BTC-USD | cbc34c397da55c | HOLD_INVALID_MODEL_DECISION |
+| 2026-12-30T07:54Z | S04a | gap_down_quality | 610d198e8aeea6 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-30T07:54Z | S02c | BTC-USD hourly trend persistence after large pos | 5d59d883d62dfc | HOLD |
+| 2026-12-30T07:53Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 18b31615563d79 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-30T02:51Z | S06c | BTC-USD relative strength to SPY mean reversion | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-30T02:50Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 07b1f19543c8a4 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-30T02:49Z | S05c | BTC-USD hourly opening range breakout persistenc | 93784732105d68 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-29T11:39Z | S04a | gap_down_quality | 610d198e8aeea6 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-29T11:38Z | S02c | BTC-USD hourly mean reversion after extreme nega | 252e5301615cb4 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-29T11:38Z | S07c | Hourly trend persistence in BTC-USD | 188a1e3d8987cd | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-29T11:37Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 80fe6a611baaca | HOLD |
-| 2026-12-29T11:36Z | S06c | BTC-USD relative strength to SPY mean‑reversion | 0074f753c60958 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-29T10:57Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 3270017a0a1e67 | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-29T10:56Z | S05c | BTC-USD hourly opening range breakout persistenc | 211ee819b4f581 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-29T10:55Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | 4feb04aa85c4a5 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
