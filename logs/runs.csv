@@ -16945,3 +16945,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-30 14:48:26,scan_morning,correction,222.64,89.08,47,0,1,3,ALLE|ARES|CHD,both
 2026-12-30 14:52:21,exits,correction,222.58,89.08,0,0,0,3,ALLE|ARES|CHD,both
 2026-12-30 14:57:05,exits,correction,222.39,89.08,0,0,0,3,ALLE|ARES|CHD,both
+2026-12-30 15:02:59,exits,correction,222.22,122.27,0,0,1,2,ALLE|ARES,both
