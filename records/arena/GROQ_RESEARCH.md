@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-30T16:06Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 764430e6df2d30 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-30T16:05Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 3c16d080a64d70 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-30T16:04Z | S05c | BTC-USD hourly opening range breakout persistenc | fa90d642b836bb | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-30T16:04Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 4ddbb39b6c0320 | HOLD |
+| 2026-12-30T16:03Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | 3d2746db5d5efb | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-30T12:00Z | S08b | BTC-USD hourly volatility compression reversion | f3f64ac0fa0205 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-30T12:00Z | S07d | BTC-USD hourly trend persistence regime change 2 | 4aed71ae509705 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-30T11:59Z | S04a | gap_down_quality | 5c89261fe062d6 | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-29T19:07Z | S03c | ETH-USD hourly mean reversion at 48‑hour lag | 73ed8d76777d03 | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-29T19:07Z | S09d | BTC-USD hourly trend reversal after 5‑hour downt | 8e06f055b70ce2 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-29T19:06Z | S01b | BTC-USD hourly reversion after large moves | 8d77962d1bb96a | HOLD |
-| 2026-12-29T19:05Z | S08b | BTC-USD hourly volatility compression reversion | 13c34b1166682c | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-29T19:05Z | S05c | BTC-USD hourly opening range breakout persistenc | 78b86c2ea88cdf | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-29T18:51Z | S04a | gap_down_quality | 4bd3b6999ee6d4 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-29T18:50Z | S02c | BTC-USD hourly mean reversion after extreme nega | d8c514cdd8add6 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-29T18:50Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | 1c1891f263a01e | HOLD |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
