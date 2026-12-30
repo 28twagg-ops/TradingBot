@@ -42,46 +42,6 @@
       "entry_order_id": "32d9aec9-0bb3-4298-8752-2a62db60d67d"
     },
     {
-      "lot_id": "63b1f192780f",
-      "bucket_id": 63,
-      "profile_name": "lab0063_s167_w2_1005_1045_r1",
-      "strategy_id": "S167",
-      "occ_symbol": "MARA261231C00005000",
-      "underlying": "MARA",
-      "qty": 1,
-      "entry_cost": 14.000000000000002,
-      "entry_price": 0.14,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-28T15:07:52.804680+00:00",
-      "entry_order_id": "c2b9926a-0cd4-4323-b9b5-8c8e1a1f854b"
-    },
-    {
-      "lot_id": "fd5bcbfefefb",
-      "bucket_id": 53,
-      "profile_name": "lab0053_s410_w2_1005_1045_r1",
-      "strategy_id": "S410",
-      "occ_symbol": "MARA261231C00004500",
-      "underlying": "MARA",
-      "qty": 1,
-      "entry_cost": 40.0,
-      "entry_price": 0.4,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-28T15:42:44.332204+00:00",
-      "entry_order_id": "44e7b624-99d7-4da0-986d-cc6f77517a60"
-    },
-    {
       "lot_id": "94347f7c5f7a",
       "bucket_id": 14,
       "profile_name": "lab0014_s356_w2_1005_1045_r1",
@@ -103,23 +63,10 @@
     }
   ],
   "pending_orders": [],
-  "pending_exits": [
-    {
-      "order_id": "db43ba1f-6867-4392-bbcd-eefca7cb2497",
-      "lot_id": "63b1f192780f",
-      "bucket_id": 63,
-      "strategy_id": "S167",
-      "occ_symbol": "MARA261231C00005000",
-      "qty": 1,
-      "reason": "stop_loss (-64.3%)",
-      "submitted": "2026-12-29T16:02:16"
-    }
-  ],
+  "pending_exits": [],
   "bucket_open_premium": {
     "b15": 47.0,
     "b64": 55.00000000000001,
-    "b63": 14.000000000000002,
-    "b53": 40.0,
     "b14": 33.0
   },
   "session_date": "2026-12-30",
@@ -544,7 +491,9 @@
     "c3346e39-32be-4a04-a8eb-8a51698940d5",
     "efd50552-a748-49c0-846f-0b4b03ad7b9a",
     "8514b9d2-dd8a-4b9c-8d48-282debc25bfc",
-    "90b8f6e7-a368-4743-9a1f-ddd1c6b130a9"
+    "90b8f6e7-a368-4743-9a1f-ddd1c6b130a9",
+    "db43ba1f-6867-4392-bbcd-eefca7cb2497",
+    "c6b7c3e5-f701-4498-8c31-9342a3e90b18"
   ],
   "submitted_today": 0,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
