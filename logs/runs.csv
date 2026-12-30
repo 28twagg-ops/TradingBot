@@ -16925,3 +16925,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-29 23:52:04,ext_exits,correction,222.74,122.45,0,0,0,2,AIZ|ALLE,both
 2026-12-29 23:57:06,ext_exits,correction,222.74,122.45,0,0,0,2,AIZ|ALLE,both
 2026-12-30 00:02:53,ext_exits,correction,222.74,122.45,0,0,0,2,AIZ|ALLE,both
+2026-12-30 00:06:58,ext_exits,correction,222.74,122.45,0,0,0,2,AIZ|ALLE,both
