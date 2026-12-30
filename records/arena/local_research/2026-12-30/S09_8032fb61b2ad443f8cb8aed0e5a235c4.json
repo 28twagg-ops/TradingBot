@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "8032fb61b2ad443f8cb8aed0e5a235c4",
+  "worker": "S09",
+  "cycle": "2026-12-30T08:05Z",
+  "generation_index": 3,
+  "model": "qwen3:8b",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-30T08:05Z",
+    "generation_index": 3,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "Can shifts in attention to BTC-USD price action be timestamped without lookahead to predict hourly t",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "d10d96f0c10970",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Stereo sound quality - no bass at all? - Mitsubishi Outlander Forum",
+        "url": "https://www.outlanderforums.com/threads/stereo-sound-quality-no-bass-at-all.742/",
+        "snippet": "Yes you're not imagining it - the factory BOSE is very lacking in base. The sub is just a small ported driver to give some bottom end monotone doof, but the door woofers produce very little base-low midrange sound.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "2024 Mitsubishi Outlander Prices, Reviews, and Pictures | Edmunds",
+        "url": "https://www.edmunds.com/mitsubishi/outlander/2024/",
+        "snippet": "The Bose premium audio system sounds pretty good and produces little distortion at higher volumes. Most Outlander trims come with wireless connectivity for Apple CarPlay.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "The 2024 Mitsubishi Outlander's Infotainment awarded by J.D. Power",
+        "url": "https://www.action-mitsubishi.com/en/news/view/the-2024-mitsubishi-outlander-wins-an-award-for-its-outstanding-multimedia-system/136454",
+        "snippet": "What's more, the excellent Bose audio system transforms every journey into an immersive experience thanks to exceptional sound quality. It's this quality and ease of use that has earned Mitsubishi's system the honor.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped social media posts mentioning BTC-USD price action, 5-hour uptrend, and 100-hour SMA crossing",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:8b",
+    "local_metrics": {
+      "elapsed_seconds": 145.695,
+      "load_seconds": 6.508,
+      "eval_count": 268,
+      "prompt_eval_count": 1829,
+      "tokens_per_second": 5.234,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 7.9,
+        "free_ram_gb": 9.31,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-30T08:05Z",
+    "id": "d10d96f0c10970",
+    "topic": "Can shifts in attention to BTC-USD price action be timestamped without lookahead to predict hourly t",
+    "hypothesis": "A surge in social media mentions of BTC-USD price action, specifically referencing a 5-hour uptrend crossing the 100-hour SMA, occurs 1 hour before an hourly price reversal.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "If no social media posts are found 1 hour before a reversal, the hypothesis is falsified.",
+    "source_search": {
+      "query": "timestamped posts in public social media and crypto forums (e.g., Reddit, Twitter, Telegram) that mention BTC-USD price action, 5-",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Stereo sound quality - no bass at all? - Mitsubishi Outlander Forum",
+        "url": "https://www.outlanderforums.com/threads/stereo-sound-quality-no-bass-at-all.742/",
+        "snippet": "Yes you're not imagining it - the factory BOSE is very lacking in base. The sub is just a small ported driver to give some bottom end monotone doof, but the door woofers produce very little base-low midrange sound.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "2024 Mitsubishi Outlander Prices, Reviews, and Pictures | Edmunds",
+        "url": "https://www.edmunds.com/mitsubishi/outlander/2024/",
+        "snippet": "The Bose premium audio system sounds pretty good and produces little distortion at higher volumes. Most Outlander trims come with wireless connectivity for Apple CarPlay.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "The 2024 Mitsubishi Outlander's Infotainment awarded by J.D. Power",
+        "url": "https://www.action-mitsubishi.com/en/news/view/the-2024-mitsubishi-outlander-wins-an-award-for-its-outstanding-multimedia-system/136454",
+        "snippet": "What's more, the excellent Bose audio system transforms every journey into an immersive experience thanks to exceptional sound quality. It's this quality and ease of use that has earned Mitsubishi's system the honor.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped social media posts mentioning BTC-USD price action, 5-hour uptrend, and 100-hour SMA crossing",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal",
+      "cross_asset"
+    ],
+    "hypothesis_timeframe": "1-hour reversal",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
