@@ -1,6 +1,6 @@
 # Options strategy selection report — 2026-12-30
 
-_Generated 2026-12-30T12:17:15.001344_
+_Generated 2026-12-30T12:22:43.742886_
 
 ## Summary
 
@@ -11,7 +11,7 @@ _Generated 2026-12-30T12:17:15.001344_
 
 ## Attribution health
 
-- Total exits: **4334**
+- Total exits: **4335**
 - Orphan exits (b0/orphan_reconcile): **423**
 - Orphan rate: **9.8%** (warn if >10%)
 - Orphan rate OK (attribution looks healthy).
@@ -22,7 +22,7 @@ _Generated 2026-12-30T12:17:15.001344_
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | S409 (RubberBand_ATM) | 3d | watch | 3 | 100.0 | +79.17 | +63.37 | +69.30 | +83.61 | 97 | 0 | 0 | $+159.00 | 66.7% | insufficient sample (<8 exits) |
 | S410 (RubberBand_OTM1) | 3d | watch | 15 | 66.7 | +53.33 | -68.46 | -50.47 | +94.23 | 146 | 1 | 1 | $+271.00 | 66.7% | building sample (8-19 exits) |
-| S166 (GapDown strong call) | 3d ATM strong | watch | 31 | 54.8 | +52.27 | -68.75 | -50.39 | +135.14 | 162 | 1 | 0 | $+879.00 | 22.6% | fat left tail (p10 < -45%) |
+| S166 (GapDown strong call) | 3d ATM strong | watch | 32 | 53.1 | +52.19 | -67.78 | -50.20 | +130.78 | 162 | 1 | 1 | $+852.00 | 21.9% | fat left tail (p10 < -45%) |
 | S357 (GapDown_21DTE) | 21d | watch | 42 | 59.5 | +49.57 | -73.18 | -50.70 | +73.68 | 152 | 1 | 0 | $+350.00 | 35.7% | fat left tail (p10 < -45%) |
 | S403 (Any_MA50_Touch) | 3d | watch | 94 | 55.3 | +49.07 | -66.50 | -51.45 | +138.75 | 152 | 1 | 2 | $+1,142.00 | 12.8% | fat left tail (p10 < -45%) |
 | S362 (RubberBand_3DTE) | 3d | watch | 82 | 57.3 | +24.56 | -67.64 | -51.42 | +298.33 | 152 | 0 | 0 | $+1,267.00 | 15.9% | fat left tail (p10 < -45%) |
@@ -230,7 +230,7 @@ _Pipeline evaluation as of 2026-12-30. Auto-kill thresholds: median<-25% at n>=1
 | S163 | A1 GapDown ATM call EO | 60 | -49.02% | 40% | INSUFFICIENT | 162 |
 | S164 | GapDown ATM 1-DTE — P2 | 70 | -48.48% | 40% | INSUFFICIENT | 162 |
 | S165 | GapDown long call 3 DT | 262 | -35.29% | 32% | INSUFFICIENT | 177 |
-| S166 | GapDown strong call | 31 | +52.27% | 55% | INSUFFICIENT | 162 |
+| S166 | GapDown strong call | 32 | +52.19% | 53% | INSUFFICIENT | 162 |
 | S167 | GapDown long call 3 DT | 51 | -50.00% | 35% | INSUFFICIENT | 162 |
 | S168 | GapDown ATM 5-DTE — P2 | 59 | -50.00% | 34% | INSUFFICIENT | 162 |
 | S169 | BB Squeeze Breakout ca | 0 | — | — | NEW | 0 |
@@ -346,7 +346,7 @@ _Pipeline evaluation as of 2026-12-30. Auto-kill thresholds: median<-25% at n>=1
 
 | Strategy | n | Median% | WR% | Recommendation |
 |----------|---|---------|-----|----------------|
-| S166 | 31 | +52.27% | 55% | Tyler review |
+| S166 | 32 | +52.19% | 53% | Tyler review |
 | S357 | 42 | +49.57% | 60% | Tyler review |
 | S403 | 94 | +49.07% | 55% | Tyler review |
 | S362 | 82 | +24.56% | 57% | Tyler review |

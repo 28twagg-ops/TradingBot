@@ -22,26 +22,6 @@
       "entry_order_id": "a07462a6-18ce-4728-949c-368830a77fc8"
     },
     {
-      "lot_id": "66e7ec37fc66",
-      "bucket_id": 64,
-      "profile_name": "lab0064_s166_w2_1005_1045_r1",
-      "strategy_id": "S166",
-      "occ_symbol": "MARA270108C00004500",
-      "underlying": "MARA",
-      "qty": 1,
-      "entry_cost": 55.00000000000001,
-      "entry_price": 0.55,
-      "buy_limit_offset": -0.01,
-      "sell_limit_offset": -0.01,
-      "sell_at_mid": false,
-      "take_profit": 0.5,
-      "stop_loss": -0.5,
-      "eod_only": false,
-      "market_exit_eod": true,
-      "entry_date": "2026-12-28T15:07:52.801398+00:00",
-      "entry_order_id": "32d9aec9-0bb3-4298-8752-2a62db60d67d"
-    },
-    {
       "lot_id": "94347f7c5f7a",
       "bucket_id": 14,
       "profile_name": "lab0014_s356_w2_1005_1045_r1",
@@ -66,7 +46,6 @@
   "pending_exits": [],
   "bucket_open_premium": {
     "b15": 47.0,
-    "b64": 55.00000000000001,
     "b14": 33.0
   },
   "session_date": "2026-12-30",
@@ -493,7 +472,8 @@
     "8514b9d2-dd8a-4b9c-8d48-282debc25bfc",
     "90b8f6e7-a368-4743-9a1f-ddd1c6b130a9",
     "db43ba1f-6867-4392-bbcd-eefca7cb2497",
-    "c6b7c3e5-f701-4498-8c31-9342a3e90b18"
+    "c6b7c3e5-f701-4498-8c31-9342a3e90b18",
+    "edd4e224-fa15-4bb3-b5db-0b365f714dfc"
   ],
   "submitted_today": 0,
   "layout_id": "controlled:100:c000_s173_w1_0928_1005_r1",
