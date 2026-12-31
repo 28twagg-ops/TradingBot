@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-31T11:35Z | S08b | BTC-USD hourly volatility compression reversion | 34dd44c0210fd5 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-31T11:34Z | S07d | Hourly trend persistence in BTC-USD | fff32a2a96050a | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-31T11:33Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | c96fa1f7f84ed3 | HOLD |
+| 2026-12-31T11:32Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-31T11:32Z | S02c | BTC-USD hourly trend persistence after large pos | ac49adb2b8c49f | HOLD |
 | 2026-12-31T10:51Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | db7135fe33fdd3 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-31T10:50Z | S06c | BTC-USD hourly mean reversion of relative streng | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-31T10:49Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 08177db3b739da | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-30T19:37Z | S01b | BTC-USD hourly trend persistence | 636da5d34ca203 | HOLD |
 | 2026-12-30T18:44Z | S08b | BTC-USD hourly volatility compression reversion | d06df10819d9e1 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-30T18:43Z | S07d | BTC-USD hourly trend persistence around 2024-05- | 3a75845146620b | HOLD |
-| 2026-12-30T18:43Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-30T18:42Z | S02c | BTC-USD hourly mean reversion after extreme nega | a1ebd055c43fe5 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-30T18:41Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 0c39168d6f7f3d | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-30T16:06Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 764430e6df2d30 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-30T16:05Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 3c16d080a64d70 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
