@@ -6,6 +6,10 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-31T01:09Z | S09d |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2026-12-31T01:09Z | S01b | BTC-USD hourly trend persistence | b78a5950aeb1ca | HOLD |
+| 2026-12-31T01:08Z | S08b | BTC-USD hourly volatility compression reversion | 2d943fb518b386 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-31T01:07Z | S07d | Hourly trend persistence in BTC-USD | f3e57462f147c4 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-30T22:07Z | S08b | BTC-USD hourly volatility compression reversion | 6465fd9466f023 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-30T22:06Z | S07d | Hourly trend persistence in BTC-USD | 202170187f7b89 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-30T22:05Z | S04a | gap_down_quality | c8ff0522a8bc66 | HOLD_INVALID_MODEL_DECISION |
@@ -37,10 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-30T11:15Z | S09d | BTC-USD 5‑hour uptrend crossing 100‑hour SMA rev | f93859520a67fc | HOLD |
 | 2026-12-30T11:14Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | ec1546b8aa371b | HOLD |
 | 2026-12-30T07:56Z | S08b | BTC-USD hourly volatility compression reversion | 88c17a1108c78b | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-30T07:55Z | S07d | Hourly trend persistence in BTC-USD | cbc34c397da55c | HOLD_INVALID_MODEL_DECISION |
-| 2026-12-30T07:54Z | S04a | gap_down_quality | 610d198e8aeea6 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-30T07:54Z | S02c | BTC-USD hourly trend persistence after large pos | 5d59d883d62dfc | HOLD |
-| 2026-12-30T07:53Z | S10c | ETH-USD hourly mean reversion after 5% breakout  | 18b31615563d79 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

@@ -2393,6 +2393,81 @@
         "rule_expressible_as_candidate": true,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-31T01:09Z",
+        "id": "b78a5950aeb1ca",
+        "topic": "BTC-USD hourly trend persistence",
+        "hypothesis": "BTC-USD hourly price continues in the same direction for at least 20 consecutive hours with a 5% cumulative return, indicating a persistent trend beyond random walk.",
+        "candidate": {
+          "family": "trend",
+          "lookback": 20,
+          "threshold": 0.05
+        },
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "HISTORICAL_PROXY_ONLY",
+          "research": {
+            "start": 22,
+            "end": 485,
+            "returns_pct": -4.187,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": -22.964,
+            "excess_vs_buy_hold_pct": 18.777,
+            "drawdown_pct": -4.187,
+            "entries": 3,
+            "closed_exits": 3
+          },
+          "retrospective_validation": {
+            "start": 485,
+            "end": 694,
+            "returns_pct": -3.642,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": 13.22,
+            "excess_vs_buy_hold_pct": -16.862,
+            "drawdown_pct": -3.642,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "cost_stress": {
+            "start": 485,
+            "end": 694,
+            "returns_pct": -4.124,
+            "cash_benchmark_pct": 0.0,
+            "buy_hold_pct": 12.653,
+            "excess_vs_buy_hold_pct": -16.777,
+            "drawdown_pct": -4.124,
+            "entries": 1,
+            "closed_exits": 1
+          },
+          "sample_first": "2026-12-02T00:00:00Z",
+          "sample_last": "2026-12-31T00:00:00Z",
+          "benchmark_gate_pass": false,
+          "note": "Next-hour-close proxy, cash and cost-matched buy/hold; double-cost stress. Repeated searches overfit shared history; no independent holdout."
+        },
+        "paper_action": "HOLD",
+        "validation_issue": null,
+        "falsification_test": "For each hour in 2020\u20112026, compute the cumulative return over the next 20 hours. If the return is \u22655% in the same direction as the current hour\u2019s return, count as a success. If the proportion of successes is below 50%, falsify the hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly trend persistence statistical significance 2020\u20112026",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly trend persistence statistical significance 2020\u20112026",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": true,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -26375,6 +26450,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-31T01:07Z",
+        "id": "f3e57462f147c4",
+        "topic": "Hourly trend persistence in BTC-USD",
+        "hypothesis": "Hourly trend persists beyond 2024-05-01 with a 20\u2011hour lookback and 5% threshold",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "For each 20\u2011hour window after 2024\u201105\u201101, compute the 20\u2011hour return. If the sign of the return differs from the sign of the preceding 20\u2011hour return in >50% of windows, trend fails.",
+        "source_search": {
+          "query": "BTC-USD hourly trend persistence 2024-05-01 regime change statistical analysis",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly trend persistence 2024-05-01 statistical analysis",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
       }
     ]
   },
@@ -26953,6 +27066,44 @@
         "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
         "validation_issue": null,
         "falsification_test": "Compute 12\u2011hour rolling realized volatility from hourly returns; flag hours where vol<0.02. Count how many of those hours have |next\u2011hour return|\u22650.05. If proportion <5\u202f% the hypothesis is falsified.",
+        "source_search": {
+          "query": "BTC hourly realized volatility calculation method",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC hourly realized volatility calculation method",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 2
+      },
+      {
+        "cycle": "2026-12-31T01:08Z",
+        "id": "2d943fb518b386",
+        "topic": "BTC-USD hourly volatility compression reversion",
+        "hypothesis": "Low 12\u2011hour realized volatility in BTC\u2011USD is associated with larger absolute next\u2011hour returns (|R|>0.05) regardless of direction.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "For each hour, compute the 12\u2011hour rolling realized volatility (std of 1\u2011hour returns). Flag hours where volatility<0.02. Then calculate the absolute next\u2011hour return. If the proportion of flagged hours with |R|>0.05 is not significantly higher than the overall proportion, reject the hypothesis.",
         "source_search": {
           "query": "BTC hourly realized volatility calculation method",
           "attempted": [
