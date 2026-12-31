@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-31T10:51Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | db7135fe33fdd3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-31T10:50Z | S06c | BTC-USD hourly mean reversion of relative streng | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-31T10:49Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 08177db3b739da | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-31T10:49Z | S05c | BTC-USD hourly opening range breakout persistenc | edd330701a8812 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-31T10:48Z | S01b | BTC-USD hourly trend persistence | bb15499e2a82a8 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-31T09:34Z | S08b | BTC-USD hourly volatility compression reversion | 14733c7e3a1eb2 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-31T09:33Z | S07d | Hourly trend persistence in BTC-USD | fff32a2a96050a | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-31T09:33Z | S09d | BTC-USD hourly trend reversal after 3‑hour uptre | c4e83079899234 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-30T18:41Z | S10c | ETH-USD hourly mean reversion after 3% breakout  | 0c39168d6f7f3d | HOLD_INVALID_MODEL_DECISION |
 | 2026-12-30T16:06Z | S06c | BTC-USD relative strength to SPY hourly mean‑rev | 764430e6df2d30 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-30T16:05Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 3c16d080a64d70 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-30T16:04Z | S05c | BTC-USD hourly opening range breakout persistenc | fa90d642b836bb | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-30T16:04Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 4ddbb39b6c0320 | HOLD |
-| 2026-12-30T16:03Z | S01b | BTC-USD hourly reversion to 30‑hour SMA | 3d2746db5d5efb | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-30T12:00Z | S08b | BTC-USD hourly volatility compression reversion | f3f64ac0fa0205 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-30T12:00Z | S07d | BTC-USD hourly trend persistence regime change 2 | 4aed71ae509705 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
