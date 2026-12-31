@@ -1,81 +1,78 @@
 {
-  "timestamp": "2026-12-31T18:00:44.162785+00:00",
-  "rotations": 3,
+  "timestamp": "2026-12-31T23:47:06.748595+00:00",
+  "rotations": 0,
   "monthly_minimum_days": 28,
   "no_live_trading": true,
   "results": [
     {
       "generation": "S01b",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 97.0658,
-      "observations": 37,
-      "closed_trades": 11
+      "equity": 97.3753,
+      "observations": 38,
+      "closed_trades": 12
     },
     {
-      "generation": "S02c",
-      "decision": "ROTATE_PERSISTENT_PAPER_LOSS",
-      "equity": 97.8002,
-      "observations": 82,
-      "closed_trades": 12,
-      "successor": "S02d"
+      "generation": "S02d",
+      "decision": "DEFER_MINIMUM_28_DAYS",
+      "equity": 100.0,
+      "observations": 1,
+      "closed_trades": 0
     },
     {
       "generation": "S03c",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 102.6498,
-      "observations": 56,
+      "equity": 102.9072,
+      "observations": 57,
       "closed_trades": 8
     },
     {
       "generation": "S04a",
       "decision": "RETAIN_NO_PROVEN_EDGE",
       "equity": 104.5882,
-      "observations": 181,
+      "observations": 182,
       "closed_trades": 20
     },
     {
       "generation": "S05c",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 97.2666,
-      "observations": 55,
-      "closed_trades": 17
+      "equity": 97.7139,
+      "observations": 56,
+      "closed_trades": 18
     },
     {
-      "generation": "S06c",
-      "decision": "ROTATE_PERSISTENT_PAPER_LOSS",
-      "equity": 97.8002,
-      "observations": 82,
-      "closed_trades": 12,
-      "successor": "S06d"
+      "generation": "S06d",
+      "decision": "DEFER_MINIMUM_28_DAYS",
+      "equity": 100.0,
+      "observations": 1,
+      "closed_trades": 0
     },
     {
       "generation": "S07d",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 96.9515,
-      "observations": 7,
-      "closed_trades": 2
+      "equity": 97.1861,
+      "observations": 8,
+      "closed_trades": 3
     },
     {
       "generation": "S08b",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 100.1607,
-      "observations": 13,
+      "equity": 100.415,
+      "observations": 14,
       "closed_trades": 3
     },
     {
       "generation": "S09d",
       "decision": "DEFER_MINIMUM_28_DAYS",
-      "equity": 98.2141,
-      "observations": 49,
-      "closed_trades": 12
+      "equity": 98.4527,
+      "observations": 50,
+      "closed_trades": 13
     },
     {
-      "generation": "S10c",
-      "decision": "ROTATE_PERSISTENT_PAPER_LOSS",
-      "equity": 98.1389,
-      "observations": 82,
-      "closed_trades": 11,
-      "successor": "S10d"
+      "generation": "S10d",
+      "decision": "DEFER_MINIMUM_28_DAYS",
+      "equity": 100.0,
+      "observations": 1,
+      "closed_trades": 0
     }
   ]
 }
