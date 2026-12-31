@@ -33,3 +33,4 @@ run_stamp,run_number,run_id,live_exit,live_options_exit,options_exit,live_durati
 20261231T153733Z,20138,52991703388,0,0,0,4,2,42,workflow_dispatch
 20261231T154215Z,20139,52992443249,0,0,0,2,1,59,workflow_dispatch
 20261231T154706Z,20140,52993184293,0,0,0,2,1,47,workflow_dispatch
+20261231T155216Z,20141,52993924045,0,0,0,1,1,40,workflow_dispatch
