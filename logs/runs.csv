@@ -17074,3 +17074,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2026-12-31 15:17:46,exits,correction,221.83,122.07,0,0,0,3,ALL|AME|CB,both
 2026-12-31 15:22:18,exits,correction,221.79,122.07,0,0,0,3,ALL|AME|CB,both
 2026-12-31 15:27:12,exits,correction,221.82,122.07,0,0,0,3,ALL|AME|CB,both
+2026-12-31 15:32:22,exits,correction,221.77,122.07,0,0,0,3,ALL|AME|CB,both
