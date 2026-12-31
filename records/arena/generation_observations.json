@@ -15392,5 +15392,91 @@
       }
     },
     "basis": "INDICATIVE_YAHOO_HOURLY_NOT_EXECUTABLE"
+  },
+  {
+    "timestamp": "2026-12-31T09:31:34.773916+00:00",
+    "workers": {
+      "S01": {
+        "generation": "S01b",
+        "equity": 98.5338,
+        "ledger_events": 24,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S02": {
+        "generation": "S02c",
+        "equity": 99.2906,
+        "ledger_events": 23,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S03": {
+        "generation": "S03c",
+        "equity": 103.2749,
+        "ledger_events": 17,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S04": {
+        "generation": "S04a",
+        "equity": 104.5882,
+        "ledger_events": 40,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S05": {
+        "generation": "S05c",
+        "equity": 99.6999,
+        "ledger_events": 35,
+        "action": "BUY SOL-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S06": {
+        "generation": "S06c",
+        "equity": 99.2906,
+        "ledger_events": 23,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S07": {
+        "generation": "S07d",
+        "equity": 99.1495,
+        "ledger_events": 4,
+        "action": "BUY ETH-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S08": {
+        "generation": "S08b",
+        "equity": 100.7847,
+        "ledger_events": 7,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S09": {
+        "generation": "S09d",
+        "equity": 100.434,
+        "ledger_events": 24,
+        "action": "BUY ETH-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S10": {
+        "generation": "S10c",
+        "equity": 99.6332,
+        "ledger_events": 21,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      }
+    },
+    "basis": "INDICATIVE_YAHOO_HOURLY_NOT_EXECUTABLE"
   }
 ]
