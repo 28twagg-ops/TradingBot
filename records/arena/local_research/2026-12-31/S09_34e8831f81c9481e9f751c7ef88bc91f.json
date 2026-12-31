@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "34e8831f81c9481e9f751c7ef88bc91f",
+  "worker": "S09",
+  "cycle": "2026-12-31T12:48Z",
+  "generation_index": 3,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2026-12-31T12:48Z",
+    "generation_index": 3,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly trend reversal after 5-hour uptrend crossing 100-hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "b9de6518494914",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Pluto TV - Stream Free 100s of TV Channels & 1000s of Movies",
+        "url": "https://pluto.tv/free/welcome",
+        "snippet": "Pluto TV has 100s of free Live TV Channels & 1000s of popular movies and shows to stream for free. You can binge-watch reality TV shows, enjoy documentaries, watch horror movies, and much more from your favorite genre.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Pluto TV: Watch Free Movies, TV Shows & Live TV Online",
+        "url": "https://app-windows.pluto.tv/us",
+        "snippet": "Watch your choice of free hit movies, free binge-worthy TV shows & live TV online, anytime. Stream now. Pay never.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Pluto TV - It's Free TV",
+        "url": "https://static-homepage-en.pluto.tv/where-to-watch",
+        "snippet": "Take free TV with you anywhere when you download the free Pluto TV app on your phone or tablet. Don’t miss 24/7 CSI, the latest news from CNN, live sports and more, anytime and anywhere you want. Stream 100s of channels and 1000's of on-dem",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped social media posts mentioning BTC-USD price action, 5-hour uptrend, and 100-hour SMA crossing, with timestamps within ",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 94.822,
+      "load_seconds": 0.027,
+      "eval_count": 322,
+      "prompt_eval_count": 1792,
+      "tokens_per_second": 8.288,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 14.3,
+        "free_ram_gb": 4.0,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-31T12:48Z",
+    "id": "b9de6518494914",
+    "topic": "BTC-USD hourly trend reversal after 5-hour uptrend crossing 100-hour SMA",
+    "hypothesis": "A 5-hour uptrend in BTC-USD that crosses the 100-hour SMA is followed by an hourly price reversal within one hour, independent of public attention.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each 5-hour uptrend in BTC-USD that crosses the 100-hour SMA, verify that no hourly price reversal occurs within the next one hour, using only historical close prices and no lookahead. The test must be conducted on a fixed holdout period with realistic slippage (0.1%) and fees (0.05%) applied to",
+    "source_search": {
+      "query": "timestamped social media posts mentioning BTC-USD price action, 5-hour uptrend, and 100-hour SMA crossing, with timestamps within",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Pluto TV - Stream Free 100s of TV Channels & 1000s of Movies",
+        "url": "https://pluto.tv/free/welcome",
+        "snippet": "Pluto TV has 100s of free Live TV Channels & 1000s of popular movies and shows to stream for free. You can binge-watch reality TV shows, enjoy documentaries, watch horror movies, and much more from your favorite genre.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Pluto TV: Watch Free Movies, TV Shows & Live TV Online",
+        "url": "https://app-windows.pluto.tv/us",
+        "snippet": "Watch your choice of free hit movies, free binge-worthy TV shows & live TV online, anytime. Stream now. Pay never.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Pluto TV - It's Free TV",
+        "url": "https://static-homepage-en.pluto.tv/where-to-watch",
+        "snippet": "Take free TV with you anywhere when you download the free Pluto TV app on your phone or tablet. Don’t miss 24/7 CSI, the latest news from CNN, live sports and more, anytime and anywhere you want. Stream 100s of channels and 1000's of on-dem",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped social media posts mentioning BTC-USD price action, 5-hour uptrend, and 100-hour SMA crossing, with timestamps within ",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal",
+      "cross_asset"
+    ],
+    "hypothesis_timeframe": "hourly",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
