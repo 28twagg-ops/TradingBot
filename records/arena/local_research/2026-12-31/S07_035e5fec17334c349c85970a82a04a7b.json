@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "035e5fec17334c349c85970a82a04a7b",
+  "worker": "S07",
+  "cycle": "2026-12-31T12:44Z",
+  "generation_index": 3,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S07",
+    "cycle": "2026-12-31T12:44Z",
+    "generation_index": 3,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "Hourly trend persistence in BTC-USD",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "92d35452b53f9d",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "RETRIEVE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/retrieve",
+        "snippet": "RETRIEVE definition: 1. to find and bring back something: 2. in tennis and similar sports, to successfully return a…. Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Retrieve - Definition, Meaning & Synonyms | Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/retrieve",
+        "snippet": "When you retrieve something, you bring it back. Lots of dogs love to retrieve tennis balls, bringing them back to you over and over again.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "RETRIEVE Definition & Meaning | Dictionary.com",
+        "url": "https://www.dictionary.com/browse/retrieve",
+        "snippet": "RETRIEVE definition: to recover or regain. See examples of retrieve used in a sentence.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Retrieve BTC-USD hourly close prices from 2024-01-01 to 2026-12-30 from Yahoo Finance or TradingView, with a 20-hour lookback and ",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 96.851,
+      "load_seconds": 0.027,
+      "eval_count": 413,
+      "prompt_eval_count": 1716,
+      "tokens_per_second": 7.366,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 19.0,
+        "free_ram_gb": 4.57,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2026-12-31T12:44Z",
+    "id": "92d35452b53f9d",
+    "topic": "Hourly trend persistence in BTC-USD",
+    "hypothesis": "A trend in BTC-USD persists beyond 2024-01-01 with a 20-hour lookback and a 5% threshold.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "volume"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each hour from 2024-01-01 to 2026-12-30, compute the 20-hour moving average of BTC-USD hourly closes. If the price closes above the moving average for at least 10 consecutive hours, and then drops below it in the next 10 hours, the trend is considered to have reversed. This reversal must occur i",
+    "source_search": {
+      "query": "Retrieve BTC-USD hourly close prices from 2024-01-01 to 2026-12-30 from Yahoo Finance or TradingView, with a 20-hour lookback and",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "RETRIEVE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/retrieve",
+        "snippet": "RETRIEVE definition: 1. to find and bring back something: 2. in tennis and similar sports, to successfully return a…. Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Retrieve - Definition, Meaning & Synonyms | Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/retrieve",
+        "snippet": "When you retrieve something, you bring it back. Lots of dogs love to retrieve tennis balls, bringing them back to you over and over again.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "RETRIEVE Definition & Meaning | Dictionary.com",
+        "url": "https://www.dictionary.com/browse/retrieve",
+        "snippet": "RETRIEVE definition: to recover or regain. See examples of retrieve used in a sentence.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Retrieve BTC-USD hourly close prices from 2024-01-01 to 2026-12-30 from Yahoo Finance or TradingView, with a 20-hour lookback and ",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "volume"
+    ],
+    "hypothesis_timeframe": "2024-01-01 to 2026-12-30",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
