@@ -1,0 +1,147 @@
+20:52:07  INFO      Mode: scan
+20:52:07  INFO        [positions] 3/3 (3 valid)
+20:52:07  INFO        SELL LIMIT PAYX  qty=0.290730238  limit=$113.85  id=6925fdf3-6855-4004-b292-a81fa9fa996c
+20:52:37  INFO        SELL LIMIT filled PAYX (confirmed by position check)
+20:52:38  INFO        TX logged: SELL PAYX  P&L -0.16%
+20:52:38  INFO        SELL LIMIT GDDY  qty=0.313189403  limit=$106.45  id=6f34af43-dd95-4b1c-9faa-ad5ec2266b3a
+20:53:08  INFO        SELL LIMIT filled GDDY (confirmed by position check)
+20:53:08  INFO        TX logged: SELL GDDY  P&L 0.4%
+20:53:08  INFO        place_all_stops: checking 1 positions...
+20:53:08  INFO        STOP skipped KR: fractional (0.4872 shares) — software exit will handle it
+20:53:08  INFO        place_eod_stops: updating 1 stops to current price...
+20:53:08  INFO        EOD stop skip KR: 0.4872 shares (fractional) — ext_exits will cover
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:52 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $221.59|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2026-12-31|
+|  Universe                                                          both|
+|  M~  Dec: MomReversal + VolumeSpike (display only — schedule not enfor~|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $221.59|
+|  Cash                                                           $121.88|
+|  Reserve                                          $11.08  (always kept)|
+|  Stocks~  $99.71 / $166.19  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $66.49  (new stock buys)|
+|  Trade size             $33.24  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (3 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  GDDY     Pullback50      $33.35     $106.07  $106.50  +0.4%   $+0.13  |
+|  KR       Pullback50      $33.19     $68.18   $68.11   -0.1%   $-0.03  |
+|  PAYX     Pullback50      $33.17     $114.26  $114.08  -0.2%   $-0.05  |
+|                                                                        |
+|  Total invested                                                  $99.71|
+|  Total open P&L                                                  $+0.05|
+|  Buys today: 0  |  entry cap: 0  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                 no (positions changed)|
+|  Use cached sig~  yes (signals fresh (16.4m); positions refreshed live)|
+|  Cached signals                                                      12|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  PAYX  P&L -0.2%  $-0.05                          EXIT: midline (-0.2%)|
+|  KR  P&L -0.1%  $-0.03                                             HOLD|
+|  GDDY  P&L +0.4%  $+0.13                          EXIT: midline (+0.4%)|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 2 | filled 2 | partial 0 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 1|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Dec  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: VolumeSpike (display only — sched~|
+|  Source                          cached signals (signals fresh (16.4m))|
+|  Universe scanned in prep                                           902|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  12                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  GDDY     Pullback50      eq     $105.89  63.3   -0.57   50MA bounce (-|
+|  KR       Pullback50      eq     $68.11   52.0   -1.20   50MA bounce (-|
+|  PAYX     Pullback50      eq     $114.14  53.8   -1.19   50MA bounce (+|
+|  PTC      Pullback50      eq     $197.12  63.1   -0.88   50MA bounce (+|
+|  RVTY     Pullback50      eq     $155.50  71.3   -1.42   50MA bounce (+|
+|  CUZ      Pullback50      eq     $29.23   51.6   -1.24   50MA bounce (-|
+|  LNTH     Pullback50      eq     $102.40  60.5   -1.06   50MA bounce (+|
+|  PBF      Pullback50      eq     $64.93   61.3   -0.87   50MA bounce (-|
+|  PEN      Pullback50      eq     $325.65  67.4   -0.36   50MA bounce (+|
+|  RYAN     Pullback50      eq     $46.94   46.6   -1.12   50MA bounce (+|
+|  SYNA     Pullback50      eq     $116.57  60.7   -1.22   50MA bounce (-|
+|  TOST     Pullback50      eq     $33.40   56.4   -1.41   50MA bounce (-|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |
++========================================================================+
+|  Skipped                                  no entry slots (max_trades=0)|
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+20:53:08  INFO        Daily log -> logs/daily/2026-12-31.md
+20:53:08  INFO        Dashboard written → logs/dashboard.md
+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Str~  MomReversal + VolumeSpike (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             12|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  0 unconfirmed|
+|  Exits                                                                2|
+|  Open pos                                                             1|
+|  Equity                                                         $221.60|
+|  Cash                                                           $188.41|
++========================================================================+

@@ -1142,3 +1142,5 @@ timestamp,date,action,ticker,strategy,expected_price,order_price,actual_price,fi
 2026-12-31 15:37:38,2026-12-31,SELL,AME,Pullback50,235.99,,235.99,33.1,0.0,0.0,market_urgent_full,stop_loss (-0.5%),correction
 2026-12-31 17:57:06,2026-12-31,SELL,ALL,Pullback50,261.66,,261.66,33.11,0.0,0.0,market_urgent_full,stop_loss (-0.5%),correction
 2026-12-31 20:47:49,2026-12-31,SELL,CB,Pullback50,363.93,363.2,363.922,33.28,-0.0022,-0.0007,limit_fill_position_check_full,midline (-0.2%),correction
+2026-12-31 20:52:37,2026-12-31,SELL,PAYX,Pullback50,114.08,113.85,114.046,33.16,-0.0298,-0.0099,limit_fill_position_check_full,midline (-0.2%),correction
+2026-12-31 20:53:08,2026-12-31,SELL,GDDY,Pullback50,106.535,106.45,106.55,33.37,0.0141,0.0047,limit_fill_position_check_full,midline (+0.4%),correction
