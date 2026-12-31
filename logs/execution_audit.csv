@@ -1139,3 +1139,4 @@ timestamp,date,action,ticker,strategy,expected_price,order_price,actual_price,fi
 2026-12-30 15:02:59,2026-12-30,SELL,CHD,Pullback50,108.15,,108.15,33.18,0.0,0.0,market_urgent_full,stop_loss (-0.7%),correction
 2026-12-30 15:32:46,2026-12-30,SELL,ARES,Pullback50,129.78,,129.78,33.2,0.0,0.0,market_urgent_full,stop_loss (-0.7%),correction
 2026-12-30 17:36:59,2026-12-30,SELL,ALLE,Pullback50,182.5,,182.5,66.45,0.0,0.0,market_urgent_full,stop_loss (-0.5%),correction
+2026-12-31 15:37:38,2026-12-31,SELL,AME,Pullback50,235.99,,235.99,33.1,0.0,0.0,market_urgent_full,stop_loss (-0.5%),correction
