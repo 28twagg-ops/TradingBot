@@ -6,16 +6,16 @@ prices are INDICATIVE, not executable. No live trading.
 
 | Active | Latest indicative equity | Marks | Archived versions |
 |---|---:|---:|---|
-| S01b | $98.53 | 36 | S01a |
-| S02c | $99.29 | 81 | S02a, S02b |
-| S03c | $103.27 | 55 | S03a, S03b |
-| S04a | $104.59 | 180 | — |
-| S05c | $99.70 | 54 | S05a, S05b |
-| S06c | $99.29 | 81 | S06a, S06b |
-| S07d | $99.15 | 6 | S07a, S07b, S07c |
-| S08b | $100.78 | 12 | S08a |
-| S09d | $100.43 | 48 | S09a, S09b, S09c |
-| S10c | $99.63 | 81 | S10a, S10b |
+| S01b | $97.07 | 37 | S01a |
+| S02d | New trial | 0 | S02a, S02b, S02c |
+| S03c | $102.65 | 56 | S03a, S03b |
+| S04a | $104.59 | 181 | — |
+| S05c | $97.27 | 55 | S05a, S05b |
+| S06d | New trial | 0 | S06a, S06b, S06c |
+| S07d | $96.95 | 7 | S07a, S07b, S07c |
+| S08b | $100.16 | 13 | S08a |
+| S09d | $98.21 | 49 | S09a, S09b, S09c |
+| S10d | New trial | 0 | S10a, S10b, S10c |
 
 ## All generations, ranked by indicative cumulative return
 
@@ -23,25 +23,25 @@ Ranks compare different market windows and are NOT forward proof.
 
 | Generation | Equity | Return vs $100 | Status | Last mark / archive |
 |---|---:|---:|---|---|
-| S04a | $104.59 | +4.59% | ACTIVE | 2026-12-31T09:31:34 |
-| S03c | $103.27 | +3.27% | ACTIVE | 2026-12-31T09:31:34 |
-| S08b | $100.78 | +0.78% | ACTIVE | 2026-12-31T09:31:34 |
-| S09d | $100.43 | +0.43% | ACTIVE | 2026-12-31T09:31:34 |
+| S04a | $104.59 | +4.59% | ACTIVE | 2026-12-31T17:57:52 |
+| S03c | $102.65 | +2.65% | ACTIVE | 2026-12-31T17:57:52 |
+| S08b | $100.16 | +0.16% | ACTIVE | 2026-12-31T17:57:52 |
 | S08a | $100.00 | +0.00% | ARCHIVED | 2026-12-27T18:58:35 |
-| S05c | $99.70 | -0.30% | ACTIVE | 2026-12-31T09:31:34 |
-| S10c | $99.63 | -0.37% | ACTIVE | 2026-12-31T09:31:34 |
-| S02c | $99.29 | -0.71% | ACTIVE | 2026-12-31T09:31:34 |
-| S06c | $99.29 | -0.71% | ACTIVE | 2026-12-31T09:31:34 |
-| S07d | $99.15 | -0.85% | ACTIVE | 2026-12-31T09:31:34 |
-| S01b | $98.53 | -1.47% | ACTIVE | 2026-12-31T09:31:34 |
 | S06a | $98.47 | -1.53% | ARCHIVED | 2026-11-02T13:54:30 |
 | S10a | $98.28 | -1.72% | ARCHIVED | 2026-11-02T13:54:30 |
 | S07a | $98.22 | -1.78% | ARCHIVED | 2026-11-02T13:54:30 |
+| S09d | $98.21 | -1.79% | ACTIVE | 2026-12-31T17:57:52 |
+| S10c | $98.14 | -1.86% | ARCHIVED | 2026-12-31T18:00:44 |
 | S10b | $98.10 | -1.90% | ARCHIVED | 2026-12-02T13:59:30 |
+| S02c | $97.80 | -2.20% | ARCHIVED | 2026-12-31T18:00:44 |
+| S06c | $97.80 | -2.20% | ARCHIVED | 2026-12-31T18:00:44 |
 | S02b | $97.61 | -2.39% | ARCHIVED | 2026-12-02T13:59:30 |
 | S06b | $97.61 | -2.39% | ARCHIVED | 2026-12-02T13:59:30 |
 | S02a | $97.30 | -2.70% | ARCHIVED | 2026-11-02T13:54:30 |
+| S05c | $97.27 | -2.73% | ACTIVE | 2026-12-31T17:57:52 |
 | S09a | $97.20 | -2.80% | ARCHIVED | 2026-11-02T13:54:30 |
+| S01b | $97.07 | -2.93% | ACTIVE | 2026-12-31T17:57:52 |
+| S07d | $96.95 | -3.05% | ACTIVE | 2026-12-31T17:57:52 |
 | S01a | $96.10 | -3.90% | ARCHIVED | 2026-12-20T22:33:22 |
 | S07c | $94.81 | -5.19% | ARCHIVED | 2026-12-29T12:42:13 |
 | S05b | $94.77 | -5.23% | ARCHIVED | 2026-12-16T17:21:35 |
@@ -57,15 +57,15 @@ Ranks compare different market windows and are NOT forward proof.
 | Generation | Result | New bot |
 |---|---|---|
 | S01b | DEFER_MINIMUM_28_DAYS | — |
-| S02c | RETAIN_NO_PROVEN_EDGE | — |
+| S02c | ROTATE_PERSISTENT_PAPER_LOSS | S02d |
 | S03c | DEFER_MINIMUM_28_DAYS | — |
 | S04a | RETAIN_NO_PROVEN_EDGE | — |
 | S05c | DEFER_MINIMUM_28_DAYS | — |
-| S06c | RETAIN_NO_PROVEN_EDGE | — |
+| S06c | ROTATE_PERSISTENT_PAPER_LOSS | S06d |
 | S07d | DEFER_MINIMUM_28_DAYS | — |
 | S08b | DEFER_MINIMUM_28_DAYS | — |
 | S09d | DEFER_MINIMUM_28_DAYS | — |
-| S10c | RETAIN_NO_PROVEN_EDGE | — |
+| S10c | ROTATE_PERSISTENT_PAPER_LOSS | S10d |
 
 Archived books and evidence: records/arena/generations/
 Immutable local Llama ideas: arena-local-research branch.

@@ -4,20 +4,20 @@
 Stocks/crypto indicative Yahoo hourly prices; NO options executed.
 All 10 workers start at $100; no real money or new AI charges.
 
-Updated: 2026-12-31T09:31:34.773916+00:00
+Updated: 2026-12-31T17:57:52.142182+00:00
 
 | Worker | Virtual action | Equity | Cash | Council |
 |---|---|---:|---:|---|
-| S01b | HOLD | 98.53 | 18.38859032 | REVIEW_REQUIRED |
-| S02c | HOLD | 99.29 | 59.96923857 | REVIEW_REQUIRED |
-| S03c | HOLD | 103.27 | 63.46611316 | REVIEW_REQUIRED |
+| S01b | SELL AAPL | 97.07 | 57.04971669 | REVIEW_REQUIRED |
+| S02c | SELL BTC-USD | 97.8 | 97.80016005 | REVIEW_REQUIRED |
+| S03c | BUY SPY | 102.65 | 38.30600729 | REVIEW_REQUIRED |
 | S04a | HOLD | 104.59 | 104.58816275 | REVIEW_REQUIRED |
-| S05c | BUY SOL-USD | 99.7 | 23.83264092 | REVIEW_REQUIRED |
-| S06c | HOLD | 99.29 | 59.96923857 | REVIEW_REQUIRED |
-| S07d | BUY ETH-USD | 99.15 | 36.14735701 | REVIEW_REQUIRED |
-| S08b | HOLD | 100.78 | 60.9759707 | REVIEW_REQUIRED |
-| S09d | BUY ETH-USD | 100.43 | 36.76853164 | REVIEW_REQUIRED |
-| S10c | HOLD | 99.63 | 60.2099857 | REVIEW_REQUIRED |
+| S05c | SELL BTC-USD | 97.27 | 56.81218775 | REVIEW_REQUIRED |
+| S06c | SELL BTC-USD | 97.8 | 97.80016005 | REVIEW_REQUIRED |
+| S07d | SELL BTC-USD | 96.95 | 73.9292747 | REVIEW_REQUIRED |
+| S08b | BUY SPY | 100.16 | 36.8029601 | REVIEW_REQUIRED |
+| S09d | SELL BTC-USD | 98.21 | 74.79546826 | REVIEW_REQUIRED |
+| S10c | SELL BTC-USD | 98.14 | 98.13891475 | REVIEW_REQUIRED |
 
 **Review status:** Missing independently executable market quotes means
 the evidence council cannot certify a real-world trading edge.

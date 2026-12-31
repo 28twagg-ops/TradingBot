@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2026-12-31T18:00Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | e0145591de1992 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-31T18:00Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 2e582dfae6ea03 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-31T17:59Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 71f18087d18d23 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2026-12-31T17:58Z | S05c | BTC-USD hourly opening range breakout persistenc | f291e256378209 | RESEARCH_ONLY_NEEDS_DATA |
+| 2026-12-31T17:57Z | S01b | BTC-USD hourly trend persistence | d56429964a2414 | HOLD |
 | 2026-12-31T11:35Z | S08b | BTC-USD hourly volatility compression reversion | 34dd44c0210fd5 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-31T11:34Z | S07d | Hourly trend persistence in BTC-USD | fff32a2a96050a | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-31T11:33Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | c96fa1f7f84ed3 | HOLD |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-30T22:04Z | S10c | ETH-USD hourly mean reversion after 1% breakout  | aeabf7e6c9574e | HOLD |
 | 2026-12-30T19:39Z | S06c | BTC-USD relative strength to SPY hourly mean rev | 720a84890d56c2 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-30T19:39Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | ca88cefd41abe2 | HOLD |
-| 2026-12-30T19:38Z | S05c | BTC-USD hourly opening range breakout persistenc | 073f04b7bd3362 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-30T19:37Z | S09d | BTC-USD hourly breakout after short uptrend | a2524e85d19054 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-30T19:37Z | S01b | BTC-USD hourly trend persistence | 636da5d34ca203 | HOLD |
-| 2026-12-30T18:44Z | S08b | BTC-USD hourly volatility compression reversion | d06df10819d9e1 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-30T18:43Z | S07d | BTC-USD hourly trend persistence around 2024-05- | 3a75845146620b | HOLD |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.

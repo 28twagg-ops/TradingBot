@@ -15478,5 +15478,91 @@
       }
     },
     "basis": "INDICATIVE_YAHOO_HOURLY_NOT_EXECUTABLE"
+  },
+  {
+    "timestamp": "2026-12-31T17:57:52.142182+00:00",
+    "workers": {
+      "S01": {
+        "generation": "S01b",
+        "equity": 97.0658,
+        "ledger_events": 25,
+        "action": "SELL AAPL",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S02": {
+        "generation": "S02c",
+        "equity": 97.8002,
+        "ledger_events": 24,
+        "action": "SELL BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S03": {
+        "generation": "S03c",
+        "equity": 102.6498,
+        "ledger_events": 18,
+        "action": "BUY SPY",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S04": {
+        "generation": "S04a",
+        "equity": 104.5882,
+        "ledger_events": 40,
+        "action": "HOLD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S05": {
+        "generation": "S05c",
+        "equity": 97.2666,
+        "ledger_events": 36,
+        "action": "SELL BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S06": {
+        "generation": "S06c",
+        "equity": 97.8002,
+        "ledger_events": 24,
+        "action": "SELL BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S07": {
+        "generation": "S07d",
+        "equity": 96.9515,
+        "ledger_events": 5,
+        "action": "SELL BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S08": {
+        "generation": "S08b",
+        "equity": 100.1607,
+        "ledger_events": 8,
+        "action": "BUY SPY",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S09": {
+        "generation": "S09d",
+        "equity": 98.2141,
+        "ledger_events": 25,
+        "action": "SELL BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      },
+      "S10": {
+        "generation": "S10c",
+        "equity": 98.1389,
+        "ledger_events": 22,
+        "action": "SELL BTC-USD",
+        "missing_quotes": false,
+        "council": "REVIEW_REQUIRED"
+      }
+    },
+    "basis": "INDICATIVE_YAHOO_HOURLY_NOT_EXECUTABLE"
   }
 ]
