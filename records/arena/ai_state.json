@@ -2754,6 +2754,44 @@
         "rule_expressible_as_candidate": false,
         "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
         "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2027-01-01T00:30Z",
+        "id": "eab7a10bb15ed3",
+        "topic": "BTC-USD hourly mean reversion after extreme negative return",
+        "hypothesis": "After an hourly return below -5%, BTC-USD tends to revert toward the mean within the next 10 hours, producing a positive excess return above a 0.05 threshold.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_REVISION",
+        "validation_issue": "INVALID_EXECUTABLE_CANDIDATE",
+        "falsification_test": "If the 10\u2011hour cumulative return after any -5% hour is negative in >70% of occurrences, reject hypothesis.",
+        "source_search": {
+          "query": "BTC-USD hourly return distribution extreme negative events",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly return distribution extreme negative events",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
       }
     ]
   },
@@ -18234,6 +18272,44 @@
         },
         "source_leads": [],
         "next_search_query": "BTC-USD hourly relative strength to SPY mean reversion",
+        "preferred_sources": [
+          "web"
+        ],
+        "site_domain": null,
+        "research_data_requirements": [
+          "hourly_close"
+        ],
+        "hypothesis_timeframe": "hourly",
+        "rule_expressible_as_candidate": false,
+        "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+        "local_llama_leads_considered": 0
+      },
+      {
+        "cycle": "2027-01-01T00:30Z",
+        "id": "2525fd854ff467",
+        "topic": "BTC-USD relative strength to SPY hourly mean reversion",
+        "hypothesis": "When the hourly relative strength (BTC-USD close / SPY close) deviates beyond 5% from its 20\u2011hour moving average, it will revert toward the mean within the next 3 hours.",
+        "candidate": null,
+        "symbol": "BTC-USD",
+        "test": {
+          "status": "PENDING_PROPER_HISTORICAL_DATA",
+          "needed": [
+            "hourly_close"
+          ],
+          "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+        },
+        "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+        "validation_issue": null,
+        "falsification_test": "If the relative strength ratio exceeds \u00b15% of its 20\u2011hour MA, the next 3 hourly closes should move toward the MA; failure to do so falsifies the hypothesis",
+        "source_search": {
+          "query": "BTC-USD hourly relative strength to SPY mean reversion",
+          "attempted": [
+            "web"
+          ],
+          "matches": 4
+        },
+        "source_leads": [],
+        "next_search_query": "BTC-USD hourly close SPY hourly close relative strength mean reversion",
         "preferred_sources": [
           "web"
         ],
