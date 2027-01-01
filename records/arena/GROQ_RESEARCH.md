@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2027-01-01T17:24Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | dc6659e8d582f1 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2027-01-01T17:23Z | S01b | BTC-USD hourly reversion to 30‑hour SMA with 5%  | ed6063ce9fd428 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2027-01-01T17:23Z | S08b | BTC-USD hourly volatility compression reversion | f405d796722ebe | RESEARCH_ONLY_NEEDS_DATA |
+| 2027-01-01T17:22Z | S07d | Hourly trend persistence in BTC-USD | 0526883e0bca70 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2027-01-01T17:21Z | S10d | ETH-USD hourly mean reversion after 1% breakout  | ca4097fc8928ec | HOLD |
 | 2027-01-01T16:50Z | S02d | BTC-USD hourly trend persistence after large pos | c396f6657d1296 | HOLD |
 | 2027-01-01T16:49Z | S06d | BTC-USD relative strength to SPY hourly mean rev | 1471d2e8f34a0c | RESEARCH_ONLY_NEEDS_DATA |
 | 2027-01-01T16:48Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-31T19:02Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | af88797dc40477 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-31T19:01Z | S05c |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2026-12-31T19:00Z | S01b | BTC-USD hourly trend persistence at 20‑hour SMA | 01747a57a0636b | HOLD |
-| 2026-12-31T19:00Z | S08b | BTC-USD hourly volatility compression reversion | 70aa9d2a631355 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-31T18:59Z | S07d | Hourly trend persistence in BTC-USD | fff32a2a96050a | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-31T18:45Z | S06d | BTC-USD relative strength to SPY hourly mean rev | f7340b83f1d088 | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-31T18:44Z | S10d | ETH-USD hourly mean reversion after 1% breakout  | d7a2b2422c78d0 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-31T18:44Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | eff1137d094cd0 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
