@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "da93ecfae8c047e8b765427c6b04d53d",
+  "worker": "S09",
+  "cycle": "2027-01-01T11:11Z",
+  "generation_index": 3,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S09",
+    "cycle": "2027-01-01T11:11Z",
+    "generation_index": 3,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly trend reversal after 5-hour uptrend crossing 100-hour SMA",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset",
+        "fundamentals"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "b9de6518494914",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+        "url": "https://www.microsoft.com/en-us",
+        "snippet": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Microsoft account | Sign In or Create Your Account Today – Microsoft",
+        "url": "https://account.microsoft.com/account",
+        "snippet": "A Microsoft account does not need a Microsoft email The email address used to sign into your Microsoft account can be from Outlook.com, Hotmail.com, Gmail, Yahoo, or other providers.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Sign in to your account",
+        "url": "https://myaccount.microsoft.com/login",
+        "snippet": "Sign in to manage your Microsoft account and access free online services like Outlook, Word, Excel, and PowerPoint securely from any device.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Sign in to your account",
+        "url": "https://myaccount.microsoft.com/",
+        "snippet": "Access and manage your Microsoft account, subscriptions, and settings all in one place.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped social media posts mentioning BTC-USD price action, 5-hour uptrend, and 100-hour SMA crossing, with timestamps within ",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 76.298,
+      "load_seconds": 0.027,
+      "eval_count": 318,
+      "prompt_eval_count": 1694,
+      "tokens_per_second": 7.487,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 8.5,
+        "free_ram_gb": 4.05,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2027-01-01T11:11Z",
+    "id": "b9de6518494914",
+    "topic": "BTC-USD hourly trend reversal after 5-hour uptrend crossing 100-hour SMA",
+    "hypothesis": "A 5-hour uptrend in BTC-USD that crosses the 100-hour SMA is followed by an hourly price reversal within one hour, independent of public attention.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "social_signal",
+        "cross_asset",
+        "fundamentals"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For every instance where BTC-USD exhibits a 5-hour uptrend that crosses the 100-hour SMA, and the price reverses within one hour, the reversal must occur at a timestamp that is not ahead of the 5-hour uptrend's close, and the reversal must be independently verified by at least one non-lookahead soci",
+    "source_search": {
+      "query": "timestamped social media posts mentioning BTC-USD price action, 5-hour uptrend, and 100-hour SMA crossing, with timestamps within",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+        "url": "https://www.microsoft.com/en-us",
+        "snippet": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Microsoft account | Sign In or Create Your Account Today – Microsoft",
+        "url": "https://account.microsoft.com/account",
+        "snippet": "A Microsoft account does not need a Microsoft email The email address used to sign into your Microsoft account can be from Outlook.com, Hotmail.com, Gmail, Yahoo, or other providers.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Sign in to your account",
+        "url": "https://myaccount.microsoft.com/login",
+        "snippet": "Sign in to manage your Microsoft account and access free online services like Outlook, Word, Excel, and PowerPoint securely from any device.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Sign in to your account",
+        "url": "https://myaccount.microsoft.com/",
+        "snippet": "Access and manage your Microsoft account, subscriptions, and settings all in one place.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "timestamped social media posts mentioning BTC-USD price action, 5-hour uptrend, and 100-hour SMA crossing, with timestamps within ",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "social_signal",
+      "cross_asset",
+      "fundamentals"
+    ],
+    "hypothesis_timeframe": "1-hour",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
