@@ -1,0 +1,190 @@
+20:47:12  INFO      Mode: scan
+/home/runner/work/TradingBot/TradingBot/rubber_band_bot.py:2928: DeprecationWarning: Order.order_type is deprecated. Use type instead.
+  "type": str(getattr(o, "order_type", "?")),
+/home/runner/work/TradingBot/TradingBot/rubber_band_bot.py:1754: DeprecationWarning: Order.order_type is deprecated. Use type instead.
+  f"type={getattr(o,'order_type','?')}  id={o.id}")
+20:47:12  INFO        SELL order cancelled GDDY  type=OrderType.MARKET  id=282200df-5da2-4f21-8db2-88d6c22bb854
+20:47:12  INFO        SELL LIMIT GDDY  qty=0.312323718  limit=$106.25  id=acc9ca3b-ff7b-453f-aed2-e2f25d31543b
+20:47:42  INFO        SELL LIMIT not filled for GDDY, falling back to market
+20:47:42  INFO        SELL MARKET GDDY closed
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                              SCAN|
+|  Time                                                         20:47 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $221.67|
++========================================================================+
+
++========================================================================+
+|                   RUBBER BAND BOT v8  --  DAILY SCAN                   |
++========================================================================+
+|  Mode                                                      *** LIVE ***|
+|  Date                                                        2027-01-01|
+|  Universe                                                          both|
+|  Mo~  Jan: MomReversal + 52wkLow (display only — schedule not enforced)|
+|  Disabled  GapDown, GoldenPocket, VolumeSpike (see DISABLED_STRATEGIES)|
+|  Regime                                                      CORRECTION|
+|  Exit                                      midline / stop-0.5% / 3d max|
++========================================================================+
+
++========================================================================+
+|                                ACCOUNT                                 |
++========================================================================+
+|  Equity (total)                                                 $221.67|
+|  Cash                                                           $121.97|
+|  Reserve                                          $11.08  (always kept)|
+|  Stocks~  $99.70 / $166.25  (75% equity; 25% reserved for live options)|
+|  Options MV                        $0.00  open P&L $+0.00  (0 contract)|
+|  Available                                     $66.55  (new stock buys)|
+|  Trade size             $33.25  (15% per signal — all strategies equal)|
++========================================================================+
+
++========================================================================+
+|                        STOCK HOLDINGS  (2 open)                        |
++========================================================================+
+|  TICKER   STRATEGY        INVESTED   ENTRY    NOW      P&L%    P&L$    |
++------------------------------------------------------------------------+
+|  GDDY     Pullback50      $33.25     $106.22  $106.46  +0.2%   $+0.08  |
+|  KR       Pullback50      $66.45     $68.09   $68.10   +0.0%   $+0.01  |
+|                                                                        |
+|  Total invested                                                  $99.70|
+|  Total open P&L                                                  $+0.09|
+|  Buys today: 0  |  entry cap: 1  |  max open: 3                        |
++========================================================================+
+
++========================================================================+
+|                               PLAN CACHE                               |
++========================================================================+
+|  Mode                                                           evening|
+|  File                                      logs/plans/evening_plan.json|
+|  Use cached plan                                    yes (fresh (11.3m))|
+|  Cached exits                                                         1|
+|  Cached signals                                                      19|
++========================================================================+
+
++========================================================================+
+|          EXIT EVALUATION  (EOD -- midline + stop + max-hold)           |
++========================================================================+
+|  KR  P&L +0.0%  $+0.01                                             HOLD|
+|  GDDY  P&L +0.2%  $+0.08                          EXIT: midline (+0.2%)|
+|  GDDY         PARTIAL SELL (0.3123 sh remain) — will retry this session|
++========================================================================+
+
++========================================================================+
+|                           EXIT EVAL SUMMARY                            |
++========================================================================+
+|  Exit eval    attempted 1 | filled 0 | partial 1 | pending 0 | failed 0|
+|  Other skips     already logged today 0  |  no price data 0  |  holds 1|
+|  Stop-loss breaches                                                none|
+|  Stop-loss look file                  logs/stop_losses_to_look_into.txt|
+|  New investigations added                                             0|
++========================================================================+
+
++========================================================================+
+|                             DATA DOWNLOAD                              |
++========================================================================+
+|  Universe: both  |  Alpaca primary / yfinance fallback                 |
++========================================================================+
+
++========================================================================+
+|                              SIGNAL SCAN                               |
++========================================================================+
+|  Month: Jan  |  Regime: CORRECTION                                     |
+|  Primary: MomReversal  |  Secondary: 52wkLow (display only — schedule ~|
+|  Source                                                cached prep plan|
+|  Universe scanned in prep                                           901|
++========================================================================+
+
++========================================================================+
+|                         SIGNALS FOUND  --  19                          |
++========================================================================+
+|  TICKER   STRATEGY        TIER   PRICE    RSI    VOL_Z   TRIGGER       |
++------------------------------------------------------------------------+
+|  CB       Pullback50      eq     $363.74  46.4   -0.85   50MA bounce (-|
+|  XOM      Pullback50      eq     $163.73  54.1   1.23    50MA bounce (-|
+|  GEHC     Pullback50      eq     $79.07   56.2   -0.53   50MA bounce (-|
+|  ISRG     Pullback50      eq     $430.44  75.2   -0.54   50MA bounce (-|
+|  LYV      RubberBand      eq     $186.73  39.1   2.09    4d-down       |
+|  PTC      Pullback50      eq     $197.14  63.5   -0.63   50MA bounce (+|
+|  RVTY     Pullback50      eq     $156.31  74.0   -1.01   50MA bounce (+|
+|  CHDN     Pullback50      eq     $93.88   49.0   -0.64   50MA bounce (+|
+|  CUZ      Pullback50      eq     $29.24   51.8   0.09    50MA bounce (-|
+|  JLL      Pullback50      eq     $352.44  45.9   -1.35   50MA bounce (-|
+|  KRC      RubberBand      eq     $32.33   39.1   0.65    3d-down       |
+|  NBIX     Pullback50      eq     $160.65  40.9   -1.08   50MA bounce (-|
+|  OPCH     Pullback50      eq     $31.53   48.6   -0.75   50MA bounce (-|
+|  PBF      Pullback50      eq     $65.07   61.5   -0.35   50MA bounce (-|
+|  PEN      TrendResumpti~  eq     $326.17  68.9   0.32    HH/HL resumpti|
+|  RYAN     Pullback50      eq     $46.94   46.6   -0.39   50MA bounce (+|
+|  SIGI     Pullback50      eq     $102.44  54.8   -0.17   50MA bounce (+|
+|  SYNA     Pullback50      eq     $116.66  61.6   -0.76   50MA bounce (-|
+|  TOST     Pullback50      eq     $33.43   56.6   -0.77   50MA bounce (-|
+|                                                                        |
++========================================================================+
+
++========================================================================+
+|                              ENTRY ORDERS                              |20:47:45  INFO        BUY  CB  $33.25  [Pullback50]  id=963a624a-63cc-481e-9208-e208e2044e77
+20:47:58  INFO        place_all_stops: checking 2 positions...
+20:47:58  INFO        STOP skipped GDDY: fractional (0.3123 shares) — software exit will handle it
+20:47:58  INFO        STOP skipped KR: fractional (0.9758 shares) — software exit will handle it
+20:47:58  INFO        place_eod_stops: updating 2 stops to current price...
+20:47:58  INFO        EOD stop skip GDDY: 0.3123 shares (fractional) — ext_exits will cover
+20:47:58  INFO        EOD stop skip KR: 0.9758 shares (fractional) — ext_exits will cover
+20:47:58  INFO        Daily log -> logs/daily/2027-01-01.md
+20:47:59  INFO        Dashboard written → logs/dashboard.md
+
++========================================================================+
+|    ENTER [eq] CB  Pullback50                                     $33.25|
+|    BUY SUBMITTED [e~  fill pending — batched confirmation after entries|
+|    SKIP [eq] XOM  Pullback50                                      cap 3|
+|    SKIP [eq] GEHC  Pullback50                                     cap 3|
+|    SKIP [eq] ISRG  Pullback50                                     cap 3|
+|    SKIP [eq] PTC  Pullback50                                      cap 3|
+|    SKIP [eq] RVTY  Pullback50                                     cap 3|
+|    SKIP [eq] CHDN  Pullback50                                     cap 3|
+|    SKIP [eq] CUZ  Pullback50                                      cap 3|
+|    SKIP [eq] JLL  Pullback50                                      cap 3|
+|    SKIP [eq] NBIX  Pullback50                                     cap 3|
+|    SKIP [eq] OPCH  Pullback50                                     cap 3|
+|    SKIP [eq] PBF  Pullback50                                      cap 3|
+|    SKIP [eq] RYAN  Pullback50                                     cap 3|
+|    SKIP [eq] SIGI  Pullback50                                     cap 3|
+|    SKIP [eq] SYNA  Pullback50                                     cap 3|
+|    SKIP [eq] TOST  Pullback50                                     cap 3|
+|    SKIP [eq] LYV  RubberBand                                      cap 3|
+|    SKIP [eq] KRC  RubberBand                                      cap 3|
+|    SKIP [eq] PEN  TrendResumption                                 cap 3|
+
++========================================================================+
+|                         BUY FILL CONFIRMATION                          |
++========================================================================+
+|  Pending submits                                                      1|
++------------------------------------------------------------------------+
+|  CB                                                   still unconfirmed|
++========================================================================+
++========================================================================+
+
++========================================================================+
+|                           GTC STOP PLACEMENT                           |
++========================================================================+
+|  Waiting 5s for 1 buy submit(s) to settle...                           |
++========================================================================+
+
++========================================================================+
+|                            SESSION SUMMARY                             |
++========================================================================+
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Strategy  MomReversal + 52wkLow (display only — schedule not enforced)|
+|  Scanned                                                              0|
+|  Signals                                                             19|
+|  Entries                                                              0|
+|  Buy submits                              0 confirmed  |  1 unconfirmed|
+|  Exits                                                                0|
+|  Open pos                                                             2|
+|  Equity                                                         $221.67|
+|  Cash                                                           $121.97|
++========================================================================+

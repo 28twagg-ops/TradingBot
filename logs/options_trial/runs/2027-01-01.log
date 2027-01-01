@@ -42272,8 +42272,8 @@ Per-bucket exit stats (all time)
 Full detail: logs/options_trial/runs/2027-01-01.log
 elapsed=1.6s reconcile=0.44s cancel=0.21s manage=0.14s
 
-=== 15:43:50 ET — manage-only (past entry window) [elapsed=1.6s reconcile=0.43s cancel=0.21s manage=0.14s] ===
-=== options_morning_bot (PAPER) 2027-01-01T15:43:50.148803-05:00 ===
+=== 15:48:01 ET — manage-only (past entry window) [elapsed=0.7s reconcile=0.11s cancel=0.04s manage=0.03s] ===
+=== options_morning_bot (PAPER) 2027-01-01T15:48:01.712204-05:00 ===
 
 [Run context]
 Paper auth OK — equity $980323.55, account PA33P8KT02IL
@@ -42852,5 +42852,5 @@ Per-bucket exit stats (all time)
 |  No open option positions                                              |
 +========================================================================+
 Full detail: logs/options_trial/runs/2027-01-01.log
-elapsed=1.6s reconcile=0.43s cancel=0.21s manage=0.14s
+elapsed=0.7s reconcile=0.11s cancel=0.04s manage=0.03s
 
