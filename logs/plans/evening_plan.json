@@ -1,126 +1,209 @@
 {
   "mode_name": "evening",
-  "date": "2026-12-31",
-  "month": 12,
+  "date": "2027-01-01",
+  "month": 1,
   "regime": "correction",
-  "positions_count": 1,
+  "positions_count": 2,
   "positions_snapshot": [
-    {
-      "ticker": "CB",
-      "strategy": "Pullback50",
-      "dollar_amt": 33.225687,
-      "entry_price": 363.974,
-      "current_price": 363.38,
-      "pnl_pct": -0.163,
-      "pnl_dollar": -0.054313
-    }
-  ],
-  "open_sell_orders": [],
-  "scan_universe_count": 902,
-  "exit_plan": [
-    {
-      "ticker": "CB",
-      "why": "midline (-0.2%)"
-    }
-  ],
-  "signals": [
     {
       "ticker": "GDDY",
       "strategy": "Pullback50",
-      "close": 105.89,
-      "rsi": 63.3,
-      "vol_z": -0.57,
-      "trigger": "50MA bounce (-0.4%)",
-      "seasonal": false,
-      "month": 12,
-      "regime": "correction"
+      "dollar_amt": 33.249983,
+      "entry_price": 106.216797,
+      "current_price": 106.46,
+      "pnl_pct": 0.22899999999999998,
+      "pnl_dollar": 0.075958
     },
     {
       "ticker": "KR",
       "strategy": "Pullback50",
-      "close": 68.11,
-      "rsi": 52.0,
-      "vol_z": -1.2,
-      "trigger": "50MA bounce (-0.0%)",
+      "dollar_amt": 66.449884,
+      "entry_price": 68.08987,
+      "current_price": 68.1,
+      "pnl_pct": 0.015,
+      "pnl_dollar": 0.009884
+    }
+  ],
+  "open_sell_orders": [
+    {
+      "ticker": "GDDY",
+      "type": "OrderType.MARKET",
+      "qty": "0.312323718",
+      "limit": "None",
+      "stop": "None"
+    }
+  ],
+  "scan_universe_count": 901,
+  "exit_plan": [
+    {
+      "ticker": "GDDY",
+      "why": "midline (+0.2%)"
+    }
+  ],
+  "signals": [
+    {
+      "ticker": "CB",
+      "strategy": "Pullback50",
+      "close": 363.74,
+      "rsi": 46.4,
+      "vol_z": -0.85,
+      "trigger": "50MA bounce (-0.8%)",
       "seasonal": false,
-      "month": 12,
+      "month": 1,
       "regime": "correction"
     },
     {
-      "ticker": "PAYX",
+      "ticker": "XOM",
       "strategy": "Pullback50",
-      "close": 114.14,
-      "rsi": 53.8,
-      "vol_z": -1.19,
-      "trigger": "50MA bounce (+0.4%)",
+      "close": 163.73,
+      "rsi": 54.1,
+      "vol_z": 1.23,
+      "trigger": "50MA bounce (-0.7%)",
       "seasonal": false,
-      "month": 12,
+      "month": 1,
+      "regime": "correction"
+    },
+    {
+      "ticker": "GEHC",
+      "strategy": "Pullback50",
+      "close": 79.07,
+      "rsi": 56.2,
+      "vol_z": -0.53,
+      "trigger": "50MA bounce (-1.0%)",
+      "seasonal": false,
+      "month": 1,
+      "regime": "correction"
+    },
+    {
+      "ticker": "ISRG",
+      "strategy": "Pullback50",
+      "close": 430.44,
+      "rsi": 75.2,
+      "vol_z": -0.54,
+      "trigger": "50MA bounce (-0.1%)",
+      "seasonal": false,
+      "month": 1,
+      "regime": "correction"
+    },
+    {
+      "ticker": "LYV",
+      "strategy": "RubberBand",
+      "close": 186.73,
+      "rsi": 39.1,
+      "vol_z": 2.09,
+      "trigger": "4d-down",
+      "seasonal": false,
+      "month": 1,
       "regime": "correction"
     },
     {
       "ticker": "PTC",
       "strategy": "Pullback50",
-      "close": 197.12,
-      "rsi": 63.1,
-      "vol_z": -0.88,
+      "close": 197.14,
+      "rsi": 63.5,
+      "vol_z": -0.63,
       "trigger": "50MA bounce (+0.6%)",
       "seasonal": false,
-      "month": 12,
+      "month": 1,
       "regime": "correction"
     },
     {
       "ticker": "RVTY",
       "strategy": "Pullback50",
-      "close": 155.5,
-      "rsi": 71.3,
-      "vol_z": -1.42,
+      "close": 156.31,
+      "rsi": 74.0,
+      "vol_z": -1.01,
+      "trigger": "50MA bounce (+0.6%)",
+      "seasonal": false,
+      "month": 1,
+      "regime": "correction"
+    },
+    {
+      "ticker": "CHDN",
+      "strategy": "Pullback50",
+      "close": 93.88,
+      "rsi": 49.0,
+      "vol_z": -0.64,
       "trigger": "50MA bounce (+0.1%)",
       "seasonal": false,
-      "month": 12,
+      "month": 1,
       "regime": "correction"
     },
     {
       "ticker": "CUZ",
       "strategy": "Pullback50",
-      "close": 29.23,
-      "rsi": 51.6,
-      "vol_z": -1.24,
+      "close": 29.24,
+      "rsi": 51.8,
+      "vol_z": 0.09,
       "trigger": "50MA bounce (-0.7%)",
       "seasonal": false,
-      "month": 12,
+      "month": 1,
       "regime": "correction"
     },
     {
-      "ticker": "LNTH",
+      "ticker": "JLL",
       "strategy": "Pullback50",
-      "close": 102.4,
-      "rsi": 60.5,
-      "vol_z": -1.06,
-      "trigger": "50MA bounce (+0.8%)",
+      "close": 352.44,
+      "rsi": 45.9,
+      "vol_z": -1.35,
+      "trigger": "50MA bounce (-0.9%)",
       "seasonal": false,
-      "month": 12,
+      "month": 1,
+      "regime": "correction"
+    },
+    {
+      "ticker": "KRC",
+      "strategy": "RubberBand",
+      "close": 32.33,
+      "rsi": 39.1,
+      "vol_z": 0.65,
+      "trigger": "3d-down",
+      "seasonal": false,
+      "month": 1,
+      "regime": "correction"
+    },
+    {
+      "ticker": "NBIX",
+      "strategy": "Pullback50",
+      "close": 160.65,
+      "rsi": 40.9,
+      "vol_z": -1.08,
+      "trigger": "50MA bounce (-0.4%)",
+      "seasonal": false,
+      "month": 1,
+      "regime": "correction"
+    },
+    {
+      "ticker": "OPCH",
+      "strategy": "Pullback50",
+      "close": 31.53,
+      "rsi": 48.6,
+      "vol_z": -0.75,
+      "trigger": "50MA bounce (-0.1%)",
+      "seasonal": false,
+      "month": 1,
       "regime": "correction"
     },
     {
       "ticker": "PBF",
       "strategy": "Pullback50",
-      "close": 64.93,
-      "rsi": 61.3,
-      "vol_z": -0.87,
-      "trigger": "50MA bounce (-0.4%)",
+      "close": 65.07,
+      "rsi": 61.5,
+      "vol_z": -0.35,
+      "trigger": "50MA bounce (-0.2%)",
       "seasonal": false,
-      "month": 12,
+      "month": 1,
       "regime": "correction"
     },
     {
       "ticker": "PEN",
-      "strategy": "Pullback50",
-      "close": 325.65,
-      "rsi": 67.4,
-      "vol_z": -0.36,
-      "trigger": "50MA bounce (+0.9%)",
+      "strategy": "TrendResumption",
+      "close": 326.17,
+      "rsi": 68.9,
+      "vol_z": 0.32,
+      "trigger": "HH/HL resumption after 2d pullback",
       "seasonal": false,
-      "month": 12,
+      "month": 1,
       "regime": "correction"
     },
     {
@@ -128,34 +211,45 @@
       "strategy": "Pullback50",
       "close": 46.94,
       "rsi": 46.6,
-      "vol_z": -1.12,
-      "trigger": "50MA bounce (+0.2%)",
+      "vol_z": -0.39,
+      "trigger": "50MA bounce (+0.3%)",
       "seasonal": false,
-      "month": 12,
+      "month": 1,
+      "regime": "correction"
+    },
+    {
+      "ticker": "SIGI",
+      "strategy": "Pullback50",
+      "close": 102.44,
+      "rsi": 54.8,
+      "vol_z": -0.17,
+      "trigger": "50MA bounce (+0.9%)",
+      "seasonal": false,
+      "month": 1,
       "regime": "correction"
     },
     {
       "ticker": "SYNA",
       "strategy": "Pullback50",
-      "close": 116.57,
-      "rsi": 60.7,
-      "vol_z": -1.22,
-      "trigger": "50MA bounce (-0.4%)",
+      "close": 116.66,
+      "rsi": 61.6,
+      "vol_z": -0.76,
+      "trigger": "50MA bounce (-0.3%)",
       "seasonal": false,
-      "month": 12,
+      "month": 1,
       "regime": "correction"
     },
     {
       "ticker": "TOST",
       "strategy": "Pullback50",
-      "close": 33.4,
-      "rsi": 56.4,
-      "vol_z": -1.41,
-      "trigger": "50MA bounce (-0.5%)",
+      "close": 33.43,
+      "rsi": 56.6,
+      "vol_z": -0.77,
+      "trigger": "50MA bounce (-0.4%)",
       "seasonal": false,
-      "month": 12,
+      "month": 1,
       "regime": "correction"
     }
   ],
-  "saved_at_utc": "2026-12-31T20:35:46Z"
+  "saved_at_utc": "2027-01-01T20:35:55Z"
 }
