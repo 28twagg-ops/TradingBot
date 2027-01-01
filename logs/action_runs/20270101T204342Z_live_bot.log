@@ -1,0 +1,31 @@
+20:43:44  INFO      Mode: evening_prep
+/home/runner/work/TradingBot/TradingBot/rubber_band_bot.py:2928: DeprecationWarning: Order.order_type is deprecated. Use type instead.
+  "type": str(getattr(o, "order_type", "?")),
+20:43:45  INFO        Prep cache reused; skipped full universe scan
+
++========================================================================+
+|  RUBBER BAND BOT  v8                                                   |
++------------------------------------------------------------------------+
+|  Mode                                                      EVENING_PREP|
+|  Time                                                         20:43 UTC|
+|  Regime                                                      CORRECTION|
+|  Universe                                                          both|
+|  Equity                                                         $221.67|
++========================================================================+
+
++========================================================================+
+|                              EVENING PREP                              |
++========================================================================+
+|  Goal                   Precompute exits/signals for next execution run|
+|  Plan file                                 logs/plans/evening_plan.json|
+|  Regime                                                      CORRECTION|
++========================================================================+
+
++========================================================================+
+|                               PREP CACHE                               |
++========================================================================+
+|  Using cached plan                                   yes (fresh (7.8m))|
+|  Exit candidates                                                      1|
+|  Signal candidates                                                   19|
+|  Universe scanned                                                   901|
++========================================================================+
