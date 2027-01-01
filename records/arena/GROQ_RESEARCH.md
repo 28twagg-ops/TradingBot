@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2027-01-01T08:16Z | S02d | BTC-USD hourly mean reversion after extreme nega | 74622770ef5024 | HOLD |
+| 2027-01-01T08:15Z | S06d | BTC-USD relative strength to SPY hourly mean rev | 4839cdfe49a981 | RESEARCH_ONLY_NEEDS_DATA |
+| 2027-01-01T08:15Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2027-01-01T08:14Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | f65b1269962692 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2027-01-01T08:13Z | S05c | BTC-USD hourly opening range breakout persistenc | ca80a66ce9637f | RESEARCH_ONLY_NEEDS_DATA |
 | 2027-01-01T07:04Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 906b62d5f8e122 | RESEARCH_ONLY_NEEDS_DATA |
 | 2027-01-01T07:03Z | S01b | BTC-USD hourly trend persistence at 30‑hour SMA | eb92a1601e545e | HOLD |
 | 2027-01-01T07:03Z | S08b | BTC-USD hourly volatility compression reversion | 2f9ce749bfb8b2 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2026-12-31T11:35Z | S08b | BTC-USD hourly volatility compression reversion | 34dd44c0210fd5 | RESEARCH_ONLY_NEEDS_DATA |
 | 2026-12-31T11:34Z | S07d | Hourly trend persistence in BTC-USD | fff32a2a96050a | RESEARCH_ONLY_NEEDS_REVISION |
 | 2026-12-31T11:33Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | c96fa1f7f84ed3 | HOLD |
-| 2026-12-31T11:32Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-31T11:32Z | S02c | BTC-USD hourly trend persistence after large pos | ac49adb2b8c49f | HOLD |
-| 2026-12-31T10:51Z | S10c | ETH-USD hourly mean reversion after 2% breakout  | db7135fe33fdd3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2026-12-31T10:50Z | S06c | BTC-USD hourly mean reversion of relative streng | c7bd75d8beb21e | RESEARCH_ONLY_NEEDS_DATA |
-| 2026-12-31T10:49Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | 08177db3b739da | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
