@@ -1,24 +1,7 @@
 {
   "version": 5,
   "lots": [],
-  "pending_orders": [
-    {
-      "order_id": "b886415c-a51d-46b7-9c4e-7ce4a08fc6a3",
-      "bucket_id": 2007,
-      "strategy_id": "S431",
-      "occ_symbol": "XOM270108C00170000",
-      "underlying": "XOM",
-      "qty": 1,
-      "limit": 0.61,
-      "profile_name": "day_trader_analytics_s431",
-      "submitted": "2027-01-01",
-      "detail": "RS +0.8% vs SPY (stock +0.1% SPY -0.7%)",
-      "spread_frac": 0.13793103448275854,
-      "buy_offset": -0.01,
-      "take_profit": 0.5,
-      "stop_loss": -0.4
-    }
-  ],
+  "pending_orders": [],
   "pending_exits": [],
   "bucket_open_premium": {},
   "session_date": "2027-01-01",
