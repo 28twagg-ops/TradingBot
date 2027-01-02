@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2027-01-02T06:22Z | S04a | gap_down_quality | 9f29672b62c9d6 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2027-01-02T06:21Z | S03c | ETH-USD hourly mean reversion 24‑hour lag | 79271994d0c75b | RESEARCH_ONLY_NEEDS_REVISION |
+| 2027-01-02T06:21Z | S05c | BTC-USD hourly opening range breakout persistenc | ea3fe68dfd30ce | RESEARCH_ONLY_NEEDS_DATA |
+| 2027-01-02T06:20Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | ec724325bbca1a | RESEARCH_ONLY_NEEDS_REVISION |
+| 2027-01-02T06:19Z | S01b | BTC-USD hourly trend persistence at 30‑hour SMA | 323b63bdefcbf3 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2027-01-02T06:07Z | S08b |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
 | 2027-01-02T06:06Z | S07d | Hourly trend persistence in BTC-USD | 0329bcbac6bba5 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2027-01-02T06:05Z | S10d | ETH-USD hourly mean reversion after 0.5% breakou | 70a6a5911e5918 | RESEARCH_ONLY_NEEDS_REVISION |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2027-01-01T11:50Z | S08b | BTC-USD hourly volatility compression reversion | 2133fd4a4449d2 | RESEARCH_ONLY_NEEDS_DATA |
 | 2027-01-01T11:49Z | S07d | Hourly trend persistence in BTC-USD | e50575bb1f105b | RESEARCH_ONLY_NEEDS_DATA |
 | 2027-01-01T11:48Z | S10d | ETH-USD hourly mean reversion after 3% breakout  | c54ff03f6f39fa | RESEARCH_ONLY_NEEDS_REVISION |
-| 2027-01-01T08:16Z | S02d | BTC-USD hourly mean reversion after extreme nega | 74622770ef5024 | HOLD |
-| 2027-01-01T08:15Z | S06d | BTC-USD relative strength to SPY hourly mean rev | 4839cdfe49a981 | RESEARCH_ONLY_NEEDS_DATA |
-| 2027-01-01T08:15Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2027-01-01T08:14Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | f65b1269962692 | RESEARCH_ONLY_NEEDS_REVISION |
-| 2027-01-01T08:13Z | S05c | BTC-USD hourly opening range breakout persistenc | ca80a66ce9637f | RESEARCH_ONLY_NEEDS_DATA |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
