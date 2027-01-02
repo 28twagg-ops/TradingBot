@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "581dc89537614f4ebca97bbb08558ca9",
+  "worker": "S08",
+  "cycle": "2027-01-02T06:12Z",
+  "generation_index": 1,
+  "model": "qwen3:4b-instruct",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S08",
+    "cycle": "2027-01-02T06:12Z",
+    "generation_index": 1,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "BTC-USD hourly volatility compression reversion",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "d2fc2a3f504a58",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "RETRIEVE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/retrieve",
+        "snippet": "RETRIEVE definition: 1. to find and bring back something: 2. in tennis and similar sports, to successfully return a…. Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Retrieve - Definition, Meaning & Synonyms | Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/retrieve",
+        "snippet": "When you retrieve something, you bring it back. Lots of dogs love to retrieve tennis balls, bringing them back to you over and over again.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "RETRIEVE Definition & Meaning | Dictionary.com",
+        "url": "https://www.dictionary.com/browse/retrieve",
+        "snippet": "RETRIEVE definition: to recover or regain. See examples of retrieve used in a sentence.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Retrieve 1-hour close prices for BTC-USD from 2023-01-01 to 2024-12-31 from Yahoo Finance or Alpha Vantage, with timestamps to the",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:4b-instruct",
+    "local_metrics": {
+      "elapsed_seconds": 91.591,
+      "load_seconds": 0.027,
+      "eval_count": 349,
+      "prompt_eval_count": 1686,
+      "tokens_per_second": 8.346,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 5.0,
+        "free_ram_gb": 3.88,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2027-01-02T06:12Z",
+    "id": "d2fc2a3f504a58",
+    "topic": "BTC-USD hourly volatility compression reversion",
+    "hypothesis": "Low 12-hour rolling realized volatility in BTC-USD is associated with larger absolute next-hour returns (greater than 0.05) regardless of direction.",
+    "candidate": null,
+    "symbol": "BTC-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "For each 1-hour BTC-USD close from 2023-01-01 to 2024-12-31, compute the absolute return of the next hour. If the 12-hour rolling realized volatility is below the 12-hour rolling median, then the next-hour absolute return must be greater than 0.05. If any instance violates this, the hypothesis is fa",
+    "source_search": {
+      "query": "Retrieve 1-hour close prices for BTC-USD from 2023-01-01 to 2024-12-31 from Yahoo Finance or Alpha Vantage, with timestamps to the",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "RETRIEVE | English meaning - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/english/retrieve",
+        "snippet": "RETRIEVE definition: 1. to find and bring back something: 2. in tennis and similar sports, to successfully return a…. Learn more.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "Retrieve - Definition, Meaning & Synonyms | Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/retrieve",
+        "snippet": "When you retrieve something, you bring it back. Lots of dogs love to retrieve tennis balls, bringing them back to you over and over again.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "RETRIEVE Definition & Meaning | Dictionary.com",
+        "url": "https://www.dictionary.com/browse/retrieve",
+        "snippet": "RETRIEVE definition: to recover or regain. See examples of retrieve used in a sentence.",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "Retrieve 1-hour close prices for BTC-USD from 2023-01-01 to 2024-12-31 from Yahoo Finance or Alpha Vantage, with timestamps to the",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close"
+    ],
+    "hypothesis_timeframe": "2023-01-01 to 2024-12-31",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
