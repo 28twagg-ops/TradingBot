@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "kind": "local_research_only",
+  "event_id": "a5e64c8226c042918b1d977fdc502ad8",
+  "worker": "S03",
+  "cycle": "2027-01-02T12:44Z",
+  "generation_index": 2,
+  "model": "qwen3:8b",
+  "research_only": true,
+  "live_trading": false,
+  "event": {
+    "worker": "S03",
+    "cycle": "2027-01-02T12:44Z",
+    "generation_index": 2,
+    "status": "RESEARCH_IDEA_NEEDS_DATA",
+    "source": "Local Ollama research-only",
+    "experimental": true,
+    "live_trading": false,
+    "ai_requests": 1,
+    "validation_issue": null,
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "strategy": null,
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "action": "RESEARCH_ONLY_NEEDS_DATA",
+    "experiment_id": "b061f3e1592fb9",
+    "sources_found": 4,
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Politics and Other Controversies Forum - The premier community for US ...",
+        "url": "https://www.city-data.com/forum/politics-other-controversies/",
+        "snippet": "Politics and Other Controversies - The premier community for US politics, elections, and government debate. Join Democrats, Republicans, and",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "City-Data.com Forum: Relocation, Moving, General and Local City Discussions",
+        "url": "https://www.city-data.com/forum/",
+        "snippet": "Join City-Data.com, the #1 forum for local news, relocation, real estate, and demographics. Discuss US politics, economy, and city life with millions of members.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "CATS Testing (schools, calculated, average) - Dallas - Texas (TX) -DFW ...",
+        "url": "https://www.city-data.com/forum/dallas/3493822-cats-testing.html",
+        "snippet": "Does anyone know how the overall score is calculated? Has anyone else noticed something like this? We’re planning to request a post-test review and would love to hear if anyone has gone through that process before. Verbal Comprehension 94% ",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "hourly close data for ETH-USD from 2023-01-01 to 2024-12-31 with no regime labels, no missing values, no interpolation, and no mis",
+    "provider": "LOCAL_OLLAMA",
+    "model": "qwen3:8b",
+    "local_metrics": {
+      "elapsed_seconds": 170.115,
+      "load_seconds": 6.761,
+      "eval_count": 365,
+      "prompt_eval_count": 1800,
+      "tokens_per_second": 4.927,
+      "retries": 0,
+      "hardware_snapshot": {
+        "cpu_percent": 32.9,
+        "free_ram_gb": 9.46,
+        "total_ram_gb": 31.67
+      }
+    },
+    "research_only": true
+  },
+  "experiment": {
+    "cycle": "2027-01-02T12:44Z",
+    "id": "b061f3e1592fb9",
+    "topic": "ETH-USD hourly mean reversion at 24-hour lag",
+    "hypothesis": "ETH-USD hourly prices exhibit mean reversion at a 24-hour lag: when the price deviates from its 24-hour moving average by more than 5%, it will revert to the moving average within the next 24 hours.",
+    "candidate": null,
+    "symbol": "ETH-USD",
+    "test": {
+      "status": "PENDING_PROPER_HISTORICAL_DATA",
+      "needed": [
+        "hourly_close",
+        "daily_bars"
+      ],
+      "note": "No misleading proxy: hypothesis requires unavailable inputs or rule expression."
+    },
+    "paper_action": "RESEARCH_ONLY_NEEDS_DATA",
+    "validation_issue": null,
+    "falsification_test": "Evaluate the hypothesis using a holdout period of 2025-01-01 to 2025-12-31, applying the 24-hour moving average and 5% deviation threshold. Count the number of times the price reverts within 24 hours and compare it to a null model of random reversion.",
+    "source_search": {
+      "query": "hourly close data for ETH-USD from 2023-01-01 to 2024-12-31 with no regime labels, no missing values, no interpolation, and no mis",
+      "attempted": [
+        "web",
+        "academic"
+      ],
+      "matches": 4
+    },
+    "source_leads": [
+      {
+        "platform": "web",
+        "title": "Politics and Other Controversies Forum - The premier community for US ...",
+        "url": "https://www.city-data.com/forum/politics-other-controversies/",
+        "snippet": "Politics and Other Controversies - The premier community for US politics, elections, and government debate. Join Democrats, Republicans, and",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "City-Data.com Forum: Relocation, Moving, General and Local City Discussions",
+        "url": "https://www.city-data.com/forum/",
+        "snippet": "Join City-Data.com, the #1 forum for local news, relocation, real estate, and demographics. Discuss US politics, economy, and city life with millions of members.",
+        "read_level": "public_search_result_only"
+      },
+      {
+        "platform": "web",
+        "title": "CATS Testing (schools, calculated, average) - Dallas - Texas (TX) -DFW ...",
+        "url": "https://www.city-data.com/forum/dallas/3493822-cats-testing.html",
+        "snippet": "Does anyone know how the overall score is calculated? Has anyone else noticed something like this? We’re planning to request a post-test review and would love to hear if anyone has gone through that process before. Verbal Comprehension 94% ",
+        "read_level": "public_search_result_only"
+      }
+    ],
+    "next_search_query": "hourly close data for ETH-USD from 2023-01-01 to 2024-12-31 with no regime labels, no missing values, no interpolation, and no mis",
+    "preferred_sources": [
+      "web",
+      "academic"
+    ],
+    "site_domain": null,
+    "research_data_requirements": [
+      "hourly_close",
+      "daily_bars"
+    ],
+    "hypothesis_timeframe": "2023-01-01 to 2024-12-31",
+    "rule_expressible_as_candidate": false,
+    "limitations": "External search snippets unverified; hourly close proxies not executable quotes",
+    "local_llama_leads_considered": 0
+  }
+}
