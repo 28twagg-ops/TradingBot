@@ -17306,3 +17306,4 @@ timestamp,mode,regime,equity,cash,signals,entries,exits,open_positions,tickers,u
 2027-01-02 00:37:07,ext_exits,correction,221.67,121.97,0,0,0,2,GDDY|KR,both
 2027-01-02 00:42:23,ext_exits,correction,221.67,121.97,0,0,0,2,GDDY|KR,both
 2027-01-02 00:47:05,ext_exits,correction,221.67,121.97,0,0,0,2,GDDY|KR,both
+2027-01-02 00:52:04,ext_exits,correction,221.67,121.97,0,0,0,2,GDDY|KR,both
