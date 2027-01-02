@@ -6,6 +6,11 @@ Indicative historical closes are NOT executable quotes or real profits.
 
 | UTC cycle | Worker | Topic | Experiment | Paper-only decision |
 |---|---|---|---|---|
+| 2027-01-02T06:07Z | S08b |  | REJECTED_INVALID_MODEL_EXPERIMENT |  |
+| 2027-01-02T06:06Z | S07d | Hourly trend persistence in BTC-USD | 0329bcbac6bba5 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2027-01-02T06:05Z | S10d | ETH-USD hourly mean reversion after 0.5% breakou | 70a6a5911e5918 | RESEARCH_ONLY_NEEDS_REVISION |
+| 2027-01-02T06:05Z | S02d | BTC-USD hourly trend persistence after large pos | 725c83c52e88a7 | HOLD |
+| 2027-01-02T06:04Z | S06d | BTC-USD relative strength to SPY hourly mean rev | 2525fd854ff467 | RESEARCH_ONLY_NEEDS_DATA |
 | 2027-01-01T23:46Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | ff516708ed697c | RESEARCH_ONLY_NEEDS_REVISION |
 | 2027-01-01T23:46Z | S01b | BTC-USD hourly reversion to 30‑hour SMA under re | 2564b77c9e5ccb | RESEARCH_ONLY_NEEDS_DATA |
 | 2027-01-01T23:45Z | S08b | BTC-USD hourly volatility compression reversion | 92b817ae8576a6 | RESEARCH_ONLY_NEEDS_DATA |
@@ -36,11 +41,6 @@ Indicative historical closes are NOT executable quotes or real profits.
 | 2027-01-01T08:15Z | S04a | gap_down_quality | 52c9a3b969b7a3 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2027-01-01T08:14Z | S03c | ETH-USD hourly mean reversion at 24‑hour lag | f65b1269962692 | RESEARCH_ONLY_NEEDS_REVISION |
 | 2027-01-01T08:13Z | S05c | BTC-USD hourly opening range breakout persistenc | ca80a66ce9637f | RESEARCH_ONLY_NEEDS_DATA |
-| 2027-01-01T07:04Z | S09d | BTC-USD hourly trend reversal after 5‑hour uptre | 906b62d5f8e122 | RESEARCH_ONLY_NEEDS_DATA |
-| 2027-01-01T07:03Z | S01b | BTC-USD hourly trend persistence at 30‑hour SMA | eb92a1601e545e | HOLD |
-| 2027-01-01T07:03Z | S08b | BTC-USD hourly volatility compression reversion | 2f9ce749bfb8b2 | RESEARCH_ONLY_NEEDS_DATA |
-| 2027-01-01T07:02Z | S07d | Hourly trend persistence in BTC-USD | b7c610b64bc0fd | RESEARCH_ONLY_NEEDS_REVISION |
-| 2027-01-01T07:01Z | S10d | ETH-USD hourly mean reversion after 3% breakout  | 4ffe3e341c8c48 | RESEARCH_ONLY_NEEDS_REVISION |
 
 Unvalidated or inaccessible-data ideas remain research only.
 No real-money trading or paid fallback.
